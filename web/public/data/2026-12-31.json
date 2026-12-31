@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T10:05:23.049309+00:00",
+  "updatedAt": "2026-12-31T10:15:59.816157+00:00",
   "briefing": {
-    "totalItems": 8,
+    "totalItems": 9,
     "criticalCount": 2,
     "cveCount": 0,
     "topCves": [],
@@ -12,16 +12,16 @@
         3
       ],
       [
+        "breach",
+        2
+      ],
+      [
         "vulnerability",
         2
       ],
       [
         "cisa-kev",
         2
-      ],
-      [
-        "breach",
-        1
       ],
       [
         "zero-day",
@@ -51,14 +51,28 @@
         "severity": "critical"
       },
       {
-        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-        "source": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+        "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+        "source": "SecurityWeek",
+        "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack",
         "severity": "high"
       }
     ]
   },
   "items": [
+    {
+      "id": "871c850320bbe9c8",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "source": "SecurityWeek",
+      "category": "news",
+      "publishedAt": "2026-12-31T10:11:07+00:00",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack",
+      "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+      "cves": [],
+      "tags": [
+        "breach"
+      ],
+      "severity": "high"
+    },
     {
       "id": "561b229bfefdece7",
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",

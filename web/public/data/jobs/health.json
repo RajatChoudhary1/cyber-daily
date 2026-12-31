@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:05:52.322405+00:00",
+  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
   "mode": "live",
   "sources": [
     {
@@ -270,16 +270,16 @@
       "name": "Remotive Cyber",
       "type": "remotive",
       "status": "ok",
-      "fetchedCount": 10,
-      "matchedCount": 2,
+      "fetchedCount": 9,
+      "matchedCount": 1,
       "error": null
     },
     {
       "name": "Remotive Security",
       "type": "remotive",
       "status": "ok",
-      "fetchedCount": 10,
-      "matchedCount": 2,
+      "fetchedCount": 9,
+      "matchedCount": 1,
       "error": null
     },
     {
@@ -326,7 +326,7 @@
       "name": "Sutherland",
       "type": "smartrecruiters",
       "status": "ok",
-      "fetchedCount": 48,
+      "fetchedCount": 47,
       "matchedCount": 7,
       "error": null
     },
