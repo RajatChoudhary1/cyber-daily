@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "updatedAt": "2026-12-31T10:05:23.049309+00:00",
   "briefing": {
-    "totalItems": 10,
+    "totalItems": 11,
     "criticalCount": 4,
     "cveCount": 4,
     "topCves": [
@@ -13,15 +13,15 @@
     ],
     "topTags": [
       [
+        "vulnerability",
+        5
+      ],
+      [
         "cisa-kev",
         4
       ],
       [
         "zero-day",
-        4
-      ],
-      [
-        "vulnerability",
         4
       ],
       [
@@ -37,6 +37,10 @@
         1
       ],
       [
+        "ai-security",
+        1
+      ],
+      [
         "apt",
         1
       ]
@@ -44,7 +48,8 @@
     "sources": [
       "CISA KEV",
       "Dark Reading",
-      "SANS ISC Diary"
+      "SANS ISC Diary",
+      "Schneier on Security"
     ],
     "highlights": [
       {
@@ -116,6 +121,21 @@
       "tags": [
         "breach",
         "malware"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "0a1b1130d06cea6a",
+      "title": "Anthropic’s Offer to Fund Biology Research",
+      "source": "Schneier on Security",
+      "category": "research",
+      "publishedAt": "2026-12-23T12:01:00+00:00",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "ai-security"
       ],
       "severity": "high"
     },

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "updatedAt": "2026-12-31T10:05:23.049309+00:00",
   "briefing": {
-    "totalItems": 37,
+    "totalItems": 38,
     "criticalCount": 4,
     "cveCount": 4,
     "topCves": [
@@ -50,6 +50,7 @@
       "CISA KEV",
       "Dark Reading",
       "SANS ISC Diary",
+      "Schneier on Security",
       "SecurityWeek",
       "The Hacker News"
     ],
@@ -403,6 +404,18 @@
         "patch"
       ],
       "severity": "medium"
+    },
+    {
+      "id": "4885eaf4cb95059e",
+      "title": "New Cryptanalytic Results Against ECC",
+      "source": "Schneier on Security",
+      "category": "research",
+      "publishedAt": "2026-12-17T12:06:30+00:00",
+      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this is a huge result. The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
     },
     {
       "id": "50ef9435a223b7c1",

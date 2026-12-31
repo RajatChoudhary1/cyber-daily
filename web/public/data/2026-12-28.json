@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "updatedAt": "2026-12-31T10:05:23.049309+00:00",
   "briefing": {
-    "totalItems": 15,
+    "totalItems": 16,
     "criticalCount": 3,
     "cveCount": 3,
     "topCves": [
@@ -28,15 +28,15 @@
         4
       ],
       [
+        "malware",
+        3
+      ],
+      [
         "cisa-kev",
         3
       ],
       [
         "breach",
-        2
-      ],
-      [
-        "malware",
         2
       ],
       [
@@ -47,6 +47,7 @@
     "sources": [
       "CISA KEV",
       "Dark Reading",
+      "Schneier on Security",
       "The Hacker News"
     ],
     "highlights": [
@@ -171,6 +172,20 @@
       "cves": [],
       "tags": [],
       "severity": "info"
+    },
+    {
+      "id": "61b03a4e4628025f",
+      "title": "Backdoor in Debian Linux",
+      "source": "Schneier on Security",
+      "category": "research",
+      "publishedAt": "2026-12-28T12:03:41+00:00",
+      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "summary": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code. This…",
+      "cves": [],
+      "tags": [
+        "malware"
+      ],
+      "severity": "medium"
     },
     {
       "id": "63a1270cb5aaf01a",

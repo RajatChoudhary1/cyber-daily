@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "updatedAt": "2026-12-31T10:05:23.049309+00:00",
   "mode": "live",
   "feeds": [
     {
@@ -54,9 +54,9 @@
       "name": "Schneier on Security",
       "category": "research",
       "url": "https://www.schneier.com/feed/atom/",
-      "status": "error",
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "status": "ok",
+      "count": 10,
+      "error": null
     },
     {
       "name": "SecurityWeek",

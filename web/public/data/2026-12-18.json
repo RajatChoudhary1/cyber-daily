@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "updatedAt": "2026-12-31T10:05:23.049309+00:00",
   "briefing": {
-    "totalItems": 46,
+    "totalItems": 48,
     "criticalCount": 12,
     "cveCount": 18,
     "topCves": [
@@ -59,6 +59,7 @@
       "Dark Reading",
       "Google Project Zero",
       "SANS ISC Diary",
+      "Schneier on Security",
       "SecurityWeek",
       "The Hacker News",
       "The Record"
@@ -85,6 +86,18 @@
     ]
   },
   "items": [
+    {
+      "id": "e698f58969368666",
+      "title": "Friday Squid Blogging: Two Hours of Squid",
+      "source": "Schneier on Security",
+      "category": "research",
+      "publishedAt": "2026-12-18T22:03:46+00:00",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+      "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
     {
       "id": "442463ddeacacf90",
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
@@ -283,6 +296,18 @@
         "ai-security"
       ],
       "severity": "high"
+    },
+    {
+      "id": "9765bfb4dee5f9ce",
+      "title": "AI Used to Recover Shredded Documents",
+      "source": "Schneier on Security",
+      "category": "research",
+      "publishedAt": "2026-12-18T12:01:55+00:00",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+      "summary": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
     },
     {
       "id": "6654a378387d726c",

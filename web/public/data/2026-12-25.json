@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "updatedAt": "2026-12-31T10:05:23.049309+00:00",
   "briefing": {
-    "totalItems": 10,
+    "totalItems": 11,
     "criticalCount": 0,
     "cveCount": 1,
     "topCves": [
@@ -36,6 +36,7 @@
     ],
     "sources": [
       "SANS ISC Diary",
+      "Schneier on Security",
       "The Hacker News"
     ],
     "highlights": [
@@ -73,6 +74,18 @@
         "vulnerability"
       ],
       "severity": "high"
+    },
+    {
+      "id": "2bf3199592027363",
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "source": "Schneier on Security",
+      "category": "research",
+      "publishedAt": "2026-12-25T22:01:41+00:00",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "summary": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
     },
     {
       "id": "b06e0d0936265cd6",

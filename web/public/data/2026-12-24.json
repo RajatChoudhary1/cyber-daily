@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "updatedAt": "2026-12-31T10:05:23.049309+00:00",
   "briefing": {
-    "totalItems": 4,
+    "totalItems": 5,
     "criticalCount": 0,
     "cveCount": 0,
     "topCves": [],
@@ -42,6 +42,7 @@
     ],
     "sources": [
       "Dark Reading",
+      "Schneier on Security",
       "The Hacker News"
     ],
     "highlights": [
@@ -127,6 +128,18 @@
         "ai-security"
       ],
       "severity": "high"
+    },
+    {
+      "id": "4c0d62e809b0c4f9",
+      "title": "Anthropic’s 222 Cryptography Research Results",
+      "source": "Schneier on Security",
+      "category": "research",
+      "publishedAt": "2026-12-24T12:07:46+00:00",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
     }
   ]
 }
