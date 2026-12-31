@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-08",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 1,
+    "remoteCount": 0,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 0,
+      "edr": 0,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 1
+    },
+    "topRoles": [
+      [
+        "Vulnerability / Security Researcher",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "LLM / GenAI",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Anthropic",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "7b3d07c7852937ea",
+      "title": "Research Engineer, Cybersecurity RL",
+      "company": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Vulnerability / Security Researcher",
+      "skills": [
+        "LLM / GenAI"
+      ],
+      "responsibilities": [
+        "Have experience in cybersecurity research.",
+        "Have experience with machine learning.",
+        "Have strong software engineering skills.",
+        "Can balance research exploration with engineering implementation.",
+        "Are passionate about AI's potential and committed to developing safe and beneficial systems."
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout Horizons\n\nThe Horizons team leads Anthropic's reinforcement learning (RL) research and development, playing a critical role in advancing our AI systems. We've contributed to every Claude release, with significant impact on the autonomy, coding, and reasoning capabilities of Anthropic's models.\n\nAbout the role\n\nWe're hiring for the Cybersecurity RL team within Horizons. As a Research Engineer, you'll help to safely advance the capabilities of our models in secure coding, vulnerability remediation, and other areas of defensive cybersecurity.\n\nThis role blends research and engineering, requiring you to both develop novel approaches and realize them in code. Your work will include designing and implementing RL environments, conducting experiments and evaluations, delivering your work into production training runs, and collaborating with other researchers, engineers, and cybersecurity specialists across and outside Anthropic.\n\nThe role requires domain expertise in cybersecurity paired with interest or experience in training safe AI models. For example, you might be a white hat hacker who's curious about how LLMs could augment or transform your work, a security engineer interested in how AI could help harden systems at scale, or a detection and response professional wondering how models could enhance defensive workflows.\n\nYou may be a good fit if you:\n\nHave experience in cybersecurity research.\n\nHave experience with machine learning.\n\nHave strong software engineering skills.\n\nCan balance research exploration with engineering implementation.\n\nAre passionate about AI's potential and committed to developing safe and beneficial systems.\n\nStrong candidates may also have:\n\nProfessional experience in security engineering, fuzzing, detection and response, or other applied defensive work.\n\nExperience participating in or building CTF competitions and cyber ranges.\n\nAcademic research experience in cybersecurity.\n\nFamiliarity with RL techniques and environments.\n\nFamiliarity with LLM training methodologies.\n\nThe annual compensation…",
+      "salary": "",
+      "source": "Anthropic Careers (Greenhouse)",
+      "publishedAt": "2026-11-08T19:12:32+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459191008",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Discovers zero-day or complex software flaws, analyzes patch diffs, and publishes advisories or detection guidance."
+    }
+  ]
+}

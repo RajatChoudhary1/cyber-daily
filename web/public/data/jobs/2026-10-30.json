@@ -1,0 +1,211 @@
+{
+  "date": "2026-10-30",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 3,
+    "remoteCount": 0,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 0,
+      "edr": 0,
+      "others": 3
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 3,
+      "Outside / Global": 0
+    },
+    "topRoles": [
+      [
+        "Cybersecurity Engineer",
+        2
+      ],
+      [
+        "Cloud / DevSecOps Security Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Go",
+        3
+      ],
+      [
+        "Malware Analysis",
+        2
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        2
+      ],
+      [
+        "Linux / Kernel",
+        2
+      ],
+      [
+        "Rust/C++",
+        1
+      ],
+      [
+        "Sigma/YARA",
+        1
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "GCP",
+        1
+      ],
+      [
+        "Kubernetes",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Recorded Future",
+        3
+      ]
+    ],
+    "sources": [
+      "Recorded Future (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "f831845c1e0e03a8",
+      "title": "Lead Software Engineer",
+      "company": "Recorded Future",
+      "location": "Gothenburg, Sweden",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "Malware Analysis",
+        "ISO 27001 / SOC 2",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Extend our data processing capabilities to provide rich reports on malware through static and dynamic analysis.",
+        "Build tools and infrastructure to run our diverse workloads. You’ll be managing over 10PB of data, running millions of VMs a day, and processing TBs of data every hour.",
+        "Build web services to help our users effectively use Sandbox.",
+        "Build tools to customize and analyze operating systems and hypervisors for malware analysis. (Windows, Unix, Android, QEMU etc.)",
+        "You are capable of working asynchronously in a distributed team.",
+        "You are self-driven and proactive: you contribute ideas that shape where we go, and take the initiative on technical work that needs doing."
+      ],
+      "qualifications": [
+        "You have experience with Go (or potentially another strongly typed back-end language like Java, C#, C++).",
+        "You have experience with Linux.",
+        "You have a track record of building high-quality software (proven through past experience, projects or contributions)."
+      ],
+      "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! What You’ll Do: Extend our data processing capabilities to provide rich reports on malware through static and dynamic analysis. Build tools and infrastructure…",
+      "description": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company!\n\nWhat You’ll Do:\n\nExtend our data processing capabilities to provide rich reports on malware through static and dynamic analysis.\n\nBuild tools and infrastructure to run our diverse workloads. You’ll be managing over 10PB of data, running millions of VMs a day, and processing TBs of data every hour.\n\nBuild web services to help our users effectively use Sandbox.\n\nBuild tools to customize and analyze operating systems and hypervisors for malware analysis. (Windows, Unix, Android, QEMU etc.)\n\nTeam members often specialize in one or more of these topics.\n\nWhat You’ll Bring:\n\nYou are capable of working asynchronously in a distributed team.\n\nYou are self-driven and proactive: you contribute ideas that shape where we go, and take the initiative on technical work that needs doing.\n\nYou have experience with Go (or potentially another strongly typed back-end language like Java, C#, C++).\n\nYou have experience with Linux.\n\nYou have a track record of building high-quality software (proven through past experience, projects or contributions).\n\nYou can automate repetitive tasks.\n\nPreferred Qualifications:\n\nLinux\n\nPostgres\n\nQEMU\n\nImplementing RFCs and protocols\n\nMalware Analysis\n\nWhy should you join Recorded Future?\n\nRecorded Future employees (or “Futurists”), represent over 40 nationalities and embody our core values of having high standards, practicing inclusion, and acting ethically. Our dedication to empowering clients with intelligence to disrupt adversaries has earned us a 4.6-star user rating on G2 and more than 50% of Fortune 100 companies as customers.\n\nWant more info?\n\nBlog & Podcast : Learn everything you want to know (and maybe some things you’d rather not know) about the world of cyber threat intelligence\n\nLinkedin , Instagram  &  Twitter : What’s happening at Recorded Future\n\nThe Record : The Record is a cybersecurity news publication that explores the untold stories in this rapidly changing field\n\nTimeline : History of Recorded Future\n\nRecognition : Check out our awards and announcements\n\nWe are committed to maintaining an environment that attracts and retains talent from a diverse range of experiences, backgrounds and lifestyles.  By ensuring all feel included and respected for being unique and bringing their whole selves to work, Recorded Future is made a better place every day.\n\nIf you need any accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to our recruiting team at careers@recordedfuture.com\n\nRecorded Future is an equal opportunity and affirmative action employer and we encourage candidates from all backgrounds to apply. Recorded Future does not discriminate based on race, religion, color, national origin, gender including pregnancy, sexual orientation, gender identity, age, marital status, veteran status, disability or any other characteristic protected by law.\n\nRecorded Future will not discharge, discipline or in any other manner discriminate against any employee or applicant for employment because such employee or applicant has inquired about, discussed, or disclosed the compensation of the employee or applicant or another employee or applicant.\n\nRecorded Future does not administer a lie detector test as a condition of employment or continued employment. This is in compliance with the law of the Commonwealth of Massachusetts, and in alignment with our hiring practices across all jurisdictions.\n\nRecorded Future maintains a drug-free workplace.\n\nNote: Our interview process for all final-round candidates requires a mandatory  in-person interview  or a live, scheduled  video conference with the hiring manager . We do not conduct interviews via instant messaging or text. All communications during the application process will come from individuals within our HR department via their Recorded Future email address.\n\nNotice to Agency and Search Firm Representatives: Recorded Future will not accept unsolicited resumes from any source other than directly from a candidate. Any unsolicited resumes sent to Recorded Future, including those sent to our employees or through our website, will become the property of Recorded Future. Recorded Future will not be liable for any fees related to unsolicited resumes.\n\nAgencies must have a valid written agreement in place with Recorded Future's…",
+      "salary": "",
+      "source": "Recorded Future (Greenhouse)",
+      "publishedAt": "2026-10-30T14:08:54+00:00",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8859096002"
+    },
+    {
+      "id": "c5d6a66587ae17fc",
+      "title": "Senior Malware Analyst",
+      "company": "Recorded Future",
+      "location": "Gothenburg, Sweden",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Go",
+        "Sigma/YARA",
+        "Malware Analysis",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Triage and investigate samples surfaced by the sandbox to discover new and emerging malware families.",
+        "Perform static and dynamic analysis of malicious samples across Windows, macOS, and/or Android platforms.",
+        "Write and maintain YARA rules to reliably detect malware families and variants.",
+        "Develop and maintain configuration extractors to pull actionable intelligence (C2 servers, campaign IDs, encryption keys, etc.) from malware samples.",
+        "Validate and tune detections to minimize false positives.",
+        "Improve analysis methodology and tooling."
+      ],
+      "qualifications": [
+        "Strong knowledge of internals of Windows, Android, or macOS (multiple is a plus) - process/memory model, file formats, APIs, OS-level mechanisms abused by malware.",
+        "Practical experience writing YARA rules, behavioral detection, and config extractors.",
+        "Familiarity with the Go programming language",
+        "Prior experience contributing to public or private detection rule sets"
+      ],
+      "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Join the team behind Recorded Future’s Triage malware analysis sandbox. As a Senior Malware Analyst, you'll analyze the latest malware samples and implement new…",
+      "description": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company!\n\nJoin the team behind Recorded Future’s Triage malware analysis sandbox. As a Senior Malware Analyst, you'll analyze the latest malware samples and implement new signatures, YARA rules, and features in Recorded Future's state-of-the-art malware analysis sandbox. Your research will become operational intelligence and detection coverage used by security teams worldwide. Check out our free public version ( https://tria.ge ) to get a taste of what we're building.\n\nWhat You'll Do:\n\nTriage and investigate samples surfaced by the sandbox to discover new and emerging malware families.\n\nPerform static and dynamic analysis of malicious samples across Windows, macOS, and/or Android platforms.\n\nWrite and maintain YARA rules to reliably detect malware families and variants.\n\nDevelop and maintain configuration extractors to pull actionable intelligence (C2 servers, campaign IDs, encryption keys, etc.) from malware samples.\n\nValidate and tune detections to minimize false positives.\n\nImprove analysis methodology and tooling.\n\nInfluence sandbox features based on malware research.\n\nWhat You'll Bring:\n\nSolid understanding of how sandbox systems work (behavioral analysis, hooking, monitoring, evasion detection, etc.)\n\nStrong knowledge of internals of Windows, Android, or macOS (multiple is a plus) - process/memory model, file formats, APIs, OS-level mechanisms abused by malware.\n\nPractical experience writing YARA rules, behavioral detection, and config extractors.\n\nStrong skills in Assembly language\n\nComfortable working asynchronously and independently.\n\nFamiliarity with the Go programming language\n\nPrior experience contributing to public or private detection rule sets\n\nWhy should you join Recorded Future?\n\nRecorded Future employees (or “Futurists”), represent over 40 nationalities and embody our core values of having high standards, practicing inclusion, and acting ethically. Our dedication to empowering clients with intelligence to disrupt adversaries has earned us a 4.6-star user rating on G2 and more than 50% of Fortune 100 companies as customers.\n\nWant more info?\n\nBlog & Podcast : Learn everything you want to know (and maybe some things you’d rather not know) about the world of cyber threat intelligence\n\nLinkedin , Instagram  &  Twitter : What’s happening at Recorded Future\n\nThe Record : The Record is a cybersecurity news publication that explores the untold stories in this rapidly changing field\n\nTimeline : History of Recorded Future\n\nRecognition : Check out our awards and announcements\n\nWe are committed to maintaining an environment that attracts and retains talent from a diverse range of experiences, backgrounds and lifestyles.  By ensuring all feel included and respected for being unique and bringing their whole selves to work, Recorded Future is made a better place every day.\n\nIf you need any accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to our recruiting team at careers@recordedfuture.com\n\nRecorded Future is an equal opportunity and affirmative action employer and we encourage candidates from all backgrounds to apply. Recorded Future does not discriminate based on race, religion, color, national origin, gender including pregnancy, sexual orientation, gender identity, age, marital status, veteran status, disability or any other characteristic protected by law.\n\nRecorded Future will not discharge, discipline or in any other manner discriminate against any employee or applicant for employment because such employee or applicant has inquired about, discussed, or disclosed the compensation of the employee or applicant or another employee or applicant.\n\nRecorded Future does not administer a lie detector test as a condition of employment or continued employment. This is in compliance with the law of the Commonwealth of Massachusetts, and in alignment with our hiring practices across all jurisdictions.\n\nRecorded Future maintains a drug-free workplace.\n\nNote: Our interview process for all final-round candidates requires a mandatory  in-person interview  or a live, scheduled  video conference with the hiring manager . We do not conduct interviews via instant messaging or text. All communications during the application process will come from individuals within our HR department via their…",
+      "salary": "",
+      "source": "Recorded Future (Greenhouse)",
+      "publishedAt": "2026-10-30T14:08:26+00:00",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8812460002"
+    },
+    {
+      "id": "ccf40839cfdc9dd9",
+      "title": "Cloud Security Engineer, Product Security",
+      "company": "Recorded Future",
+      "location": "Gothenburg, Sweden",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Python",
+        "Go",
+        "AWS",
+        "GCP",
+        "Kubernetes",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Cloud Security Management: Secure our cloud environments by implementing and maintaining robust security controls, monitoring configurations, and ensuring compliance with best practices to protect our infrastructure.",
+        "A keen interest in finding and balancing security needs with developer productivity",
+        "Excellent communication skills and the ability to effectively build relationships across different teams",
+        "A strong ability to assess risks and make informed decisions",
+        "Experience with Infrastructure-as-Code"
+      ],
+      "qualifications": [
+        "3+ years of proven relevant professional experience",
+        "Strong cloud security knowledge, preferably AWS or GCP",
+        "Strong foundational knowledge of security principles",
+        "Kubernetes knowledge is a plus",
+        "Background in coding/scripting is desired, preferably Go and/or Python"
+      ],
+      "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Recorded Future is looking for a Cloud Security Engineer, Product Security to be a vital member of the Infrastructure part of the Product Security team…",
+      "description": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company!\n\nRecorded Future is looking for a Cloud Security Engineer, Product Security to be a vital member of the Infrastructure part of the Product Security team dedicated to supporting all facets and functions of infrastructure Security across Recorded Future. This role is highly collaborative and technical, demanding a proactive approach to embedding security throughout the product development lifecycle and operational processes. The core mission is to safeguard our product infrastructure through a blend of preventative design, responsive investigation, and continuous improvement of security controls.\n\nWhat You’ll Do:\n\nDesign and Implement Security Solutions: Take ownership of designing, building, and deploying robust, scalable security solutions and infrastructure components. This involves selecting, configuring, and integrating security tools and technologies that enhance the overall security posture of our products and platform, ensuring security is \"baked in,\" not \"bolted on.\"\n\nCloud Security Management: Secure our cloud environments by implementing and maintaining robust security controls, monitoring configurations, and ensuring compliance with best practices to protect our infrastructure.\n\nSecurity Architecture and Design Review: Serve as a security subject matter expert during the development process in our cloud environments. Conduct comprehensive security reviews, threat modeling, and risk assessments for all proposed new features, architectural changes, and major system updates. Provide actionable feedback to engineering teams to ensure designs meet stringent security standards and comply with internal policies and external regulations.\n\nEngineering Collaboration and Guidance: Work hand-in-hand with software engineers, DevOps teams, and product managers across the organization. You will offer expert security guidance, answer complex security-related questions, troubleshoot implementation issues, and mentor engineers on secure coding practices and security design principles, fostering a culture of security awareness.\n\nProduct Security Team Participation: Contribute to the Product Security team's daily operational tasks, including maintaining security documentation, managing security-related tickets, participating in on-call rotations as required, and driving initiatives to improve team processes and efficiency.\n\nWhat You’ll Bring:\n\n3+ years of proven relevant professional experience\n\nStrong cloud security knowledge, preferably AWS or GCP\n\nStrong foundational knowledge of security principles\n\nSolid Linux knowledge\n\nKubernetes knowledge is a plus\n\nBackground in coding/scripting is desired, preferably Go and/or Python\n\nA keen interest in finding and balancing security needs with developer productivity\n\nExcellent communication skills and the ability to effectively build relationships across different teams\n\nA strong ability to assess risks and make informed decisions\n\nExperience with Infrastructure-as-Code\n\nWhy should you join Recorded Future?\n\nRecorded Future employees (or “Futurists”), represent over 40 nationalities and embody our core values of having high standards, practicing inclusion, and acting ethically. Our dedication to empowering clients with intelligence to disrupt adversaries has earned us a 4.6-star user rating on G2 and more than 50% of Fortune 100 companies as customers.\n\nWant more info?\n\nBlog & Podcast : Learn everything you want to know (and maybe some things you’d rather not know) about the world of cyber threat intelligence\n\nLinkedin , Instagram  &  Twitter : What’s happening at Recorded Future\n\nThe Record : The Record is a cybersecurity news publication that explores the untold stories in this rapidly changing field\n\nTimeline : History of Recorded Future\n\nRecognition : Check out our awards and announcements\n\nWe are committed to maintaining an environment that attracts and retains talent from a diverse range of experiences, backgrounds and lifestyles.  By ensuring all feel included and respected for being unique and bringing their whole selves to work, Recorded Future is made a better place every day.\n\nIf you need any accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to our recruiting team at careers@recordedfuture.com\n\nRecorded Future is an equal opportunity…",
+      "salary": "",
+      "source": "Recorded Future (Greenhouse)",
+      "publishedAt": "2026-10-30T14:07:27+00:00",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8450923002"
+    }
+  ]
+}

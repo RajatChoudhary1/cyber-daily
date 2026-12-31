@@ -1,0 +1,1078 @@
+{
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 22,
+    "remoteCount": 4,
+    "countsByTrack": {
+      "ai-security": 6,
+      "soc": 5,
+      "edr": 1,
+      "others": 10
+    },
+    "countsByRegion": {
+      "India": 6,
+      "Dubai / UAE": 0,
+      "Europe": 5,
+      "Outside / Global": 13
+    },
+    "topRoles": [
+      [
+        "Cybersecurity Engineer",
+        7
+      ],
+      [
+        "AI Security Engineer",
+        6
+      ],
+      [
+        "SOC Analyst",
+        5
+      ],
+      [
+        "Cloud / DevSecOps Security Engineer",
+        1
+      ],
+      [
+        "Application / Product Security Engineer",
+        1
+      ],
+      [
+        "Threat Intelligence Analyst",
+        1
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        19
+      ],
+      [
+        "IAM / Zero Trust",
+        12
+      ],
+      [
+        "AWS",
+        10
+      ],
+      [
+        "AppSec",
+        10
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        6
+      ],
+      [
+        "Python",
+        6
+      ],
+      [
+        "LLM / GenAI",
+        6
+      ],
+      [
+        "DFIR",
+        3
+      ],
+      [
+        "Kubernetes",
+        3
+      ],
+      [
+        "Azure",
+        3
+      ],
+      [
+        "SIEM",
+        3
+      ],
+      [
+        "Go",
+        2
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Okta",
+        9
+      ],
+      [
+        "Datadog",
+        3
+      ],
+      [
+        "Zscaler",
+        2
+      ],
+      [
+        "Anthropic",
+        2
+      ],
+      [
+        "OpenAI",
+        1
+      ],
+      [
+        "Grafana Labs",
+        1
+      ],
+      [
+        "Reddit",
+        1
+      ],
+      [
+        "Wiz",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic (Greenhouse)",
+      "Datadog (Greenhouse)",
+      "Delivery Hero (Talabat) (SmartRecruiters)",
+      "Netskope (Greenhouse)",
+      "Okta (Greenhouse)",
+      "OpenAI (Ashby)",
+      "We Work Remotely",
+      "Wiz (Greenhouse)",
+      "Zscaler (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "9ae371553d7c70f1",
+      "title": "Technical Program Manager, Cyber Preparedness",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Coordinate deployment readiness. Work with research, engineering, product, and policy leads to define launch criteria, assign owners, and resolve dependencies across teams.",
+        "Expand what we can evaluate. When a new capability requires a different testing environment, bring the right teams together to take it from initial requirements to the first evaluation.",
+        "Inform deployment risk reviews. Summarize what the evidence shows, where uncertainty remains, and which risks need a decision from leadership.",
+        "Drive safeguard improvements across products. Work with engineers to improve protections, evaluate their effectiveness, and preserve their usefulness for legitimate security work.",
+        "Partner with defenders to understand where models help in practice. Use their feedback and post-launch findings to prioritize the next round of evaluations and product improvements.",
+        "Have led complex technical programs across research, engineering, and product teams, from defining the problem through deployment."
+      ],
+      "qualifications": [
+        "Bring practical cybersecurity experience and can reason with technical teams about threat models, evaluation results, and the tradeoffs involved in deploying safeguards."
+      ],
+      "summary": "About the Team As AI models become increasingly capable, cybersecurity is one of the most important frontiers for AI safety. OpenAI’s Cyber Preparedness team works to understand emerging cybersecurity capabilities, evaluate potential risks, and develop safeguards that enable responsible deployment. We partner across…",
+      "description": "About the Team\n\nAs AI models become increasingly capable, cybersecurity is one of the most important frontiers for AI safety. OpenAI’s Cyber Preparedness team works to understand emerging cybersecurity capabilities, evaluate potential risks, and develop safeguards that enable responsible deployment. We partner across research, engineering, product, security, and policy to prevent misuse while maximizing the benefits of AI for cyber defense.\n\nAbout the Role\n\nWe’re looking for a Technical Program Manager to lead complex, cross-functional programs across cyber capability evaluations, safeguards, and frontier model deployments. You’ll partner directly with the Cyber team lead to shape technical roadmaps, drive execution, and navigate critical decisions as model capabilities evolve.\n\nThis role requires strong technical judgment, independent ownership, and the ability to bring teams together in a fast-moving, high-stakes research environment.\n\nThis role is based in San Francisco, CA. We use a hybrid work model of three days in the office per week and offer relocation assistance to new employees.\n\nIn this role, you will\n\nCoordinate deployment readiness. Work with research, engineering, product, and policy leads to define launch criteria, assign owners, and resolve dependencies across teams.\n\nExpand what we can evaluate. When a new capability requires a different testing environment, bring the right teams together to take it from initial requirements to the first evaluation.\n\nInform deployment risk reviews. Summarize what the evidence shows, where uncertainty remains, and which risks need a decision from leadership.\n\nDrive safeguard improvements across products. Work with engineers to improve protections, evaluate their effectiveness, and preserve their usefulness for legitimate security work.\n\nPartner with defenders to understand where models help in practice. Use their feedback and post-launch findings to prioritize the next round of evaluations and product improvements.\n\nYou might thrive in this role if you\n\nHave led complex technical programs across research, engineering, and product teams, from defining the problem through deployment.\n\nBring practical cybersecurity experience and can reason with technical teams about threat models, evaluation results, and the tradeoffs involved in deploying safeguards.\n\nExercise sound judgment when evidence is incomplete. You know when to make a decision on the team’s behalf and when to bring leaders a clear recommendation.\n\nBuild trust under pressure by listening closely, resolving disagreements, and keeping urgent work moving at a sustainable pace.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.\n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement .\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties…",
+      "salary": "$207K – $285K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-12-11T22:42:27.097000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/4dbef746-0bbc-44b6-bf99-fca3cafb4bd7"
+    },
+    {
+      "id": "f78d9986db5a2d65",
+      "title": "Staff Software Engineer - Infrastructure & Cloud Platform",
+      "company": "Zscaler",
+      "location": "Bellevue, Washington, USA; Santa Clara, California, USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "DFIR",
+        "Terraform",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design, implement, and scale robust microservices, distributed systems, and cloud infrastructure using modern Infrastructure as Code (IaC) tooling",
+        "Build and maintain high-availability platform services and automation tools utilizing Go, Python, and Java",
+        "Champion secure container build practices and integrate vulnerability management and compliance tools across infrastructure and application layers",
+        "Own production stability by participating in follow-the-sun on-call rotations, leading incident triage, and driving deep root cause analyses (RCA)",
+        "Collaborate across engineering teams to deliver seamless infrastructure solutions, self-service provisioning, and automated continuous delivery pipelines",
+        "You take ownership of end-to-end software and infrastructure delivery, balancing delivery velocity with operational rigor."
+      ],
+      "qualifications": [
+        "You are an experienced systems architect who thrives on designing resilient distributed architectures and driving cloud platform strategy.",
+        "Demonstrated experience utilizing AI-assisted developer tools and workflows to enhance engineering productivity, code quality, and platform automation",
+        "6+ years of software engineering experience with a specialized, hands-on focus on infrastructure, distributed systems, and platform engineering",
+        "Extensive experience with Infrastructure as Code (IaC) (e.g., Terraform, Crossplane) and orchestrating containerized workloads in cloud environments",
+        "Solid operational background in incident response, production troubleshooting, and observability (e.g., Prometheus, Grafana, OpenTelemetry)"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are seeking a highly technical, hands-on Staff Software Engineer - Infrastructure & Cloud Platform to drive the architecture, automation, and reliability of our core infrastructure and cloud platform solutions. Operating in a hybrid capacity based out of Santa Clara, CA or Bellevue, WA and reporting to the Senior Manager of Software Development Engineering in the Infrastructure and Cloud Platform Department, you will partner closely with engineering leadership and senior peers to design resilient distributed systems, champion secure software supply chains, and shape our long-term platform roadmap.\n\nWhat You'll Do (Role Expectations)\n\nDesign, implement, and scale robust microservices, distributed systems, and cloud infrastructure using modern Infrastructure as Code (IaC) tooling\n\nBuild and maintain high-availability platform services and automation tools utilizing Go, Python, and Java\n\nChampion secure container build practices and integrate vulnerability management and compliance tools across infrastructure and application layers\n\nOwn production stability by participating in follow-the-sun on-call rotations, leading incident triage, and driving deep root cause analyses (RCA)\n\nCollaborate across engineering teams to deliver seamless infrastructure solutions, self-service provisioning, and automated continuous delivery pipelines\n\nWho You Are (Success Profile)\n\nYou are an experienced systems architect who thrives on designing resilient distributed architectures and driving cloud platform strategy.\n\nYou take ownership of end-to-end software and infrastructure delivery, balancing delivery velocity with operational rigor.\n\nYou are a natural collaborator who partners across engineering disciplines to eliminate friction and empower developers through self-service platforms.\n\nYou demonstrate a strong security mindset, proactively embedding security and compliance standards into modern CI/CD pipelines and container ecosystems.\n\nYou are dedicated to continuous improvement and operational excellence, using root cause analyses and data-driven insights to eliminate operational toil.\n\nWhat We're Looking For (Minimum Qualifications)\n\nDemonstrated experience utilizing AI-assisted developer tools and workflows to enhance engineering productivity, code quality, and platform automation\n\n6+ years of software engineering experience with a specialized, hands-on focus on infrastructure, distributed systems, and platform engineering\n\nExpert-level proficiency in Go and Java/Python for building production-grade microservices and backend platform components\n\nExtensive experience with Infrastructure as Code (IaC) (e.g., Terraform, Crossplane) and orchestrating containerized workloads in cloud environments\n\nSolid operational background in incident response, production troubleshooting, and observability (e.g., Prometheus, Grafana, OpenTelemetry)\n\nFamiliarity with container security and hardening tools (e.g., Falco, Trivy, Wazuh) alongside proven experience building secure, optimized OCI container images\n\nWhat Will Make You Stand Out (Preferred Qualifications)\n\nProven ability to leverage AI technologies and workflows to drive measurable operational efficiency\n\nExperience with GitOps workflows (e.g., Argo CD, Flux CD) coupled with an automation-first mindset to replace manual operational toil with declarative, self-healing platform services\n\nDeep networking and distributed systems expertise…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-11T20:23:50+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292849007"
+    },
+    {
+      "id": "469ea7daaf0b3cfa",
+      "title": "Group Product Manager, Shared Security Platform Capabilities",
+      "company": "Datadog",
+      "location": "Paris, France",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Ensure predictable roadmap execution across direct and partner teams to achieve product roadmap and business goals.",
+        "Manage and grow individual contributor (IC) Product Managers, ensuring they are motivated, delivering high quality work and finding high fulfillment.",
+        "Model and contribute to a culture of learning and collaboration across product management and the broader organization",
+        "Raise the bar of PM leadership through leadership in strategy development, roadmap planning and execution, GTM and overall product-leader responsibilities.",
+        "Passionate about GTM and have demonstrated success in developing GTM programs and achieving GTM targets with counterparts in sales, sales engineering, channels, marketing and customer success.",
+        "Excellent at cross-functional alignment and ensuring all partner organizations are fully aligned and committed to delivering what is needed to achieve roadmap and business goals."
+      ],
+      "qualifications": [
+        "An experienced leader in Product Management with demonstrated experience driving shared platform capabilities in service of multiple products, as well as business growth and customer adoption success.",
+        "A seasoned team leader with experience directly managing product management teams and mentoring talent into sustained high performers.",
+        "Highly customer-centric and a convincing champion of the needs of the customer to deliver a compelling, high value and high quality customer experience across all phases of the customer lifecycle",
+        "Previously an software engineer, security engineer or have demonstrated technical knowledge to be able to discuss technical concepts with customers and engineering counterparts"
+      ],
+      "summary": "About Datadog: We're on a mission to build the best platform in the world to defend the enterprise from code-to-SOC. Used by thousands of companies globally, Datadog security products uniquely leverage Datadog’s unified security and observability platform so Security, DevOps and SRE can collaborate rapidly and…",
+      "description": "About Datadog:\n\nWe're on a mission to build the best platform in the world to defend the enterprise from code-to-SOC. Used by thousands of companies globally, Datadog security products uniquely leverage Datadog’s unified security and observability platform so Security, DevOps and SRE can collaborate rapidly and seamlessly to deliver better detection, prioritization and remediation. Our product and engineering culture values pragmatism, honesty, and simplicity to solve hard problems the right way.\n\n&nbsp;\n\nThe Opportunity:\n\nIn this competitive market, the Group Product Manager (GPM) for Shared Security Platform Capabilities will play a mission-critical role in providing product, strategy and team leadership to grow Datadog’s security market share through differentiation, innovation and compelling customer value enabled through platform capabilities supporting critical security use cases and workflows across the entire Datadog Security product portfolio.\n\n&nbsp;\n\nYou Will:&nbsp;\n\nLead and own product strategy and roadmap for shared security platform capabilities supporting the complete Datadog security portfolio, including the autonomous loop foundations, security graph, common data models, MCP , workflows and unified platform UX.\n\nEnsure predictable roadmap execution across direct and partner teams to achieve product roadmap and business goals.\n\nManage and grow individual contributor (IC) Product Managers, ensuring they are motivated, delivering high quality work and finding high fulfillment.\n\nModel and contribute to a culture of learning and collaboration across product management and the broader organization\n\nRaise the bar of PM leadership through leadership in strategy development, roadmap planning and execution, GTM and overall product-leader responsibilities.\n\n&nbsp;\n\nYou Are:\n\nAn experienced leader in Product Management with demonstrated experience driving shared platform capabilities in service of multiple products, as well as business growth and customer adoption success.\n\nA seasoned team leader with experience directly managing product management teams and mentoring talent into sustained high performers.&nbsp;\n\nPassionate about GTM and have demonstrated success in developing GTM programs and achieving GTM targets with counterparts in sales, sales engineering, channels, marketing and customer success.&nbsp;\n\nExcellent at cross-functional alignment and ensuring all partner organizations are fully aligned and committed to delivering what is needed to achieve roadmap and business goals.\n\nHighly customer-centric and a convincing champion of the needs of the customer to deliver a compelling, high value and high quality customer experience across all phases of the customer lifecycle\n\nPreviously an software engineer, security engineer or have demonstrated technical knowledge to be able to discuss technical concepts with customers and engineering counterparts\n\nA compelling presenter with excellent verbal and written communication skills with a proven track record of presenting and defending your ideas to executive, technical and non-technical audiences, as well as external audiences including industry analysts.\n\nHighly data-driven with an advanced analytical aptitude that can draw critical insights through synthesizing market, competitive, usage, pipeline and other data sources.\n\n&nbsp;\n\nWhy You Should Apply:&nbsp;\n\nNew hire stock equity (RSUs) and employee stock purchase plan (ESPP)\n\nContinuous professional development, product training, and career pathing\n\nIntra-departmental mentor and buddy program for in-house networking\n\nAn inclusive company culture, ability to join our Community Guilds\n\nAccess to Inclusion Talks, our Internal panel discussions\n\nFree, global Spring Health benefits for employees and dependents age 6+\n\nCompetitive global benefits\n\n#LI-Hybrid\n\nAbout Datadog:&nbsp;\n\nDatadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center.\n\nEqual Opportunity at Datadog:\n\nDatadog is proud to offer equal employment opportunity to…",
+      "salary": "",
+      "source": "Datadog (Greenhouse)",
+      "publishedAt": "2026-12-11T20:18:54+00:00",
+      "url": "https://careers.datadoghq.com/detail/8405975/?gh_jid=8405975"
+    },
+    {
+      "id": "cd572d6525ceaf38",
+      "title": "Senior Manager, Systems & Technology - Global Safety & Security",
+      "company": "Datadog",
+      "location": "Paris, France",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Lead, mentor and develop our current security systems associate, setting priorities, guiding technical work and building on our current talent",
+        "Set the technical strategy, standards and roadmap for physical security systems, and drive research and development cycles for emerging technologies",
+        "Oversee multiple high-profile CCTV and Access Control programs across the globe, spanning enhancements, audits and end-of-life driven activities, delivering on time and within budget",
+        "Provide project leadership for new office openings, ensuring security technology is planned, tracked and delivered alongside Office Operations and Real Estate partners",
+        "Manage technical security incidents at enterprise level, provide timely updates and drive root cause analysis so issues do not recur",
+        "Serve as the escalation point for Office Ops and other dependent teams, and support cross-functional business teams with requests for workflows, features and integrations"
+      ],
+      "qualifications": [
+        "10+ years of experience in corporate technical security, with a primary focus on IP-based access control and surveillance systems, and 3+ years managing people or leading technical teams",
+        "Proven experience managing multiple security integrators across multiple regions, including running RFPs for new office builds and driving integrator performance through ongoing oversight and accountability",
+        "Proven, skilled knowledge of enterprise-level Access Control and CCTV systems, including system architecture and operations",
+        "Experience managing integrations between multiple physical security systems (e.g. access control, video surveillance, visitor management)",
+        "Experience deploying resilient, scalable solutions that are frictionless for end users"
+      ],
+      "summary": "Senior Manager, Systems & Technology, Global Safety & Security - Paris based The Global Safety & Security Team is part of Operations, which runs many day-to-day operational functions that help keep our employees safe, happy and productive. We work closely with leadership and employees to ensure that Datadog continues…",
+      "description": "Senior Manager, Systems & Technology, Global Safety & Security - Paris based\n\nThe Global Safety & Security Team is part of Operations, which runs many day-to-day operational functions that help keep our employees safe, happy and productive. We work closely with leadership and employees to ensure that Datadog continues to scale rapidly, yet smoothly, and remains a fantastic place to work.\n\nThe Senior Manager, Systems & Technology will own and lead Datadog's global physical security technology program. You will manage a security systems associate and drive innovation and operational efficiency by implementing physical security technologies worldwide, including finding integration solutions between complex physical security access systems and creating frictionless experiences for our Office Operations teams and employees.\n\nAt Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.\n\nWhat You'll Do\n\nLead, mentor and develop our current security systems associate, setting priorities, guiding technical work and building on our current talent\n\nOwn operational availability and continuous growth of Datadog's Global Safety & Security technology program, including access control, video management systems, intercoms, mass notification and visitor management, along with all integrations, dataflows, configurations and dependencies\n\nSet the technical strategy, standards and roadmap for physical security systems, and drive research and development cycles for emerging technologies\n\nOversee multiple high-profile CCTV and Access Control programs across the globe, spanning enhancements, audits and end-of-life driven activities, delivering on time and within budget\n\nProvide project leadership for new office openings, ensuring security technology is planned, tracked and delivered alongside Office Operations and Real Estate partners\n\nManage technical security incidents at enterprise level, provide timely updates and drive root cause analysis so issues do not recur\n\nServe as the escalation point for Office Ops and other dependent teams, and support cross-functional business teams with requests for workflows, features and integrations\n\nPartner closely with IT, including Information Security, Networking Infrastructure and Support teams\n\nEnsure systems, databases, datasets and logical access are maintained and fortified, and that regular audits confirm compliance with internal standards\n\nOversee initial-stage physical security investigations and case management, with technical support as needed\n\nManage security vendors and integrators across multiple regions, including performance, contracts and budget\n\nWho You Are\n\n10+ years of experience in corporate technical security, with a primary focus on IP-based access control and surveillance systems, and 3+ years managing people or leading technical teams\n\nProven experience managing multiple security integrators across multiple regions, including running RFPs for new office builds and driving integrator performance through ongoing oversight and accountability\n\nProven, skilled knowledge of enterprise-level Access Control and CCTV systems, including system architecture and operations\n\nDepth of technical skills across physical security technology and its core IT dependencies (networking, low voltage wiring, hardware and software deployment, system configuration)\n\nExperience managing integrations between multiple physical security systems (e.g. access control, video surveillance, visitor management)\n\nExperience deploying resilient, scalable solutions that are frictionless for end users\n\nExperience in developing or enhancing in-house tools, including software used by the security team\n\nTrack record of establishing and driving delivery of large-scale, complex technical security projects on time and within budget\n\nA passion and ability for building and improving systems and workflows\n\nStrong written and verbal communication skills, with strong attention to detail and the ability to partner with stakeholders at all levels\n\nDatadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you're passionate about technology and want to grow your skills, we encourage you to apply.\n\nBenefits and Growth\n\nNew hire stock equity (RSUs) and employee stock…",
+      "salary": "",
+      "source": "Datadog (Greenhouse)",
+      "publishedAt": "2026-12-11T20:18:54+00:00",
+      "url": "https://careers.datadoghq.com/detail/8473449/?gh_jid=8473449"
+    },
+    {
+      "id": "859e1dbac6fddf16",
+      "title": "Staff Software Engineer - SRE",
+      "company": "Datadog",
+      "location": "Paris, France",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Identify systemic reliability risks through incident analysis, operational signals, and service level objectives (SLOs), driving improvements through to measurable outcomes.",
+        "Lead cross-functional reliability initiatives focused on load absorption, deployment safety, testing maturity, disaster recovery, and multi-region readiness.",
+        "Evolve reliability standards and recommended engineering practices across production readiness, on-call operations, incident management, and safe deployments.",
+        "Partner with infrastructure, product, security, and incident management teams to influence technical roadmaps, communicate reliability risks, and prioritize improvements.",
+        "Improve internal observability capabilities by leveraging Datadog’s platform at scale, using AI and automation to extend reliability analysis, risk detection, and engineering reviews.",
+        "You are curious about system failures, proactively identify emerging reliability risks, and drive lasting improvements."
+      ],
+      "qualifications": [
+        "Mentor senior engineers, develop reliability expertise across teams, and strengthen how we design and operate distributed systems at scale.",
+        "You have 8+ years of experience in software or systems engineering, with a strong background in site reliability or production engineering for large-scale distributed systems.",
+        "You have hands-on operational experience, including participating in on-call rotations and leading or supporting major production incidents."
+      ],
+      "summary": "As a Staff Software Engineer on Datadog’s Site Reliability Engineering (SRE) team, you’ll drive reliability improvements across our platform while ensuring our internal observability needs are met with reliability, scalability, and cost-efficiency. You’ll operate as a technical leader, partnering with engineering…",
+      "description": "As a Staff Software Engineer on Datadog’s Site Reliability Engineering (SRE) team, you’ll drive reliability improvements across our platform while ensuring our internal observability needs are met with reliability, scalability, and cost-efficiency. You’ll operate as a technical leader, partnering with engineering teams to identify systemic risks, strengthen operational practices, and deliver lasting improvements across distributed systems. You’ll leverage Datadog’s own platform, automation, and AI to scale reliability practices across the Engineering organization. This role offers the opportunity to shape long-term reliability and observability strategy, mentor senior engineers, and influence how we design and operate systems at scale.\n\nAt Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.\n\nWhat You’ll Do:\n\nIdentify systemic reliability risks through incident analysis, operational signals, and service level objectives (SLOs), driving improvements through to measurable outcomes.\n\nLead cross-functional reliability initiatives focused on load absorption, deployment safety, testing maturity, disaster recovery, and multi-region readiness.\n\nEvolve reliability standards and recommended engineering practices across production readiness, on-call operations, incident management, and safe deployments.\n\nPartner with infrastructure, product, security, and incident management teams to influence technical roadmaps, communicate reliability risks, and prioritize improvements.\n\nImprove internal observability capabilities by leveraging Datadog’s platform at scale, using AI and automation to extend reliability analysis, risk detection, and engineering reviews.\n\nMentor senior engineers, develop reliability expertise across teams, and strengthen how we design and operate distributed systems at scale.\n\nWho You Are:\n\nYou have 8+ years of experience in software or systems engineering, with a strong background in site reliability or production engineering for large-scale distributed systems.\n\nYou have hands-on operational experience, including participating in on-call rotations and leading or supporting major production incidents.\n\nYou are curious about system failures, proactively identify emerging reliability risks, and drive lasting improvements.\n\nYou have a track record of independently identifying and leading complex, high-impact technical initiatives across multiple teams or systems.\n\nYou use operational data, incident trends, and service level objectives to prioritize improvements based on risk and impact.\n\nYou communicate effectively with technical and non-technical audiences, build cross-functional alignment, and sustain momentum on long-term engineering initiatives.\n\nDatadog values people from all walks of life. We know not everyone will meet all the above qualifications on day one. That’s okay. If you’re passionate about technology and want to grow your experience, we encourage you to apply.\n\nBenefits and Growth:\n\nNew hire stock equity (RSUs) and employee stock purchase plan (ESPP)\n\nContinuous professional development, product training, and career pathing\n\nIntradepartmental mentor and buddy program for in-house networking\n\nAn inclusive company culture, ability to join our Community Guilds (Datadog employee resource groups)\n\nAccess to Inclusion Talks, our internal panel discussions\n\nFree, global mental health benefits for employees and dependents age 6+\n\nCompetitive global benefits\n\nBenefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog.\n\n#LI-Hybrid\n\nAbout Datadog:&nbsp;\n\nDatadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center.\n\nEqual Opportunity at Datadog:\n\nDatadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex…",
+      "salary": "",
+      "source": "Datadog (Greenhouse)",
+      "publishedAt": "2026-12-11T20:18:54+00:00",
+      "url": "https://careers.datadoghq.com/detail/8462830/?gh_jid=8462830"
+    },
+    {
+      "id": "409a9db0eec9fd77",
+      "title": "AI Staff Application Security Engineer | UK | Remote",
+      "company": "Grafana Labs",
+      "location": "Anywhere in the World",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI",
+        "AWS",
+        "GCP",
+        "Kubernetes",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Hands-On Software Development: Contribute directly to emerging application codebases, developing reusable security primitives, automated guardrails, prompt injection defenses, agent sandboxes, and security observability tooling.",
+        "Security by Enablement: Build paved roads, automated guardrails, and developer-friendly tools so that the secure path is always the easiest path for software engineers to follow.",
+        "Security Incident & Vulnerability Response: Assist in evaluating AI-related security findings, leading remediations, and developing automated regression testing to prevent security regressions.",
+        "Hands-On Software Engineering Skills: Strong programming background (e.g., Go, Python, TypeScript) with a track record of shipping software in production cloud-native environments (Kubernetes, AWS/GCP).",
+        "Balanced Technical Judgment: Demonstrated capability to make pragmatic security trade offs. You understand product context, respect team autonomy, and know when to adapt vs. when to enforce non-negotiable safety standards.",
+        "Communication & Influence: Excellent written and verbal communication skills. Ability to articulate complex security trade offs clearly to both engineering peers and business stakeholders."
+      ],
+      "qualifications": [
+        "AI & Application Security Expertise: Deep understanding of application security fundamentals, OWASP Top 10 for LLMs, threat modeling methodologies, and security controls for generative AI and autonomous agents.",
+        "Collaborative & Enablement Mindset: Experience working embedded alongside autonomous product engineering teams. You prefer guardrails and automation over manual approvals and roadblocks.",
+        "Experience with open source software (OSS) security, observability infrastructure, or agent evaluation/simulation tools.",
+        "Familiarity with enterprise AI governance frameworks (NIST AI RMF, OWASP LLM Top 10) and LLM sandboxing technologies.",
+        "Prior experience in red teaming or penetration testing LLM/AI applications."
+      ],
+      "summary": "Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for…",
+      "description": "Headquarters: United Kingdom (Remote)\n\nGrafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X .\n\nWe’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do.\n\nYou may not meet every requirement, and that’s okay. If this role excites you, we’d love you to raise your hand for what could be a truly career-defining opportunity.\n\nThis is a remote opportunity and we would be interested in applications from Germany, UK, Ireland, Sweden and Spain.\n\nThe opportunity:\n\nWe are seeking a hands-on AI Security Engineer to join our team and partner directly with our AI Software Engineering squad. In this role, you will embed with engineering teams to shift security left into the design and initial architecture cycles of our AI products and platform capabilities.\n\nUniquely you will play an active role in developing and advancing our emerging AI products, directly contributing code and features to help bring innovative capabilities from concept to production.\n\nThis is not a reactive role, you will work hand in hand with developers, writing code, ensuring we are building secure code, and threat modeling LLM/agentic architectures. You must possess excellent technical judgment, understanding how to balance product velocity with robust security controls, knowing when to compromise to enable innovation, and when to hold firm on critical safety boundaries.\n\nWhat you’ll be doing:\n\nShift-Left Security & Architecture: Partner with AI engineers from inception to deployment. Lead threat modeling, architecture reviews, and design reviews for AI products, agentic workflows, and tool integrations (e.g., Model Context Protocol / MCP servers).\n\nHands-On Software Development: Contribute directly to emerging application codebases, developing reusable security primitives, automated guardrails, prompt injection defenses, agent sandboxes, and security observability tooling.\n\nPragmatic Risk & trade off Management: Exercise sound risk judgment. Distinguish between theoretical findings and actionable business risks, making pragmatic trade offs to keep engineering velocity high without compromising core security postures.\n\nAI & LLM Threat Mitigation: Identify, assess, and mitigate risks specific to modern AI systems, including prompt injections (direct/indirect), unconstrained agentic actions, data leakage, supply chain risks, and insecure output handling.\n\nSecurity by Enablement: Build paved roads, automated guardrails, and developer-friendly tools so that the secure path is always the easiest path for software engineers to follow.\n\nSecurity Incident & Vulnerability Response: Assist in evaluating AI-related security findings, leading remediations, and developing automated regression testing to prevent security regressions.\n\nWhat makes you a great fit:\n\nHands-On Software Engineering Skills: Strong programming background (e.g., Go, Python, TypeScript) with a track record of shipping software in production cloud-native environments (Kubernetes, AWS/GCP).\n\nAI & Application Security Expertise: Deep understanding of application security fundamentals, OWASP Top 10 for LLMs, threat modeling methodologies, and security controls for generative AI and autonomous agents.\n\nBalanced Technical Judgment: Demonstrated capability to make pragmatic security trade offs. You understand product context, respect team autonomy, and know when to adapt vs. when to enforce non-negotiable safety standards.\n\nCollaborative &…",
+      "salary": "",
+      "source": "We Work Remotely",
+      "publishedAt": "2026-12-11T18:34:43+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+    },
+    {
+      "id": "7ee97cb7fa8155b3",
+      "title": "Senior Product Security Engineer",
+      "company": "Reddit",
+      "location": "Anywhere in the World",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Application / Product Security Engineer",
+      "roleGuide": "Partners with software teams on threat modeling, secure code review, SAST/DAST automation, and fixing vulnerabilities before production.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build and evolve secure frameworks, guardrails, and library-level controls that make common vulnerability classes harder to introduce.",
+        "Design security controls for AI-assisted development — including reusable skills that shape how engineers and coding agents generate, review, and ship code",
+        "Embed security into the workflows engineers already use.",
+        "Conduct product security reviews for launches and design changes in the areas you support.",
+        "Identify recurring vulnerabilities in Reddit products and turn them into durable fixes.",
+        "Own the technical design and delivery of scoped security projects, and partner with engineering teams to roll out and maintain the controls."
+      ],
+      "qualifications": [
+        "5+ years of experience in software engineering, product security, or application security.",
+        "Experience designing, building, and operating production quality systems and developer facing platforms.",
+        "Experience personally designing, building, and shipping a production security control, shared library, or developer workflow improvement, with concrete examples of adoption and impact.",
+        "Demonstrated ability to integrate security into developer workflows: CI/CD, code review, release processes, and internal platforms.",
+        "Experience securing AI/LLM systems, agentic workflows, or AI-assisted development tooling."
+      ],
+      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active…",
+      "description": "Headquarters: Remote - United States\n\nReddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com .\n\nReddit is hiring a Senior Product Security Engineer to make the secure path the easiest path for engineers and coding agents. You’ll design, build, and roll out secure libraries, frameworks, and workflow controls that prevent recurring vulnerabilities. You’ll partner with engineering teams to review designs, prioritize launch risks, and measure whether the controls you ship are adopted and effective.\n\nWhat You'll Do\n\nBuild and evolve secure frameworks, guardrails, and library-level controls that make common vulnerability classes harder to introduce.\n\nDesign security controls for AI-assisted development — including reusable skills that shape how engineers and coding agents generate, review, and ship code\n\nEmbed security into the workflows engineers already use.\n\nConduct product security reviews for launches and design changes in the areas you support.\n\nIdentify recurring vulnerabilities in Reddit products and turn them into durable fixes.\n\nOwn the technical design and delivery of scoped security projects, and partner with engineering teams to roll out and maintain the controls.\n\nWhat We're Looking For\n\n5+ years of experience in software engineering, product security, or application security.\n\nProficiency in one or more languages (Go, Python, JS/TS).\n\nExperience designing, building, and operating production quality systems and developer facing platforms.\n\nExperience personally designing, building, and shipping a production security control, shared library, or developer workflow improvement, with concrete examples of adoption and impact.\n\nDemonstrated ability to integrate security into developer workflows: CI/CD, code review, release processes, and internal platforms.\n\nClear communicator who can explain technical detail and business impact to both engineers and leadership.\n\nComfortable in fast-moving environments where AI-assisted development is reshaping how software is built and reviewed.Preferred Qualifications:\n\nPreferred Qualifications:\n\nExperience securing AI/LLM systems, agentic workflows, or AI-assisted development tooling.\n\nFamiliarity with authentication/authorization systems, cloud-native platforms, and how to secure them.\n\nExperience with vulnerability discovery and remediation pipelines, including bug bounty or researcher-reported findings.\n\nExperience mentoring engineers and improving security practices within your team or with engineering partners.\n\nBenefits:\n\nComprehensive Healthcare Benefits and Income Replacement Programs\n\n401k with Employer Match\n\nGlobal Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support\n\nFamily Planning Support\n\nGender-Affirming Care\n\nMental Health & Coaching Benefits\n\nFlexible Vacation & Paid Volunteer Time Off\n\nGenerous Paid Parental Leave\n\nPay Transparency:\n\nThis job posting may span more than one career level.\n\nIn addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit https://www.redditinc.com/careers/ .\n\nTo provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.\n\nThe base salary range for this position is:\n\n$190,800 — $267,100 USD\n\nIn select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity…",
+      "salary": "",
+      "source": "We Work Remotely",
+      "publishedAt": "2026-12-11T18:33:22+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+    },
+    {
+      "id": "1e37fdccefa2d2c0",
+      "title": "Security Software Architect, AI",
+      "company": "Okta",
+      "location": "San Francisco, CA, United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI",
+        "AWS",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "You’ve set security requirements for model and tool integrations and translated AI risk into a release decision. You can describe the evidence you needed before approving a rollout and how you communicated remaining risk.",
+        "You’ve led engineers through a SOC 2 Type II examination or ISO/IEC 27001 audit and can apply ISO/IEC 27017 and 27018. You’ve worked with Privacy and Legal on decisions about third-party processing, retention or deletion.",
+        "You still write production code and can work through hard design choices with Applied AI, Infrastructure and Product Security teams. You’ve explained the architecture directly to enterprise customers or independent reviewers.",
+        "Developing Talent and Fostering Connection + Community"
+      ],
+      "qualifications": [],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nThe team behind Jeeva AI is building autonomous agents for identity operations with Okta CEO Todd McKinnon. Before customers let a worker change someone’s access, they need to know what it can see, who can authorize it and how to stop it.\n\nYou’ll own the security architecture across Digital Workers, from an incoming request and model call to a verified action in a customer’s system. You’ll make technical decisions with engineering leads, write critical reference code and stay involved through adoption and rollout.\n\nWhat you’ll do\n\nProduct security and agent identity\n\nDefine how users, workers and connectors get their identities and delegate authority. Set the common policy for least privilege, approvals for sensitive actions, revocation and audit records. Decide where each control is enforced and what happens if an approval expires, the worker retries or a customer disconnects a tool. Validate the design on a workflow that changes access in a customer system.\n\nAI security and model provider risk\n\nLead threat modeling across agent runtime, retrieval, memory, models and connected tools. Set the security evaluations that must pass before a model, prompt or tool changes, including tests for prompt injection, data disclosure and unapproved actions. With Legal and Privacy, verify what each model provider receives, retains or may use for training. Document data handling, known limitations and required human oversight in customer-facing model cards.\n\nCloud infrastructure and operational resilience\n\nDesign isolation across AWS deployment cells, accounts and networks. Set the patterns for workload identity, secrets and encryption keys, privileged production access, outbound traffic and trusted deployments. Define how responders detect and contain an incident, suspend a worker or revoke credentials. Set recovery requirements and verify them with teams through restore and failover exercises.\n\nDatabase and data architecture\n\nTrace customer data from ingestion through PostgreSQL, vector search, worker memory, model requests, telemetry and backups. Define which identities can access it, how the system enforces tenant boundaries and which data must be encrypted, retained or deleted. Decide when a tenant needs stronger isolation. Require evidence that replicas, exports and backup restores honor those same access and privacy rules.\n\nSecurity architecture and technical leadership\n\nOwn the Digital Workers security roadmap with engineering leads. Publish decisions and reference implementations that teams can reuse, and guide migrations that change how credentials or customer data are handled. Set release criteria with Okta Security, including evidence for independent security testing, fix verification and incident exercises. Make owners and review dates explicit for unresolved risks.\n\nCompliance, privacy and customer assurance\n\nDefine the product scope for audits with Okta Security, Privacy and Compliance. Map controls and evidence to SOC 2 Type II and ISO/IEC 27001, 27017 and 27018. Lead gap assessments for ISO/IEC 42001 and CSA STAR. Work with Legal on applicable GDPR and EU AI Act obligations. Help customers understand where data goes, how actions are authorized and how incidents are contained.\n\nWhat you’ll bring\n\nYou’ve led security architecture for a live, customer-facing AI product at an AI-native company or on an applied AI team. You can walk through a design you helped implement, how multiple teams adopted it and what you changed after a production failure or security review.\n\nYou’ve designed delegated authorization and tenant isolation across distributed cloud services and data stores. You can explain the tradeoffs between shared and dedicated infrastructure, including how those choices affect incident containment and recovery.\n\nYou’ve set security requirements for model and tool integrations and translated AI risk into a release decision. You can describe the evidence you needed before approving a rollout and how…",
+      "salary": "",
+      "source": "Okta (Greenhouse)",
+      "publishedAt": "2026-12-11T17:46:04+00:00",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469066"
+    },
+    {
+      "id": "3aa93590ca3d3e8a",
+      "title": "Principal Security Software Engineer, AI",
+      "company": "Okta",
+      "location": "San Francisco, CA, United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [
+        "soc"
+      ],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "DFIR",
+        "LLM / GenAI",
+        "AWS",
+        "AppSec",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "You write production code in Python or a comparable language. You’ve built authorization for distributed services, delegated credentials or sensitive writes, and you know where those controls can break during retries or handoffs.",
+        "You’ve secured a multi-tenant cloud service across workload identities, networks, deployment pipelines and databases. You can explain how you tested tenant isolation and controlled privileged access.",
+        "You’ve operated controls through a SOC 2 Type II examination or ISO/IEC 27001 audit and implemented privacy requirements in a live product. You can show how you generated evidence or verified remediation.",
+        "You’ve led engineers across teams through a design change or incident. You communicate what is still open, what customers could be affected and what evidence is needed before release.",
+        "Developing Talent and Fostering Connection + Community"
+      ],
+      "qualifications": [],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nAt Okta, the team behind Jeeva AI is working with CEO Todd McKinnon to build Digital Workers. These agents investigate identity risks and carry out approved changes in customer systems.\n\nWhen a worker revokes access, it has to verify who authorized the change, act on the right account and confirm what happened. You’ll build the controls that make that possible, from the agent runtime and connectors to the cloud infrastructure and databases underneath. You’ll stay responsible for how those controls behave in production.\n\nWhat you’ll do\n\nProduct security\n\nOwn authorization for the APIs, runtime and connectors that read customer data or change access. Review new web, API and webhook features for unsafe inputs and abuse. Check the tenant, worker, action and resource at execution time. Enforce read-only access for staging trials, bind production approvals to the intended change, and make sure a retry or resumed task still honors revocation. Record the outcome so customers and responders can verify what changed.\n\nAI security\n\nTreat tickets, retrieved documents, model output and connector responses as untrusted inputs. Constrain tool calls to authorized actions, validate arguments and protect what workers save to memory. Build security evaluations for prompt injection, unsafe tool use, data disclosure and poisoned memory. Use the OWASP Top 10 for Agentic Applications to check coverage, then rerun the tests when models, prompts or connectors change.\n\nInfrastructure and software supply chain\n\nHarden AWS workload identity, service-to-service access, network boundaries and outbound connections to model providers. Use short-lived credentials where possible and enforce least privilege in production. Partner with Infrastructure on secrets management, infrastructure-as-code checks and verification of the code and dependencies that reach production. Build and exercise operational controls for isolating a worker, rotating credentials and recovering safely.\n\nDatabase and data security\n\nProtect PostgreSQL, vector stores, caches, object storage and backups. Carry tenant context through writes and retrieval, then test that each worker can reach only its own tenant’s data and credentials. Limit privileged database access, protect encryption keys and keep secrets out of logs and traces. Verify retention and deletion, including what happens when a backup is restored.\n\nSecurity architecture and incident response\n\nLead threat modeling for high-risk workflows. Take a shared security control from design and reference code through migration and adoption by Applied AI, Infrastructure and Connectors. Add monitoring for unsafe or unusual actions. During an incident, help responders suspend a worker and reconstruct what it accessed or changed. Own penetration-test fixes through retesting.\n\nCompliance and privacy\n\nOperate technical controls and automate evidence for SOC 2 Type II and ISO/IEC 27001. Apply ISO/IEC 27017 and 27018 to cloud security and protection of personal data. Work with Privacy on GDPR requirements for data minimization, retention and deletion. Help Security and Compliance verify AI control evidence for ISO/IEC 42001 readiness.\n\nWhat you’ll bring\n\nYou’ve personally shipped and operated security safeguards for a customer-facing AI product at an AI-native company or on an applied AI team. You can trace a failure from discovery to the fix and show how you verified the fix in production.\n\nYou write production code in Python or a comparable language. You’ve built authorization for distributed services, delegated credentials or sensitive writes, and you know where those controls can break during retries or handoffs.\n\nYou’ve secured a multi-tenant cloud service across workload identities, networks, deployment pipelines and databases. You can explain how you tested tenant isolation and controlled privileged access.\n\nYou’ve operated controls through a SOC 2 Type II examination or ISO/IEC 27001 audit and implemented privacy…",
+      "salary": "",
+      "source": "Okta (Greenhouse)",
+      "publishedAt": "2026-12-11T17:45:05+00:00",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469071"
+    },
+    {
+      "id": "aaf9b3be25aa76b3",
+      "title": "Senior Security Engineer (Auth0)",
+      "company": "Okta",
+      "location": "Toronto, ON, Canada",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "AppSec",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Work across a globally distributed product-aligned team of security engineers",
+        "Establish a deep understanding of Okta Customer Identity products and infrastructure",
+        "Collaborate when necessary with the Okta Security team on security operations",
+        "Build, deploy & maintain scalable and reliable infrastructure services as well as security solutions for customer identity products",
+        "Build, deploy & maintain automation to improve platform security capabilities at scale including logging, threat detection and compliance benchmarks to increase our security posture",
+        "Help meet our operational security commitments by thinking like an attacker, assessing the risk, and advising on mitigation strategies"
+      ],
+      "qualifications": [
+        "You have 5+ years of hands-on development experience writing microservices with Golang.",
+        "You have 3+ years of experience in cloud infrastructure security, product security",
+        "You have working knowledge and hands on development experience with one or more of the following:",
+        "You have strong knowledge in OWASP Top 10 and secure coding best practices",
+        "You have experience working with a globally distributed and remote team."
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nSecurity Engineer, Customer Identity\n\nGet to know Okta\n\nOkta is The World’s Identity Company. We free everyone to safely use any technology—anywhere, on any device or app. Our Workforce and Customer Identity Clouds enable secure yet flexible access, authentication, and automation that transforms how people move through the digital world, putting Identity at the heart of business security and growth.\n\nAt Okta, we celebrate a variety of perspectives and experiences. We are not looking for someone who checks every single box - we’re looking for lifelong learners and people who can make us better with their unique experiences.\n\nJoin our team! We’re building a world where Identity belongs to you.\n\nThe Role\n\nWe seek a knowledgeable and development focused Security Engineer, who will build micro-services to secure Customer Identity Products and Infrastructure.\n\nThis role is a key member of the Security team embedded within the Customer Identity product unit and works across multiple functions to solve security challenges to support the growth of our global Customer Identity business.\n\nWe are an engineering-focused team that seeks to stay on the cutting edge of security technology and the threat landscape.\n\nIn this role you will work as part of a globally distributed team of talented engineers who share a passion for security and enjoy solving complex problems at scale.\n\nThis role works closely with and alongside the members of the broader Okta Security team in support of Okta’s company-wide security strategy and Okta’s Secure Identity Commitment .\n\nResponsibilities:\n\nWork across a globally distributed product-aligned team of security engineers\n\nEstablish a deep understanding of Okta Customer Identity products and infrastructure\n\nCollaborate when necessary with the Okta Security team on security operations\n\nBuild, deploy & maintain scalable and reliable infrastructure services as well as security solutions for customer identity products\n\nBuild, deploy & maintain automation to improve platform security capabilities at scale including logging, threat detection and compliance benchmarks to increase our security posture\n\nHelp meet our operational security commitments by thinking like an attacker, assessing the risk, and advising on mitigation strategies\n\nSupport security investigations in coordination with the Okta Security team, participate in root cause analysis and perform necessary remediations.\n\nSupport stakeholders by proposing mitigation strategies for end-of-life software and security vulnerability and patch management\n\nWhat this position is not:\n\nWriting security detections\n\nApplication security, dedicated code reviews, or compliance focused\n\nRequirements:\n\nYou have 5+ years of hands-on development experience writing microservices with Golang.\n\nYou have 3+ years of experience in cloud infrastructure security, product security\n\nYou have working knowledge and hands on development experience with one or more of the following:\n\nAWS and/or Azure security\n\nKubernetes\n\nYou have strong knowledge in OWASP Top 10 and secure coding best practices\n\nYou have strong foundation on secure software development lifecycle best practices\n\nYou have strong written and verbal communication skills\n\nYou have experience working with a globally distributed and remote team.\n\nBonus points if:\n\nYou have working knowledge and experience with one or more of the following:\n\nFull-stack engineering\n\nSite reliability engineering\n\nIdentity and access management\n\nVulnerability and threat management\n\nSecurity detection and response\n\nGovernance, risk and compliance\n\n#LI-HYBRID\n\n#LI-SH1\n\nP13036_3531823\n\nBelow is the annual salary range for candidates located in Canada. Your actual salary will depend on factors such as your skills, qualifications, and experience. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental, and vision insurance, RRSP with a match, healthcare spending, telemedicine, and paid…",
+      "salary": "",
+      "source": "Okta (Greenhouse)",
+      "publishedAt": "2026-12-11T17:37:26+00:00",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464067"
+    },
+    {
+      "id": "452156fdbe33fd85",
+      "title": "Senior Software Engineer - Authentication",
+      "company": "Okta",
+      "location": "Bengaluru",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design and development of complex, high-performance features using Java and AWS",
+        "Collaborate closely with product managers, UI/UX designers, and backend engineers to translate requirements into robust and effective solutions.",
+        "Write clean, modular, well-tested, and maintainable code, adhering to best practices and coding standards.",
+        "Optimize applications for speed, scalability, and responsiveness.",
+        "Contribute to the evolution of architecture, ensuring its long-term scalability and maintainability.",
+        "Participate in code reviews, providing constructive feedback and ensuring code quality across the team."
+      ],
+      "qualifications": [
+        "5+ years of strong hands-on experience designing & developing enterprise software using Java with Springboot",
+        "Experience designing and building scalable, distributed systems and RESTful APIs",
+        "Solid experience with cloud infrastructure platforms particularly AWS and databases",
+        "Proven experience with Agile methodologies (Scrum/Kanban), CI/CD pipelines, and automation tools",
+        "Experience with phishing-resistant authentications such as Passkeys, Smart Card or Okta FastPass"
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nGet to know Okta\n\nOkta is The World’s Identity Company. We free everyone to safely use any technology, anywhere, on any device or app. Our flexible and neutral products, Okta Platform and Auth0 Platform, provide secure access, authentication, and automation, placing identity at the core of business security and growth.\n\nAt Okta, we celebrate a variety of perspectives and experiences. We are not looking for someone who checks every single box - we’re looking for lifelong learners and people who can make us better with their unique experiences.\n\nJoin our team! We’re building a world where Identity belongs to you.\n\nAuthentication Experience\n\nOkta supports a wide variety of organizations across both the Workforce and Consumer spaces. These diverse environments present unique challenges; no two organizations have the same requirements when it comes to the desired authentication experience for their end users. We are dedicated to striking the perfect balance between robust security and effortless usability. We are constantly building cutting-edge authentication mechanisms designed to make access seamless, specifically tailored for the fast-paced, user-centric world of consumer identity and security-centric world of workforce identity.\n\nIf you are driven to innovate, passionate about the intersection of product flexibility and security, and want to help shape how the world connects to technology—we’d love for you to join us.\n\nJob Duties and Responsibilities:\n\nDesign and development of complex, high-performance features using Java and AWS\n\nCollaborate closely with product managers, UI/UX designers, and backend engineers to translate requirements into robust and effective solutions.\n\nWrite clean, modular, well-tested, and maintainable code, adhering to best practices and coding standards.\n\nOptimize applications for speed, scalability, and responsiveness.\n\nContribute to the evolution of architecture, ensuring its long-term scalability and maintainability.\n\nParticipate in code reviews, providing constructive feedback and ensuring code quality across the team.\n\nProactively identify and address technical debt, performance bottlenecks, and areas for improvement.\n\nStay up-to-date with the latest trends and technologies in development, evaluating and recommending new tools and approaches.\n\nChampion a culture of continuous improvement, innovation, and technical excellence within the team.\n\nMinimum Requirements :\n\n5+ years of strong hands-on experience designing &  developing enterprise software using Java with Springboot\n\nDeep proficiency in object-oriented programming principles, design patterns, server-side technologies, distributed system concepts(caching, asynchronous processing, multi-threading) and performance optimization\n\nExperience designing and building scalable, distributed systems and RESTful APIs\n\nSkilled in debugging and troubleshooting complex java codebase\n\nPassionate about writing clean, maintainable and scalable code with a deep focus on security\n\nSolid experience with cloud infrastructure platforms particularly AWS and databases\n\nProven experience with Agile methodologies (Scrum/Kanban), CI/CD pipelines, and automation tools\n\nExcellent communication and interpersonal skills and proven ability to work with cross-functional(Product/Design/QA) and geo-distributed teams\n\nNice to have :\n\nUnderstanding of secure coding practices, authentication/authorization protocols (FIDO2/WebAuthn, SSO, OAuth, OIDC, SAML etc.), and identity management concepts\n\nExperience with phishing-resistant authentications such as Passkeys, Smart Card or Okta FastPass\n\nSome experience with basic UI development\n\nEducation and Training:\n\nBachelor’s degree in Computer Science or equivalent experience\n\n5+ years of software development experience designing and building enterprise grade software using Java at scale\n\n2-3 years of experience working on large-scale enterprise grade software\n\n#LI-Hybrid\n\n#REQ5306\n\nThe Okta…",
+      "salary": "",
+      "source": "Okta (Greenhouse)",
+      "publishedAt": "2026-12-11T17:37:26+00:00",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443723"
+    },
+    {
+      "id": "4f2d879d600b9d35",
+      "title": "Senior Software Engineer, Core Service Interfaces",
+      "company": "Okta",
+      "location": "Canada Remote",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Be a part of a collaborative and agile team, interfacing with product managers and other teams to support services they depend on",
+        "Lead planning and execution for medium-to-large projects within the team, and recommend technical improvements to management",
+        "Mentor engineers on the team toward senior level",
+        "Own the technical design, testing, and implementation of medium-to-large features, APIs, and fixes, with a strong bias towards security",
+        "Participate in design reviews for team projects, making recommendations toward sound technical decisions",
+        "Help own and evolve the core backend services for the Management Dashboard, including authentication, API proxying, and session management"
+      ],
+      "qualifications": [
+        "5+ years of experience in a software engineering role",
+        "Hands on experience maintaining, modernizing, and optimizing large-scale distributed systems",
+        "Experience building and operating backend services that power web applications or dashboards, including authentication, session management, and API proxying",
+        "Strong experience with unit, integration, end-to-end, and performance testing",
+        "Experience with the Model Context Protocol (MCP) and building or hosting MCP servers"
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nThe Core Service Interfaces Team\n\nThe Core Service Interfaces team owns the building blocks and core services that power how developers and administrators interact with Auth0, from the customer-facing Management API to the backend that drives the Management Dashboard.\n\nWe streamline and bring consistency to how we build customer facing APIs for Auth0, standardizing our architecture and providing a robust set of building blocks to enhance the internal and external developer experience when consuming, building, and contributing to our APIs. We are responsible for the development and stewardship of our customer facing Management API.\n\nWe also own and maintain the core backend services for the Management Dashboard, from end to end. We are consolidating and modernizing the dashboard foundation, moving toward a more reliable, scalable, and secure platform that makes dashboard development easy.\n\nThis team's work shapes how developers get started with and manage their Auth0 resources, from onboarding through day-to-day administration of their APIs and dashboard.\n\nWe have embraced AI-assisted development as a core part of how we work. Our engineers use tools like Claude and GitHub Copilot every day to design, build, test, and ship faster, and we expect everyone on the team to make the most of them.\n\nWhat you’ll be doing\n\nBe a part of a collaborative and agile team, interfacing with product managers and other teams to support services they depend on\n\nLead planning and execution for medium-to-large projects within the team, and recommend technical improvements to management\n\nMentor engineers on the team toward senior level\n\nOwn the technical design, testing, and implementation of medium-to-large features, APIs, and fixes, with a strong bias towards security\n\nParticipate in design reviews for team projects, making recommendations toward sound technical decisions\n\nHelp own and evolve the core backend services for the Management Dashboard, including authentication, API proxying, and session management\n\nImprove the resilience of the services you work on, including session stores and rate limits\n\nContribute to service integration and migration work, including dashboard changes across environments\n\nSupport existing services by ensuring that security issues and dependency updates are addressed in a timely manner\n\nSupport other teams by reviewing changes to services they depend on and addressing bugs\n\nWork using NodeJS (JavaScript/TypeScript), MongoDB, and PostgreSQL on AWS and Azure\n\nParticipate in our on-call rotations for troubleshooting production issues\n\nWhat you’ll bring to the role\n\n5+ years of experience in a software engineering role\n\nExcellent communication skills\n\nA passion for working on systems that are highly reliable, scalable, and secure\n\nInterested in designing, analyzing, and troubleshooting large-scale distributed systems\n\nSolid understanding of JavaScript / TypeScript and building maintainable and performant RESTful APIs using NodeJS\n\nHands on experience maintaining, modernizing, and optimizing large-scale distributed systems\n\nExperience building and operating backend services that power web applications or dashboards, including authentication, session management, and API proxying\n\nThrive in a highly collaborative, fully remote, and distributed culture\n\nDemonstrate ownership, accountability, attention to detail, and a customer-focused attitude\n\nEmbrace AI-assisted development tools (such as Claude and GitHub Copilot) as part of your daily workflow, with good judgment about when and how to apply them\n\nStrong experience with unit, integration, end-to-end, and performance testing\n\nAnd extra credit if you have experience in any of the following!\n\nExperience with the Model Context Protocol (MCP) and building or hosting MCP servers\n\nExperience creating and maintaining public APIs at scale\n\nExperience working with a fully distributed, remote team\n\nExperience with architecture principles across infrastructure…",
+      "salary": "",
+      "source": "Okta (Greenhouse)",
+      "publishedAt": "2026-12-11T17:37:26+00:00",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8463503"
+    },
+    {
+      "id": "ecc8f9d7e7d519d6",
+      "title": "Software Engineer II, Authn B2C Login - Social Connections (Auth0)",
+      "company": "Okta",
+      "location": "Toronto, ON, Canada",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Threat Intelligence Analyst",
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "AppSec",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Be a part of a collaborative, agile team interfacing with stakeholders such as design and product on a daily basis and build best-in-class UX for our customers.",
+        "Responsible for supporting initiatives to design and develop features on social connection providers and APIs.",
+        "Evaluate new technologies, social connection vendor SDKs and techniques to improve overall practices",
+        "Collaborate with the partner teams to solve customer issues and bugs",
+        "Enjoy being part of a highly collaborative, fully-remote team.",
+        "Worked extensively with HTML/CSS, React, and Typescript/Javascript."
+      ],
+      "qualifications": [
+        "Have 5+ years of software development experience.",
+        "Enjoy building elegant user interfaces and accessible user experiences.",
+        "Experience with testing frameworks, tools, and methodologies for unit, integration, and end-to-end testing.",
+        "Have 2+ years of experience in the identity and access management (IAM) domain."
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nJob Overview:\n\nIf you are a problem solver wanting to improve this user experience, look no further - the Authn B2C Login team is where you want to be. Our domain’s mission is to provide a best-in-class user experience for customers to customize their login journey. We work with NodeJS, React, Postgres/MongoDB databases and our services run on AWS and Azure. Our technology radar continues to try, adopt and re-visit various technologies and are proponents of using the right tools for the job.\n\nResponsibilities:\n\nBe a part of a collaborative, agile team interfacing with stakeholders such as design and product on a daily basis and build best-in-class UX for our customers.\n\nResponsible for supporting initiatives to design and develop features on social connection providers and APIs.\n\nEvaluate new technologies, social connection vendor SDKs and techniques to improve overall practices\n\nCollaborate with the partner teams to solve customer issues and bugs\n\nRequirements:\n\nHave 5+ years of software development experience.\n\nEnjoy being part of a highly collaborative, fully-remote team.\n\nEnjoy building elegant user interfaces and accessible user experiences.\n\nExperience with testing frameworks, tools, and methodologies for unit, integration, and end-to-end testing.\n\nWorked extensively with HTML/CSS, React, and Typescript/Javascript.\n\nWorked on and are familiar with Node.js and RESTful APIs\n\nBring the right attitude to the team: ownership, accountability, attention to detail, and customer focus.\n\nBonus points if you:\n\nHave 2+ years of experience in the identity and access management (IAM) domain.\n\nHave an understanding of application security and cloud security best practices.\n\nWorked with social connection SDKs like Google, Facebook, Microsoft etc.\n\nLed and delivered large-scale features to customers that are highly reliable, scalable, and secure.\n\n#LI-HYBRID\n\n#LI-SH1\n\nP18100\n\nBelow is the annual salary range for candidates located in Canada. Your actual salary will depend on factors such as your skills, qualifications, and experience. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental, and vision insurance, RRSP with a match, healthcare spending, telemedicine, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program, please visit:  https://rewards.okta.com/can .\n\nThe annual base salary range for this position for candidates located in Canada is between:\n\n$114,000 — $157,300 CAD\n\nThe Okta Experience\n\nSupporting Your Well-Being\n\nDriving Social Impact\n\nDeveloping Talent and Fostering Connection + Community\n\nWe are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.\n\nOkta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.\n\nIf reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please  use this Form to request an accommodation.\n\nNotice for New York City Applicants & Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please  click here to view our…",
+      "salary": "",
+      "source": "Okta (Greenhouse)",
+      "publishedAt": "2026-12-11T17:37:26+00:00",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458119"
+    },
+    {
+      "id": "a4be055fbcf0ab30",
+      "title": "Sr Manager, Engineering",
+      "company": "Okta",
+      "location": "Bengaluru",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the quality strategy for Integration Ecosystem — test approach, coverage model, automation architecture, environments, and release readiness — aligned to the pillar's goals",
+        "Lead, grow, and retain a distributed team of quality engineers and SDETs; own team calibration and promotion planning, and drive recruiting as hiring manager",
+        "Coach engineers on growth with timely, actionable feedback, and delegate without creating bottlenecks or hero culture",
+        "Drive automation strategy across API, integration, and UI layers, converting manual regression into deterministic CI/CD gates",
+        "Own the quality signal — escaped defects, coverage, flaky rate, time-to-detect — and use it to drive release decisions",
+        "Lead scale and data-integrity testing for large-tenant campaigns, bulk entitlement operations, and high-volume imports"
+      ],
+      "qualifications": [
+        "15+ years in quality or test engineering, or software engineering with a quality focus, shipping enterprise cloud software",
+        "Out of which, 4+ years managing engineers, including distributed teams and more than one workstream at a time",
+        "Experience with CI/CD (CircleCI or equivalent), containers (Docker, Kubernetes), and a major cloud platform",
+        "Experience testing multi-tenant SaaS, including asynchronous, event-driven systems and data reconciliation between systems",
+        "Experience recruiting, mentoring, and retaining engineers"
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organisations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nThe Integration Ecosystem Team\n\nIntegration Ecosystem is the part of Okta that connects Okta to the rest of the enterprise technology stack. It owns the Okta Integration Network (OIN), the pre-built connectors to SaaS, cloud and on-premises applications, Active Directory and LDAP integrations, Okta Workflows, and the tools and processes ISVs use to build, test and publish integrations. Every time a user signs in to an app through Okta, has an account created or removed automatically, or has an automated workflow run on their behalf, an integration in this pillar handles the work.\n\nIntegrations are a key reason customers choose Okta and stay with it. They run inside some of the largest enterprises in the world, where a single tenant connects hundreds of thousands of identities to thousands of applications, and many of those connections depend on agents running in the customer's own data centres.\n\nQuality here is a security and trust bar, not just a user experience one. When an integration has a defect, a user who has left the company can keep access to an application, an account can be provisioned with the wrong permissions, or a business-critical workflow can fail without anyone noticing. And because customers and ISVs build on these integrations, one defect can affect many customers at once.\n\nThe Senior Engineering Manager, SDET Opportunity\n\nAs Senior Engineering Manager, SDET, you'll own the quality strategy for Integration Ecosystem and lead the quality engineers and SDETs behind it — 10 scrum teams, with engineers in Canada, the US, and India. You'll set how we test governance at enterprise scale — long-running certification campaigns, tenants with millions of entitlements, dozens of third-party connectors, and audit records that must be provably correct.\n\nYou'll run multiple workstreams at once, delegate tactical decisions while staying close enough to dive in, and hold a quality position with engineering and product peers as a partner rather than a gatekeeper.\n\nWhat You'll Be Doing\n\nOwn the quality strategy for Integration Ecosystem — test approach, coverage model, automation architecture, environments, and release readiness — aligned to the pillar's goals\n\nLead, grow, and retain a distributed team of quality engineers and SDETs; own team calibration and promotion planning, and drive recruiting as hiring manager\n\nCoach engineers on growth with timely, actionable feedback, and delegate without creating bottlenecks or hero culture\n\nDrive automation strategy across API, integration, and UI layers, converting manual regression into deterministic CI/CD gates\n\nOwn the quality signal — escaped defects, coverage, flaky rate, time-to-detect — and use it to drive release decisions\n\nLead scale and data-integrity testing for large-tenant campaigns, bulk entitlement operations, and high-volume imports\n\nEmbed quality engineers into architecture and design reviews so testability and risk analysis shape the product early\n\nTrack your team's investment mix, manage expectations across workstreams, and keep the team healthy and out of burnout\n\nPartner with engineering, product, design, docs, and support; turn escaped defects and RCAs into durable automated coverage\n\nWhat You'll Bring To The Role\n\n15+ years in quality or test engineering, or software engineering with a quality focus, shipping enterprise cloud software\n\nOut of which, 4+ years managing engineers, including distributed teams and more than one workstream at a time\n\nA track record of…",
+      "salary": "",
+      "source": "Okta (Greenhouse)",
+      "publishedAt": "2026-12-11T17:37:26+00:00",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450555"
+    },
+    {
+      "id": "3a413da03a69e2d8",
+      "title": "Staff DevSecOps Engineer, Enterprise Technology",
+      "company": "Okta",
+      "location": "Bengaluru",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "Splunk",
+        "DFIR",
+        "AppSec",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Multi-Platform CI/CD Governance: Architect and scale enterprise-grade CI/CD and deployment frameworks across diverse systems (Salesforce via Gearset/Copado , AEM/Web via CircleCI/GitHub Actions , NetSuite, and Workday).",
+        "Shift-Left Security Pipeline: Integrate automated SAST, DAST, Software Composition Analysis (SCA), and secrets detection into workflows using tools like SonarQube, Snyk, PMD, GitGuardian, and OWASP ZAP .",
+        "Secrets & Supply Chain Management: Standardize secrets management (e.g., HashiCorp Vault ) and safeguard third-party dependencies, API integrations, and package deployments across all enterprise platforms.",
+        "Global Edge Protection: Manage, configure, and optimize enterprise CDN policies via Cloudflare (or platform CDNs) to protect web properties and API endpoints against DDoS, volumetric, and layer-7 attacks.",
+        "Traffic Filtering & WAF Management: Define and enforce Web Application Firewall (WAF) rules, rate limiting, ModSecurity policies, and bot management strategies to shield public-facing endpoints (AEM, Vercel apps, custom portals)",
+        "Enterprise IAM & SSO Governance: Collaborate with InfoSec to manage identity policies, RBAC, OAuth 2.0, JWT authentication, and SAML/SSO integrations across platforms (Salesforce, NetSuite, AEM Cloud, Workday, Okta/Entra ID)."
+      ],
+      "qualifications": [
+        "Experience: 8+ years of hands-on experience in DevSecOps, Site Reliability Engineering (SRE), or Security Engineering, with at least 3+ years in a senior or lead capacity supporting enterprise applications.",
+        "Multi-Platform Ecosystem Knowledge: Proven experience securing and automating deployments across two or more enterprise platforms: Salesforce, Adobe Experience Manager (AEM Cloud/AEMaaCS), NetSuite, or Workday .",
+        "DevOps & Pipeline Automation: Deep expertise with modern SCM and automation pipelines including GitHub Actions, CircleCI, Jenkins, Gearset, and Copado .",
+        "Edge & WAF Security: Advanced hands-on experience managing Cloudflare , Akamai, or similar edge security platforms (WAF rules, SSL/TLS automation, DDoS mitigation, DNS management).",
+        "Security Tooling Expertise: Proficiency in embedding SAST/DAST/SCA and secrets scanning tools ( Snyk, SonarQube, GitGuardian, OWASP ZAP, Prisma Cloud/Wiz ) into developer workflows."
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nAs a Staff DevSecOps Engineer in the ET team, you will be the technical authority and architectural owner responsible for embedding security, compliance, and automated release practices across our enterprise applications ecosystem—including Salesforce, NetSuite, Workday, Adobe Experience Manager (AEM), and modern web stacks (Vercel/Next.js) .\n\nIn this role, you will bridge development, security, and enterprise ops. You will design, scale, and maintain automated security pipelines, unified observability, edge defense, and identity management across critical business systems. You will serve as a technical leader—driving secure-by-design architectures, threat modeling, and automated governance across complex enterprise platforms.\n\nKey Responsibilities:\n\nEnterprise DevSecOps Architecture & CI/CD Security\n\nMulti-Platform CI/CD Governance: Architect and scale enterprise-grade CI/CD and deployment frameworks across diverse systems (Salesforce via Gearset/Copado , AEM/Web via CircleCI/GitHub Actions , NetSuite, and Workday).\n\nShift-Left Security Pipeline: Integrate automated SAST, DAST, Software Composition Analysis (SCA), and secrets detection into workflows using tools like SonarQube, Snyk, PMD, GitGuardian, and OWASP ZAP .\n\nSecrets & Supply Chain Management: Standardize secrets management (e.g., HashiCorp Vault ) and safeguard third-party dependencies, API integrations, and package deployments across all enterprise platforms.\n\nEdge, WAF & Network Security\n\nGlobal Edge Protection: Manage, configure, and optimize enterprise CDN policies via Cloudflare (or platform CDNs) to protect web properties and API endpoints against DDoS, volumetric, and layer-7 attacks.\n\nTraffic Filtering & WAF Management: Define and enforce Web Application Firewall (WAF) rules, rate limiting, ModSecurity policies, and bot management strategies to shield public-facing endpoints (AEM, Vercel apps, custom portals)\n\nIdentity Access and Platform Hardening\n\nEnterprise IAM & SSO Governance: Collaborate with InfoSec to manage identity policies, RBAC, OAuth 2.0, JWT authentication, and SAML/SSO integrations across platforms (Salesforce, NetSuite, AEM Cloud, Workday, Okta/Entra ID).\n\nHeadless & API Security: Architect secure API gateways, protect GraphQL endpoints, manage CORS policies, and enforce API key lifecycle management for decoupled frontend applications (Next.js/React deployed on Vercel).\n\nObservability, Incident Response and Auditing\n\nCentralized Security Monitoring: Build and optimize real-time SIEM logging and security analytics in Splunk (or Datadog) to track cross-platform threats, unauthorized changes, and anomalous API behavior.\n\nIncident Management & Root Cause Analysis: Lead technical response for platform security events, perform root cause analysis (RCA), and analyze heap/thread dumps, log trails, and network traffic.\n\nAutomated Compliance & Risk Auditing: Establish continuous compliance controls for regulatory and corporate standards (SOX, SOC2, GDPR, ISO 27001) across SaaS and PaaS tools.\n\nCross-Functional Leadership: Partner with Enterprise Architects, Engineering leads, and Information Security to establish DevSecOps standards and threat modeling practices.\n\nDevSecOps Culture: Drive self-service tooling, create developer security guidelines, and mentor senior and mid-level engineers in secure coding and automation best practices.\n\nRequired Qualification and Experience\n\nExperience: 8+ years of hands-on experience in DevSecOps, Site Reliability Engineering (SRE), or Security Engineering, with at least 3+ years in a senior or lead capacity supporting enterprise applications.\n\nMulti-Platform Ecosystem Knowledge: Proven experience securing and automating deployments across two or more enterprise platforms: Salesforce, Adobe Experience Manager (AEM Cloud/AEMaaCS), NetSuite, or Workday .\n\nDevOps & Pipeline Automation: Deep expertise with modern SCM and automation pipelines including GitHub Actions, CircleCI, Jenkins, Gearset, and…",
+      "salary": "",
+      "source": "Okta (Greenhouse)",
+      "publishedAt": "2026-12-11T17:37:26+00:00",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8130056"
+    },
+    {
+      "id": "7c8e23ef8f46ae0e",
+      "title": "Staff Software Engineer - Authentication",
+      "company": "Okta",
+      "location": "Bengaluru",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Propose and align on technical strategy and tactical/long term roadmap",
+        "Produce technical designs, proposals, and architectural decisions",
+        "Develop high-quality, maintainable software components with comprehensive unit/functional tests",
+        "Participate in code reviews, providing feedback and ensuring adherence to coding standards and security best practices",
+        "Mentor and coach junior engineers",
+        "Deep proficiency in object-oriented programming principles, design patterns, server-side technologies, distributed system concepts(caching, asynchronous processing, multi-threading) and performance optimization"
+      ],
+      "qualifications": [
+        "Contribute to technical documentation and knowledge sharing within the team",
+        "8+ years of strong hands-on experience designing & developing enterprise software using Java with Springboot",
+        "Experience designing and building scalable, distributed systems and RESTful APIs",
+        "Solid experience with cloud infrastructure platforms particularly AWS and databases",
+        "Proven experience with Agile methodologies (Scrum/Kanban), CI/CD pipelines, and automation tools"
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nGet to know Okta\n\nOkta is The World’s Identity Company. We free everyone to safely use any technology, anywhere, on any device or app. Our flexible and neutral products, Okta Platform and Auth0 Platform, provide secure access, authentication, and automation, placing identity at the core of business security and growth.\n\nAt Okta, we celebrate a variety of perspectives and experiences. We are not looking for someone who checks every single box - we’re looking for lifelong learners and people who can make us better with their unique experiences.\n\nJoin our team! We’re building a world where Identity belongs to you.\n\nAuthentication Experience\n\nOkta supports a wide variety of organizations across both the Workforce and Consumer spaces. These diverse environments present unique challenges; no two organizations have the same requirements when it comes to the desired authentication experience for their end users. We are dedicated to striking the perfect balance between robust security and effortless usability. We are constantly building cutting-edge authentication mechanisms designed to make access seamless, specifically tailored for the fast-paced, user-centric world of consumer identity and security-centric world of workforce identity.\n\nIf you are driven to innovate, passionate about the intersection of product flexibility and security, and want to help shape how the world connects to technology—we’d love for you to join us.\n\nJob Duties and Responsibilities:\n\nCollaborate with cross-functional teams (Architects, QA, Product, Documentation, and UX teams) to ideate, design and implement features that drive the core authentication experience for users in the Workforce and Customer identity landscape\n\nPropose and align on technical strategy and tactical/long term roadmap\n\nProduce technical designs, proposals, and architectural decisions\n\nDevelop high-quality, maintainable software components with comprehensive unit/functional tests\n\nParticipate in code reviews, providing feedback and ensuring adherence to coding standards and security best practices\n\nContribute to technical documentation and knowledge sharing within the team\n\nMentor and coach junior engineers\n\nMinimum Requirements :\n\n8+ years of strong hands-on experience designing &  developing enterprise software using Java with Springboot\n\nDeep proficiency in object-oriented programming principles, design patterns, server-side technologies, distributed system concepts(caching, asynchronous processing, multi-threading) and performance optimization\n\nUnderstanding of secure coding practices, authentication/authorization protocols (FIDO2/WebAuthn, SSO, OAuth, OIDC, SAML etc.), and identity management concepts\n\nExperience designing and building scalable, distributed systems and RESTful APIs\n\nSkilled in debugging and troubleshooting complex java codebase\n\nPassionate about writing clean, maintainable and scalable code with a deep focus on security\n\nSolid experience with cloud infrastructure platforms particularly AWS and databases\n\nProven experience with Agile methodologies (Scrum/Kanban), CI/CD pipelines, and automation tools\n\nExcellent communication and interpersonal skills and proven ability to work with cross-functional(Product/Design/QA) and geo-distributed teams\n\nLead and mentor junior engineers\n\nNice to have :\n\nExperience with phishing-resistant authentications such as Passkeys, Smart Card or Okta FastPass\n\nSome experience with basic UI development\n\nEducation and Training:\n\nBachelor’s degree in Computer Science or equivalent experience\n\n8+ years of software development experience, with at least 5 years of experience designing and building enterprise grade software using Java at scale\n\n#LI-  Hybrid\n\n#REQ3505\n\nThe Okta Experience\n\nSupporting Your Well-Being\n\nDriving Social Impact\n\nDeveloping Talent and Fostering Connection + Community\n\nWe are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate…",
+      "salary": "",
+      "source": "Okta (Greenhouse)",
+      "publishedAt": "2026-12-11T17:37:26+00:00",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443645"
+    },
+    {
+      "id": "de5fbd41673f94ae",
+      "title": "Senior Manager, Software Development Engineering - Client Connector Portal Team",
+      "company": "Zscaler",
+      "location": "Santa Clara, California, USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "AWS",
+        "Kubernetes",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead the software development team embracing the AI Development Lifecycle while working closely with peer product and operations teams",
+        "Be a Thought Leader and deeply-involved in the Architecture and Design aspects of the product",
+        "Oversee cloud operations, including upgrades, scalability improvements, and troubleshooting",
+        "Transition the team to a full service ownership model",
+        "Partner with product management to define and execute the product roadmap",
+        "You act like an owner, bringing a deep passion for the mission, a strong bias for action, and the ability to navigate seamlessly between high-level strategy and hands-on execution."
+      ],
+      "qualifications": [
+        "Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain",
+        "7+ years of experience building and leading software development teams developing Enterprise applications with the Java stack",
+        "5+ years of experience with cloud-based deployment and cloud operations",
+        "3+ years of experience working with hyperscalers such as AWS",
+        "Bachelor’s or Master’s degree in Computer Science or a related technical field, with strong knowledge of the Java stack, SSL, and MySQL"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Senior Manager, Software Development Engineering to join our team. This is a Santa Clara, CA role, reporting to the Sr. Director, Software Engineering in the Zero Trust Exchange department. We are looking for a dynamic and inspired leader to support and drive the visionary innovation of Zscaler over the next decade. In this role, you will have the opportunity to rapidly scale the Zscaler Client Connector Portal service, working closely with our executive team and leading a high-performing engineering team to deliver cutting-edge services to the industry.\n\nWhat you’ll do (Role Expectations)\n\nLead the software development team embracing the AI Development Lifecycle while working closely with peer product and operations teams\n\nBe a Thought Leader and deeply-involved in the Architecture and Design aspects of the product\n\nOversee cloud operations, including upgrades, scalability improvements, and troubleshooting\n\nTransition the team to a full service ownership model\n\nPartner with product management to define and execute the product roadmap\n\nWho You Are (Success Profile)\n\nYou act like an owner, bringing a deep passion for the mission, a strong bias for action, and the ability to navigate seamlessly between high-level strategy and hands-on execution.\n\nYou are a high-trust collaborator who is ambitious for the team, embracing ongoing feedback, candor, and respect to build strong partnerships.\n\nYou are customer-obsessed, demonstrating deep empathy for both internal and external users while anchoring all engineering decisions in solving real-world customer problems.\n\nYou are a positive force who approaches complex technical challenges with contagious constructive energy and a collaborative, solution-oriented spirit.\n\nYou operate with urgency, maintaining a relentless focus on execution to deliver high-quality, high-impact results rapidly in a fast-paced environment.\n\nWhat We’re Looking for (Minimum Qualifications)\n\nFoundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain\n\n7+ years of experience building and leading software development teams developing Enterprise applications with the Java stack\n\n5+ years of experience with cloud-based deployment and cloud operations\n\n3+ years of experience working with hyperscalers such as AWS\n\nBachelor’s or Master’s degree in Computer Science or a related technical field, with strong knowledge of the Java stack, SSL, and MySQL\n\nHands-on proficiency with Java, Python and shell scripting\n\nWhat Will Make You Stand Out (Preferred Qualifications)\n\nProven ability to leverage AI technologies and workflows to drive measurable operational efficiency\n\nCurrent experience utilizing the AI Development Lifecycle (AIDLC) in software delivery\n\nIn-depth knowledge of Kubernetes and microservices architectures\n\nUS Citizenship is a plus\n\n#LI-DY1 #LI-SantaClara\n\nZscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training.\n\nThe base salary range listed for this full-time position excludes commission/ bonus/ equity (if applicable) +…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-11T15:18:40+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5269992007"
+    },
+    {
+      "id": "424c1568c307632d",
+      "title": "Applied AI Architect, Cybersecurity",
+      "company": "Anthropic",
+      "location": "Bangalore, India",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Partner with account executives and account architects in India to understand a customer’s security program, identify where Claude can take on real security work, and translate that into a technical plan and a business case",
+        "Build and maintain the reference implementations, harnesses, and evaluation approaches customers use to run these workloads with Claude, and help customers adapt them to their own environments and controls",
+        "Design and run workshops and hands-on sessions where customer security teams engage directly with Claude on their own code and workflows",
+        "Work with security and services partners on shared accounts, enabling them to deliver Claude-powered security outcomes and drawing a clear line between what Anthropic delivers directly and what partners deliver",
+        "Work with GCC security teams in India and account teams covering their parent companies, so that a pilot in one location can become a global deployment",
+        "Deliver technical content across the full range of audiences: deep dives with security engineers and appsec teams, and value- and risk-focused conversations with CISOs and executives"
+      ],
+      "qualifications": [
+        "Maintain strong knowledge of the latest developments in LLM capabilities and in the security landscape, including the new classes of vulnerabilities and attacks that frontier models surface",
+        "Experience in technical customer-facing roles such as Solutions Architect, Sales Engineer, security consultant, or Technical Account Manager, or in a security team where you had to win investment from leadership",
+        "Experience working with large enterprise customers in India, navigating complex buying cycles involving multiple stakeholders, and working alongside the vendors and partners already in the account",
+        "Comfort with Python and with CI/CD and cloud environments, and direct experience integrating tooling into an engineering workflow",
+        "Familiarity with common LLM frameworks and tools, and practical experience using LLMs for security work: code review, vulnerability discovery, triage, or investigation"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAs an Applied AI team member at Anthropic, you will be a cybersecurity specialist working alongside our enterprise account teams to help India’s largest organizations use Claude to secure the systems and software they build and run. You’ll combine deep, hands-on security expertise with customer-facing skills to help customers along their cybersecurity journey with Claude, wherever they are starting from, and wherever they want to go.\n\nSecurity teams in India are at very different stages with AI: some are running their first experiments, others are ready to put Claude to work across their security program. They also span every kind of organization, each with its own priorities: regulated industries like banking, capital markets, insurance, and healthcare; large conglomerates and strategic industries like telecom, energy, manufacturing, and semiconductors, focused on protecting IP and securing industrial control systems; digital natives running security at consumer scale; global capability centers (GCCs) that build and secure software for multinational parents; and public sector agencies with their own threat models. You’ll meet customers where they are, help identify where Claude can take on meaningful security work, and guide them from early pilots to lasting, production security workloads. Along the way, you’ll help security leaders explain the value of this work in terms their executives and boards care about.\n\nWorking closely with our Sales, Product, Research, and Engineering teams, you’ll guide customers from technical discovery through deployment. You’ll also work with the partners that already serve these customers, including cloud providers, IT services companies and global systems integrators, ISVs, and managed security providers, enabling them where they own the engagement rather than competing with them.\n\nResponsibilities\n\nPartner with account executives and account architects in India to understand a customer’s security program, identify where Claude can take on real security work, and translate that into a technical plan and a business case\n\nServe as the primary security-domain technical advisor to large enterprise customers in India, from discovery and initial evaluation through deployment, coordinating internally across multiple teams and stakeholders to drive customer success\n\nMove customers from one-time code scanning to sustained security workloads: application security embedded in the software development lifecycle, continuous automated penetration testing, alert triage and investigation, and threat intelligence that answers “does this new vulnerability affect us, and where”\n\nBuild and maintain the reference implementations, harnesses, and evaluation approaches customers use to run these workloads with Claude, and help customers adapt them to their own environments and controls\n\nDesign and run workshops and hands-on sessions where customer security teams engage directly with Claude on their own code and workflows\n\nWork with security and services partners on shared accounts, enabling them to deliver Claude-powered security outcomes and drawing a clear line between what Anthropic delivers directly and what partners deliver\n\nWork with GCC security teams in India and account teams covering their parent companies, so that a pilot in one location can become a global deployment\n\nDeliver technical content across the full range of audiences: deep dives with security engineers and appsec teams, and value- and risk-focused conversations with CISOs and executives\n\nDefine and track how deeply each security workload is adopted across your accounts, and work with our Product and Engineering teams on the telemetry needed to measure it\n\nWrite the playbooks and best practices for each security workload that the rest of the field can reuse, including how Claude complements the security tooling customers already own\n\nIdentify common patterns and feature gaps in the Indian market and contribute insights back to our Product and Engineering teams\n\nDevelop reference customers in India who can speak to the value they are realizing\n\nTravel occasionally to customer sites…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-11T14:26:03+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008"
+    },
+    {
+      "id": "d77d8e02f8777308",
+      "title": "Applied AI Architect,Cybersecurity",
+      "company": "Anthropic",
+      "location": "Sydney, Australia",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Partner with account executives and account architects across ANZ to understand a customer’s security program, identify where Claude can take on real security work, and translate that into a technical plan and a business case",
+        "Build and maintain the reference implementations, harnesses, and evaluation approaches customers use to run these workloads with Claude, and help customers adapt them to their own environments and controls",
+        "Design and run workshops and hands-on sessions where customer security teams engage directly with Claude on their own code and workflows",
+        "Work with security industry partners on shared accounts, enabling them to deliver Claude-powered security outcomes and drawing a clear line between what Anthropic delivers directly and what partners deliver",
+        "Deliver technical content across the full range of audiences: deep dives with security engineers and appsec teams, and value- and risk-focused conversations with CISOs, executives, and risk leaders",
+        "Define and track how deeply each security workload is adopted across your accounts, and work with our Product and Engineering teams on the telemetry needed to measure it"
+      ],
+      "qualifications": [
+        "Maintain strong knowledge of the latest developments in LLM capabilities and in the security landscape, including the new classes of vulnerabilities and attacks that frontier models surface",
+        "Experience in technical customer-facing roles such as Solutions Architect, Sales Engineer, security consultant, or Technical Account Manager, or in a security team where you had to win investment from leadership",
+        "Experience working with large enterprise customers in Australia or New Zealand, navigating complex buying cycles involving multiple stakeholders, and working alongside the vendors and partners already in the account",
+        "Comfort with Python and with CI/CD and cloud environments, and direct experience integrating tooling into an engineering workflow",
+        "Familiarity with common LLM frameworks and tools, and practical experience using LLMs for security work: code review, vulnerability discovery, triage, or investigation"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAs an Applied AI team member at Anthropic, you will be a cybersecurity specialist working alongside our enterprise account teams to help the largest organizations in Australia and New Zealand use Claude to secure the systems and software they build and run. You’ll combine deep security expertise with customer-facing skills to help customers along their cybersecurity journey with Claude, wherever they are starting from, and wherever they want to go.\n\nSecurity teams across ANZ are at very different stages with AI: some are running their first experiments, others are ready to put Claude to work across their security program. They also span every kind of organization, each with its own priorities: regulated industries like banking, superannuation, insurance, and healthcare; critical infrastructure operators in energy, telecom, transport, and mining and resources, focused on protecting IP, securing industrial control systems, and meeting critical infrastructure obligations; and digital natives and federal, state, and New Zealand public sector agencies with their own threat models. You’ll meet customers where they are, help identify where Claude can take on meaningful security work, and guide them from early pilots to lasting, production security workloads. Along the way, you’ll help security leaders explain the value of this work in terms their executives and boards care about.\n\nWorking closely with our Sales, Product, Research, and Engineering teams, you’ll guide customers from technical discovery through deployment. You’ll also work with the partners in the security ecosystem that already serve these customers, including ISVs, systems integrators, consultancies, and managed security providers, enabling them where they own the engagement rather than competing with them.\n\nResponsibilities\n\nPartner with account executives and account architects across ANZ to understand a customer’s security program, identify where Claude can take on real security work, and translate that into a technical plan and a business case\n\nServe as the primary security-domain technical advisor to large enterprise customers in Australia and New Zealand, from discovery and initial evaluation through deployment, coordinating internally across multiple teams and stakeholders to drive customer success\n\nMove customers from one-time code scanning to sustained security workloads: application security embedded in the software development lifecycle, continuous automated penetration testing, alert triage and investigation, and threat intelligence that answers “does this new vulnerability affect us, and where”\n\nBuild and maintain the reference implementations, harnesses, and evaluation approaches customers use to run these workloads with Claude, and help customers adapt them to their own environments and controls\n\nDesign and run workshops and hands-on sessions where customer security teams engage directly with Claude on their own code and workflows\n\nWork with security industry partners on shared accounts, enabling them to deliver Claude-powered security outcomes and drawing a clear line between what Anthropic delivers directly and what partners deliver\n\nDeliver technical content across the full range of audiences: deep dives with security engineers and appsec teams, and value- and risk-focused conversations with CISOs, executives, and risk leaders\n\nDefine and track how deeply each security workload is adopted across your accounts, and work with our Product and Engineering teams on the telemetry needed to measure it\n\nWrite the playbooks and best practices for each security workload that the rest of the field can reuse, including how Claude complements the security tooling customers already own\n\nIdentify common patterns and feature gaps in the ANZ market and contribute insights back to our Product and Engineering teams\n\nDevelop reference customers in Australia and New Zealand who can speak to the value they are realizing\n\nTravel occasionally to customer sites, primarily within Australia and New Zealand, for workshops, technical deep dives, and relationship building\n\nMaintain strong knowledge of the latest…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-11T14:24:50+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008"
+    },
+    {
+      "id": "f50d79aabaf56923",
+      "title": "Global Director, Security Outcome Architects (SOA)",
+      "company": "Wiz",
+      "location": "New York City",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "SOAR",
+        "GCP",
+        "Terraform",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Ability to travel up to 35% domestically and internationally as required."
+      ],
+      "qualifications": [
+        "Bachelor's degree in Computer Science, Engineering, Cybersecurity, a related technical field, or equivalent practical experience.",
+        "Master's degree in Computer Science, Cybersecurity, Engineering, or Business Administration.",
+        "Experience governing third-party System Integrator (SI) and Managed Security Service Provider (MSSP) delivery quality through technical certification gates, artifact reuse mandates, and structured rescue protocols."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nAbout the job\n\nGoogle Cloud Security has unified Wiz and Google Cloud Security into a single, vertically integrated Pre-to-Post-Sales technical organization built around a \"Code Over Capacity\" operating model. As the Global Director for Security Outcome Architects (SOA), you will report directly to the Vice President of Security Customer Engineering & Success as a peer to Worldwide Pre-Sales Customer Engineering, Global Security Architects, Worldwide Customer Success, Partner Engineering, Technical Enablement, and Tech Operations, leading an elite organization that integrates Level 400+ Security Outcome Architects and Senior Forward Deployed Engineers (FDEs)\n\nIn this executive leadership role, you will build, lead, and scale our worldwide post-Tech-Win architecture, FDE code-remediation engine, and complex deployment organization across three prioritized mandates:\n\nComplex Deployment & AI Application Security Execution (SOA Pillar 1): Owning single-threaded accountability from (Tech Win handover) through Governance across complex multi-pillar net-new lands and expansions—deploying Deployment Outcome Advisors, Level 400+ Security Outcome Architects in time-boxed 2-week Sprints A, B, and C, and embedded Senior Forward Deployed Engineers (FDEs) driving closed-loop \"Prioritize -> Hunt -> Verify -> Patch\" pipelines across polyglot and legacy OT/FSI codebases.\n\nOn-Demand Technical Unstick & Exploit Verification (SOA Pillar 2): Governing an elite L400+ escalation, rescue, and FDE bench behind a strict 5-Gate Defensible Intake Firewall and bounded 18-SKU Outcome Catalog to resolve complex architectural blockers, execute zero-day exploit verifications, and partner Yellow-Card rescues within VPC-SC zero-source-code-retention perimeters without becoming an open-ended custom consulting shop.\n\nAutomation, Sandboxed Harnesses & Reusable Asset Factory (SOA Pillar 3): Leading Solution Automation & Artifact Architects and FDEs to harvest custom SecOps parsers, Terraform modules, SOAR playbooks, OS/VM/gVisor/NsJail sandboxed build harnesses, and closed-loop Wiz Atlas + Google CodeMender pipelines within 14 calendar days to drive 70%+ global internal reuse and 75%+ partner deployment reuse.\n\nResponsibilities\n\nLead and Scale the Global SOA and FDE Organization: Direct, mentor, and calibrate a worldwide organization of regional/domain pod managers, Deployment Outcome Advisors (L300/L400), Level 400+ Security Outcome Architects (Builder, SecOps, Platform), Solution Automation & Artifact Architects, and embedded Senior Forward Deployed Engineers (FDEs) — AI Application & Code Security across AMER, EMEA, APJ, and Public Sector.\n\nOwn Single-Threaded Velocity & Code Remediation: Enforce the 48-hour handover inspection SLA from Pre-Sales and drive complex enterprise deployments and FDE code-remediation pipelines through time-boxed Sprints A, B, and C to achieve Governance Gate 1 (75%+ BigQuery-verified active telemetry and verified patch generation) within 60 days (Enterprise/Expansions) or 120 days (Elite), and full legacy SIEM decommissioning in under 200 days.\n\nEnforce the 5 CISO AI Sign-Off Exit Metrics & Sandboxed Security Boundaries: Guarantee every AI-enabled…",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-12-11T13:11:08+00:00",
+      "url": "https://www.wiz.io/careers/job/4735492006/:title?gh_jid=4735492006"
+    },
+    {
+      "id": "e0dfffc6fef3efe4",
+      "title": "Staff Security Engineer, GSOC",
+      "company": "Delivery Hero",
+      "location": "Berlin, DE",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "EDR/XDR",
+        "CrowdStrike",
+        "SentinelOne",
+        "MITRE ATT&CK",
+        "Sigma/YARA",
+        "SOAR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Establish and integrate Cyber Threat Intelligence to drive intelligence-led detection. Map detections to MITRE ATT&CK and hunt for threats specific to Delivery Hero.",
+        "Design high-fidelity triage workflows that gather, enrich and escalate validated incidents to CSIRT. Track pipeline health, alert fidelity, true positive rate and MTTD to find gaps and propose security investments.",
+        "Join the on-call rotation for SIEM and SOAR health and high-severity alerts. Drive incident resolution, review post-mortems and turn the learnings into better detections and workflows.",
+        "Act as the primary technical interface between the Global SOC, Engineering teams, regional security leads and CSIRT. Mentor detection engineers and regional security teams, interview candidates and help raise the hiring bar.",
+        "A track record of operationalizing Cyber Threat Intelligence and building scalable triage processes that reduce false positives and alert fatigue.",
+        "Strong communication skills, with the ability to influence cross-functional stakeholders such as regional security teams and platform engineering, and to simplify complex systems without formal authority."
+      ],
+      "qualifications": [
+        "7+ years of cybersecurity experience, including 5+ years in a SOC or threat detection engineering environment.",
+        "Deep operational and architectural expertise with SIEM and SOAR platforms (specifically Google SecOps / Chronicle), EDR and cloud infrastructure (AWS/GCP).",
+        "Hands-on experience with Git/GitHub and CI/CD pipelines to deploy rules, infrastructure and automation as code.",
+        "Experience triaging alerts and building high-fidelity detections across public cloud (AWS/GCP), identity providers (e.g. Okta, Entra ID, Google Workspace) and EDR platforms (e.g. CrowdStrike, SentinelOne, Defender).",
+        "Experience building threat intel programs, managing intelligence platforms (e.g. MISP) and turning raw IOCs and TTPs into detection logic."
+      ],
+      "summary": "As the world’s pioneering local delivery platform, our mission is to deliver an amazing experience, fast, easy, and to your door. We operate in around 65 countries worldwide, powered by tech, designed by people. As one of Europe’s largest tech platforms, headquartered in Berlin, Germany, Delivery Hero has been listed…",
+      "description": "As the world’s pioneering local delivery platform, our mission is to deliver an amazing experience, fast, easy, and to your door. We operate in around 65 countries worldwide, powered by tech, designed by people. As one of Europe’s largest tech platforms, headquartered in Berlin, Germany, Delivery Hero has been listed on the Frankfurt Stock Exchange since 2017 and is part of the MDAX stock market index. We push hard, learn quickly and stay human along the way. It’s this wonderful mix of high performance and real community that makes Delivery Hero a place where ambition and belonging grow side by side. If you’re curious, collaborative and ready to dive deep into meaningful work, you’ll fit right in.\n\nBig systems. Exciting challenges. Real impact. As a Staff Security Engineer GSOC, you'll be the technical anchor of our Global SOC. You'll build the detection platform that protects a business handling millions of orders every day. You'll treat detection as software: log pipelines, SIEM and SOAR workflows, and rules that are version-controlled, tested and shipped through CI/CD. The result is high-fidelity alerts that reach our CSIRT team fast, with the context they need to contain incidents.\n\nJoin the team that protects Delivery Hero's ecosystem, customer trust, and global platforms. In the Security Team, you'll tackle high-impact challenges across cyber defense, application security, cloud governance, and risk mitigation. Your work will directly safeguard millions of users and vendors worldwide, ensuring our technology scales securely and complies with global standards as we deliver amazing experiences every day.\n\nThe Global SOC owns security monitoring and threat detection across our logistics, e-commerce and FinTech businesses. We run log management on AWS and SIEM and SOAR on Google SecOps, and we hand validated, high-severity incidents to our CSIRT team for containment. We work in a highly regulated environment, as part of the Security Engineering domain.\n\nArchitect, build and scale our Security Log Management (AWS) and SIEM and SOAR (Google SecOps) platform. Own the log ingestion pipelines for availability, performance and retention that meet business and regulatory needs, and weigh ingestion and retention cost against detection value.\n\nLead Detection as Code. Build and maintain detection rules (e.g. YARA-L), API integrations and SOAR workflows and plugins as code, version-controlled, tested and deployed through CI/CD. Lead design reviews that set the engineering standard for the Global SOC.\n\nEstablish and integrate Cyber Threat Intelligence to drive intelligence-led detection. Map detections to MITRE ATT&CK and hunt for threats specific to Delivery Hero.\n\nDesign high-fidelity triage workflows that gather, enrich and escalate validated incidents to CSIRT. Track pipeline health, alert fidelity, true positive rate and MTTD to find gaps and propose security investments.\n\nJoin the on-call rotation for SIEM and SOAR health and high-severity alerts. Drive incident resolution, review post-mortems and turn the learnings into better detections and workflows.\n\nAct as the primary technical interface between the Global SOC, Engineering teams, regional security leads and CSIRT. Mentor detection engineers and regional security teams, interview candidates and help raise the hiring bar.\n\nWhat you need to be successful\n\n7+ years of cybersecurity experience, including 5+ years in a SOC or threat detection engineering environment.\n\nDeep operational and architectural expertise with SIEM and SOAR platforms (specifically Google SecOps / Chronicle), EDR and cloud infrastructure (AWS/GCP).\n\nHands-on experience with Git/GitHub and CI/CD pipelines to deploy rules, infrastructure and automation as code.\n\nA track record of operationalizing Cyber Threat Intelligence and building scalable triage processes that reduce false positives and alert fatigue.\n\nExperience triaging alerts and building high-fidelity detections across public cloud (AWS/GCP), identity providers (e.g. Okta, Entra ID, Google Workspace) and EDR platforms (e.g. CrowdStrike, SentinelOne, Defender).\n\nStrong communication skills, with the ability to influence cross-functional stakeholders such as regional security teams and platform engineering, and to simplify complex systems without formal authority.\n\nNice to have\n\nExperience building threat intel programs, managing intelligence platforms (e.g. MISP) and turning raw IOCs and TTPs into detection logic.\n\nWorking knowledge of…",
+      "salary": "",
+      "source": "Delivery Hero (Talabat) (SmartRecruiters)",
+      "publishedAt": "2026-12-11T12:11:26.928000+00:00",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000166641189-staff-security-engineer-gsoc"
+    },
+    {
+      "id": "20799e0934a6eb51",
+      "title": "Staff / Sr. Staff Software Developement Engineer in Test, Endpoint",
+      "company": "Netskope",
+      "location": "Bengaluru, Karnataka, India",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Building flexible, scalable automation with a group of brilliant engineers to test client technologies that protect data on Windows, macOS, Linux and mobile endpoints.",
+        "Building and owning the team's AI tooling: reusable prompts, skills and agents, MCP integrations with Jira, Confluence, TestRail and CI, and evaluation harnesses that prove AI output is right before anyone relies on it.",
+        "Testing our AI-powered client features end to end: discovery of AI agents, MCP servers and local LLM runtimes on endpoints, and the event schemas and policy behavior built on them, including adversarial and edge-case inputs.",
+        "Owning quality decisions and the release process: identifying and communicating release risk, looking beyond your own area, and making sure what we ship delivers real value to customers.",
+        "Demonstrated results from applying AI to the QA lifecycle (test design, automation generation, triage, log analysis, reporting) with measurable productivity or coverage gains.",
+        "Scale and performance testing experience on endpoint solutions."
+      ],
+      "qualifications": [
+        "Partnering with development, design and support to replicate customer environments, shape quality processes (including guardrails for responsible AI use with customer data and logs), and deliver a great user experience.",
+        "10+ years developing tests and automation for network and endpoint security products, with a track record of creative, working solutions in a fast-paced, collaborative environment.",
+        "Strong programming expertise in Python (pytest) or Java, Python preferred, plus solid working knowledge of CI/CD, DevOps, and build and repo management tools across the testing cycle.",
+        "Expert on at least one endpoint platform (Windows, macOS, Linux, iOS, Android), with an understanding of Android or iOS a must and mobile automation experience desirable.",
+        "Experience testing enterprise network and data security technologies (firewalls, desktop and mobile VPNs, proxies, L4-7 protocols, file systems), with working knowledge of SSL/PKI and web data formats such as JSON, XML and MIME."
+      ],
+      "summary": "Join the Future of Security at Netskope Netskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero…",
+      "description": "Join the Future of Security at Netskope\n\nNetskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs.\n\nAt Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers innovation, and success is both personal and organizational. We embrace differences in gender, ethnicity, beliefs, ability, and identity, creating an environment where every voice is heard and respected. We empower our employees to bring their authentic selves to work, grow their careers through continuous education and mentorship, and lead with transparency and curiosity. Join a team where you belong, where you are encouraged to be an entrepreneur, and where together, we continue to redefine the landscape of security.\n\nVisit Careers at Netskope to learn more. Follow us on&nbsp; LinkedIn and&nbsp; Instagram .\n\nAbout the role\n\nPlease note, this team is hiring across all levels and candidates are individually assessed and appropriately leveled based upon their skills and experience.\n\nThe NS client team creates and enhances the client software that runs on Windows, Mac, linux, android, iOS,&nbsp; and chrome operating systems. Easy to use, light-weight, and deployed to perform at a high throughput, Netskope Client steers user traffic through Netskope’s enterprise security products (Secure Web Gateway (SWG), Cloud Access Security Broker (CASB), Zero Trust Network Access (ZTNA), Cloud Firewall (CFW), Endpoint DLP) enabling holistic data protection and facilitating SASE deployments. Netskope Client’s centralized configuration, deployment, support, and troubleshooting delivers comprehensive security and control across the borderless modern threat landscape.\n\nThe NS client is also where Netskope's endpoint AI security capabilities live: discovering AI agents, MCP servers and local LLM runtimes on managed devices, and governing their use. Quality engineering for this team therefore spans both testing AI-powered product features and using AI to transform how testing itself is done.\n\nWhat’s in it for you\n\nWe are an AI-first quality team: engineers use agentic coding assistants, LLM-based log and telemetry analysis, and model-driven test generation every day, and own the tooling that makes that possible.\n\nOur SDETs have built Python script automation tools to do functional, regression, security, performance and load/scale testing of our services and clients. If you love to write code to test, have aptitude to find ways to break things, understand how cloud services should work, and can build automation for day to day tasks that machines can run, we would love to speak with you about a role on our team.\n\nWhat you will be doing\n\nBuilding flexible, scalable automation with a group of brilliant engineers to test client technologies that protect data on Windows, macOS, Linux and mobile endpoints.\n\nPutting AI to work across the quality lifecycle: generating test cases and automation from PRDs and design documents, analyzing client logs, crash dumps and performance telemetry with LLMs, and accelerating root-cause analysis on customer escalations.\n\nBuilding and owning the team's AI tooling: reusable prompts, skills and agents, MCP integrations with Jira, Confluence, TestRail and CI, and evaluation harnesses that prove AI output is right before anyone relies on it.\n\nTesting our AI-powered client features end to end: discovery of AI agents, MCP servers and local LLM runtimes on endpoints, and the event schemas and policy behavior built on them, including adversarial and edge-case inputs.\n\nPartnering with development, design and support to replicate customer environments, shape quality processes (including guardrails for responsible AI use with customer data and logs), and deliver a great user experience.\n\nOwning quality decisions and the release process: identifying and communicating release risk, looking beyond your own area, and making sure what we ship delivers real value to customers.\n\nRequired skills and experience\n\n10+ years developing tests and automation for network and endpoint security products, with a track record of creative, working solutions in a fast-paced, collaborative environment.\n\nStrong…",
+      "salary": "",
+      "source": "Netskope (Greenhouse)",
+      "publishedAt": "2026-12-11T06:08:08+00:00",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8468186"
+    }
+  ]
+}

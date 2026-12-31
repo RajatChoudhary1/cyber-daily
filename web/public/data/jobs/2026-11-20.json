@@ -1,0 +1,1105 @@
+{
+  "date": "2026-11-20",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 23,
+    "remoteCount": 8,
+    "countsByTrack": {
+      "ai-security": 2,
+      "soc": 16,
+      "edr": 1,
+      "others": 4
+    },
+    "countsByRegion": {
+      "India": 1,
+      "Dubai / UAE": 0,
+      "Europe": 4,
+      "Outside / Global": 21
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        13
+      ],
+      [
+        "Cybersecurity Engineer",
+        3
+      ],
+      [
+        "Incident Response / DFIR Specialist",
+        2
+      ],
+      [
+        "Threat Intelligence Analyst",
+        1
+      ],
+      [
+        "Detection & Threat Hunting Engineer",
+        1
+      ],
+      [
+        "AI Red Teamer / Safety Researcher",
+        1
+      ],
+      [
+        "AI Security Engineer",
+        1
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        17
+      ],
+      [
+        "Azure",
+        11
+      ],
+      [
+        "GCP",
+        10
+      ],
+      [
+        "AWS",
+        10
+      ],
+      [
+        "DFIR",
+        9
+      ],
+      [
+        "Kubernetes",
+        9
+      ],
+      [
+        "Python",
+        8
+      ],
+      [
+        "IAM / Zero Trust",
+        4
+      ],
+      [
+        "AppSec",
+        4
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        3
+      ],
+      [
+        "Malware Analysis",
+        3
+      ],
+      [
+        "EDR/XDR",
+        2
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Wiz",
+        11
+      ],
+      [
+        "Okta",
+        2
+      ],
+      [
+        "Zscaler",
+        2
+      ],
+      [
+        "OpenAI",
+        2
+      ],
+      [
+        "Cloudflare",
+        1
+      ],
+      [
+        "Boston Government Services",
+        1
+      ],
+      [
+        "RedTech Recruitment Ltd.",
+        1
+      ],
+      [
+        "Sutherland",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic Careers (Greenhouse)",
+      "Cloudflare Careers (Greenhouse)",
+      "Himalayas",
+      "Okta Careers (Greenhouse)",
+      "OpenAI (Ashby)",
+      "Sutherland (SmartRecruiters)",
+      "Wiz (Greenhouse)",
+      "Zscaler Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "1e9e57989611af16",
+      "title": "Senior Software Engineer, Acquisitions and Activation (Auth0)",
+      "company": "Okta",
+      "location": "Toronto, ON, Canada",
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Threat Intelligence Analyst",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Optimize the Acquisition Funnel: Own, build, and continuously scale the entire signup experience to reduce friction, increase conversion, and showcase product value upfront.",
+        "Supercharge Activation: Build and refine full-stack features using React and Node.js for in-product onboarding guides and dashboard workflows that help new users integrate successfully and seamlessly.",
+        "Expand the Entry Ecosystem: Develop and maintain the portal and entry points for third-party platform integrations, ensuring a critical touchpoint for early customer success.",
+        "Scale our Experimentation Engine: Contribute to and utilize our internal A/B testing framework to run rapid, reliable experiments across early customer touchpoints.",
+        "Collaborate Across the Stack: Work closely with Product, Design, and Data Analytics to turn user behavioral insights into high-performing, production-ready full-stack features."
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nAbout the Team\n\nHere at Auth0 we’re focused on securing the world’s identities so innovators can innovate. We’re currently hiring a senior Full Stack Software Engineer to join our Acquisitions and Activation Team .\n\nThis team owns the crucial first impressions of the Auth0 ecosystem. We apply rigorous, data-driven experimentation and A/B testing to optimize the entire early customer journey—from the moment a developer signs up, to the precise second they hit their \"ah-ha\" moment.\n\nWe bridge the gap between deep technical infrastructure and user psychology, building primarily on a JavaScript ecosystem (Node.js and React) . If you are a full-stack engineer who loves blending robust software architecture with rapid, metrics-driven experimentation, this is the team for you.\n\nWhat You Will Do\n\nOptimize the Acquisition Funnel: Own, build, and continuously scale the entire signup experience to reduce friction, increase conversion, and showcase product value upfront.\n\nSupercharge Activation: Build and refine full-stack features using React and Node.js for in-product onboarding guides and dashboard workflows that help new users integrate successfully and seamlessly.\n\nExpand the Entry Ecosystem: Develop and maintain the portal and entry points for third-party platform integrations, ensuring a critical touchpoint for early customer success.\n\nScale our Experimentation Engine: Contribute to and utilize our internal A/B testing framework to run rapid, reliable experiments across early customer touchpoints.\n\nCollaborate Across the Stack: Work closely with Product, Design, and Data Analytics to turn user behavioral insights into high-performing, production-ready full-stack features.\n\nMaintain Excellence: Architect, maintain, and debug features across the full technical stack, participating in the team's on-call rotation to ensure a reliable and secure…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-11-20T19:19:18+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8404658?gh_jid=8404658",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance."
+    },
+    {
+      "id": "78e0f0f634e25783",
+      "title": "Incident Response Engineer, SIRT",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "workMode": "Hybrid",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Incident Response / DFIR Specialist",
+      "skills": [
+        "DFIR"
+      ],
+      "responsibilities": [
+        "Oversee security event triage, validation, and response workflows, ensuring timely investigation of high-priority alerts and security anomalies.",
+        "Collaborate with detection engineers and threat intelligence teams to refine investigative signals and improve security visibility.",
+        "Maintain incident management processes, ensuring incidents are properly categorized, documented, and escalated as needed.",
+        "Perform continuous operational improvements, such as tuning detection rules, optimizing log ingestion, and enhancing alert enrichment pipelines.",
+        "Conduct security gap analysis, identifying weaknesses in monitoring coverage and recommending solutions to enhance detection and response capabilities."
+      ],
+      "summary": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and…",
+      "description": "About Us\n\nAt Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n\nAt Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n\nTeam Mission\n\nThe Security Incident Response Team’s mission is to systematically respond to security threats safeguarding Cloudflare. We operate 24/7 across the globe to respond to security incidents, continuously improve our response capabilities, lead digital investigations and enhance our overall security posture. Our “Cloudflare on Cloudflare”, data and automation first philosophy makes us a cohesive team with high impact.\n\nThe Role\n\nThis intermediate Security Engineer role on the Security Response Team (SIRT) focuses on leading security incidents and engineering scalable response capabilities across enterprise security,vulnerability response, insider threat and privacy incidents. Incident command is a core responsibility, requiring coordination of technical investigations, containment, remediation, and stakeholder communications. This…",
+      "salary": "",
+      "source": "Cloudflare Careers (Greenhouse)",
+      "publishedAt": "2026-11-20T19:03:08+00:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8399197?gh_jid=8399197",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions."
+    },
+    {
+      "id": "e1f2b3887ef9b0f8",
+      "title": "Sr Cybersecurity Analyst/Documentation Lead",
+      "company": "Boston Government Services",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "DFIR",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead the development and maintenance of cybersecurity governance documentation, including policies, plans, procedures, standards, and operational records.",
+        "Manage teams responsible for producing compliance documentation and security artifacts supporting cybersecurity assessment and authorization activities.",
+        "Develop documentation supporting NIST SP 800-53 control families, including but not limited to: Audit and Accountability (AU)",
+        "Identification and Authentication (IA)",
+        "Physical and Environmental Protection (PE)",
+        "System and Services Acquisition (SA)"
+      ],
+      "qualifications": [
+        "Minimum of eight (8) years of experience in cybersecurity governance, compliance, risk management, or cybersecurity program support.",
+        "Demonstrated experience developing and maintaining cybersecurity policies, plans, procedures, standards, and operational records across NIST SP 800-53 control families.",
+        "Strong understanding of cybersecurity governance frameworks and compliance requirements.",
+        "Extensive experience with technical writing and documentation management.",
+        "Demonstrated expertise in: Document control processes"
+      ],
+      "summary": "Boston Government Services , LLC. (BGS) is seeking a Senior Cybersecurity Analyst / Documentation Lead to support our clients. BGS is an engineering, technology, and security firm helping to advance missions of national importance for government programs, national laboratories, national security facilities, nuclear…",
+      "description": "Boston Government Services , LLC. (BGS) is seeking a Senior Cybersecurity Analyst / Documentation Lead to support our clients.\n\nBGS is an engineering, technology, and security firm helping to advance missions of national importance for government programs, national laboratories, national security facilities, nuclear operations, and complex projects. We support clients at every stage, from strategic planning and program management to the execution of engineering and technical activities. We work to attract and retain the best talent because the best talent delivers the best results for our clients. Our capabilities are based on our experience in complex, secure, and highly regulated environments. We leverage our experience and capabilities to provide mission-driven solutions tuned to our client's mission needs and strategic direction.\n\nWork that Matters. People that Matter More. At BGS, we believe meaningful work starts with great people. We foster a culture built on respect, collaboration, and accountability—where employees are empowered to contribute ideas, grow professionally, and make an impact. We care about our employees’ well-being through competitive benefits, clear expectations, and an environment that values both excellence and connection.\n\nIf you align with BGS’ company values and culture, we would love for you to explore opportunities to join our growing team by checking out the job description below!\n\nBGS is seeking an experienced Senior Cybersecurity Analyst / Documentation Lead to oversee cybersecurity documentation development, governance, and document control activities supporting federal and critical infrastructure cybersecurity programs. This role serves as the lead for documentation development efforts across cybersecurity policies, plans, procedures, records, and authorization artifacts while ensuring consistency, traceability, and compliance with regulatory and industry standards.\n\nThe successful candidate will provide leadership for documentation teams, manage document production workflows, support continuous monitoring activities, and serve as an Information System Security Officer (ISSO) supporting ongoing cybersecurity operations and compliance efforts.\n\nKey Responsibilities:\n\nLead the development and maintenance of cybersecurity governance documentation, including policies, plans, procedures, standards, and operational records.\n\nManage teams responsible for producing compliance documentation and security artifacts supporting cybersecurity assessment and authorization activities.\n\nDevelop documentation supporting NIST SP 800-53 control families, including but not limited to:\n\nAudit and Accountability (AU)\n\nIdentification and Authentication (IA)\n\nIncident Response (IR)\n\nPhysical and Environmental Protection (PE)\n\nPersonnel Security (PS)\n\nSystem and Services Acquisition (SA)\n\nSupply Chain Risk Management (SR)\n\nPrivacy controls and supporting documentation, as required\n\nEstablish and maintain document control processes, including:\n\nDocument templates\n\nNumbering conventions\n\nRevision management\n\nVersion control\n\nApproval workflows\n\nConfiguration management practices\n\nEnsure consistency, accuracy, traceability, and quality across all cybersecurity documentation deliverables.\n\nManage document production schedules, review cycles, stakeholder comments, and final turnover packages.\n\nCoordinate document reviews and approvals with technical teams, management, and customer stakeholders.\n\nDevelop and maintain compliance matrices and cross-references between regulatory requirements, security controls, and supporting documentation.\n\nSupport cybersecurity assessments, audits, and authorization activities through documentation development and evidence preparation.\n\nServe as an Information System Security Officer (ISSO) supporting:\n\nContinuous monitoring activities\n\nSecurity impact analysis\n\nRisk management activities\n\nPOA&M management and tracking\n\nOngoing compliance oversight\n\nPlan, coordinate, and facilitate cybersecurity tabletop exercises, including incident response and contingency planning exercises.\n\nDevelop exercise documentation, after-action reports, lessons learned, and improvement plans.\n\nSupport cybersecurity awareness and training initiatives through the development of user guides, training materials, and supporting documentation.\n\nRequired Qualifications:\n\nMinimum of eight (8) years of experience in cybersecurity governance, compliance, risk management, or cybersecurity program…",
+      "salary": "",
+      "source": "Himalayas",
+      "publishedAt": "2026-11-20T18:49:02+00:00",
+      "url": "https://himalayas.app/companies/boston-government-services/jobs/sr-cybersecurity-analyst-documentation-lead?utm_source=api"
+    },
+    {
+      "id": "fd6fb94c8705f397",
+      "title": "Sr. Software Development Engineer",
+      "company": "Zscaler",
+      "location": "Santa Clara, California, USA",
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "Azure",
+        "GCP",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Design and build highly scalable, low-latency data services and APIs (REST/gRPC) that expose Zscaler's security telemetry to internal consumers and external customers, owning them from design through production operation",
+        "You are driven by innovation and have a deep curiosity for how things work, finding energy in solving complex technical challenges and constantly seeking better, more secure, and more scalable approaches.",
+        "You act like an owner with a strong bias for action and integrity in outcomes, seamlessly moving between high-level strategy and hands-on execution as needed.",
+        "You are a pragmatic builder who balances technical excellence with time-to-value, demonstrating comfort in shipping and building initial versions end-to-end before generalizing.",
+        "You think at scale, design durable processes, systems, and APIs that support global, high-growth usage rather than just solving for current load."
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Senior Software Development Engineer to join our team. This is a Hybrid role for Santa Clara, CA, reporting to the Sr Manager, Software Development Engineering in the Engineering department. In this role, you will serve as a senior engineer on the Data & APIs team, architecting and operating large-scale data pipelines and real-time streaming systems that process multi-terabyte, high-cardinality security telemetry, as well as the internal and customer-facing APIs that expose it. You will own distributed subsystems end-to-end, drive performance, reliability, and cost at streaming scale, and raise the technical bar on streaming architecture,  AI/ML enabled anomaly detection, and API quality across the team.\n\nWhat you’ll do (Role Expectations)\n\nDesign and build highly scalable, low-latency data services and APIs (REST/gRPC) that expose Zscaler's security telemetry to internal consumers and external customers, owning them from design through production operation\n\nArchitect, evolve, and tune large-scale streaming and batch pipelines (Kafka, Spark/Flink) and the underlying storage layer (SQL, NoSQL, columnar/warehouse) for multi-terabyte, high-throughput workloads — driving performance analysis, bottleneck triangulation, and cost/latency optimization across Azure and GCP\n\nLead the technical…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-20T17:38:35+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283490007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "f0d3b882e439be89",
+      "title": "CyberSecurity Operations Engineer (Graduate Considered)",
+      "company": "RedTech Recruitment Ltd.",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Please ensure GPA and university are clearly listed on your CV",
+        "Strong technical understanding across operating systems, networking, security protocols, scripting and cloud infrastructure.",
+        "Excellent problem-solving skills with a practical, solutions-focused mindset",
+        "Strong communication skills with the ability to explain technical issues clearly to non-technical stakeholders",
+        "A proactive, self-motivated individual who thrives in a fast-paced, high-responsibility environment",
+        "Curiosity, ambition and a genuine passion for technology and continuous learning"
+      ],
+      "qualifications": [
+        "Regardless of experience, you should have an outstanding academic background with a minimum GPA of 3.6",
+        "A Bachelor’s degree in Computer Science, Cyber Security, Engineering, Mathematics or Physics",
+        "Degree obtained from a highly ranked academic institution (typically Top 100 US universities or equivalent globally)",
+        "Hands-on technical experience through internships, commercial roles, homelabs, open-source projects or real-world environments",
+        "Structured training and support towards professional certifications"
+      ],
+      "summary": "This is a remote position. CyberSecurity Operations Engineer (Graduate Considered) A fantastic opportunity for a CyberSecurity Operations Engineer to join a fast-growing, technology-led security company delivering managed security and managed IT services to a global client base. This role sits firmly within the…",
+      "description": "This is a remote position.\n\nCyberSecurity Operations Engineer (Graduate Considered)\n\nA fantastic opportunity for a CyberSecurity Operations Engineer to join a fast-growing, technology-led security company delivering managed security and managed IT services to a global client base. This role sits firmly within the Operations and Service Delivery function, working closely with clients post-sale to support, implement and improve their security and IT environments.\n\nThis is a hands-on, client-facing operational role focused on technical support, troubleshooting, account ownership and project delivery.\n\nLocation: Fully remote, anywhere in the US\n\nSalary: $80,000 – $120,000 per annum (lower end for a recent Graduate)\n\nRequirements for CyberSecurity Operations Engineer:\n\nRegardless of experience, you should have an outstanding academic background with a minimum GPA of 3.6\n\nA Bachelor’s degree in Computer Science, Cyber Security, Engineering, Mathematics or Physics\n\nDegree obtained from a highly ranked academic institution (typically Top 100 US universities or equivalent globally)\n\nPlease ensure GPA and university are clearly listed on your CV\n\nHands-on technical experience through internships, commercial roles, homelabs, open-source projects or real-world environments\n\nStrong technical understanding across operating systems, networking, security protocols, scripting and cloud infrastructure.\n\nExcellent problem-solving skills with a practical, solutions-focused mindset\n\nStrong communication skills with the ability to explain technical issues clearly to non-technical stakeholders\n\nA proactive, self-motivated individual who thrives in a fast-paced, high-responsibility environment\n\nCuriosity, ambition and a genuine passion for technology and continuous learning\n\nExposure to SOC or offensive security is beneficial but not required - please note this it NOT a SOC analyst or penetration testing position, although you will gain exposure to both through collaboration with specialist internal teams.\n\nResponsibilities for CyberSecurity Operations Engineer:\n\nDeliver 1st and 2nd line technical support across security and IT environments\n\nTake ownership of client issues from detection through to resolution\n\nAct as a key technical point of contact for clients, managing ongoing relationships\n\nConduct regular client catch-ups and service reviews, discussing security and IT challenges\n\nGuide clients through security and IT roadmaps, advising on best practice and improvements\n\nTroubleshoot and support security software, agents and bespoke security controls\n\nTriage and respond to security incidents raised by internal monitoring teams, advising on remediation\n\nDesign, implement and manage IT and cloud infrastructure across SaaS, PaaS and IaaS environments\n\nSupport device provisioning, hardening, monitoring and IT asset procurement\n\nAssist with firewall management, compliance activities, reporting and documentation\n\nSupport pre-sales activity including demos and proof-of-concepts when required\n\nDeliver and manage ad hoc security and IT projects involving multiple internal and external stakeholders\n\nSupport and mentor more junior team members as you progress within the team\n\nWhat the role offers:\n\nA highly varied operations role spanning security, IT support, projects and client delivery\n\nRapid technical development through real-world exposure to security and IT challenges\n\nClear progression into senior operations, account ownership or specialist technical roles\n\nStructured training and support towards professional certifications\n\nOpportunities to present internally and externally as your expertise develops\n\nA collaborative, high-calibre team with strong technical standards\n\nFully remote working anywhere in the US\n\nApplications:\n\nIf you would like to apply for this CyberSecurity Operations Engineer role, please submit an up-to-date CV via the relevant link. For your application to be progressed, academic results must be clearly listed, including GPA and university attended.\n\nPlease note you will hear back within 5 working days if your application is being progressed. Due to an extremely high level of applications for this specific role we are unable to provide individual feedback.\n\nWe’re committed to creating an inclusive and accessible recruitment process. If you require reasonable adjustments for your application or during the review process, please highlight this by separately emailing (if this email address has been removed by the…",
+      "salary": "USD 80,000–120,000",
+      "source": "Himalayas",
+      "publishedAt": "2026-11-20T16:56:09+00:00",
+      "url": "https://himalayas.app/companies/redtech-recruitment-ltd/jobs/cybersecurity-operations-engineer-graduate-considered-2660299936?utm_source=api"
+    },
+    {
+      "id": "f06e9a3001eda9b5",
+      "title": "Federal SOC Leader",
+      "company": "Zscaler",
+      "location": "Crystal City, Virginia, USA",
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "EDR/XDR",
+        "DFIR",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "responsibilities": [
+        "Lead and develop a team of SOC analysts and incident responders, directing continuous monitoring, alert triage, investigations, and proactive threat hunting",
+        "Own all SOC playbooks, runbooks, and SOPs, keeping them aligned with DoD CC SRG, RMF, FedRAMP, and classified handling requirements and validated through tabletop exercises and post-incident reviews",
+        "Partner with detection engineering to develop and tune detections in SIEMs, setting requirements, prioritizing coverage gaps, and feeding back analyst and hunt findings to keep alerts high-fidelity and actionable",
+        "Thriving in ambiguity, you feel comfortable building the path as you walk it, viewing dynamic challenges as opportunities to create something meaningful.",
+        "Operating with an owner's mindset, you navigate seamlessly between high-level strategy and hands-on execution, driven by a strong bias for action and passion for the mission."
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Federal SOC Leader to join our team. This is an On-site role (Crystal City, VA), reporting to the VP in the Federal Security Operations department. This role will build and lead the Security Operations Center (SOC) for Zscaler’s new, dedicated DoD IL6 environment, along with operating the SOC functions for the existing FedRAMP Moderate, High, and DoD IL5 environments. Working from a SCIF, you will manage the SOC’s analysts and incident response, own its playbooks and runbooks, and partner with detection engineering to implement SIEM monitoring.\n\nWhat you’ll do (Role Expectations)\n\nStand up a SCIF-based SOC for a new, dedicated DoD IL6 environment, defining its operating model, staffing and shift coverage, tooling, and performance metrics; deliver and mature all SOC functions for DoD IL5, DoD IL6, FedRAMP Moderate, and FedRAMP High environments, achieving and/or maintaining the associated DoD and FedRAMP compliance requirements\n\nLead and develop a team of SOC analysts and incident responders, directing continuous monitoring, alert triage, investigations, and proactive threat hunting\n\nLead incident response end to end, from triage and containment through eradication, recovery, and lessons learned, serving as incident commander for high-severity events (including classified spillage) and…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-20T15:26:30+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5202105007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "d4a455c53d5c882f",
+      "title": "Applied Data Scientist Expert",
+      "company": "Wiz",
+      "location": "Tel Aviv",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Experience with distributed cloud systems and hands-on familiarity with cloud-native architectures at scale.",
+        "Strong knowledge of deep learning models and common model architecture such as transformer models.",
+        "Excellent communication (both written and verbal) and presentation skills.",
+        "Ability to work independently in a fast-paced environment and come up with creative solutions to challenging problems.",
+        "Collaborate with engineering teams to design, build, and maintain production pipelines.",
+        "Work closely with the Security Research and Product teams to define research goals."
+      ],
+      "qualifications": [
+        "5+ years of experience in applied Data Science and AI engineering with significant hands-on work building LLM-based applications or AI agents.",
+        "Deep practical experience with LLMs (prompt engineering, fine-tuning, model selection, and understanding trade-offs across providers and model families).",
+        "Hands-on experience building Autonomous Agent architectures (e.g., LangGraph, multi-agent workflows, tool-calling, and state machines) and implementing rigorous evaluation frameworks (Evals, LLM-as-a-judge, benchmark suites).",
+        "An M.S. or Ph.D. degree in computer science, statistics, or related field OR equivalent work experience.",
+        "Experience in cybersecurity (cloud security, threat detection, investigation, or network telemetry)."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum Qualifications\n\n5+ years of experience in applied Data Science and AI engineering with significant hands-on work building LLM-based applications or AI agents.\n\nDeep practical experience with LLMs (prompt engineering, fine-tuning, model selection, and understanding trade-offs across providers and model families).\n\nHands-on experience building Autonomous Agent architectures (e.g., LangGraph, multi-agent workflows, tool-calling, and state machines) and implementing rigorous evaluation frameworks (Evals, LLM-as-a-judge, benchmark suites).\n\nKnowledge of programming languages that are used in AI research, such as Python, and experience with AI frameworks (e.g., Hugging Face, LangChain, OpenAI, scikit-learn, TensorFlow, PyTorch) with the ability to deliver production-ready code.\n\nAn M.S. or Ph.D. degree in computer science, statistics, or related field OR equivalent work experience.\n\nPreferred Qualifications\n\nExperience in cybersecurity (cloud security, threat detection, investigation, or network telemetry).\n\nExperience with distributed cloud systems and hands-on familiarity with cloud-native architectures at scale.\n\nStrong knowledge of deep learning models and common model architecture such as transformer models.\n\nExcellent communication (both written and verbal) and presentation skills.\n\nAbility to work independently in a fast-paced environment and come up with creative solutions to challenging problems.\n\nAbout The Job\n\nWe’re looking for an Applied Data Scientist Expert &nbsp;to join us and spread the power of Wiz. As a Data Scientist you will be responsible for driving research and development of autonomous AI agents and LLM-powered systems at Wiz. You will work closely with cross-functional teams to explore, innovate, and implement AI-driven solutions to tackle emerging threats, examine cloud security features, and enhance the company’s security posture.\n\nResponsibilities\n\nLead applied research on AI agents and LLM-driven features in the Wiz platform - from autonomous threat investigation agents to AI-powered security operations workflows. Cover a range of features, from leveraging LLMs to enhance customer investigation experience to novel usage of AI for cloud security.\n\nCollaborate with engineering teams to design, build, and maintain production pipelines.\n\nWork closely with the Security Research and Product teams to define research goals.\n\nConduct experiments and evaluate the performance of AI models, algorithms, and techniques using real-world datasets and simulated environments.\n\nStay abreast of cutting-edge AI methodologies, frameworks, and tools and apply them to improve security solutions' accuracy, efficiency, and scalability.\n\nApplicants must have the legal right to work in the country where the position is based,&nbsp; without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual…",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-11-20T13:45:21+00:00",
+      "url": "https://www.wiz.io/careers/job/4621534006/:title?gh_jid=4621534006"
+    },
+    {
+      "id": "1669c9bbceda4722",
+      "title": "Applied Security Researcher",
+      "company": "Wiz",
+      "location": "Tel Aviv",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "A strong threat-modeling mindset - deep understanding of both how attackers approach complex environments and how enterprises defend them",
+        "Deep understanding of how complex software systems are built, so you can find where they're vulnerable (Low-level, Distributed, or Core System Engineering mindset)",
+        "A foundation in program analysis - parsing, compilation and static code analysis — and comfort reasoning about code as data.",
+        "Proven ability to define and implement AI agents, and to make their output reproducible.",
+        "Proven ability to work independently, prioritize, and carry complex, multi-quarter projects from concept to working production grade software.",
+        "Excellent written and verbal communication, with a track record of shipping alongside cross-functional teams (Product, Engineering, Research)."
+      ],
+      "qualifications": [
+        "5+ years of hands-on experience in security or security research.",
+        "Security research experience in modern cloud environments (AWS, GCP, Azure, Kubernetes, etc) and infrastructure-as-code.",
+        "Familiarity with model benchmarking, evaluation, fine-tuning, and with grading agent output against ground truth.",
+        "Query languages for security telemetry, graph databases, or large-scale data-mining and clustering experience."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum Qualifications\n\n5+ years of hands-on experience in security or security research.\n\nA strong threat-modeling mindset - deep understanding of both how attackers approach complex environments and how enterprises defend them\n\nDeep understanding of how complex software systems are built, so you can find where they're vulnerable (Low-level, Distributed, or Core System Engineering mindset)\n\nA foundation in program analysis - parsing, compilation and static code analysis — and comfort reasoning about code as data.\n\nProven ability to define and implement AI agents, and to make their output reproducible.\n\nProven ability to work independently, prioritize, and carry complex, multi-quarter projects from concept to working production grade software.\n\nPreferred Qualifications\n\nSecurity research experience in modern cloud environments (AWS, GCP, Azure, Kubernetes, etc) and infrastructure-as-code.\n\nFamiliarity with model benchmarking, evaluation, fine-tuning, and with grading agent output against ground truth.\n\nQuery languages for security telemetry, graph databases, or large-scale data-mining and clustering experience.\n\nExcellent written and verbal communication, with a track record of shipping alongside cross-functional teams (Product, Engineering, Research).\n\nAbout The Job\n\nWe're looking for a talented Applied Security Researcher to join our team and play a major role in Wiz's frontier research team, enabling contextual code understanding across complex cloud deployments.\n\nResponsibilities\n\nDrive continuous research from initial concept through PoC to product integration.\n\nBuild threat models for AI-native and cloud-native systems: how attackers approach them, how enterprises defend them, and where the gaps are.\n\nBuild AI agents that analyze code and/or cloud infrastructure to produce specific insights.\n\nAnalyze and understand real-world systems from a security perspective - architecture, data flows, and source code.\n\nPartner across Product, Engineering, and Research to ship what you discover.\n\nApplicants must have the legal right to work in the country where the position is based,&nbsp; without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics.&nbsp;\n\nBy submitting your application, you acknowledge that Wiz will process your personal data in accordance with Wiz's Privacy Policy.",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-11-20T13:45:21+00:00",
+      "url": "https://www.wiz.io/careers/job/4692874006/:title?gh_jid=4692874006"
+    },
+    {
+      "id": "d4da9ef6810f653c",
+      "title": "Incident Responder",
+      "company": "Wiz",
+      "location": "London, UK",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Incident Response / DFIR Specialist",
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Excellent communication skills, both verbal and written",
+        "Strong analytical skills with a keen attention to detail.",
+        "Passion to solve any problem and to thrive as an independent and innovative Incident Responder.",
+        "Investigate real-world cyber-attacks on customers’ cloud environments and cloud workloads, understanding their root causes and the full scope of compromise, leveraging the Wiz platform.",
+        "Perform proactive threat hunting to identify undetected cyber-attacks and cloud threats within customer environments.",
+        "Collaborate with customer teams during engagements to effectively respond to threats."
+      ],
+      "qualifications": [
+        "6 years of experience in cybersecurity, cyber-incident response, and threat hunting.",
+        "Experience with cloud security, including cloud services, Kubernetes, cloud architecture, and major cloud providers (AWS, GCP, Azure).",
+        "In-depth knowledge of OS internals for both Windows and Linux.",
+        "Experience with scripting languages and querying languages.",
+        "Collaborate with the threat research and engineering groups to refine and enhance incident response detections, tools, and features, based on real-world investigation experiences."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum Qualifications\n\n6 years of experience in cybersecurity, cyber-incident response, and threat hunting.\n\nExperience with cloud security, including cloud services, Kubernetes, cloud architecture, and major cloud providers (AWS, GCP, Azure).\n\nIn-depth knowledge of OS internals for both Windows and Linux.\n\nExperience with scripting languages and querying languages.\n\nExcellent communication skills, both verbal and written  &nbsp;\n\nPreferred Qualifications\n\nStrong analytical skills with a keen attention to detail.\n\nPassion to solve any problem and to thrive as an independent and innovative Incident Responder.\n\nAbout the job\n\nWiz is looking for an experienced Incident Responder to join our IR team. The team will support customers in responding to cloud incidents and proactively hunt for undetected threats. We are seeking an adventurous Incident Responder with a strong cloud security foundation who is adaptable, innovative, and eager to collaborate in building something impactful from the ground up!\n\nResponsibilities\n\nInvestigate real-world cyber-attacks on customers’ cloud environments and cloud workloads, understanding their root causes and the full scope of compromise, leveraging the Wiz platform.\n\nPerform proactive threat hunting to identify undetected cyber-attacks and cloud threats within customer environments.\n\nCollaborate with customer teams during engagements to effectively respond to threats.\n\nDevelop and deliver professional engagement reports, including high-level summaries and deep dives into technical findings.\n\nDevelop and document incident response methodologies, best practices, and standard operating procedures tailored to cloud environments and cloud workloads.\n\nCollaborate with the threat research and engineering groups to refine and enhance incident response detections, tools, and features, based on real-world investigation experiences.\n\nApplicants must have the legal right to work in the country where the position is based,&nbsp; without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics.&nbsp;\n\nBy submitting your application, you acknowledge that Wiz will process your personal data in accordance with Wiz's Privacy Policy.",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-11-20T13:45:21+00:00",
+      "url": "https://www.wiz.io/careers/job/4690856006/:title?gh_jid=4690856006"
+    },
+    {
+      "id": "16592bd81090ce35",
+      "title": "Security Engineer",
+      "company": "Wiz",
+      "location": "Tel Aviv",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "EDR/XDR",
+        "DFIR",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Experience leading Threat Modeling and Security Architecture Reviews with software engineering / R&D teams.",
+        "Experience with cloud detection, security monitoring, and live Incident Response operations.",
+        "Experience with CNAPP, CSPM, or CIEM solutions.",
+        "Lead threat modeling and security design reviews with R&D and Product teams - identifying and mitigating architecture risks early in the development lifecycle.",
+        "Drive vulnerability management and remediation - actively writing IaC (Terraform), submitting code PRs, and developing security automations (Python/Go) to resolve risks.",
+        "Extend cloud detection and response capabilities - authoring detection rules, monitoring cloud environments, and investigating live security incidents across our production infrastructure"
+      ],
+      "qualifications": [
+        "5+ years of hands-on experience in Product Security, Cloud Security Engineering, or DevSecOps.",
+        "Experience with AWS platforms and services (equivalent experience in Azure and GCP also considered), Kubernetes (AWS EKS), and container infrastructure.",
+        "Experience with foundational cloud networking (VPCs, Security Groups) and cloud IAM at scale.",
+        "Hands-on experience writing Infrastructure as Code (Terraform) and developing security scripts/automation in Python, Go, or Shell.",
+        "Bachelor's degree in computer science or a related field and / or candidates with equivalent job experience in lieu of a degree."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum Qualifications\n\n5+ years of hands-on experience in Product Security, Cloud Security Engineering, or DevSecOps.\n\nExperience with AWS platforms and services (equivalent experience in Azure and GCP also considered), Kubernetes (AWS EKS), and container infrastructure.\n\nExperience with foundational cloud networking (VPCs, Security Groups) and cloud IAM at scale.\n\nHands-on experience writing Infrastructure as Code (Terraform) and developing security scripts/automation in Python, Go, or Shell.\n\nPreferred Qualifications\n\nBachelor's degree in computer science or a related field and / or candidates with equivalent job experience in lieu of a degree.\n\nExperience leading Threat Modeling and Security Architecture Reviews with software engineering / R&D teams.\n\nExperience with cloud detection, security monitoring, and live Incident Response operations.\n\nExperience with CNAPP, CSPM, or CIEM solutions.\n\nAbout t he Job\n\nWe're looking for a Security Engineer - Wiz Product to spread the power of Wiz. The ideal candidate will have experience performing security reviews, vulnerability management, and detection and response operations in cloud-native environments. You’ll get to collaborate with our software development and DevOps teams to secure Wiz’s products, CI/CD infrastructure, and production infrastructure. You’ll also have the opportunity to influence our product roadmap by utilizing Wiz-for-Wiz to assess, monitor, and harden our environments.\n\nResponsibilities\n\nLead threat modeling and security design reviews with R&D and Product teams - identifying and mitigating architecture risks early in the development lifecycle.\n\nDrive vulnerability management and remediation - actively writing IaC (Terraform), submitting code PRs, and developing security automations (Python/Go) to resolve risks.\n\nExtend cloud detection and response capabilities - authoring detection rules, monitoring cloud environments, and investigating live security incidents across our production infrastructure\n\nAct as \"Customer Zero\" by leveraging Wiz to protect Wiz - dogfooding new product features in our massive multi-cloud environment and directly shaping the product roadmap.\n\nPartner with our DevOps and Wiz Federal teams -  hardening CI/CD pipelines, container/Kubernetes infrastructure, and extending security controls to FedRAMP environments.\n\nEnable engineering teams to deliver secure-by-design cloud and AI solutions without slowing down development velocity.\n\nApplicants must have the legal right to work in the country where the position is based,  without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics.\n\nBy submitting your application, you acknowledge that Wiz will process your personal data in accordance…",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-11-20T13:45:21+00:00",
+      "url": "https://www.wiz.io/careers/job/4422889006/:title?gh_jid=4422889006"
+    },
+    {
+      "id": "ef92d75a66b6ecfe",
+      "title": "Security Engineer - Product",
+      "company": "Wiz",
+      "location": "Paris, France; Remote - France",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Terraform",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead threat modeling and security reviews across Wiz's products and cloud infrastructure, identifying attack surfaces and developing scalable mitigation strategies.",
+        "Build automation, policy-as-code, and security tooling that enables development teams to \"shift left\" and integrate end-to-end security into their workflows.",
+        "Design and implement secure baselines for cloud resources and Kubernetes based infrastructure.",
+        "Drive vulnerability management and remediation efforts – prioritizing issues, implementing mitigations, and designing strategic preventative controls in software supply chains from development through production.",
+        "Extend our detection and response capabilities – building scalable solutions to identify malicious activity, triage alerts, and investigate and remediate incidents.",
+        "Build deep functional partnerships with Wiz's engineering and operations teams – helping them deliver secure-by-design solutions."
+      ],
+      "qualifications": [
+        "7+ years of experience in security engineering or security operations work in cloud environments.",
+        "Experience with AWS cloud security (or equivalent experience in Azure and GCP with some level of AWS experience).",
+        "Experience with cloud native Kubernetes services (EKS/GKE/AKS) and container security principles.",
+        "Experience securing IAM and cloud identities at scale.",
+        "Experience leading technical security reviews of products and architectures, conducting threat modeling exercises, and translating findings into actionable security controls."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nRole Description\n\nWiz is looking for a Security Engineer for Product & Production Infrastructure who has experience performing security reviews, vulnerability management, and detection and response operations in cloud-native environments. You’ll get to collaborate with our software development and DevOps teams to secure Wiz’s products, CI/CD infrastructure, and production infrastructure. You’ll also have the opportunity to influence our product roadmap by utilizing Wiz-for-Wiz to assess, monitor, and harden our environments.\n\nResponsibilities\n\nLead threat modeling and security reviews across Wiz's products and cloud infrastructure, identifying attack surfaces and developing scalable mitigation strategies.\n\nBuild automation, policy-as-code, and security tooling that enables development teams to \"shift left\" and integrate end-to-end security into their workflows.\n\nDesign and implement secure baselines for cloud resources and Kubernetes based infrastructure.\n\nDrive vulnerability management and remediation efforts – prioritizing issues, implementing mitigations, and designing strategic preventative controls in software supply chains from development through production.\n\nExtend our detection and response capabilities – building scalable solutions to identify malicious activity, triage alerts, and investigate and remediate incidents.\n\nBuild deep functional partnerships with Wiz's engineering and operations teams – helping them deliver secure-by-design solutions.\n\nMinimum qualifications\n\n7+ years of experience in security engineering or security operations work in cloud environments.\n\nExperience with AWS cloud security (or equivalent experience in Azure and GCP with some level of AWS experience).\n\nExperience with cloud native Kubernetes services (EKS/GKE/AKS) and container security principles.\n\nExperience securing IAM and cloud identities at scale.\n\nExperience leading technical security reviews of products and architectures, conducting threat modeling exercises, and translating findings into actionable security controls.\n\nPractical understanding of web application security concepts (such as OWASP Top-10 and similar).\n\nHands-on experience with IaC and related tools (Terraform, CloudFormation, Helm, Pulumi).\n\nExperience with automation and tooling development in one or more of the following: Python, Go, Shell, HCL, Rego.\n\nPreferred qualifications\n\nBachelor's degree in computer science or a related field, and/or equivalent job experience in lieu of a degree.\n\nExperience working with remote, globally distributed teams.\n\nExperience working in organizations that develop software and/or operate managed infrastructure and technology services for their own customers.\n\nExperience with CNAPP, CSPM, or CIEM solutions.\n\nApplicants must have the legal right to work in the country where the position is based,  without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age…",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-11-20T13:45:21+00:00",
+      "url": "https://www.wiz.io/careers/job/4707178006/:title?gh_jid=4707178006"
+    },
+    {
+      "id": "edc8e529fffd54fd",
+      "title": "Security Researcher",
+      "company": "Wiz",
+      "location": "Tel Aviv",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "KQL",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Proven ability to work independently, prioritize effectively, and collaborate for clear, delivered impact.",
+        "Excellent written and verbal communication skills, with a track record of successfully collaborating with cross-functional teams (e.g. Product, Engineering, Marketing) to achieve shared goals.",
+        "Conduct deep technical research to discover and report novel risks and attack vectors relevant real-world architectures and systems.",
+        "Discover and articulate the highest unaddressed risk areas, working with Product and Engineering teams to translate research into product capabilities.",
+        "Work closely with Product and Engineering teams to ensure comprehensive risk coverage and support the investigation of new and complex product scope.",
+        "Leverage multi-disciplinary approaches to automate and scale the research process."
+      ],
+      "qualifications": [
+        "5+ years of hands-on experience in security or security research, with experience in risk analysis or threat modeling of complex systems.",
+        "Familiarity or hands-on experience with modern cloud environments (AWS, GCP, Azure, Kubernetes) or adjacent cloud platforms.",
+        "Experience in public-facing work, such as presenting at recognized industry conferences, authoring technical blog posts, or publishing research.",
+        "Experience conducting data-driven research and working with large-scale security telemetry to derive statistically significant or high-impact findings."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum Qualifications\n\n5+ years of hands-on experience in security or security research, with experience in risk analysis or threat modeling of complex systems.\n\nStrong hands-on skills with scripting languages (e.g., Python, Go) for automation and research, as well as query languages (e.g., KQL, SQL) for efficient data analysis of security telemetry, and with AI tools to accelerate your impact.\n\nProven ability to work independently, prioritize effectively, and collaborate for clear, delivered impact.\n\nExcellent written and verbal communication skills, with a track record of successfully collaborating with cross-functional teams (e.g. Product, Engineering, Marketing) to achieve shared goals.\n\nPreferred Qualifications\n\nFamiliarity or hands-on experience with modern cloud environments (AWS, GCP, Azure, Kubernetes) or adjacent cloud platforms.\n\nExperience in public-facing work, such as presenting at recognized industry conferences, authoring technical blog posts, or publishing research.\n\nExperience conducting data-driven research and working with large-scale security telemetry to derive statistically significant or high-impact findings.\n\nAbout The Job\n\nWe're looking for a talented Security Researcher to join our team and play a critical role in Wiz's foundational, risk-driven approach to security. This role requires deep technical research into complex cloud- and AI-native platforms to identify the most significant, unaddressed risks.\n\nResponsibilities\n\nConduct deep technical research to discover and report novel risks and attack vectors relevant real-world architectures and systems.\n\nDiscover and articulate the highest unaddressed risk areas, working with Product and Engineering teams to translate research into product capabilities.\n\nWork closely with Product and Engineering teams to ensure comprehensive risk coverage and support the investigation of new and complex product scope.\n\nLeverage multi-disciplinary approaches to automate and scale the research process.\n\nApplicants must have the legal right to work in the country where the position is based,&nbsp; without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics.&nbsp;\n\nBy submitting your application, you acknowledge that Wiz will process your personal data in accordance with Wiz's Privacy Policy.",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-11-20T13:45:21+00:00",
+      "url": "https://www.wiz.io/careers/job/4681239006/:title?gh_jid=4681239006"
+    },
+    {
+      "id": "e71af02d32487c5f",
+      "title": "Software Engineer – CTO Office",
+      "company": "Wiz",
+      "location": "Tel Aviv",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "Malware Analysis",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "The ability to learn independently, to be self-driven and goal-oriented.",
+        "Familiarity with cybersecurity concepts and threat research domains (e.g., detection engineering, vulnerability research, or malware analysis)",
+        "Deep knowledge of OS internals (Windows/Linux) and networking.",
+        "Excellent communication and teamwork skills.",
+        "Design and build scalable, cloud-native detection engines and backend services to process security telemetry across massive cloud workloads.",
+        "Collaborate closely with security researchers to take raw attack concepts and POCs from ideation to production-ready systems."
+      ],
+      "qualifications": [
+        "5+ years of software engineering experience, with strong proficiency in Python (or deep backend experience in Go/Java/C++) .",
+        "Experience with cloud-based development (AWS, GCP, Azure, Kubernetes, and cloud environment architecture).",
+        "Experience delivering real-world impact on products affecting customers.",
+        "Experience with microservices-based architecture.",
+        "Experience with CI/CD and cloud infra tools -Terraform, CircleCI, GitHub Actions"
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum Qualifications\n\n5+ years of software engineering experience, with strong proficiency in Python (or deep backend experience in Go/Java/C++) .\n\nExperience with cloud-based development (AWS, GCP, Azure, Kubernetes, and cloud environment architecture).\n\nExperience delivering real-world impact on products affecting customers.\n\nThe ability to learn independently, to be self-driven and goal-oriented.\n\nPreferred Qualifications\n\nExperience with microservices-based architecture.\n\nExperience with CI/CD and cloud infra tools -Terraform, CircleCI, GitHub Actions&nbsp;\n\nFamiliarity with cybersecurity concepts and threat research domains (e.g., detection engineering, vulnerability research, or malware analysis)&nbsp;\n\nDeep knowledge of OS internals (Windows/Linux) and networking.&nbsp;\n\nExcellent communication and teamwork skills.\n\nAbout The Job\n\nWe’re looking for a talented Software Engineer to join our Threat Research team under the CTO Office. In this role, you will be the engineering powerhouse of the research group, collaborating closely with security researchers to design and build cloud-native detection engines, automated platforms, and research infrastructure at massive scale.&nbsp;\n\nResponsibilities\n\nDesign and build scalable, cloud-native detection engines and backend services to process security telemetry across massive cloud workloads.\n\nCollaborate closely with security researchers to take raw attack concepts and POCs from ideation to production-ready systems.&nbsp;\n\nBuild and expand research platforms, testing frameworks, and automation pipelines that empower the team to test, validate, and deploy detection logic safely and rapidly.\n\nAnalyze, debug, and resolve problems across test, staging, and production environments, moving fast with a strong bias towards action.\n\nDrive engineering best practices, code quality, and security policies to ensure high reliability and performance at scale.\n\nWork with customers in response to requests and questions when needed.\n\nApplicants must have the legal right to work in the country where the position is based,&nbsp; without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics.&nbsp;\n\nBy submitting your application, you acknowledge that Wiz will process your personal data in accordance with Wiz's Privacy Policy.",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-11-20T13:45:21+00:00",
+      "url": "https://www.wiz.io/careers/job/4650548006/:title?gh_jid=4650548006"
+    },
+    {
+      "id": "dcd4a46feb4b3327",
+      "title": "Threat Detection Researcher (Cloud)",
+      "company": "Wiz",
+      "location": "Tel Aviv",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Detection & Threat Hunting Engineer",
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "KQL",
+        "DFIR",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "AWS",
+        "Azure"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Proficiency in Python, Go, and query languages (e.g., KQL, SQL).",
+        "Strong self-motivation and ability to independently drive complex research projects from concept to delivery.",
+        "Experience writing technical blogs, publishing security research, or speaking at industry conferences.",
+        "Leveraging AI/LLM-driven tools to enhance detection generation and telemetry analysis.",
+        "Clear and effective communicator with excellent collaboration skills, comfortable working across teams and disciplines.",
+        "Detecting Malicious OAuth Applications"
+      ],
+      "qualifications": [
+        "6+ years of hands-on experience in security or threat research, with a proven track record of driving investigations to actionable, real-world impact.",
+        "Experience conducting data-driven research and working with large-scale telemetry.",
+        "Familiarity with cloud infrastructure (AWS, GCP, Azure), Kubernetes, and modern cloud-native architectures.",
+        "Background in incident response, red teaming, or threat hunting.",
+        "Hands-on experience building and shipping security detections as part of a product."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum Qualifications\n\n6+ years of hands-on experience in security or threat research, with a proven track record of driving investigations to actionable, real-world impact.\n\nExperience conducting data-driven research and working with large-scale telemetry.\n\nProficiency in Python, Go, and query languages (e.g., KQL, SQL).\n\nStrong self-motivation and ability to independently drive complex research projects from concept to delivery.\n\nPreferred Qualifications\n\nFamiliarity with cloud infrastructure (AWS, GCP, Azure), Kubernetes, and modern cloud-native architectures.\n\nBackground in incident response, red teaming, or threat hunting.\n\nHands-on experience building and shipping security detections as part of a product.\n\nExperience writing technical blogs, publishing security research, or speaking at industry conferences.\n\nLeveraging AI/LLM-driven tools to enhance detection generation and telemetry analysis.\n\nClear and effective communicator with excellent collaboration skills, comfortable working across teams and disciplines.\n\nAbout the job\n\nWe're looking for a Threat Detection Researcher to join the Threat Research team and spread the power of Wiz. In this role, you will further develop the Cloud-native Threat Detection domain.\n\nCheck out some of our recent research:\n\nDetecting Malicious OAuth Applications\n\nTracking TeamPCP: Investigating Post-Compromise Attacks Seen in the Wild\n\nWiz Discovers Cloud Email Abuse Campaign\n\nResponsibilities\n\nDrive the full lifecycle of security detections - from threat research and data analysis to building and shipping detection logic directly into production.\n\nDesign behavioral baselines for complex cloud environments using diverse signals, and develop high-fidelity detections based on those baselines.\n\nExpand Wiz's detection engine with novel and high-impact telemetry sources, pushing the boundaries of what can be detected in modern cloud environments.\n\nConduct deep technical research into complex cloud services to uncover novel attack vectors.\n\nInvestigate real-world attacks across cloud environments, identity providers (IDPs), and infrastructure-as-a-service (IaaS) platforms.\n\nHunt and analyze emerging threats and active campaigns targeting the cloud ecosystem.\n\nApplicants must have the legal right to work in the country where the position is based,&nbsp; without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics.&nbsp;\n\nBy submitting your application, you acknowledge that Wiz will process your personal data in accordance with Wiz's Privacy Policy.",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-11-20T13:45:21+00:00",
+      "url": "https://www.wiz.io/careers/job/4566780006/:title?gh_jid=4566780006"
+    },
+    {
+      "id": "e00877477cdf723b",
+      "title": "Threat Detection Researcher (Windows/Linux/MacOS)",
+      "company": "Wiz",
+      "location": "New York City",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "Malware Analysis",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "The ability to learn independently, to be self-driven and goal-oriented.",
+        "Excellent communication and teamwork skills.",
+        "Hands-on experience with malware analysis/reverse engineering/vulnerability research.",
+        "Familiarity with notable threat actors and threat intelligence analysis.",
+        "IR/red-team/threat-hunting experience.",
+        "Experience leveraging AI to supercharge research and detection workflows."
+      ],
+      "qualifications": [
+        "6+ years of experience in security or threat research in which you conducted deep research with actionable conclusions and impacts.",
+        "Intimate knowledge of OS internals (Windows/Linux/MacOS) and networking.",
+        "Familiarity with cloud services, Kubernetes, cloud environment architecture, and the major cloud providers (AWS, GCP, Azure).",
+        "Proficiency in Python for tool development and automation (knowledge of Go, Rust, or C/C++ – an advantage).",
+        "Experience delivering security detections in customer-facing product(s)."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum qualifications:\n\n6+ years of experience in security or threat research in which you conducted deep research with actionable conclusions and impacts.\n\nIntimate knowledge of OS internals (Windows/Linux/MacOS) and networking.\n\nFamiliarity with cloud services, Kubernetes, cloud environment architecture, and the major cloud providers (AWS, GCP, Azure).\n\nProficiency in Python for tool development and automation (knowledge of Go, Rust, or C/C++ – an advantage).\n\nExperience delivering security detections in customer-facing product(s).\n\nThe ability to learn independently, to be self-driven and goal-oriented.\n\nExcellent communication and teamwork skills.\n\nPreferred qualifications:\n\nHands-on experience with malware analysis/reverse engineering/vulnerability research.\n\nFamiliarity with notable threat actors and threat intelligence analysis.\n\nIR/red-team/threat-hunting experience.\n\nExperience leveraging AI to supercharge research and detection workflows.\n\nDeep knowledge of modern threat classes (Supply Chain, CI/CD, or threats targeting AI infrastructure and agentic frameworks).\n\nAbout the job:\n\nWe’re looking for a top-notch Threat Detection Researcher join our team and spread the power of Wiz. In this role, you will further develop the  Wiz Runtime Sensor  as part of our threat research team.\n\nResponsibilities:\n\nDevelop detections and tools to protect customers from cloud threats.\n\nInvestigate attacks on cloud environments and malware targeting cloud and AI workloads.\n\nHunt and analyze real-world attacks and emerging cloud and AI threats.\n\nCollaborate closely with the R&D team to transform research insights into product features.\n\nWork with customers in response to requests related to suspicious activity or potential incidents.\n\nCreate best practices and security policies based on research findings.\n\nDeliver external-facing content (blog posts and talks at security conferences) based on security insights and novel research.\n\nBy submitting your application, you acknowledge that Wiz will process your personal data in accordance with Wiz's Privacy Policy and that you consent to the retention of your application for consideration for future opportunities at Wiz.\n\nCompensation + Benefits\n\nCompensation for this full-time position includes base salary + bonus + equity + benefits. Our salary ranges are determined by role, level, and location. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.\n\nPlease note that the compensation details listed in US role postings reflect the base salary only, and do not include bonus, equity, or benefits. Learn more about benefits at Google .\n\nThe US base salary range for this full-time position is listed below.\n\nUS Base Pay Range\n\n$200,000 — $250,000 USD\n\nApplicants must have the legal right to work in the country where the position is based,  without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based…",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-11-20T13:45:21+00:00",
+      "url": "https://www.wiz.io/careers/job/4693950006/:title?gh_jid=4693950006"
+    },
+    {
+      "id": "c4952e3ff7d3a989",
+      "title": "Threat Intelligence Researcher (Cloud)",
+      "company": "Wiz",
+      "location": "London, UK; Remote - United Kingdom",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "Sigma/YARA",
+        "DFIR",
+        "Malware Analysis",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Ability to find novel and durable ways of identifying and tracking threat actors across multiple data sets.",
+        "Willingness to take on multiple roles to build out actor tracking.",
+        "Experience building tools to exploit data sources in a repeatable and scalable manner.",
+        "Track record of public communication of novel and newsworthy findings.",
+        "Background in incident response, threat intelligence, or threat hunting.",
+        "Identify, analyze, and track advanced state-backed or/and financially motivated attackers that target cloud ecosystems."
+      ],
+      "qualifications": [
+        "5+ years of experience in security or threat research, with a focus on either advanced state-backed actors or sophisticated financially motivated campaigns, and a proven track record of tracking sophisticated threat actors.",
+        "Experience working with large-scale telemetry, especially infrastructure hunting and by pivoting through query languages and scripting.",
+        "Familiarity with malware analysis and using YARA to hunt for malware.",
+        "Deep subject matter expertise in at least one actor tracking mechanism (malware, infrastructure, etc.).",
+        "Knowledge of how attackers target the major cloud and identity providers (AWS, GCP, Azure), Kubernetes, and modern cloud-native architectures."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum qualifications:\n\n5+ years of experience in security or threat research, with a focus on either advanced state-backed actors or sophisticated financially motivated campaigns, and a proven track record of tracking sophisticated threat actors.\n\nExperience working with large-scale telemetry, especially infrastructure hunting and by pivoting through query languages and scripting.\n\nFamiliarity with malware analysis and using YARA to hunt for malware.\n\nAbility to find novel and durable ways of identifying and tracking threat actors across multiple data sets.\n\nDeep subject matter expertise in at least one actor tracking mechanism (malware, infrastructure, etc.).\n\nWillingness to take on multiple roles to build out actor tracking.\n\nPreferred qualifications:\n\nKnowledge of how attackers target the major cloud and identity providers (AWS, GCP, Azure), Kubernetes, and modern cloud-native architectures.\n\nExperience building tools to exploit data sources in a repeatable and scalable manner.\n\nTrack record of public communication of novel and newsworthy findings.\n\nBackground in incident response, threat intelligence, or threat hunting.\n\nAbout the job:\n\nWe're looking for a Threat Intelligence Researcher (Cloud) to join the Threat Research team and spread the power of Wiz. In this role, you will track, analyze and report on the most advanced threats targeting cloud environments. We are aiming to hire a cyber espionage specialist and a cyber crime specialist.\n\nResponsibilities:\n\nIdentify, analyze, and track advanced state-backed or/and financially motivated attackers that target cloud ecosystems.\n\nHunt through a wide range of data sources to identify malicious campaigns targeting Wiz customers.\n\nLeverage open and closed-data to track the infrastructure and malware used by advanced actors.\n\nInvestigate and attribute incidents, campaigns, and threat actors to understand more about the attackers and what motivates them.\n\nCommunicate novel findings to multiple audiences, including customers and the public.\n\n&nbsp;\n\nCompensation + Benefits &nbsp;\n\nCompensation for this full-time position includes base salary + bonus + equity + benefits. Our salary ranges are determined by role, level, and location. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.\n\nPlease note that the compensation details listed in US role postings reflect the base salary only, and do not include bonus, equity, or benefits. Learn more about benefits at Google .\n\nThe US base salary range for this full-time position is listed below.\n\nUS Base Pay Range\n\n£151,000 &mdash; £208,000 GBP\n\nApplicants must have the legal right to work in the country where the position is based,&nbsp; without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical…",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-11-20T13:45:21+00:00",
+      "url": "https://www.wiz.io/careers/job/4625139006/:title?gh_jid=4625139006"
+    },
+    {
+      "id": "6765cd1225a2eff0",
+      "title": "Threat Researcher",
+      "company": "Wiz",
+      "location": "Tel Aviv",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "DFIR",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Strong scripting and automation skills (using Python, Bash, or equivalent).",
+        "Strong sense of ownership and the ability to independently lead projects from research to delivery.",
+        "Strong writing and presentation skills in both English and Hebrew.",
+        "Familiar with network and application scanning tools (Burp Suite, nmap, Metasploit, Nuclei, or similar).",
+        "Published security research, exploits/PoCs, or contributed to open-source security tooling.",
+        "The Red Agent POV: How it Reasoned its Way to SSRF"
+      ],
+      "qualifications": [
+        "5+ years of hands-on experience in security research, red-teaming, penetration testing, incident response, or vulnerability research.",
+        "Experience with developing or researching cloud environments (AWS, Azure, or GCP).",
+        "Familiarity with security aspects of Kubernetes, containers, and/or CI/CD.",
+        "Familiarity with AI-assisted development tools such as Claude Code or similar."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum qualifications\n\n5+ years of hands-on experience in security research, red-teaming, penetration testing, incident response, or vulnerability research.\n\nStrong understanding of network and application security, including core networking protocols (TCP/IP, DNS, TLS), web technologies, modern APIs, and real-world application- and network-layer exploitation techniques (e.g., OWASP API Security Top 10).\n\nStrong scripting and automation skills (using Python, Bash, or equivalent).\n\nHands-on experience developing, customizing, using, or conducting research supporting vulnerability scanners (DAST / SAST / Network / Host scanners), writing detection rules, or building automated vulnerability and exploitability validation tools.\n\nStrong sense of ownership and the ability to independently lead projects from research to delivery.\n\nStrong writing and presentation skills in both English and Hebrew.\n\nPreferred qualifications\n\nExperience with developing or researching cloud environments (AWS, Azure, or GCP).\n\nFamiliarity with security aspects of Kubernetes, containers, and/or CI/CD.\n\nFamiliarity with AI-assisted development tools such as Claude Code or similar.\n\nFamiliar with network and application scanning tools (Burp Suite, nmap, Metasploit, Nuclei, or similar).\n\nPublished security research, exploits/PoCs, or contributed to open-source security tooling.\n\nAbout the job\n\nAs a Threat Researcher in Exposure & Risk Detection, you will drive research projects end-to-end to identify emerging threats, CVEs, and misconfigurations, assessing their real-world exploitability and customer impact. In this role, you will investigate cloud services, frameworks, and commonly deployed technologies to uncover new attack surfaces, and build automations to validate, benchmark, and monitor AI-driven detection capabilities at scale. You will collaborate closely with Product and R&D teams to transform research findings and attack methodologies into impactful product capabilities, directly shaping how our customers stay secure.\n\nCheck out some of our recent research:\n\nThe Red Agent POV: How it Reasoned its Way to SSRF\n\nUnder the Radar: Exploring Spring Boot Actuator Misconfigurations\n\nBeyond CVEs: The Exploitation of Everyday Misconfigurations\n\nReact2Shell: Technical Deep-Dive & In-the-Wild Exploitation of CVE-2025-55182\n\nResponsibilities\n\nResearch emerging threats, CVEs, and misconfigurations to assess real-world exploitability and customer impact.\n\nDesign, build, and test detection rules and scanning logic for exposed and vulnerable assets.\n\nBuild automations to validate, benchmark, and monitor AI-driven detection capabilities at scale.\n\nInvestigate cloud services, frameworks, and commonly deployed technologies to uncover new attack surfaces.\n\nAnalyze large-scale scan results to identify and prioritize meaningful risks.\n\nDrive research projects end-to-end, from initial idea to production-ready detection.\n\nCollaborate closely with Product and R&D teams to transform research findings and attack methodologies into impactful product capabilities.\n\nApplicants must have the legal right to work in the country where the position is based,  without the need for visa sponsorship…",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-11-20T13:45:21+00:00",
+      "url": "https://www.wiz.io/careers/job/4707600006/:title?gh_jid=4707600006"
+    },
+    {
+      "id": "854ab2b3cc05788a",
+      "title": "Security & Safety Lead | Egypt | Alexandria | Matajer",
+      "company": "Sutherland",
+      "location": "Alexandria, Alexandria Governorate, EG",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Implement company and client security and safety policies and procedures among employees, contractors, clients and other third parties.",
+        "Enforce access control: badging, visitor management and escorts, key control, and restricted-zone access (e.g., production floor), with periodic access-rights reviews.",
+        "Ensure contractors and vendors are pre-registered, escorted in restricted areas and follow work-order protocols.",
+        "Performing Level 1 troubleshooting and escalating repairs to vendors;",
+        "Coordinating preventive maintenance and repairs with the site facilities team.",
+        "Supervise the security guard force: deployment, shift coverage and handover, opening and closing procedures, training and regular performance reviews."
+      ],
+      "qualifications": [
+        "At least 3 years of experience in security and safety; experience in a BPO, contact center or other PCI-regulated environment preferred.",
+        "A recognized security professional certification (e.g., ASIS) is preferred.",
+        "Working knowledge of CCTV, access control and visitor management, intrusion alarm and fire safety systems, including basic troubleshooting.",
+        "Familiarity with physical security controls under PCI DSS, ISO 27001 and client audit requirements.",
+        "Working knowledge of computers and MS Office; clear, accurate incident and report writing."
+      ],
+      "summary": "Sutherland is seeking a dedicated Safety & Security Lead who will protect the employees, assets, information and reputation of the organization at our Alexandria site. In this role, you will implement and monitor physical security and safety policies, procedures and guidelines in line with the Global Security Manual…",
+      "description": "Sutherland is seeking a dedicated Safety & Security Lead who will protect the employees, assets, information and reputation of the organization at our Alexandria site. In this role, you will implement and monitor physical security and safety policies, procedures and guidelines in line with the Global Security Manual (GSM), the company’s health and safety standards and client-specific directives (e.g., PCI DSS), and serve as the site’s Local Safety Officer.\n\nIn this role, you'll be responsible for the following site & security management aspects:\n\nImplement company and client security and safety policies and procedures among employees, contractors, clients and other third parties.\n\nEnforce access control: badging, visitor management and escorts, key control, and restricted-zone access (e.g., production floor), with periodic access-rights reviews.\n\nEnsure contractors and vendors are pre-registered, escorted in restricted areas and follow work-order protocols.\n\nEnsure 99.9% uptime of security systems (CCTV, access control, intrusion alarm) and fire safety systems (fire alarm and detection, fire extinguishers, emergency lighting, emergency doors, FM200, VESDA, etc.) by:\n\nCompleting the manufacturers’ recommended maintenance;\n\nPerforming Level 1 troubleshooting and escalating repairs to vendors;\n\nCoordinating preventive maintenance and repairs with the site facilities team.\n\nSupervise the security guard force: deployment, shift coverage and handover, opening and closing procedures, training and regular performance reviews.\n\nConduct floor checks, including clean-desk and media/document-handling inspections, and follows up on violations and corrective actions.\n\nConduct a monthly internal compliance audit of client physical security requirements in accordance with the MSA or SOW, and maintains audit-ready records and evidence (e.g., PCI DSS, ISO 27001, client audits) through to closure of findings.\n\nReview access logs and CCTV footage to support investigations while preserving evidence, and documents incidents with root cause and corrective actions.\n\nCollate daily and monthly site security and safety reports, escalates issues promptly and recommends security technology improvements.\n\nSupport emergency drills and evacuation exercises, and liaises with law enforcement, emergency and fire services as required.\n\nAssist the Geo Head – Security & Safety with incident investigations and reports, and with the security system design of new projects within the area of responsibility.\n\nPromote security and safety awareness, including through new hire orientation (NHO), and stays current through security and safety meetings and forums.\n\nWork directly with the Global Health & Safety Manager to:\n\nMonitor the site’s compliance with the company’s OHS policy and procedures.\n\nConduct site safety inspections and resolve unsafe or unhealthy conditions immediately.\n\nInvestigate incidents and ensure approved corrective and preventive actions are implemented on time.\n\nDeliver safety induction for all new outsourced staff and vendors\n\nEducation & Experience\n\nBachelor’s degree or armed forces veteran status.\n\nAt least 3 years of experience in security and safety; experience in a BPO, contact center or other PCI-regulated environment preferred.\n\nFluency in English and the local language(s) of the site.\n\nAbility to work rotating shifts and respond to after-hours incidents.\n\nCertifications & Training\n\nTraining in first aid, fire safety and emergency management.\n\nA recognized security professional certification (e.g., ASIS) is preferred.\n\nKnowledge & Skills\n\nWorking knowledge of CCTV, access control and visitor management, intrusion alarm and fire safety systems, including basic troubleshooting.\n\nFamiliarity with physical security controls under PCI DSS, ISO 27001 and client audit requirements.\n\nWorking knowledge of computers and MS Office; clear, accurate incident and report writing.\n\nReliable supervision of outsourced guard teams, with attention to detail, composure and sound judgment during incidents.",
+      "salary": "",
+      "source": "Sutherland (SmartRecruiters)",
+      "publishedAt": "2026-11-20T10:18:34.684000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Sutherland/744000162700068-security-safety-lead-egypt-alexandria-matajer-"
+    },
+    {
+      "id": "6376a676af53b852",
+      "title": "Principal Cybersecurity M&A Engineer",
+      "company": "AbbVie",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Partner with infrastructure and technology teams, security teams, and acquisition target teams to coordinate core security and tech services during acquisition or divestiture.",
+        "Partner with infrastructure, tech and security teams to develop, document, and deploy secure design patterns for collaborations with strategic alliance partners.",
+        "Partner with internal security and technical teams to develop new security playbooks and services focused on business alliances and strategic acquisitions.",
+        "Consult on behalf of ISRM between security and other technology and business teams, operating across both operational and strategic levels.",
+        "Develop and coordinate design and advisory responsibilities with different areas of the information security group on individual acquisitions and divestitures.",
+        "Interact with internal manufacturing operations and business intelligence teams, technical teams, and other members of the information security group to develop and deliver security products and services."
+      ],
+      "qualifications": [
+        "Bachelor's Degree with 8 years of experience; Master's Degree with 7 years of experience",
+        "Practical experience in a relevant discipline of cybersecurity (Cloud Security, AppSec, Network Security, Identity, Incident Response, etc.) and can speak to practical solutions",
+        "Experience with OT security is preferred",
+        "Ideal candidates will have experience assessing cybersecurity risks, reviewing security architectures, and network segmentation",
+        "Experience in incident response, cybersecurity risk management, and secure-by-design principles in operational environments is highly desirable"
+      ],
+      "summary": "AbbVie is looking for a principal cybersecurity engineer with experience in mergers and acquisitions to join our Information Security Strategy and Intelligence group. AbbVie ’s Information Security group engages with our business development teams through several stages of a company relationship, whether it is a…",
+      "description": "AbbVie is looking for a principal cybersecurity engineer with experience in mergers and acquisitions to join our Information Security Strategy and Intelligence group.\n\nAbbVie ’s Information Security group engages with our business development teams through several stages of a company relationship, whether it is a research-sharing relationship or an acquisition.  We provide advisory services to reduce both risk and technical friction in these transactions.\n\nAs a Principal Cybersecurity Engineer, your will act as a single-point-of-contact between security and other technical and business teams, operating across both operational and strategic levels, developing and coordinating design and advisory responsibilities with different areas of the information security group on individual acquisitions and research ventures. You will interact with internal research and business intelligence teams, technical teams, and other members of the information security group to develop and deliver security products and services.  You will play a key role in further shaping the services this program is delivering, while ensuring in-flight acquisitions have the right security services provided at the right times.\n\nThis role will reside within the Cyber Threat Intelligence team, with a “dotted-line” relationship with our security architecture group.\n\nResponsibilities:\n\nPartner with infrastructure and technology teams, security teams, and acquisition target teams to coordinate core security and tech services during acquisition or divestiture.\n\nPartner with infrastructure, tech and security teams to develop, document, and deploy secure design patterns for collaborations with strategic alliance partners.\n\nPartner with internal security and technical teams to develop new security playbooks and services focused on business alliances and strategic acquisitions.\n\nSPOC for deals; broker/proxy for all ISRM services. Experience in project management, technical (operational and architectural), cybersecurity (IT), cybersecurity (OT)\n\nConsult on behalf of ISRM between security and other technology and business teams, operating across both operational and strategic levels.\n\nDevelop and coordinate design and advisory responsibilities with different areas of the information security group on individual acquisitions and divestitures.\n\nInteract with internal manufacturing operations and business intelligence teams, technical teams, and other members of the information security group to develop and deliver security products and services.\n\nContribute to shaping and maturing the services this program is delivering, while ensuring in-flight engagements have the right security services provided at the right times.\n\nBroker/proxy for all ISRM services. Experience in project management, technical (operational and architectural), cybersecurity (IT), cybersecurity (OT)\n\nConsult on behalf of ISRM between security and other technology and business teams, operating across both operational and strategic levels.\n\nDevelop and coordinate design and advisory responsibilities with different areas of the information security group on individual acquisitions and divestitures.\n\nInteract with internal manufacturing operations and business intelligence teams, technical teams, and other members of the information security group to develop and deliver security products and services.\n\nContribute to shaping and maturing the services this program is delivering, while ensuring in-flight engagements have the right security services provided at the right times.\n\nConsult on behalf of the AbbVie ISRM Security Architecture team on manufacturing acquisition and divestiture initiatives, providing operational and architectural leadership to ensure AbbVie OT Security standards are represented throughout design, planning, and execution of M&A engagements.\n\nSupport Operational Technology (OT) Security aspects of AbbVie ’s Manufacturing and Research Technology initiatives by assisting in architecture, engineering, design, implementation, deployment, and operational transition of innovative & secure technology solutions.\n\nLead OT cybersecurity, and secure by design assessments including detailed design reviews, network topology reviews, and mapping of data flows to ports, protocols, and services.\n\nContribute to the creation of OT/ICS cybersecurity guardrails to ensure all OT architectures, solutions and technologies across the AbbVie enterprise are built using a secure-by-design…",
+      "salary": "USD 124,500–236,500",
+      "source": "Himalayas",
+      "publishedAt": "2026-11-20T08:23:29+00:00",
+      "url": "https://himalayas.app/companies/abbvie/jobs/principal-cybersecurity-m-a-engineer?utm_source=api"
+    },
+    {
+      "id": "404d901fa05af50b",
+      "title": "Senior Software Engineer - Advanced Threat Protection",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "skills": [
+        "Rust/C++",
+        "AI Red Teaming",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Research and lead how we can use AI to protect customer tenants — both proactively (hardening posture before an attack) and during active incidents (accelerating detection, triage, and response)",
+        "Partner with the identity security teams to help customers strengthen their own tenant security posture through AI-assisted defenses",
+        "Review and harden Auth0's AI security offering, identifying gaps and recommending mitigations before they're exploited",
+        "Partner across a globally distributed product-aligned team of security engineers to turn research into shipped protections for customer tenants",
+        "Establish a deep understanding of Okta Customer Identity products and infrastructure"
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nThe Role\n\nWe seek a knowledgeable and research-focused Security Engineer to join a new Advanced Threat Protection team within Auth0 Customer Identity. This role does two things at once: it researches how attackers will use AI against identity systems, and it researches and builds how we use AI to defend our products, our infrastructure, and — most importantly — our customers' tenants.\n\nThis role is a key member of the Security team embedded within the Customer Identity product unit and works across multiple functions to get ahead of emerging AI threats, supporting the growth of our global Customer Identity business.\n\nWe are an engineering-focused team that seeks to stay on the cutting edge of security technology and the threat landscape. In this role you won't just assess our current AI security offering — you'll research what we should be protecting customers from one to two years ahead, turn that research into concrete protections, and help put AI-assisted defenses into the hands of the teams and customers who protect their tenants.\n\nIn this role you will work as part of a globally distributed team of talented engineers who share a passion for security and enjoy solving complex problems at scale. This role works closely with and alongside the members of the broader Okta Security team in support of Okta's company-wide security strategy and Okta’s Secure Identity Commitment .\n\nThis is a level-agnostic description; scope, autonomy, and leadership expectations scale with level (Senior through Staff).\n\nResponsibilities:\n\nResearch and lead how we can use AI to protect customer tenants — both proactively (hardening posture before an attack) and during active incidents (accelerating detection, triage, and response)\n\nResearch and build protections against novel AI attacks that Auth0 and Auth0's customers can be subjected to — adversarial ML, prompt…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-11-20T04:47:27+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8242443?gh_jid=8242443",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+    },
+    {
+      "id": "494ce6c771f4130c",
+      "title": "Forward Deployed Engineer (FDE), Cyber - London",
+      "company": "OpenAI",
+      "location": "London, UK",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Partner with customer security leaders and OpenAI’s Go-to-Market team to scope engagements, establish responsibilities, and define measurable success criteria.",
+        "Lead technical design and implementation alongside customer engineers. Integrate agents into security workflows, establish access boundaries, and determine which actions require human review.",
+        "Guide production rollout with the engineers who will operate the system. Provide the observability and controls they need to understand system behavior, intervene when necessary, and expand adoption with confidence.",
+        "Translate successful approaches across deployments into reusable tools and engineering practices that other defenders can adopt.",
+        "Ability to navigate unfamiliar codebases and contribute maintainable, production-quality changes.",
+        "Ability to communicate technical concepts and trade-offs to engineering teams and senior security stakeholders."
+      ],
+      "qualifications": [
+        "5+ years of software engineering experience, including building and shipping production software.",
+        "Experience protecting production systems through work in security engineering, infrastructure, SRE, DevOps, or product engineering.",
+        "Experience building and evaluating AI agents for software engineering workflows.",
+        "Experience with CI/CD pipelines and practices that maintain code quality, reliability, and security."
+      ],
+      "summary": "About the Team OpenAI’s Forward Deployed Engineering team builds with customers to bring frontier AI into production. Our Cyber FDEs partner with the security and engineering teams that defend globally critical systems, from enterprise software to the core infrastructure it runs on. Cyber FDEs work closely with our…",
+      "description": "About the Team\n\nOpenAI’s Forward Deployed Engineering team builds with customers to bring frontier AI into production. Our Cyber FDEs partner with the security and engineering teams that defend globally critical systems, from enterprise software to the core infrastructure it runs on. Cyber FDEs work closely with our Product, Research, and Go-to-Market teams to adapt our products and models to what customers need to defend their systems.\n\nAbout the Role\n\nYou’ll build systems that give defenders an advantage at a scale few engineering teams encounter. You might help an enterprise identify, test, and deploy patches across hundreds of thousands of code repositories, or help a security team analyze petabytes of logs for signs of malicious agents or coordinated attacks. Across these deployments, you’ll build tools that customer engineers can trust to support consequential security decisions.\n\nYou’ll work directly with customer security teams, from CISOs to frontline analysts. As AI changes how attackers operate, you’ll help these teams determine where their defenses need to evolve, prioritize what to build, and validate solutions with the engineers who will operate them. Alongside OpenAI’s account teams, you’ll translate security priorities into deployed systems that help defenders cover more ground.\n\nYou’ll also help shape what OpenAI builds next. When you identify a gap between what defenders need and what today’s models or products can do, you’ll partner with Research and Product to define, build, and test capabilities that address it.\n\nThis role is based in London. We use a hybrid work model of 3 days in the office per week. We offer relocation assistance. Travel up to 50% is required.\n\nIn this role you will:\n\nPartner with customer security leaders and OpenAI’s Go-to-Market team to scope engagements, establish responsibilities, and define measurable success criteria.\n\nLead technical design and implementation alongside customer engineers. Integrate agents into security workflows, establish access boundaries, and determine which actions require human review.\n\nBuild evaluations grounded in the decisions defenders make. For a patching agent, test whether a fix blocks a known exploit while preserving expected application behavior. For a detection system, replay historical attacks alongside normal traffic to measure detection speed and false-positive rates.\n\nGuide production rollout with the engineers who will operate the system. Provide the observability and controls they need to understand system behavior, intervene when necessary, and expand adoption with confidence.\n\nTranslate successful approaches across deployments into reusable tools and engineering practices that other defenders can adopt.\n\nYou might thrive in this role if you:\n\n5+ years of software engineering experience, including building and shipping production software.\n\nExperience protecting production systems through work in security engineering, infrastructure, SRE, DevOps, or product engineering.\n\nExperience building and evaluating AI agents for software engineering workflows.\n\nExperience with CI/CD pipelines and practices that maintain code quality, reliability, and security.\n\nAbility to navigate unfamiliar codebases and contribute maintainable, production-quality changes.\n\nAbility to communicate technical concepts and trade-offs to engineering teams and senior security stakeholders.\n\nAdditional experience includes:\n\nCybersecurity spans many disciplines, and while we’re primarily looking for strong engineering generalists, we’d love to hear about deeper experience in any of the following areas:\n\nSecurity curiosity and experimentation: You read CVE write-ups because you want to understand how things break. You may have built an agent honeypot to test a hypothesis—or prove a point—and enjoy turning a security question into a hands-on experiment.\n\nSecurity community engagement: You enjoy exchanging ideas with defenders, whether that’s discussing security strategy with a CISO at Black Hat or comparing technical approaches with frontline practitioners.\n\nApplication security: You’ve written CodeQL queries or Semgrep rules, built fuzzing harnesses, or discovered and responsibly disclosed vulnerabilities.\n\nAutomated remediation: CI/CD is your happy place. You’ve built tooling that turns security findings into tested patches, dependency upgrades, or configuration changes across large codebases.\n\nDetection engineering: You’ve written and deployed detections using…",
+      "salary": "",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-20T02:51:24.345000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/83b21911-d467-44ab-af3b-c0b898488ab4"
+    },
+    {
+      "id": "607bc24b6937c2c7",
+      "title": "Forward Deployed Engineer (FDE), Cyber - Tokyo",
+      "company": "OpenAI",
+      "location": "Tokyo, Japan",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Partner with customer security leaders and OpenAI’s Go-to-Market team to scope engagements, establish responsibilities, and define measurable success criteria.",
+        "Lead technical design and implementation alongside customer engineers. Integrate agents into security workflows, establish access boundaries, and determine which actions require human review.",
+        "Guide production rollout with the engineers who will operate the system. Provide the observability and controls they need to understand system behavior, intervene when necessary, and expand adoption with confidence.",
+        "Translate successful approaches across deployments into reusable tools and engineering practices that other defenders can adopt.",
+        "Ability to navigate unfamiliar codebases and contribute maintainable, production-quality changes.",
+        "Ability to communicate technical concepts and trade-offs to engineering teams and senior security stakeholders."
+      ],
+      "qualifications": [
+        "5+ years of software engineering experience, including building and shipping production software.",
+        "Experience protecting production systems through work in security engineering, infrastructure, SRE, DevOps, or product engineering.",
+        "Experience building and evaluating AI agents for software engineering workflows.",
+        "Experience with CI/CD pipelines and practices that maintain code quality, reliability, and security."
+      ],
+      "summary": "About the Team OpenAI’s Forward Deployed Engineering team builds with customers to bring frontier AI into production. Our Cyber FDEs partner with the security and engineering teams that defend globally critical systems, from enterprise software to the core infrastructure it runs on. Cyber FDEs work closely with our…",
+      "description": "About the Team\n\nOpenAI’s Forward Deployed Engineering team builds with customers to bring frontier AI into production. Our Cyber FDEs partner with the security and engineering teams that defend globally critical systems, from enterprise software to the core infrastructure it runs on. Cyber FDEs work closely with our Product, Research, and Go-to-Market teams to adapt our products and models to what customers need to defend their systems.\n\nAbout the Role\n\nYou’ll build systems that give defenders an advantage at a scale few engineering teams encounter. You might help an enterprise identify, test, and deploy patches across hundreds of thousands of code repositories, or help a security team analyze petabytes of logs for signs of malicious agents or coordinated attacks. Across these deployments, you’ll build tools that customer engineers can trust to support consequential security decisions.\n\nYou’ll work directly with customer security teams, from CISOs to frontline analysts. As AI changes how attackers operate, you’ll help these teams determine where their defenses need to evolve, prioritize what to build, and validate solutions with the engineers who will operate them. Alongside OpenAI’s account teams, you’ll translate security priorities into deployed systems that help defenders cover more ground.\n\nYou’ll also help shape what OpenAI builds next. When you identify a gap between what defenders need and what today’s models or products can do, you’ll partner with Research and Product to define, build, and test capabilities that address it.\n\nThis role is based in Tokyo. We use a hybrid work model of 3 days in the office per week. We offer relocation assistance. Travel up to 50% is required.\n\nTo succeed in this position you must be bilingual—fluent in both Japanese and English (spoken and written). Please note that your resume must be submitted in English, and the interview process will include conversations in both languages.\n\nIn this role you will:\n\nPartner with customer security leaders and OpenAI’s Go-to-Market team to scope engagements, establish responsibilities, and define measurable success criteria.\n\nLead technical design and implementation alongside customer engineers. Integrate agents into security workflows, establish access boundaries, and determine which actions require human review.\n\nBuild evaluations grounded in the decisions defenders make. For a patching agent, test whether a fix blocks a known exploit while preserving expected application behavior. For a detection system, replay historical attacks alongside normal traffic to measure detection speed and false-positive rates.\n\nGuide production rollout with the engineers who will operate the system. Provide the observability and controls they need to understand system behavior, intervene when necessary, and expand adoption with confidence.\n\nTranslate successful approaches across deployments into reusable tools and engineering practices that other defenders can adopt.\n\nYou might thrive in this role if you have:\n\n5+ years of software engineering experience, including building and shipping production software.\n\nExperience protecting production systems through work in security engineering, infrastructure, SRE, DevOps, or product engineering.\n\nExperience building and evaluating AI agents for software engineering workflows.\n\nExperience with CI/CD pipelines and practices that maintain code quality, reliability, and security.\n\nAbility to navigate unfamiliar codebases and contribute maintainable, production-quality changes.\n\nAbility to communicate technical concepts and trade-offs to engineering teams and senior security stakeholders.\n\nAdditional experience includes:\n\nCybersecurity spans many disciplines, and while we’re primarily looking for strong engineering generalists, we’d love to hear about deeper experience in any of the following areas:\n\nSecurity curiosity and experimentation: You read CVE write-ups because you want to understand how things break. You may have built an agent honeypot to test a hypothesis—or prove a point—and enjoy turning a security question into a hands-on experiment.\n\nSecurity community engagement: You enjoy exchanging ideas with defenders, whether that’s discussing security strategy with a CISO at Black Hat or comparing technical approaches with frontline practitioners.\n\nApplication security: You’ve written CodeQL queries or Semgrep rules, built fuzzing harnesses, or discovered and responsibly disclosed vulnerabilities.\n\nAutomated…",
+      "salary": "",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-20T02:49:09.522000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/77a73c98-cdc9-4cc2-9cf8-ec49ef952856"
+    },
+    {
+      "id": "c273e78f704dcb43",
+      "title": "Corporate Network Engineer",
+      "company": "Anthropic",
+      "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "DFIR"
+      ],
+      "responsibilities": [
+        "Design, build, and operate campus networks for offices of every size: switching, Wi-Fi, edge, carrier, and out-of-band connectivity",
+        "Contribute to the technical design standards",
+        "Build and maintain network infrastructure as code (source of truth, generated configuration, review, CI, staged rollout), and automate recurring manual work away",
+        "Build monitoring and alerting that catches network problems early, respond to network events, and run incidents through to a fix for the cause",
+        "Help establish the team's engineering practices, including change management, incident response, and post-incident review"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nCorporate Network Engineering designs, builds, and operates the networks in Anthropic's offices around the world: campus switching, Wi-Fi, and edge. We think a good office network is no more complicated than its requirements demand, fast and reliable enough that users never think about it, secure by default, and tolerant of failures to enable a lean team to operate a global portfolio of offices.\n\nAnthropic is growing quickly, and our team is small and runs with high autonomy, so we care a great deal about how the work gets done: configuration kept in version control and shipped through review and staged rollouts, problems that happen more than once fixed at the source, and incidents closed only once the cause is fixed. We use Claude heavily in this work and expect you to as well.\n\nWe're hiring an experienced network engineer who works this way already: someone who has designed, built, and operated campus networks at scale, wired and wireless, and has also built the code and tooling to run them. As a network engineer here you'll work across all of it: network design and standards, new office buildouts, infrastructure as code, monitoring and incident response, and network security, where Corporate Security and Detection & Response are close partners. This is a hands-on individual contributor role.\n\nResponsibilities\n\nDesign, build, and operate campus networks for offices of every size: switching, Wi-Fi, edge, carrier, and out-of-band connectivity\n\nContribute to the technical design standards\n\nBuild and maintain network infrastructure as code (source of truth, generated configuration, review, CI, staged rollout), and automate recurring manual work away\n\nBuild monitoring and alerting that catches network problems early, respond to network events, and run incidents through to a fix for the cause\n\nHelp establish the team's engineering practices, including change management, incident response, and post-incident review\n\nPartner with Corporate Security, Detection & Response, and Endpoint on network authentication…",
+      "salary": "",
+      "source": "Anthropic Careers (Greenhouse)",
+      "publishedAt": "2026-11-20T01:57:48+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489564008",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-03",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 1,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 1,
+      "soc": 0,
+      "edr": 0,
+      "others": 0
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 1
+    },
+    "topRoles": [
+      [
+        "AI Red Teamer / Safety Researcher",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "DFIR",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "OpenAI",
+        1
+      ]
+    ],
+    "sources": [
+      "OpenAI (Ashby)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "90de1c2d5ac22b27",
+      "title": "Counsel, AI Safety & Cyber Incident Response",
+      "company": "OpenAI",
+      "location": "San Francisco, Washington, DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [
+        "soc"
+      ],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Serving as legal lead on assigned cybersecurity and AI safety incidents, coordinating fact development, legal analysis and advising, cross-functional escalation, and follow-through with the response team.",
+        "Working with investigators to understand incident scope, attack paths, root cause, and affected systems and data, and potential third-party impacts, while helping teams distinguish established facts from gaps in the evidence.",
+        "Managing outside counsel and third party service provider engagements necessary to incident response.",
+        "Serving as key Legal point of contact for cross-functional teams.",
+        "Preparing concise incident updates and decision materials that distinguish established facts, uncertainties, options, and recommended next steps.",
+        "Developing severity-based escalation criteria, response playbooks, exercises, and clear decision and handoff processes for cybersecurity and AI safety incidents, adapting established practices to emerging model risks."
+      ],
+      "qualifications": [
+        "5+ years of relevant experience.",
+        "Ownership of details and follow-through, paired with collaborative work with colleagues who bring different expertise.",
+        "A strong interest in the novel challenges of AI safety and a willingness to help develop new approaches. Direct AI incident experience is helpful; strong transferable incident response skills are welcome."
+      ],
+      "summary": "About the Team OpenAI’s Legal team helps address the cutting-edge legal questions that arise from developing and deploying advanced AI. The Security and Public Sector Legal team helps protect OpenAI’s technology, systems, data, and people and supports the safe and responsible use of our tools. We work closely with…",
+      "description": "About the Team\n\nOpenAI’s Legal team helps address the cutting-edge legal questions that arise from developing and deploying advanced AI. The Security and Public Sector Legal team helps protect OpenAI’s technology, systems, data, and people and supports the safe and responsible use of our tools. We work closely with technical and operational teams to provide practical advice on novel, consequential, and fast-moving issues.\n\nAbout the Role\n\nWe are seeking a counsel to help lead legal responses to cybersecurity and AI safety incidents. This is an opportunity to bring deep incident response expertise to some of the hardest questions in AI, and help build the legal frameworks and practices for answering them.\n\nYou will advise on complex cybersecurity incidents, from discovery through to resolution, and also help develop our response to incidents involving the safety of our models and tools. AI safety incident response is a new and rapidly evolving legal practice area. Your work will help define how frontier AI companies investigate and respond to safety events such as unexpected model behavior, degradation of safeguards, harmful uses of our services, and potential harm to third parties—often where established legal standards do not yet exist. Working directly with Security, Safety, Product, Engineering, and colleagues across Legal, you will advise on consequential decisions where established approaches may offer little guidance.\n\nWe are looking for a practical, dynamic lawyer who can turn incomplete information into clear recommendations, exercise sound judgment on novel questions, and follow matters through to resolution. You will help establish the facts, assess risks, and guide investigations, communications, remediation, and reporting. You will also turn lessons from individual incidents into durable response processes, helping further develop a legal function that evolves alongside the technology.\n\nThis role is based in Washington, D.C. or San Francisco, CA. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.\n\nIn this role, you will be:\n\nServing as legal lead on assigned cybersecurity and AI safety incidents, coordinating fact development, legal analysis and advising, cross-functional escalation, and follow-through with the response team.\n\nWorking with investigators to understand incident scope, attack paths, root cause, and affected systems and data, and potential third-party impacts, while helping teams distinguish established facts from gaps in the evidence.\n\nManaging outside counsel and third party service provider engagements necessary to incident response.\n\nServing as key Legal point of contact for cross-functional teams.\n\nPartnering with Privacy, Product, Regulatory, and other counsel to assess notification and reporting obligations, advise on timely customer and user communications, and coordinate third-party outreach and incident-related information sharing with industry peers and government partners.\n\nPreparing concise incident updates and decision materials that distinguish established facts, uncertainties, options, and recommended next steps.\n\nDeveloping severity-based escalation criteria, response playbooks, exercises, and clear decision and handoff processes for cybersecurity and AI safety incidents, adapting established practices to emerging model risks.\n\nSupporting post-incident reviews, tracking agreed corrective actions, and turning lessons into practical improvements to safeguards and response processes.\n\nYou might thrive in this role if you have:\n\nA JD and a license or qualification to practice law in your jurisdiction.\n\n5+ years of relevant experience.\n\nRelevant legal experience managing cybersecurity or privacy incident responses or comparable complex technology investigations at a technology company, law firm, or government agency, including work with technical teams, other counsel, and communications partners.\n\nThe ability to translate technical findings into practical legal advice, with a working understanding of technical information.\n\nSound judgment under time pressure, clear communication of uncertainty, and an understanding of when to act, seek specialist advice, or escalate.\n\nClear, concise writing and the ability to keep cross-functional teams aligned through changing facts and competing priorities.\n\nOwnership of details and follow-through, paired with collaborative work with colleagues who bring different expertise.\n\nA strong…",
+      "salary": "$252K – $280K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-03T23:25:16.858000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/48bd347f-c799-48ac-aa5b-1b0dfbff90f7"
+    }
+  ]
+}

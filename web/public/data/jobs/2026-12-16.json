@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 7,
+    "remoteCount": 2,
+    "countsByTrack": {
+      "ai-security": 1,
+      "soc": 4,
+      "edr": 0,
+      "others": 2
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 1,
+      "Outside / Global": 6
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        4
+      ],
+      [
+        "Cybersecurity Engineer",
+        2
+      ],
+      [
+        "AI Red Teamer / Safety Researcher",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        5
+      ],
+      [
+        "Python",
+        3
+      ],
+      [
+        "Malware Analysis",
+        2
+      ],
+      [
+        "DFIR",
+        2
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        2
+      ],
+      [
+        "LLM / GenAI",
+        2
+      ],
+      [
+        "AI Red Teaming",
+        2
+      ],
+      [
+        "SIEM",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "Azure",
+        1
+      ],
+      [
+        "GCP",
+        1
+      ],
+      [
+        "AppSec",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Anthropic",
+        2
+      ],
+      [
+        "Wiz",
+        2
+      ],
+      [
+        "Elastic",
+        1
+      ],
+      [
+        "Cohere",
+        1
+      ],
+      [
+        "GuideWell",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic (Greenhouse)",
+      "Cohere (Ashby)",
+      "Elastic (Greenhouse)",
+      "Himalayas",
+      "Wiz (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "fc9a21b9b4b5bf83",
+      "title": "Principal Security Research Engineer, AI Security (Endpoint)",
+      "company": "Elastic",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "SIEM",
+        "Malware Analysis"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Stay hands-on and multiply team impact. Author critical technical designs and core code, raise the bar in architecture and security reviews, and mentor Senior engineers across a globally distributed team.",
+        "Represent Elastic in the security community. Publish impactful original research on Elastic Security Labs, present at Tier-1 security conferences, and help establish Elastic as a technical leader in AI endpoint security.",
+        "An adversarial instinct. You proactively threat-model and red-team what we build, designing defense-in-depth protections that hold up against determined evasion and tampering.",
+        "You thrive in a globally distributed team , driving high-impact technical decisions through clear, direct, and asynchronous communication.",
+        "A collaborative, mentorship-driven mentality and a genuine passion for protecting the world's data from attack!",
+        "Prior architectural ownership of an EDR, EPP, enterprise DLP/proxy agent, or AI runtime security product deployed at enterprise scale."
+      ],
+      "qualifications": [
+        "You have a proven track record of using AI to accelerate development, debug complex systems, and optimize code, while still owning the final outcomes.",
+        "Deep experience with OS security frameworks, kernel/driver or macOS Endpoint Security development, or Linux eBPF instrumentation.",
+        "Experience designing evaluation harnesses, hybrid deterministic/ML detection architectures, or on-device classifiers for security problems.",
+        "Browser extension architecture or enterprise browser security experience.",
+        "Familiarity with the Elastic Stack (Elasticsearch, Kibana) and Elastic Security."
+      ],
+      "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI…",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Elastic Security Endpoint Protections team researches, designs, and builds the visibility and prevention capabilities at the core of Elastic Defend, our endpoint and SIEM security solution. As enterprises rapidly adopt AI applications, coding assistants, and autonomous agents across employee devices, we are expanding our platform to deliver real-time visibility, policy enforcement, and threat prevention for AI workflows on the endpoint. We are looking for a Principal Security Research Engineer to help shape the architecture, research agenda, and technical direction of Elastic's next-generation AI Security endpoint protections. You will serve as a technical anchor working across a diverse, globally distributed group of security researchers, endpoint and platform engineers, data scientists, and product leaders. Our team values positivity and inclusivity in the workplace, candid feedback, clear communication, collaborative learning, and guided mentorship.\n\nWe don't just claim our protections work. In recent third-party enterprise protection testing, Elastic Security earned a perfect malware protection score with zero false alarms, the top result in the field. If you are energized by solving ambiguous, high-impact problems at the intersection of endpoint systems and AI security, and want to set the technical bar for how enterprises protect AI workloads on customer machines, we would love to hear from you!\n\nWhat You Will Be Doing\n\nShape the architecture of Elastic's next-generation AI Security endpoint protections. Build on Elastic Defend and Elastic Security's existing foundation to define technical direction across endpoint visibility, inline enforcement, adaptive policy, and cross-platform coverage — weighing trade-offs across efficacy, latency, reliability, and product strategy.\n\nLead cross-functional technical alignment. Partner with security researchers, endpoint and platform engineers, data scientists, and product leaders across Elastic Security to shape shared system boundaries, integration contracts, and long-term roadmap decisions.\n\nDrive proactive AI and agentic security research. Anticipate how adversaries target AI applications, coding assistants, autonomous agents, and tool ecosystems; turn ambiguous, emerging problem spaces into validated prototypes; and set the bar for protection efficacy and resilience against evasion and tampering.\n\nDesign for fleet scale, minimal footprint, and enterprise trust. Guide architectural hardening, privacy-conscious design, low-latency enforcement, and operational reliability across diverse Windows and macOS environments, while informing future platform expansion.\n\nTranslate customer and roadmap context into engineering strategy. Engage with enterprise design partners and security leaders, tackle the hardest architectural and production bottlenecks, and ensure technical decisions directly advance customer security outcomes.\n\nStay hands-on and multiply team impact. Author critical technical designs and core code, raise the bar in architecture and security reviews, and mentor Senior engineers across a globally distributed team.\n\nRepresent Elastic in the security community. Publish impactful original research on Elastic Security Labs, present at Tier-1 security conferences, and help establish Elastic as a technical leader in AI endpoint security.\n\nWhat You Bring\n\n10+ years of professional experience in security research, endpoint security architecture, or systems security engineering, with a proven track record of taking major endpoint security capabilities from early design through enterprise-scale production.\n\nDeep hands-on engineering mastery in at least one systems language ( C/C++, Go, or Rust ) alongside Python or TypeScript , with the ability to author reference implementations, debug complex cross-platform systems, and anchor…",
+      "salary": "",
+      "source": "Elastic (Greenhouse)",
+      "publishedAt": "2026-12-16T20:03:36+00:00",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8468914&gh_jid=8468914"
+    },
+    {
+      "id": "a58f7ad20a665893",
+      "title": "Global Head of Design, Engineering, and Construction",
+      "company": "Anthropic",
+      "location": "Remote-Friendly (Travel Required), United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Function leadership: Lead the global DEC function across its three disciplines. Set direction and develop the people who do the work, including regional DEC leads as the team grows.",
+        "Design: Own the global physical security standard, basis of design, and reference architectures for access control, video, intrusion detection, intercom, and integrated systems, tiered to facility use and ASL level.",
+        "Engineering: Own hardware standards, submittal approval, and change control. Make sure design deviations are documented and receive formal risk sign-off.",
+        "Construction: Own the delivery standard for security scope, including schedule, budget, stage gates, and bid and contractor management.",
+        "Commissioning and handover: Test every system against the standard before a site opens, and hand it over with trained users, complete records, and a clear warranty.",
+        "Portfolio delivery: Manage the global project portfolio, move capacity to where it is needed, and escalate sites whose opening dates are at risk."
+      ],
+      "qualifications": [
+        "Have 10+ years leading physical security design, engineering, or construction, including standards development and multi-site programs.",
+        "Have deep expertise in access control, video, intrusion detection, integrated platforms, and CPTED.",
+        "Experience with hyperscale technology companies or international portfolios with different building codes.",
+        "Experience consolidating access control, video, and intrusion systems onto a common platform.",
+        "Experience with building information modeling (BIM), digital drawing standards, or building automation."
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the Role\n\nAnthropic seeks a Global Head of Design, Engineering, and Construction (DEC) to own how physical security is designed, engineered, and built into every Anthropic facility, solving for today and the future. You will set the global standard, deliver it in new sites, and correct the security architecture we already have where it is not good enough.\n\nThe work runs from site selection and lease review through design, bid, construction, commissioning, and handover to operations. You will lead our designers, engineers, and construction managers, and the consultants, integrators, and contractors who work with them. Security Technology runs the platforms once they are in service, and Strategic Operations helps you plan and fund the work.\n\nIt is a fit for a leader who can fix the sites we have while setting the standard for the ones we are about to open.\n\nResponsibilities\n\nFunction leadership: Lead the global DEC function across its three disciplines. Set direction and develop the people who do the work, including regional DEC leads as the team grows.\n\nDesign: Own the global physical security standard, basis of design, and reference architectures for access control, video, intrusion detection, intercom, and integrated systems, tiered to facility use and ASL level.\n\nEngineering: Own hardware standards, submittal approval, and change control. Make sure design deviations are documented and receive formal risk sign-off.\n\nConstruction: Own the delivery standard for security scope, including schedule, budget, stage gates, and bid and contractor management.\n\nCommissioning and handover: Test every system against the standard before a site opens, and hand it over with trained users, complete records, and a clear warranty.\n\nPortfolio delivery: Manage the global project portfolio, move capacity to where it is needed, and escalate sites whose opening dates are at risk.\n\nCapital planning: Build the multi-year plan and business case for new builds and upgrades, and win executive approval for the investment.\n\nRemediation: Assess existing sites, rank weaknesses in security architecture by risk, and lead the program to correct them while sites stay open.\n\nReal estate and business alignment: Get security requirements into site selection, leases, and early design, and align them with real estate plans and business unit needs.\n\nIntegration: Make sure systems, networks, and landlord platforms work together, and reduce the number of separate platforms over time, in partnership with Security Technology and IT.\n\nSpecialized facilities: Lead design strategy for labs, controlled spaces, security operations centers, and other high-security environments.\n\nVendors and cost: Manage designers, integrators, and manufacturers for quality, price, and lifecycle performance.\n\nDesign data and tools: Own drawings, building models, and as-built records, and use Claude and automation to speed up design review and documentation.\n\nYou may be a good fit if you\n\nHave 10+ years leading physical security design, engineering, or construction, including standards development and multi-site programs.\n\nHave owned the security scope of complex build-outs from concept through commissioning.\n\nHave planned and delivered a major upgrade of security systems across several sites while they stayed in operation.\n\nHave built the business case for a multi-million-dollar capital program, won executive approval, and delivered against it.\n\nHave deep expertise in access control, video, intrusion detection, integrated platforms, and CPTED.\n\nHave worked closely with real estate, architects, contractors, and landlords, and influenced decisions before they were final.\n\nHave managed designers, integrators, and general contractors, and challenged scope and pricing.\n\nHave led multidisciplinary teams of designers, engineers, and project managers, and can influence without direct authority.\n\nAre willing to travel to project sites as needed.\n\nStrong candidates may have\n\nExperience with hyperscale technology companies or international portfolios with different building codes.\n\nExperience consolidating access control, video, and intrusion systems onto…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-16T19:37:20+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008"
+    },
+    {
+      "id": "7ed532476e2209e4",
+      "title": "Product Policy Manager, Customer Engagement",
+      "company": "Anthropic",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Escalations: how urgent or disputed customer issues reach the right decision-maker, and how we get to an answer quickly",
+        "Contract requirements: how we review and respond when a customer asks for bespoke Safeguards terms in its agreement",
+        "Policy clarifications: how account teams and customers ask how our policies apply to a specific situation, and how we give clear, consistent answers",
+        "Customer education: how we help customers understand our policies, the reasons behind them, and how to use Claude within them",
+        "Insights: how we use data on what customers ask for to show policy owners where a policy needs to be clarified or updated",
+        "Build the program and run it day to day, including a standard process for taking in and reviewing escalations and policy clarification requests from Go-to-Market, clear decision rights, and a central record of every decision"
+      ],
+      "qualifications": [
+        "Have a strong understanding of safety and risk, and have made safety or risk policy decisions that affected customers",
+        "Experience running an escalations, policy support, or deal review process, such as a deal desk",
+        "Experience representing a company in front of senior customers, such as in executive briefings or contract negotiations",
+        "Experience setting up request tracking, data requests, or workflow tools with the help of Claude"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAnthropic's Safeguards organization builds the policies, evaluations, and enforcement systems that define and hold the limits on how Claude can be used. As more customers build on Claude, they have questions about what our policies allow, issues they need to escalate, and contract requirements that differ from our standard terms.\n\nWe're looking for someone to build and manage the program that handles this work, in partnership with our Go-to-Market teams. The program covers five main areas:\n\nEscalations: how urgent or disputed customer issues reach the right decision-maker, and how we get to an answer quickly\n\nContract requirements: how we review and respond when a customer asks for bespoke Safeguards terms in its agreement\n\nPolicy clarifications: how account teams and customers ask how our policies apply to a specific situation, and how we give clear, consistent answers\n\nCustomer education: how we help customers understand our policies, the reasons behind them, and how to use Claude within them\n\nInsights: how we use data on what customers ask for to show policy owners where a policy needs to be clarified or updated\n\nAs a Product Policy Manager, Customer Engagement, you'll make sure that each request is reviewed consistently, reaches the right decision-maker, and gets a clear answer. When the same request keeps coming up, it's often a sign that a policy needs to be clearer, so you'll also turn what you see into insights that policy owners can act on. You'll work closely with Go-to-Market, Legal, Product, Enforcement, and policy experts across Safeguards.\n\nKey responsibilities\n\nBuild the program and run it day to day, including a standard process for taking in and reviewing escalations and policy clarification requests from Go-to-Market, clear decision rights, and a central record of every decision\n\nWork with Go-to-Market to prioritize requests by business need and urgency, and quickly resolve the ones that don't need a full review\n\nManage requests from start to finish: work out what the customer needs, assess the risk with input from policy experts, and write the recommendation for the decision-maker\n\nHandle escalations from account teams, often on a deadline: bring in the right people, get to a clear answer, and explain the reasoning\n\nWork with Legal and Sales on bespoke contract requirements, and keep our playbook of approved positions current\n\nClarify how our policies apply when account teams ask, and turn the recurring questions into guidance so those teams can answer them without escalating\n\nEducate customers about our policies and the reasoning behind them, through written guidance, training, and direct conversations, including executive meetings\n\nOwn the data on what customers and account teams ask for, and find the patterns, such as a question that keeps coming up or contract language that customers often ask to change\n\nBuild a feedback loop with policy owners: share insights regularly, recommend where a policy should be clarified or updated, and make sure the recommendations get a response\n\nMinimum qualifications\n\nHave a strong understanding of safety and risk, and have made safety or risk policy decisions that affected customers\n\nHave built a program or process from scratch that other teams relied on, and kept running it after launch, in a field such as trust and safety, risk, compliance, legal, or deal operations\n\nHave worked closely with legal teams, and with sales or partnerships teams, on customer requests, contracts, or deals\n\nCan write a clear recommendation that gives an executive what they need to decide, including the risks and the alternatives\n\nCan use data to find patterns, and get other teams to act on them\n\nCan explain a policy to customers at any level of seniority, and can say no in a way that keeps the relationship intact\n\nCan keep many requests moving at once without losing track of owners, deadlines, or conditions\n\nCan learn a technical product well enough to see what a customer is asking for and what it would put at risk\n\nAre motivated by preventing misuse while supporting legitimate customers\n\nPreferred qualifications\n\nExperience running…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-16T17:24:00+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509597008"
+    },
+    {
+      "id": "9d1ca9e5d345fce6",
+      "title": "Security Operations Specialist",
+      "company": "Wiz",
+      "location": "Tel Aviv",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Experience supporting physical security deployments during new site build-outs or office expansions.",
+        "Lead day-to-day physical security and SOC operations across Israel sites, directly managing outsourced vendor teams and SLAs.",
+        "Oversee operational uptime and daily administration of all site security systems (access control, CCTV, and visitor management).",
+        "Serve as the primary lead for on-site incident response, initial investigations, and routine emergency readiness drills."
+      ],
+      "qualifications": [
+        "1-3 years of experience in physical security operations or site security within a tech company or large enterprise environment.",
+        "Direct experience supervising security officers, SOC operators, and outsourced vendor teams.",
+        "Hands-on operational experience with enterprise Access Control Systems (ACS), CCTV/Video Management Systems (VMS), and visitor management tools.",
+        "Experience with specific enterprise security platforms.",
+        "Relevant security and management certification."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum qualifications:\n\n1-3 years of experience in physical security operations or site security within a tech company or large enterprise environment.\n\nDirect experience supervising security officers, SOC operators, and outsourced vendor teams.\n\nHands-on operational experience with enterprise Access Control Systems (ACS), CCTV/Video Management Systems (VMS), and visitor management tools.\n\nPreferred qualifications:\n\nExperience with specific enterprise security platforms.\n\nRelevant security and management certification.\n\nExperience supporting physical security deployments during new site build-outs or office expansions.\n\nAbout the job:\n\nWe're looking for a Physical Security Operations Lead to oversee the day-to-day execution of physical security across Wiz facilities in Israel. You will be responsible for supervising security and SOC personnel, monitoring vendor SLA compliance, ensuring security system availability, and enforcing operational protocols in alignment with Wiz's overall security strategy.\n\nJoin us in our mission to maintain a safe and secure environment for our exceptional Wizards.\n\nResponsibilities:\n\nLead day-to-day physical security and SOC operations across Israel sites, directly managing outsourced vendor teams and SLAs.\n\nOversee operational uptime and daily administration of all site security systems (access control, CCTV, and visitor management).\n\nServe as the primary lead for on-site incident response, initial investigations, and routine emergency readiness drills.\n\nApplicants must have the legal right to work in the country where the position is based,&nbsp; without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics.&nbsp;\n\nBy submitting your application, you acknowledge that Wiz will process your personal data in accordance with Wiz's Privacy Policy.",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-12-16T12:19:39+00:00",
+      "url": "https://www.wiz.io/careers/job/4718925006/:title?gh_jid=4718925006"
+    },
+    {
+      "id": "305956c33aa73b22",
+      "title": "Security Researcher",
+      "company": "Cohere",
+      "location": "Prague",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "DFIR",
+        "Malware Analysis",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Awareness of AI training routines (RL, SFT) and evaluation ecosystem (cyber benchmarks)",
+        "Strong technical curiosity and ability to independently drive deep investigations from idea to publication",
+        "Comfort working with modern infrastructures: cloud (AWS, GCP, Azure), containers/Kubernetes, git, CI/CD pipelines, and large-scale distributed systems",
+        "Proficiency in Python, Go, or similar languages for research tooling",
+        "Excellent communication and presentation skills, able to share complex findings clearly with both technical and business audiences",
+        "Bonus points for Published research, CVEs, or talks at major security conferences"
+      ],
+      "qualifications": [
+        "Hands-on experience in security research, reverse engineering, exploit development, threat intelligence, or security operations",
+        "Background in incident response or red teaming",
+        "Experience with LLMs or AI applied to security research.",
+        "Mentor and support less experienced researchers, helping grow the next generation of talent at Aisle"
+      ],
+      "summary": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is…",
+      "description": "Who are we?\n\nCohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.\n\nWe obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft.\n\nWe are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us!\n\nWhat we're looking for\n\nHands-on experience in security research, reverse engineering, exploit development, threat intelligence, or security operations\n\nAwareness of AI training routines (RL, SFT) and evaluation ecosystem (cyber benchmarks)\n\nStrong technical curiosity and ability to independently drive deep investigations from idea to publication\n\nComfort working with modern infrastructures: cloud (AWS, GCP, Azure), containers/Kubernetes, git, CI/CD pipelines, and large-scale distributed systems\n\nProficiency in Python, Go, or similar languages for research tooling\n\nExcellent communication and presentation skills, able to share complex findings clearly with both technical and business audiences\n\nBonus points for\n\nPublished research, CVEs, or talks at major security conferences\n\nBackground in incident response or red teaming\n\nExperience with LLMs or AI applied to security research.\n\nWhat you’ll do\n\nCreate and analyze realistic training environments and evaluation systems for AI post-training stage\n\nConduct cutting-edge research in intersection of AI and cybersecurity, software and system vulnerabilities, AI safety\n\nWork with our product and engineering teams to translate research into features, detections, and automated fixes\n\nActively engage with the security community: publish blogs, present at top conferences, and contribute open-source tools or research\n\nMentor and support less experienced researchers, helping grow the next generation of talent at Aisle\n\nFull-Time Employees at Cohere enjoy these Perks:\n\nA weekly lunch stipend of $75/£75 or equivalent in your local currency for lunch.\n\nFull health and dental benefits, including a separate budget for mental health.\n\nRRSP matching, 401K, Pension Scheme.\n\n100% Parental Leave top-up for up to 6 months, for either parent.\n\nAnnual enrichment benefits:\n\nArts & culture, fitness/wellness, quality time, and a workspace improvement credit.\n\nEducation & learning stipend for conferences, courses, and coaching.\n\n6 weeks of paid vacation (30 working days!)\n\nBudget for traveling to other offices if you are remote, plus an annual company offsite.\n\nHow and Where We Work:\n\nCohere is remote-friendly, but we also have offices in Toronto, London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul with more opening soon.\n\nFor those in the office: a daily lunch program, plenty of snacks, and regular community and social events.\n\nFor those not near an office: a co-working benefit so you can work alongside others in your city.\n\nEveryone receives a $500 home office stipend to set up your workspace properly.\n\nIf any of the above doesn’t line up exactly with your experience, we still encourage you to apply.\n\nWe strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, please submit an Accommodations Request Form , and we will work together to meet your needs.\n\nWe may use AI-enabled tools to screen and assess applicants against the criteria for this position. This helps our recruiters identify potentially qualified candidates, but it doesn't limit the applications our recruiters may review or consider.\n\nBeware of Scams: Cohere will never ask for payment or third-party services (e.g., CV writing) as part of our hiring process. All legitimate roles are listed on the Cohere careers page and LinkedIn only, with all communications from Cohere employees coming from an @cohere.com or @cw.cohere email alias. If jobs are viewed on other sites then please verify these through our official…",
+      "salary": "",
+      "source": "Cohere (Ashby)",
+      "publishedAt": "2026-12-16T11:13:25.058000+00:00",
+      "url": "https://jobs.ashbyhq.com/cohere/5260ff02-cbdb-4590-b0d3-d08705e22ae0"
+    },
+    {
+      "id": "d2a96e46f256a1bc",
+      "title": "Vulnerability Research Engineer",
+      "company": "Wiz",
+      "location": "Tel Aviv",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Strong software engineering and code-auditing skills across multiple languages (e.g., Python, Go, JavaScript , Java, or C/C++). with fluency in debugging, fuzzing, and triage tools.",
+        "Ability to drive research projects independently and collaborate effectively with cross-functional teams (Product, Engineering, Marketing).",
+        "A public security research profile, including conference presentations (e.g., Black Hat, DEF CON, OffensiveCon), published papers, or CVE credits.",
+        "Develop novel techniques and agentic workflows to advance AI-driven vulnerability research.",
+        "Build and benchmark AI systems focused on automated vulnerability discovery, validation, and exploitation.",
+        "Write high-quality, production-ready code to scale security automation and agentic frameworks."
+      ],
+      "qualifications": [
+        "6+ years of experience in Vulnerability Research, Application Security (AppSec), or Red Teaming, with a proven track record of real-world findings (e.g., CVEs or bug bounties)",
+        "Experience applying LLMs or agentic systems to security workflows and running rigorous, data-driven experiments to measure model performance.",
+        "Experience building LLM agent harnesses, orchestration loops, tool design, and managing context/token budgets.",
+        "Experience with program analysis (static analysis, taint tracking, symbolic execution) or designing statistical benchmarks to evaluate vulnerability detection."
+      ],
+      "summary": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of…",
+      "description": "Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google , meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.\n\nOur Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!\n\nMinimum Qualifications\n\n6+ years of experience in Vulnerability Research, Application Security (AppSec), or Red Teaming, with a proven track record of real-world findings (e.g., CVEs or bug bounties)\n\nStrong software engineering and code-auditing skills across multiple languages (e.g., Python, Go, JavaScript , Java, or C/C++). with fluency in debugging, fuzzing, and triage tools.\n\nExperience applying LLMs or agentic systems to security workflows and running rigorous, data-driven experiments to measure model performance.\n\nAbility to drive research projects independently and collaborate effectively with cross-functional teams (Product, Engineering, Marketing).\n\nPreferred Qualifications\n\nExperience building LLM agent harnesses, orchestration loops, tool design, and managing context/token budgets.\n\nExperience with program analysis (static analysis, taint tracking, symbolic execution) or designing statistical benchmarks to evaluate vulnerability detection.\n\nA public security research profile, including conference presentations (e.g., Black Hat, DEF CON, OffensiveCon), published papers, or CVE credits.\n\nAbout The Job\n\nWiz Research is the offensive security team that drives Wiz's product strategy and industry leadership through groundbreaking vulnerability discoveries. As a Vulnerability Research Engineer , you will join our team to define how vulnerability research is conducted in the AI era. You will sit at the intersection of offensive security, software engineering, and artificial intelligence, building advanced agentic systems that automate vulnerability discovery, validation, and exploitation. This role is ideal for a seasoned security expert who wants to apply rigorous experimentation to push the boundaries of AI-driven security tools and integrate research directly into scalable production capabilities.\n\nResponsibilities\n\nDevelop novel techniques and agentic workflows to advance AI-driven vulnerability research.\n\nBuild and benchmark AI systems focused on automated vulnerability discovery, validation, and exploitation.\n\nWrite high-quality, production-ready code to scale security automation and agentic frameworks.\n\nPartner with Product and Marketing teams to translate research breakthroughs into core product features and industry-leading publications.\n\n&nbsp;\n\nApplicants must have the legal right to work in the country where the position is based,&nbsp; without the need for visa sponsorship. This role does not offer visa sponsorship .\n\nWiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics.&nbsp;\n\nBy submitting your application, you acknowledge that Wiz will process your personal data in accordance with Wiz's Privacy Policy.",
+      "salary": "",
+      "source": "Wiz (Greenhouse)",
+      "publishedAt": "2026-12-16T08:26:38+00:00",
+      "url": "https://www.wiz.io/careers/job/4717435006/:title?gh_jid=4717435006"
+    },
+    {
+      "id": "0051e6636e367e99",
+      "title": "Sr Cybersecurity Manager",
+      "company": "GuideWell",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Proactively identifies, implements and manages process improvements and agile solutions within functional area.",
+        "Leads cross-functional discussions/initiatives to anticipate and mitigate issues and achieve required outcomes within required timeframes.",
+        "Sets, articulates and oversees achievement of goals for multiple work units/sub-units/functions.",
+        "Responsible for direct oversight of staff, tactical execution and implementation of operational plans.",
+        "Prepares thorough and articulate executive summaries for senior leadership so that subsequent questions are not required.",
+        "Influences, interacts and makes decisions impacting across assigned disciplines, capabilities, services, technologies, domains or systems."
+      ],
+      "qualifications": [
+        "Provides subject-matter-expertise and management across many technical disciplines, capabilities, services, technologies, domains or systems.",
+        "4+ years related work experience",
+        "3+ years direct supervisory/management experience",
+        "Related Bachelor’s degree or additional related equivalent work experience IT related field",
+        "Strong knowledge of and experience with SDLC"
+      ],
+      "summary": "All of our team members and contributors are expected to deliver results with accountability while collaborating seamlessly across boundaries. They embrace change with resilience, staying curious and learning continuously in a rapidly evolving landscape. Grounded in business understanding and comfortable with AI and…",
+      "description": "All of our team members and contributors are expected to deliver results with accountability while collaborating seamlessly across boundaries. They embrace change with resilience, staying curious and learning continuously in a rapidly evolving landscape. Grounded in business understanding and comfortable with AI and digital tools, they solve problems with critical thinking and creativity. Above all, they are driven to serve—ensuring their work creates meaningful impact for members and the community we support.\n\nFor leadership roles, we seek individuals who think critically, embrace a future-focused mindset, and bring intentional perspective to their work —whether managing people, leading projects, or guiding teams. Our ideal candidates operate across matrix environments, applying systems thinking and evidence-based decision-making to drive sustainable results with economic discipline. We value those who lead change with courage and conviction, building trust across teams, and orchestrating both human and AI capabilities to amplify impact. Across all roles - managing direct reports, leading projects, or advancing individual expertise - they cultivate resources, strengthen capabilities, and create conditions for people and work to thrive. Above all, they are committed to building durable value—decisions and actions today that compound organizational strength tomorrow.\n\nJob Summary\n\nThe Senior Cybersecurity Manager is accountable for communicating, planning and providing leadership to their assigned team which includes management across many technical disciplines, capabilities, services, technologies, domains or systems. Senior Cybersecurity Managers may manage other people managers and are relied upon to provide leadership coaching to other managers when necessary. Senior Cybersecurity Managers provide direction to project and functional resources within and outside their reporting structure, gather, support and develop the resources needed to execute the plan, champion the tactical direction of work and remove barriers within their sphere of influence. The Cybersecurity Manager leads cross function initiatives and is relied upon to anticipate and mitigate cross functional issues. The Senior Cybersecurity Manager provides input into organizational strategy by providing subject matter expertise and thorough, articulate executive summaries to senior IT leadership. The Senior Cybersecurity Manager is accountable for performance management and salary administration for their team as well as assisting with career development planning, coaching, training and teambuilding.\n\nWhat You Will Be Doing\n\nProvides subject-matter-expertise and management across many technical disciplines, capabilities, services, technologies, domains or systems.\n\nProactively identifies, implements and manages process improvements and agile solutions within functional area.\n\nLeads cross-functional discussions/initiatives to anticipate and mitigate issues and achieve required outcomes within required timeframes.\n\nSets, articulates and oversees achievement of goals for multiple work units/sub-units/functions.\n\nResponsible for direct oversight of staff, tactical execution and implementation of operational plans.\n\nProvides thorough subject matter expertise across several technical capabilities/disciplines/systems/services/domains and provides input and recommendations into enterprise strategy typically through providing subject matter expertise to IT Director or higher.\n\nPrepares thorough and articulate executive summaries for senior leadership so that subsequent questions are not required.\n\nInfluences, interacts and makes decisions impacting across assigned disciplines, capabilities, services, technologies, domains or systems.\n\nEnsures adherence to practices, procedures, precedents, policy and senior leadership direction.\n\nTracks and ensures that expenses fall within budget.\n\nHighly refined communication skills including ability to negotiate, build consensus, clearly articulate to technical and non-technical audiences, communicate difficult messages in a professional and productive manner, excellent presentation and facilitation competence and ability to represent IT as a leader in cross-functional discussions/initiatives\n\nWhat We Require\n\n4+ years related work experience\n\n3+ years direct supervisory/management experience\n\nRelated Bachelor’s degree or additional related equivalent work experience IT related field\n\nRequired Licenses and…",
+      "salary": "USD 141,700–230,200",
+      "source": "Himalayas",
+      "publishedAt": "2026-12-16T02:49:36+00:00",
+      "url": "https://himalayas.app/companies/guidewell/jobs/sr-cybersecurity-manager?utm_source=api"
+    }
+  ]
+}

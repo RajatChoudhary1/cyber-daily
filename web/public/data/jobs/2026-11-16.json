@@ -1,0 +1,352 @@
+{
+  "date": "2026-11-16",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 7,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 3,
+      "edr": 0,
+      "others": 4
+    },
+    "countsByRegion": {
+      "India": 2,
+      "Dubai / UAE": 0,
+      "Europe": 2,
+      "Outside / Global": 3
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        3
+      ],
+      [
+        "IAM / Zero Trust Engineer",
+        2
+      ],
+      [
+        "Vulnerability / Security Researcher",
+        1
+      ],
+      [
+        "Security Architect",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "IAM / Zero Trust",
+        5
+      ],
+      [
+        "Rust/C++",
+        4
+      ],
+      [
+        "AppSec",
+        2
+      ],
+      [
+        "Go",
+        1
+      ],
+      [
+        "DFIR",
+        1
+      ],
+      [
+        "LLM / GenAI",
+        1
+      ],
+      [
+        "Penetration Testing",
+        1
+      ],
+      [
+        "CrowdStrike",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Zscaler",
+        3
+      ],
+      [
+        "Anthropic",
+        1
+      ],
+      [
+        "Black Duck",
+        1
+      ],
+      [
+        "Cloudflare",
+        1
+      ],
+      [
+        "Okta",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic Careers (Greenhouse)",
+      "Black Duck (Greenhouse)",
+      "Cloudflare Careers (Greenhouse)",
+      "Okta Careers (Greenhouse)",
+      "Zscaler Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "6b5f26905eacc0b0",
+      "title": "Research Engineer, AI Monitoring",
+      "company": "Anthropic",
+      "location": "London, UK",
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Vulnerability / Security Researcher",
+      "skills": [
+        "Go"
+      ],
+      "responsibilities": [
+        "Design, train, and evaluate classifiers that detect unsafe agent actions in real time, owning pieces such as prompted models, trained classifiers, or probes on model internals",
+        "Deploy, tune and operate these classifiers in the critical path of internal agents, RL training, and evaluations, and own their accuracy, reliability, latency, cost, and failure behaviour",
+        "Build the datasets, labelling pipelines, and evaluations that allow us to measure and improve our classifiers and harm taxonomies",
+        "Partner with red teaming colleagues to stress-test our classifiers, and harden them against what they find",
+        "Work with the teams whose agents, environments, and evaluations we run on, so that false positives get fixed quickly without weakening protection"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nOur team builds, tests, deploys, and monitors the classifiers that block internal agents from taking dangerous actions. These classifiers run across RL, evals, and internal deployments, and are designed to catch things like sandbox escape attempts or exfiltration of sensitive data.\n\nWhen a classifier flags an action, it can block the action before the tool call runs, end the task, and alert a human . This is one layer of a defence-in-depth with several layers that reinforce each other: what our classifiers flag feeds into offline monitoring, and the findings from that go back into better classifiers and safer environment design.\n\nThe work combines research and production engineering:\n\nThe research problem is building high recall and high precision classifiers to catch rare, novel, and sometimes adversarial behaviour. There are also several narrow research questions to answer - for example, how to deploy safety classifiers inside training environments without incentivising models to evade them. Some research also builds on the multi-stage designs described in our work on Claude Code auto mode and Constitutional Classifiers .\n\nThe engineering problem is shipping these classifiers into the critical path of research and product work. These classifiers need to cover a huge volume of traffic while operating within cost, latency and availability constraints.\n\nDay to day, much of our work is done with Claude: you'll direct agents to run experiments and ship code, and review what they produce. That moves the hard part of the job towards deciding what to do and in what order. Additionally, organisation, communication, and prioritisation skills matter a great deal as our classifiers sit in the path of many other teams' work.\n\nKey responsibilities\n\nDesign, train, and evaluate classifiers that detect unsafe agent actions in real time, owning pieces such as prompted models, trained classifiers, or probes on model internals\n\nDeploy, tune and operate these classifiers in the critical path of internal agents, RL training…",
+      "salary": "",
+      "source": "Anthropic Careers (Greenhouse)",
+      "publishedAt": "2026-11-16T21:28:41+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477416008",
+      "regions": [
+        "Europe"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Discovers zero-day or complex software flaws, analyzes patch diffs, and publishes advisories or detection guidance."
+    },
+    {
+      "id": "f08cc7d7ee8ba143",
+      "title": "Lead Product Security",
+      "company": "Black Duck",
+      "location": "Remote - Canada",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [
+        "ai-security"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "DFIR",
+        "LLM / GenAI",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead security architecture and design reviews for Black Duck SCA, Coverity, and adjacent product lines, delivering actionable feedback before implementation begins.",
+        "Contribute to the threat modeling methodology and help scale its adoption: coach engineers to run their own models and review outputs, rather than serving as the sole modeler.",
+        "Define security requirements, design gates, and product security baselines that give engineering a testable definition of secure-by-default.",
+        "Build and measure the secure development lifecycle across SCA, SAST, secret scanning (GitGuardian), dependency hygiene, and build pipeline integrity.",
+        "Perform deep secure code review on high-risk areas including authentication, authorization, cryptography, secrets handling, and input validation.",
+        "Secure the product supply chain and release process, including SBOM generation and the integrity of build and distribution artifacts."
+      ],
+      "qualifications": [
+        "Mentor engineers and less experienced security staff on secure design, secure code review, and threat modeling, growing capability across the organization rather than absorbing the work.",
+        "Bachelor’s degree in Computer Science, Information Security, Information Technology, or equivalent practical experience.",
+        "8+ years of experience in product security, application security, or software security engineering, with hands-on depth in secure design review, threat modeling, and secure code review.",
+        "Demonstrated experience building or running a security champions program, developer enablement initiative, or equivalent effort that scaled security capability across engineering teams.",
+        "Working knowledge of application security tooling (SCA, SAST, DAST, secret scanning), the vulnerability classes each detects, and where each produces false positives."
+      ],
+      "summary": "Black Duck Software, Inc. helps organizations build secure, high-quality software, minimizing risks while maximizing speed and productivity. Black Duck, a recognized pioneer in application security, provides SAST, SCA, and DAST solutions that enable teams to quickly find and fix vulnerabilities and defects in…",
+      "description": "Black Duck Software, Inc. helps organizations build secure, high-quality software, minimizing risks while maximizing speed and productivity. Black Duck, a recognized pioneer in application security, provides SAST, SCA, and DAST solutions that enable teams to quickly find and fix vulnerabilities and defects in proprietary code, open source components, and application behavior. With a combination of industry-leading tools, services, and expertise, only Black Duck helps organizations maximize security and quality in DevSecOps and throughout the software development life cycle.\n\nLead Product Security\n\nJob Title:  Lead Product Security\n\nReports to (Direct Title):  Director of Security Operations\n\nDepartment:  Cybersecurity\n\nPosition Summary\n\nThe Lead Product Security is the senior technical authority for how security is designed into Black Duck products. Operating with broad autonomy under general guidance, the role will lead secure architecture and design reviews, contribute to the threat modeling methodology, and set the standards and design gates that define what secure-by-default means for our engineering teams. A core part of the role is scaling security capability rather than absorbing security work: the role will help mature and evolve the Security Champions program, mentor engineers and less experienced security staff, and build the enablement content that lets product teams reason about security themselves. The Lead Product Security will also drive deep secure code review in high-risk areas, support external security assessments, partner with PSIRT on product vulnerability response, and measure product security maturity to guide a prioritized improvement roadmap.\n\nEssential Functions/Responsibilities\n\nLead security architecture and design reviews for Black Duck SCA, Coverity, and adjacent product lines, delivering actionable feedback before implementation begins.\n\nContribute to the threat modeling methodology and help scale its adoption: coach engineers to run their own models and review outputs, rather than serving as the sole modeler.\n\nDefine security requirements, design gates, and product security baselines that give engineering a testable definition of secure-by-default.\n\nBuild and measure the secure development lifecycle across SCA, SAST, secret scanning (GitGuardian), dependency hygiene, and build pipeline integrity.\n\nPerform deep secure code review on high-risk areas including authentication, authorization, cryptography, secrets handling, and input validation.\n\nSecure the product supply chain and release process, including SBOM generation and the integrity of build and distribution artifacts.\n\nHelp mature and evolve the Security Champions program: recruit champions across product teams, grow the training and enablement curriculum, run office hours, and report on participation and outcomes.\n\nMentor engineers and less experienced security staff on secure design, secure code review, and threat modeling, growing capability across the organization rather than absorbing the work.\n\nAssist with the scoping and coordination of penetration tests and third-party security assessments; triage findings and drive remediation to closure with engineering owners.\n\nPartner with PSIRT on triage and fix coordination for internally discovered and externally reported product vulnerabilities, feeding root causes back into design and SDLC controls.\n\nMeasure product security maturity using BSIMM or SAMM style assessment and drive a prioritized improvement roadmap.\n\nSupport EU Cyber Resilience Act secure-by-design and vulnerability handling obligations with the technical evidence and process changes engineering needs.\n\nProvide technical subject matter expertise on customer security questionnaires, audit requests, and security escalations, drafting accurate answers, gathering evidence from engineering, and building a reusable knowledge base of vetted responses.\n\nSupport incident response for issues that touch product code, build systems, or product infrastructure, contributing product-specific context and remediation guidance.\n\nLead discrete workstreams within larger product security initiatives, track milestones in Jira, and provide technical input into application security tooling evaluations and POCs.\n\nOther tasks and activities as assigned.\n\nRequired Education/Experience & Skills\n\nAwareness of AI and LLM security risks such as prompt injection, sensitive data exposure, and the OWASP Top 10 for LLM Applications.\n\nBachelor’s…",
+      "salary": "",
+      "source": "Black Duck (Greenhouse)",
+      "publishedAt": "2026-11-16T20:41:31+00:00",
+      "url": "https://job-boards.greenhouse.io/blackduck/jobs/5287108008"
+    },
+    {
+      "id": "c390231f0f2df58f",
+      "title": "Staff Security Engineer (Identity & Access Systems)",
+      "company": "Zscaler",
+      "location": "Santa Clara, California, USA",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Architect and scale secure authentication and authorization mechanisms for distributed services, microservices, API clients, and cloud workloads across our Zero Trust ecosystem",
+        "Establish and operate end-to-end Non-Human Identity (NHI) governance workflows—including automated onboarding, secret rotation, dependency tracking, and decommissioning for Server-to-Server (S2S) clients",
+        "Design and maintain real-time observability pipelines, telemetry dashboards (e.g., Grafana), and alerting strategies to monitor authentication health, rate limits, and access anomalies",
+        "Drive infrastructure automation and secret orchestration by integrating modern standards (OAuth 2.0, mTLS, SPIFFE/SPIRE) into CI/CD pipelines and developer self-service tooling",
+        "Provide cross-functional technical leadership, collaborating closely with platform infrastructure, IT, and software engineering teams to embed security guardrails without impeding deployment velocity"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Staff Security Engineer (Identity & Access Systems) to join our team. This is a Hybrid (San Jose, CA – 3 days/week in office) role, reporting to the Senior Director, Security Compliance in the Exposure Management & Security Operations / Technology Risk & Compliance department. We are seeking an experienced Staff Security Engineer to architect, scale, and govern our workload trust and access systems across our cloud-native Zero Trust ecosystem. In this role, you will lead the technical strategy for non-human identity (NHI) lifecycle management, establish real-time telemetry and observability pipelines, and automate service-to-service access controls to ensure robust enterprise security with developer-friendly velocity.\n\nWhat you’ll do (Role Expectations)\n\nArchitect and scale secure authentication and authorization mechanisms for distributed services, microservices, API clients, and cloud workloads across our Zero Trust ecosystem\n\nEstablish and operate end-to-end Non-Human Identity (NHI) governance workflows—including automated onboarding, secret rotation, dependency tracking, and decommissioning for Server-to-Server (S2S) clients\n\nDesign and maintain real-time observability pipelines, telemetry dashboards (e.g., Grafana), and alerting strategies to monitor authentication health, rate…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-16T17:42:58+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263590007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "77f477196a42c757",
+      "title": "Principal Software Engineer, Identity & Access Management",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "workMode": "Hybrid",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "skills": [
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Architecture & strategy: Set the technical direction and delivery strategy for IAM, connecting customer needs with architectural decisions and practical, incremental investments.",
+        "Technical leadership & delivery: Lead complex initiatives across engineering teams, resolve ambiguity, build agreement on tradeoffs, and carry decisions through implementation and production rollout.",
+        "Hands-on engineering: Design, build, and debug critical authentication and authorization services, including safe migrations and backward-compatible API changes.",
+        "Security & reliability: Partner with Security to strengthen threat models and tenant isolation. Guide reliability improvements through observability, incident learning, and resilient system design.",
+        "Mentorship & engineering judgment: Develop senior and staff engineers through design collaboration, code reviews, and clear technical decisions."
+      ],
+      "summary": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and…",
+      "description": "About Us\n\nAt Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n\nAt Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n\nAbout the Role\n\nCloudflare runs one of the world's largest networks, and every API call that configures it, from any customer, integration, or internal service, starts by proving who is calling and what they're allowed to do. The IAM team owns the authentication and authorization systems behind that: the identity layer of the Control Plane operating at global scale. Our surface spans things like login and SSO, OAuth and API tokens, account membership, roles and permissions, and SCIM provisioning.\n\nWe’re hiring a hands-on Principal Engineer to shape the technical direction of Cloudflare’s IAM platform and lead complex initiatives across teams. You’ll work from architecture through production code and rollout, evolving services under live traffic to deliver new customer capabilities, greater scale, edge-native execution, and support for data…",
+      "salary": "",
+      "source": "Cloudflare Careers (Greenhouse)",
+      "publishedAt": "2026-11-16T16:14:50+00:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8383577?gh_jid=8383577",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts."
+    },
+    {
+      "id": "7531ad7ef0eb5fbf",
+      "title": "Architect, Software Development",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Security Architect",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Architect and engineer high-performance software subsystems and microservices that deliver extensible, secure, and reliable APIs with 99.999% uptime across service modules",
+        "Design and extend scalable in-house APIs, client-side code, and gateways interfacing with external RESTful, gRPC, and SDK services",
+        "Partner cross-functionally with Product Management, engineering peers, and customers to translate complex business needs into responsive, enterprise-grade endpoints and interfaces",
+        "Champion a rigorous DevOps culture by driving continuous integration, automated testing, provisioning, operational readiness, and deployment workflows",
+        "Set the long-term technical vision and architectural standards across product lines, providing technical mentorship and solving complex engineering challenges"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole &nbsp;\n\nWe are looking for a Sr. Principal Engineer / Architect role to join our team. This is a Bangalore Hybrid role, reporting to the VP, Software Development Engineering in the Zero Trust Exchange department. In this pivotal role, you will define and drive the multi-year architectural vision for the backend and API platforms powering the Zscaler Zero Trust Exchange at massive global scale. Combining hands-on system design with cross-org technical leadership, you will architect cloud-native microservices, unified API gateways, and resilient subsystems engineered for 99.999% availability.\n\nWhat you’ll do (Role Expectations)\n\nArchitect and engineer high-performance software subsystems and microservices that deliver extensible, secure, and reliable APIs with 99.999% uptime across service modules\n\nDesign and extend scalable in-house APIs, client-side code, and gateways interfacing with external RESTful, gRPC, and SDK services\n\nPartner cross-functionally with Product Management, engineering peers, and customers to translate complex business needs into responsive, enterprise-grade endpoints and interfaces\n\nChampion a rigorous DevOps culture by driving continuous integration, automated testing, provisioning, operational readiness, and deployment workflows\n\nSet the long-term technical vision and architectural…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-16T15:44:33+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278551007",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Defines enterprise-wide security blueprints, defensive reference architectures, and cross-platform cryptographic or network controls."
+    },
+    {
+      "id": "a528bb060c6058ae",
+      "title": "Senior Software Engineer - Core Identity (Auth0)",
+      "company": "Okta",
+      "location": "Dublin",
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Join a fast paced and agile team spread remotely across Central Europe and US or Canada EST.",
+        "Build innovative features and standards that extend the capabilities of Auth0’s platform to help organizations securely innovate around the world.",
+        "Take ownership of the technical quality, security, reliability, and scalability of our systems. You'll drive architectural improvements and advocate for engineering best practices.",
+        "Use AI tools and practices across the development lifecycle and help the team keep improving how we use them.",
+        "Work in a highly collaborative and cross-functional environment, working with talented engineers and partners across Product, Security, Design, Architecture and QA to deliver features that delight our customers."
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nGet to know Okta\n\nOkta is The World’s Identity Company. We free everyone to safely use any technology—anywhere, on any device or app. Our Workforce and Customer Identity Clouds enable secure yet flexible access, authentication, and automation that transforms how people move through the digital world, putting Identity at the heart of business security and growth.\n\nAt Okta, we celebrate a variety of perspectives and experiences. We are not looking for someone who checks every single box - we’re looking for lifelong learners and people who can make us better with their unique experiences.\n\nJoin our team! We’re building a world where Identity belongs to you.\n\nThe Product\n\nAuth0 is a developer-friendly identity platform that simplifies authentication and authorization for applications.Designed by developers for developers, we make access to applications safe, secure, and seamless for the more than 100 million daily logins around the world. Our modern approach to identity enables this Tier-Ø global service to deliver convenience, privacy, and security so customers can focus on innovation. Know more about our product at https://auth0.com/ .\n\nThe Core Identity organization\n\nCore Identity is the Auth0 Engineering organization entrusted with the very heart of our platform: the authentication pipeline, user sessions, and the foundational concepts the rest of the product is built on. We are also the stewards of the platform’s technical health, performance, and efficiency. We are hiring for the Protocols team. The team owns and builds the core authentication and authorization protocols at Auth0, which carry millions of logins every day for customers around the world, and we are also building the protocols that will power the agentic era.\n\nThe Role\n\nThis is an opportunity to solve complex distributed systems challenges at a global scale. As a Senior Software…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-11-16T10:53:18+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8382952?gh_jid=8382952",
+      "regions": [
+        "Europe"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts."
+    },
+    {
+      "id": "b3175ac01baecac7",
+      "title": "Staff Security Researcher, Exposure Management",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "Rust/C++",
+        "CrowdStrike",
+        "AppSec",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Make mapping and data modeling changes yourself, and review other people's research and mapping work",
+        "You thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful.",
+        "You are a problem-solver. You love running towards the challenges because you are laser-focused on finding the solution, knowing that solving the hard problems delivers the biggest impact.",
+        "You are a learner. You have a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose.",
+        "Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Staff Security Researcher, Exposure Management to join our team. This is a remote role based in India, reporting to the Director, Software Development Engineering in the Exposure Management & Security Operations department. You will own research for exposure management data sources. For each source, you'll work out what data the vendor offers, what it means, what use cases can be delivered, how it changes over time and how it should flow into our platform. You'll turn that into specs and make the mapping and modeling changes yourself. You'll also judge whether the results our platform produces are accurate and valuable to a security team.\n\nWhat you’ll do (Role Expectations)\n\nResearch exposure management data sources in depth: vulnerability management (Qualys, Tenable, Rapid7, CrowdStrike, Microsoft Defender), cloud security (Wiz and similar), attack surface management, application security scanners and CMDB. Learn each vendor's APIs, data, licensing tiers and quirks and suggest use cases\n\nWrite specs, design recommendations and decision documents that engineering can build from. Cover which data to collect, how to collect and represent it, how assets and findings are tracked across scans, fixes and reopens, and what a change means for existing customers\n\nMake mapping and data modeling…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-16T03:00:18+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267720007",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "date": "2026-10-29",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 1,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 1,
+      "edr": 0,
+      "others": 0
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 1
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Python",
+        1
+      ],
+      [
+        "Rust/C++",
+        1
+      ],
+      [
+        "Terraform",
+        1
+      ],
+      [
+        "IAM / Zero Trust",
+        1
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "1Password",
+        1
+      ]
+    ],
+    "sources": [
+      "1Password (Ashby)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "db273ed399142b84",
+      "title": "Senior IT Engineer, Identity and Access Management",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "Terraform",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Administer Okta or a comparable Identity Provider (IdP), such as Microsoft Entra ID, in a production environment.",
+        "Apply identity protocols including Security Assertion Markup Language (SAML), OpenID Connect (OIDC), and System for Cross-domain Identity Management (SCIM) to connect applications.",
+        "Build integrations and automation using Representational State Transfer (REST) APIs and scripting languages such as Python and Bash.",
+        "Use infrastructure or configuration as code with Git-based workflows, including pull requests and code review.",
+        "Operate and improve Okta, including tenant configuration, policies, lifecycle management, and complex identity issues.",
+        "Lead IAM initiatives from concept through rollout, including role-based access control, access reviews, and onboarding and offboarding automation."
+      ],
+      "qualifications": [
+        "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing.",
+        "Bring substantial experience in a technical IT role, including experience in IT engineering or systems administration.",
+        "Demonstrate experience applying AI to accelerate or replace team workflows, while managing project timelines, risks, stakeholder communication, and organizational change.",
+        "Bring experience managing an IdP with Terraform, using 1Password Enterprise and Device Trust, or supporting Service Organization Control 2 (SOC 2), Sarbanes-Oxley (SOX), or ISO 27001 audits."
+      ],
+      "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our…",
+      "description": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing.\n\nAbout 1Password\n\nAt 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents work today. As one of the most loved brands in cybersecurity, we take a human-centric approach in everything from product strategy to user experience. Over 200,000 businesses, from Fortune 100 leaders to the world’s most innovative AI companies, trust 1Password to help their teams protect the secrets and credentials they need to do their best work.\n\nIf you're excited about the opportunity to contribute to the digital safety of millions, to work alongside a team of curious, driven individuals, and to solve hard problems in a fast-paced, dynamic environment, then we want to hear from you. Come join us and help shape a safer, simpler digital future.\n\nAs a Senior IT Engineer on the IT Engineering team, you’ll shape how identity and access work across 1Password. You’ll lead Identity and Access Management (IAM) initiatives, improve our Okta environment, and help expand Infrastructure as Code (IaC) and artificial intelligence (AI)-enabled workflows across IT. Your work will make secure access simpler and more reliable, helping advance 1Password’s mission to create a safer, simpler digital future for everyone.\n\nHow we’re using AI today\n\nOur Engineering, Product, and Design teams are thoughtfully integrating AI across the full software and product development lifecycle to move faster without sacrificing quality or security. In practice, that looks like engineers using AI-assisted coding tools to accelerate reviews and catch bugs earlier, product managers synthesizing user research at scale, and designers rapidly prototyping and iterating with AI-generated mockups. We approach AI the same way we approach security: with clear principles, human accountability at every consequential decision point, and rigorous evaluation before anything ships to customers.\n\nThis is a remote opportunity within Canada and the US.\n\nWhat we're looking for:\n\n• Bring substantial experience in a technical IT role, including experience in IT engineering or systems administration.\n\n• Administer Okta or a comparable Identity Provider (IdP), such as Microsoft Entra ID, in a production environment.\n\n• Apply identity protocols including Security Assertion Markup Language (SAML), OpenID Connect (OIDC), and System for Cross-domain Identity Management (SCIM) to connect applications.\n\n• Build integrations and automation using Representational State Transfer (REST) APIs and scripting languages such as Python and Bash.\n\n• Use infrastructure or configuration as code with Git-based workflows, including pull requests and code review.\n\n• Demonstrate experience applying AI to accelerate or replace team workflows, while managing project timelines, risks, stakeholder communication, and organizational change.\n\n• Bring experience managing an IdP with Terraform, using 1Password Enterprise and Device Trust, or supporting Service Organization Control 2 (SOC 2), Sarbanes-Oxley (SOX), or ISO 27001 audits.\n\nWhat you can expect:\n\n• Operate and improve Okta, including tenant configuration, policies, lifecycle management, and complex identity issues.\n\n• Lead IAM initiatives from concept through rollout, including role-based access control, access reviews, and onboarding and offboarding automation.\n\n• Build safeguards that make identity and access changes safer to deploy and easier to audit.\n\n• Design durable application integrations using SAML, OIDC, SCIM, and custom API work where needed.\n\n• Simplify access requests and employee lifecycle processes so secure workflows are also efficient workflows.\n\n• Partner with IT, Security, and Device Infrastructure teams to plan rollouts, manage risk, establish identity practices, and support audit and compliance work.\n\n• Participate in the on-call rotation and provide clear guidance on identity and access questions across 1Password.\n\nUSA-based roles…",
+      "salary": "",
+      "source": "1Password (Ashby)",
+      "publishedAt": "2026-10-29T17:31:39.723000+00:00",
+      "url": "https://jobs.ashbyhq.com/1password/c061444f-2053-4967-aeff-4b11f4a88713"
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 27,
+    "criticalCount": 6,
+    "cveCount": 7,
+    "topCves": [
+      "CVE-2026-142748",
+      "CVE-2026-136270",
+      "CVE-2026-23871",
+      "CVE-2026-52910",
+      "CVE-2026-145717",
+      "CVE-2026-144435",
+      "CVE-2026-131530"
+    ],
+    "topTags": [
+      [
+        "vulnerability",
+        17
+      ],
+      [
+        "patch",
+        10
+      ],
+      [
+        "zero-day",
+        7
+      ],
+      [
+        "cloud",
+        6
+      ],
+      [
+        "cisa-kev",
+        6
+      ],
+      [
+        "apt",
+        3
+      ],
+      [
+        "malware",
+        1
+      ],
+      [
+        "supply-chain",
+        1
+      ]
+    ],
+    "sources": [
+      "CISA KEV",
+      "Dark Reading",
+      "Krebs on Security",
+      "SANS ISC Diary",
+      "The Hacker News"
+    ],
+    "highlights": [
+      {
+        "title": "CVE-2026-23871: Meta Platforms WhatsApp — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-52910: Linux Kernel — Linux Kernel BPF Reuseport Race Condition Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+        "severity": "critical"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "a7de4049d7dbbf40",
+      "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-09T22:52:05+00:00",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+      "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "ea8321b9a2021a59",
+      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-09T21:14:07+00:00",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "73fb1886a0be06be",
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-09T18:20:17+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33592",
+      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW .",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "f012440ab6131411",
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-09T18:12:08+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33594",
+      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)? Everything in this diary assumes one thing about your setup. Your site sits behind a WAF, and the origin server only accepts requests that come through it. By origin, I mean the server that actually hosts the site. Anything that…",
+      "cves": [],
+      "tags": [
+        "cloud"
+      ],
+      "severity": "info"
+    },
+    {
+      "id": "be42a82a217addd4",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T17:28:54+00:00",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan…",
+      "cves": [],
+      "tags": [
+        "apt"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "d061c19104985d0a",
+      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-09T16:58:35+00:00",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "fe2405863c50d2a5",
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-09T15:41:45+00:00",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "180c455b0154719c",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T14:54:01+00:00",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the…",
+      "cves": [
+        "CVE-2026-136270"
+      ],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "6796bc275394c335",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T14:27:04+00:00",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the…",
+      "cves": [],
+      "tags": [
+        "malware"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "e0e092095812203b",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T12:40:00+00:00",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "a3b332fc22326edc",
+      "title": "CVE-2026-23871: Meta Platforms WhatsApp — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-09T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. Action: Apply mitigations in accordance with vendor instructions, ensuring…",
+      "cves": [
+        "CVE-2026-23871"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "268cfe077f0d2bb6",
+      "title": "CVE-2026-52910: Linux Kernel — Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-09T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution…",
+      "cves": [
+        "CVE-2026-52910"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "bd8e0cf490430743",
+      "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-09T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing…",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "1a8b7924e90e090e",
+      "title": "CVE-2026-145717: F5 BIG-IP APM — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-09T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code. Action…",
+      "cves": [
+        "CVE-2026-145717"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "dcd35a076e28f6c7",
+      "title": "CVE-2026-144435: F5 AI Guardrails and Red Team — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-09T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Action: Apply mitigations in accordance…",
+      "cves": [
+        "CVE-2026-144435"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "67d6d082c6fa7a70",
+      "title": "CVE-2026-131530: Cisco Secure Email Gateway — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-09T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the…",
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "bfb90c4e807ad617",
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T11:30:00+00:00",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "39733d752a9cdc23",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T11:26:24+00:00",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have…",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "vulnerability",
+        "cloud",
+        "patch"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "73e283f9ebc99267",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T11:07:42+00:00",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "apt",
+        "supply-chain"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "3afb3ea310795702",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T07:04:21+00:00",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in…",
+      "cves": [],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "26a85b116311b546",
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T06:42:54+00:00",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers…",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "tags": [
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "698cf4be909cc6dc",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T06:22:36+00:00",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "336e0ce7e8e4586e",
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T06:22:09+00:00",
+      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "c9cc78adb520ae5f",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-09T04:52:38+00:00",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the…",
+      "cves": [],
+      "tags": [
+        "ai-security",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "98c6614ec3e95d55",
+      "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-09T02:00:02+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33590",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "6f0082e300f13c51",
+      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-09T02:00:00+00:00",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+      "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+      "cves": [],
+      "tags": [
+        "breach",
+        "apt"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "84f11d4a2f91842a",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "source": "Krebs on Security",
+      "category": "investigations",
+      "publishedAt": "2026-12-09T00:42:14+00:00",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+      "cves": [],
+      "tags": [
+        "zero-day",
+        "vulnerability",
+        "cloud",
+        "patch"
+      ],
+      "severity": "medium"
+    }
+  ]
+}

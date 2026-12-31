@@ -1,0 +1,803 @@
+{
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 46,
+    "criticalCount": 12,
+    "cveCount": 18,
+    "topCves": [
+      "CVE-2017-10271",
+      "CVE-2026-152070",
+      "CVE-2026-152079",
+      "CVE-2026-146888",
+      "CVE-2026-146879",
+      "CVE-2026-146868",
+      "CVE-2026-146859",
+      "CVE-2026-146857",
+      "CVE-2026-155117",
+      "CVE-2026-155111",
+      "CVE-2026-155112",
+      "CVE-2026-154269"
+    ],
+    "topTags": [
+      [
+        "vulnerability",
+        28
+      ],
+      [
+        "patch",
+        14
+      ],
+      [
+        "cisa-kev",
+        12
+      ],
+      [
+        "zero-day",
+        11
+      ],
+      [
+        "cloud",
+        9
+      ],
+      [
+        "breach",
+        6
+      ],
+      [
+        "malware",
+        3
+      ],
+      [
+        "apt",
+        2
+      ]
+    ],
+    "sources": [
+      "BleepingComputer",
+      "CISA KEV",
+      "Dark Reading",
+      "Google Project Zero",
+      "SANS ISC Diary",
+      "SecurityWeek",
+      "The Hacker News",
+      "The Record"
+    ],
+    "highlights": [
+      {
+        "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+        "source": "Dark Reading",
+        "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-152070: Acronis Acronis Backup — Acronis Backup Improper Authorization Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-152079: Acronis Acronis Backup — Acronis Backup OS Command Injection Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+        "severity": "critical"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "442463ddeacacf90",
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-18T21:36:22+00:00",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "a4c35f7c7a6c5255",
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-18T20:11:56+00:00",
+      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "d7cddb018c40a7e4",
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-18T18:38:26+00:00",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud",
+        "patch",
+        "cisa-kev"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "dac1308081e24a48",
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "source": "The Record",
+      "category": "news",
+      "publishedAt": "2026-12-18T15:22:00+00:00",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+      "cves": [
+        "CVE-2017-10271"
+      ],
+      "tags": [
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "3445e4b24e1fa33c",
+      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "source": "The Record",
+      "category": "news",
+      "publishedAt": "2026-12-18T15:21:00+00:00",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+      "cves": [],
+      "tags": [
+        "breach"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "41cc5fcfd6c4ee71",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2026-12-18T15:00:10+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk",
+      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+      "cves": [],
+      "tags": [
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "dcee594f4384ac8a",
+      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-18T15:00:00+00:00",
+      "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+      "summary": "If your team can't report time to ownership, you need to build that metric.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "9c749735f2e51e68",
+      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "source": "SecurityWeek",
+      "category": "news",
+      "publishedAt": "2026-12-18T14:36:17+00:00",
+      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft",
+      "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "breach",
+        "cloud"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "51be87b8bad915dc",
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "source": "SecurityWeek",
+      "category": "news",
+      "publishedAt": "2026-12-18T14:31:09+00:00",
+      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach",
+      "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+      "cves": [],
+      "tags": [
+        "breach",
+        "apt"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "861696429a23a613",
+      "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+      "source": "The Record",
+      "category": "news",
+      "publishedAt": "2026-12-18T14:20:00+00:00",
+      "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+      "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
+      "cves": [],
+      "tags": [
+        "malware"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "eb8a037e5cb72018",
+      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-18T14:00:00+00:00",
+      "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+      "cves": [],
+      "tags": [
+        "supply-chain"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "7640e09d34fae145",
+      "title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "source": "SecurityWeek",
+      "category": "news",
+      "publishedAt": "2026-12-18T12:53:57+00:00",
+      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage",
+      "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+      "cves": [],
+      "tags": [
+        "cloud"
+      ],
+      "severity": "info"
+    },
+    {
+      "id": "b4eaabe692a5a644",
+      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+      "source": "SecurityWeek",
+      "category": "news",
+      "publishedAt": "2026-12-18T12:20:42+00:00",
+      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks",
+      "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "cc0805a8f1cfd995",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-18T12:02:23+00:00",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud",
+        "ai-security"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "6654a378387d726c",
+      "title": "CVE-2026-152070: Acronis Acronis Backup — Acronis Backup Improper Authorization Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-18T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage…",
+      "cves": [
+        "CVE-2026-152070"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "2f26141cfa7e3c67",
+      "title": "CVE-2026-152079: Acronis Acronis Backup — Acronis Backup OS Command Injection Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-18T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes)…",
+      "cves": [
+        "CVE-2026-152079"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "a3200764a33d8702",
+      "title": "CVE-2026-146888: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-18T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on…",
+      "cves": [
+        "CVE-2026-146888"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "30e033bbdea085dd",
+      "title": "CVE-2026-146879: Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-18T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in…",
+      "cves": [
+        "CVE-2026-146879"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "a84c2351724eaaad",
+      "title": "CVE-2026-146868: Mitel MiCollab and MiVoice — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-18T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code…",
+      "cves": [
+        "CVE-2026-146868"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "a112b6ca0efbb9cf",
+      "title": "CVE-2026-146859: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-18T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution…",
+      "cves": [
+        "CVE-2026-146859"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "18c636769c9bd54c",
+      "title": "CVE-2026-146857: Mitel MiCollab — Mitel MiCollab SQL Injection Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-18T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+      "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially…",
+      "cves": [
+        "CVE-2026-146857"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "dae41a0ed6439989",
+      "title": "CVE-2026-155117: Mitel MiCollab — Mitel MiCollab Untrusted Search Path Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-18T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with…",
+      "cves": [
+        "CVE-2026-155117"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch",
+        "supply-chain"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "6c5782325b1799e9",
+      "title": "CVE-2026-155111: Mitel MiCollab — Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-18T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+      "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server…",
+      "cves": [
+        "CVE-2026-155111"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "891c7a8b1a284fe5",
+      "title": "CVE-2026-155112: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-18T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the…",
+      "cves": [
+        "CVE-2026-155112"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "3a7f4d1ef95737ae",
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "source": "SecurityWeek",
+      "category": "news",
+      "publishedAt": "2026-12-18T11:41:57+00:00",
+      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks",
+      "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "cves": [],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "f2b31041d236f9a1",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-18T11:37:38+00:00",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and…",
+      "cves": [],
+      "tags": [
+        "malware",
+        "apt"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "2c99498adffc5182",
+      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "source": "The Record",
+      "category": "news",
+      "publishedAt": "2026-12-18T11:26:00+00:00",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+      "cves": [],
+      "tags": [
+        "breach"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "f820ea709164325d",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-18T11:25:19+00:00",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "b5d062c88caff7d0",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2026-12-18T11:24:48+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks",
+      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "cves": [],
+      "tags": [
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "45fe1c412d6498bc",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-18T11:13:35+00:00",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud",
+        "patch"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "d5f175c4d2b68581",
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "source": "SecurityWeek",
+      "category": "news",
+      "publishedAt": "2026-12-18T11:04:15+00:00",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack",
+      "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+      "cves": [
+        "CVE-2026-154269"
+      ],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "d105971ecc835274",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2026-12-18T10:20:40+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees",
+      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "cves": [],
+      "tags": [
+        "breach"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "1496a28f9cd5e789",
+      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+      "source": "The Record",
+      "category": "news",
+      "publishedAt": "2026-12-18T09:17:00+00:00",
+      "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+      "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "3a6f00abfe707ede",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2026-12-18T09:16:32+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "fa70bdf55ef2a28b",
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "source": "SecurityWeek",
+      "category": "news",
+      "publishedAt": "2026-12-18T09:12:30+00:00",
+      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november",
+      "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+      "cves": [
+        "CVE-2026-151754"
+      ],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "3ff130feac3d3404",
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "source": "SecurityWeek",
+      "category": "news",
+      "publishedAt": "2026-12-18T09:06:31+00:00",
+      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks",
+      "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "a7f4d78e53b2dc5d",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-18T08:56:08+00:00",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list…",
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "tags": [
+        "vulnerability",
+        "cloud",
+        "cisa-kev"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "c114c2875fad55be",
+      "title": "1Password links November security breach to fake job interview",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2026-12-18T08:13:51+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview",
+      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "cves": [],
+      "tags": [
+        "breach",
+        "malware"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "a60d341161c6b711",
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "source": "Google Project Zero",
+      "category": "research",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of…",
+      "cves": [
+        "CVE-2026-98432"
+      ],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "2bd2e75cb227c591",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-18T06:04:58+00:00",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "5a1980c1988ffc52",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-18T06:00:54+00:00",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "c2b894121577beff",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-18T05:21:43+00:00",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox…",
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "tags": [
+        "vulnerability",
+        "cloud",
+        "patch"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "725df4eb37f79e50",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-18T05:21:26+00:00",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of…",
+      "cves": [
+        "CVE-2026-152654"
+      ],
+      "tags": [
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "892bd56fb5533e90",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-18T05:18:19+00:00",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory…",
+      "cves": [
+        "CVE-2026-149556"
+      ],
+      "tags": [
+        "vulnerability",
+        "cloud",
+        "patch"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "5cc749aa93f8ddda",
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-18T03:05:10+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33640",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "91b78feda1ea927d",
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-18T01:04:20+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flooded with variations of the same message from senior…",
+      "cves": [],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "medium"
+    }
+  ]
+}

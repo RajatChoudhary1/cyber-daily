@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-22",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 2,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 0,
+      "edr": 0,
+      "others": 2
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 2,
+      "Outside / Global": 1
+    },
+    "topRoles": [
+      [
+        "Cybersecurity Engineer",
+        2
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        1
+      ],
+      [
+        "IAM / Zero Trust",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Okta",
+        1
+      ],
+      [
+        "Spyrosoft Ltd",
+        1
+      ]
+    ],
+    "sources": [
+      "Himalayas",
+      "Okta Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "7a5c3fc72426a342",
+      "title": "Senior Engineer, Core Service Interfaces (Auth0)",
+      "company": "Okta",
+      "location": "Dublin",
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Design and build developer-facing platform surfaces - APIs, MCP tools, CLI integrations, that hold up whether the caller is a developer or an agent",
+        "Own technical direction for key platform surfaces that make Auth0 consumable by agents",
+        "Drive cross-cutting technical decisions that keep our platform coherent and easy to build on",
+        "Operate peer-to-peer with tech leads across teams: own your work, unblock others, and raise the execution bar",
+        "Bring developer's empathy to everything you ship - you understand how developers consume APIs and you design accordingly"
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nGet to know the team\n\nThe Developer Platform team at Auth0 (an Okta company) owns the surfaces developers use to build with Auth0 - APIs, SDKs, CLIs, and the tooling that shapes how developers experience identity. Software is increasingly built by developers working alongside AI agents, and that shift raises the bar on every interface we ship: APIs have to be consumable by agents, tools have to be discoverable, and our platform has to hold up when an agent - not just a person, is the one calling it. We're looking for an engineer who already builds with those skills. We move fast, we own problems end-to-end, and we care deeply about the developer experience we put in front of people.\n\nThe opportunity\n\nWe're hiring a Staff Software Engineer to build the platform surfaces that developers and AI agents use to configure, extend, and interact with Auth0. You'll work at the intersection of API platform design, developer tooling, and emerging standards like MCP (Model Context Protocol). You'll take on ambiguous, high-leverage problems alongside a group of strong senior and staff engineers, and you'll have real influence over how our platform is built for a world where agents are first-class consumers.\n\nWhat you'll be doing\n\nDesign and build developer-facing platform surfaces - APIs, MCP tools, CLI integrations, that hold up whether the caller is a developer or an agent\n\nOwn technical direction for key platform surfaces that make Auth0 consumable by agents\n\nDrive cross-cutting technical decisions that keep our platform coherent and easy to build on\n\nOperate peer-to-peer with tech leads across teams: own your work, unblock others, and raise the execution bar\n\nBring developer's empathy to everything you ship - you understand how developers consume APIs and you design accordingly\n\nWhat you'll bring\n\n7+ years of software engineering experience, with…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-11-22T08:57:24+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8360107?gh_jid=8360107",
+      "regions": [
+        "Europe"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "b1f5b716d7ddd3a4",
+      "title": "Cybersecurity Technical Project Manager (RO)",
+      "company": "Spyrosoft Ltd",
+      "location": "Romania",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Strong stakeholder management and communication skills.",
+        "Ability to drive deliverables in highly regulated and compliance-driven environments.",
+        "Experience working with cybersecurity architects, engineering teams, governance bodies, and certification stakeholders.",
+        "Excellent English communication skills, both written and verbal.",
+        "Experience with Product Cybersecurity (PCS) Cases.",
+        "Knowledge of automotive software and system development processes."
+      ],
+      "qualifications": [
+        "Proven experience in Automotive Cybersecurity and/or Product Cybersecurity.",
+        "Strong knowledge of UNECE R155 and cybersecurity requirements related to Vehicle Type Approval (VTA).",
+        "Experience in a role combining cybersecurity expertise with technical project management, program management, or Epic Ownership.",
+        "Hands-on experience with cybersecurity risk identification, assessment, and mitigation.",
+        "Experience coordinating complex cybersecurity initiatives across multiple teams and organizational functions."
+      ],
+      "summary": "Tech Stack: Automotive Cybersecurity Product Cybersecurity Epic Ownership Product Cybersecurity (PCS) Cases Required Qualifications: Proven experience in Automotive Cybersecurity and/or Product Cybersecurity. Strong knowledge of UNECE R155 and cybersecurity requirements related to Vehicle Type Approval (VTA)…",
+      "description": "Tech Stack:\n\nAutomotive Cybersecurity\n\nProduct Cybersecurity\n\nEpic Ownership\n\nProduct Cybersecurity (PCS) Cases\n\nRequired Qualifications:\n\nProven experience in Automotive Cybersecurity and/or Product Cybersecurity.\n\nStrong knowledge of UNECE R155 and cybersecurity requirements related to Vehicle Type Approval (VTA).\n\nExperience in a role combining cybersecurity expertise with technical project management, program management, or Epic Ownership.\n\nHands-on experience with cybersecurity risk identification, assessment, and mitigation.\n\nExperience coordinating complex cybersecurity initiatives across multiple teams and organizational functions.\n\nStrong stakeholder management and communication skills.\n\nAbility to drive deliverables in highly regulated and compliance-driven environments.\n\nExperience working with cybersecurity architects, engineering teams, governance bodies, and certification stakeholders.\n\nExcellent English communication skills, both written and verbal.\n\nNice to Have:\n\nExperience with Product Cybersecurity (PCS) Cases.\n\nKnowledge of automotive software and system development processes.\n\nExperience supporting cybersecurity audits and certification activities.\n\nExperience in vehicle programs approaching production readiness and regulatory approval.\n\nFamiliarity with Agile / SAFe frameworks.\n\nProject Description:\n\nWe are looking for an experienced Cybersecurity Epic Owner / Technical Project Manager to lead cybersecurity activities within a major automotive platform program and support the successful achievement of UNECE R155 Vehicle Type Approval (VTA).\n\nThis role requires a strong combination of automotive cybersecurity expertise, technical leadership, project management, and stakeholder coordination.\n\nThe successful candidate will drive cybersecurity compliance activities, oversee the planning and execution of cybersecurity epics, and ensure all required evidence, documentation, and risk management activities are completed for certification and approval.\n\nOriginally posted on Himalayas",
+      "salary": "",
+      "source": "Himalayas",
+      "publishedAt": "2026-11-22T06:52:14+00:00",
+      "url": "https://himalayas.app/companies/spyrosoft-ltd/jobs/cybersecurity-technical-project-manager-ro?utm_source=api"
+    }
+  ]
+}

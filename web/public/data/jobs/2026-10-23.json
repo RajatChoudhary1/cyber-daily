@@ -1,0 +1,118 @@
+{
+  "date": "2026-10-23",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 1,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 1,
+      "edr": 0,
+      "others": 0
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 1
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Python",
+        1
+      ],
+      [
+        "DFIR",
+        1
+      ],
+      [
+        "Malware Analysis",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "Azure",
+        1
+      ],
+      [
+        "GCP",
+        1
+      ],
+      [
+        "Kubernetes",
+        1
+      ],
+      [
+        "Linux / Kernel",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Upwind Security",
+        1
+      ]
+    ],
+    "sources": [
+      "Himalayas"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "c5bf182b35105002",
+      "title": "Security Engineer - US",
+      "company": "Upwind Security",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "DFIR",
+        "Malware Analysis",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Assist in fine-tuning Upwind's detection and response mechanisms.",
+        "Support proactive reviews of customer environments to identify risks, exposed attack surfaces, and recommend improvements.",
+        "Lead and conduct in-depth security investigations — including supply chain, API, malware, and runtime attack scenarios — documenting outcomes and developing playbooks to enhance future detection and response.",
+        "Collaborate with Security Analysts, Research, and Backend teams to enhance detection quality.",
+        "Own the handling of complex or critical incidents escalated from Tier 1/2, including live, high-pressure engagements with customers.",
+        "Participate in recurring customer meetings, helping translate security findings into clear, actionable recommendations — and maintain composure when conversations get tense."
+      ],
+      "qualifications": [
+        "Solid, hands-on experience in cybersecurity, ideally from a leading cloud or cloud security company, with real-world exposure to cloud environments.",
+        "Strong working knowledge of detection engineering, incident response, and threat analysis, with the ability to explain attack techniques (supply chain, API, malware, runtime) in depth.",
+        "Hands-on experience with at least one major cloud platform (AWS, GCP, or Azure) and container technologies (Docker/Kubernetes).",
+        "Comfortable and hands-on with Linux; Windows knowledge is a plus.",
+        "Familiarity with networking fundamentals and scripting (Python/Bash)."
+      ],
+      "summary": "Description Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights…",
+      "description": "Description\n\nUpwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwind ensures end-to-end, cost-effective cloud infrastructure protection. At Upwind, you’ll have the opportunity to think creatively, explore new ideas, and use your skills to make a meaningful impact on our growth.\n\nWe are looking for a Security Engineer to join our MDR team as the founding U.S. member of the Security organization. In this role, you will be part of our security function, focusing on proactive reviews and providing advanced guidance to customers, while independently owning U.S.-hours coverage. This is an opportunity to bring deep cloud security expertise to a fast-growing team, working closely with analysts, researchers, and engineers — with a clear path toward technical or team leadership as the U.S. presence scales.\n\nResponsibilities\n\nAssist in fine-tuning Upwind's detection and response mechanisms.\n\nSupport proactive reviews of customer environments to identify risks, exposed attack surfaces, and recommend improvements.\n\nLead and conduct in-depth security investigations — including supply chain, API, malware, and runtime attack scenarios — documenting outcomes and developing playbooks to enhance future detection and response.\n\nCollaborate with Security Analysts, Research, and Backend teams to enhance detection quality.\n\nOwn the handling of complex or critical incidents escalated from Tier 1/2, including live, high-pressure engagements with customers.\n\nParticipate in recurring customer meetings, helping translate security findings into clear, actionable recommendations — and maintain composure when conversations get tense.\n\nStay up to date with emerging threats, attack techniques, attack surfaces, and best practices in cloud security.\n\nContribute to the development and training of AI-driven detection models, leveraging machine learning to improve investigation accuracy and response efficiency.\n\nRequirements\n\nVisa sponsorship is not available.\n\nThis role includes participating in a shared on-call rotation. While escalations are infrequent, team members are expected to be available for nights, weekends, or holidays during their rotation week.\n\nSolid, hands-on experience in cybersecurity, ideally from a leading cloud or cloud security company, with real-world exposure to cloud environments.\n\nStrong working knowledge of detection engineering, incident response, and threat analysis, with the ability to explain attack techniques (supply chain, API, malware, runtime) in depth.\n\nHands-on experience with at least one major cloud platform (AWS, GCP, or Azure) and container technologies (Docker/Kubernetes).\n\nComfortable and hands-on with Linux; Windows knowledge is a plus.\n\nFamiliarity with networking fundamentals and scripting (Python/Bash).\n\nStrong communication and presentation skills, with proven ability to engage directly with customers — including staying composed under pressure or pushback.\n\nSelf-directed and comfortable operating independently in a fast-paced, high-ownership startup environment.\n\nCuriosity, problem-solving mindset, and a genuine personal interest in security beyond the day job.\n\nB.Sc. in Computer Science / Information Security — an advantage.\n\nOriginally posted on Himalayas",
+      "salary": "",
+      "source": "Himalayas",
+      "publishedAt": "2026-10-23T15:43:53+00:00",
+      "url": "https://himalayas.app/companies/upwind-security/jobs/security-engineer-us?utm_source=api"
+    }
+  ]
+}

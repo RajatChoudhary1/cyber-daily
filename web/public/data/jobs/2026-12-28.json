@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 5,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 1,
+      "soc": 2,
+      "edr": 1,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 1,
+      "Europe": 0,
+      "Outside / Global": 4
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        2
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        1
+      ],
+      [
+        "Cybersecurity Engineer",
+        1
+      ],
+      [
+        "AI Security Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        4
+      ],
+      [
+        "Python",
+        3
+      ],
+      [
+        "AWS",
+        3
+      ],
+      [
+        "LLM / GenAI",
+        3
+      ],
+      [
+        "IAM / Zero Trust",
+        2
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        2
+      ],
+      [
+        "Azure",
+        1
+      ],
+      [
+        "SIEM",
+        1
+      ],
+      [
+        "EDR/XDR",
+        1
+      ],
+      [
+        "MITRE ATT&CK",
+        1
+      ],
+      [
+        "SOAR",
+        1
+      ],
+      [
+        "AI Red Teaming",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Zscaler",
+        1
+      ],
+      [
+        "Bybit",
+        1
+      ],
+      [
+        "PDI Technologies",
+        1
+      ],
+      [
+        "Ghobash Group",
+        1
+      ],
+      [
+        "Bosch Group",
+        1
+      ]
+    ],
+    "sources": [
+      "Bosch Group (SmartRecruiters)",
+      "Bybit (Greenhouse)",
+      "Ghobash Group (CNS UAE) (SmartRecruiters)",
+      "RemoteOK",
+      "Zscaler (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "a8b8f7f15b98e383",
+      "title": "Principal Software Engineer – Platform Intelligence",
+      "company": "Zscaler",
+      "location": "Santa Clara, California, USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Architect, design, and implement scalable intelligence systems that process and analyze telemetry from millions of devices, users, applications, and network infrastructure components",
+        "Develop algorithms and analytical models for anomaly detection, event correlation, root cause analysis, health scoring, and actionable recommendations",
+        "Leverage machine learning, statistical analysis, and emerging AI technologies to advance automated troubleshooting, predictive insights, and intelligent remediation",
+        "Drive technical excellence and architectural direction across engineering teams while mentoring more junior engineers through hands-on design, prototyping, and code reviews",
+        "You possess strong analytical acumen and thrive when translating ambiguous business and customer challenges into robust, production-ready solutions.",
+        "You are a collaborative engineering partner who excels at shaping telemetry models, data contracts, and reusable technical capabilities across product lines."
+      ],
+      "qualifications": [
+        "Apply deep networking and systems expertise to solve complex performance, connectivity, reliability, and security challenges across the Zero Trust platform",
+        "You are an accomplished technical leader with a proven track record of driving architecture and technical strategy across complex, multi-team engineering initiatives.",
+        "Practical experience applying machine learning, statistical methods, time-series analysis, anomaly detection, correlation techniques, or applied AI to real-world engineering problems",
+        "12+ years of software engineering experience, including significant experience designing and delivering large-scale production systems",
+        "Strong understanding of networking fundamentals, including TCP/IP, DNS, HTTP/S, TLS, proxies, routing, and network performance"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole&nbsp;\n\nWe are seeking a Principal Software Engineer – Platform Intelligence to join our Platform Intelligence team in Santa Clara, CA in a hybrid capacity. Reporting to the Senior Director, Software Engineering, you will drive the architectural vision and development of next-generation platform intelligence capabilities. In this role, you will transform large-scale telemetry from endpoints, networks, security services, applications, and cloud infrastructure into actionable insights, automated recommendations, and intelligent remediation capabilities. Operating at the intersection of distributed systems, networking, data science, and artificial intelligence, this senior individual contributor role carries significant technical ownership, architectural influence, and cross-functional leadership to solve complex customer challenges across digital experience, operational health, security posture, and platform optimization.\n\nWhat You'll Do\n\nArchitect, design, and implement scalable intelligence systems that process and analyze telemetry from millions of devices, users, applications, and network infrastructure components\n\nDevelop algorithms and analytical models for anomaly detection, event correlation, root cause analysis, health scoring, and actionable recommendations\n\nApply deep networking and systems expertise to solve complex performance, connectivity, reliability, and security challenges across the Zero Trust platform\n\nLeverage machine learning, statistical analysis, and emerging AI technologies to advance automated troubleshooting, predictive insights, and intelligent remediation\n\nDrive technical excellence and architectural direction across engineering teams while mentoring more junior engineers through hands-on design, prototyping, and code reviews\n\nWho You Are\n\nYou are an accomplished technical leader with a proven track record of driving architecture and technical strategy across complex, multi-team engineering initiatives.\n\nYou possess strong analytical acumen and thrive when translating ambiguous business and customer challenges into robust, production-ready solutions.\n\nYou are a collaborative engineering partner who excels at shaping telemetry models, data contracts, and reusable technical capabilities across product lines.\n\nYou demonstrate a high-accountability, hands-on mindset, remaining deeply engaged in architecture, prototyping, code reviews, and production problem-solving.\n\nYou are an inspiring technical mentor dedicated to elevating engineering standards and guiding the professional growth of senior engineering talent.\n\nWhat We're Looking For\n\nPractical experience applying machine learning, statistical methods, time-series analysis, anomaly detection, correlation techniques, or applied AI to real-world engineering problems\n\n12+ years of software engineering experience, including significant experience designing and delivering large-scale production systems\n\nDemonstrated technical leadership across complex, multi-team engineering initiatives\n\nStrong programming and software engineering skills in one or more languages such as Python, Java, or Go\n\nStrong understanding of networking fundamentals, including TCP/IP, DNS, HTTP/S, TLS, proxies, routing, and network performance\n\nExperience building telemetry-driven analytics, observability, network intelligence, or distributed data processing architectures\n\nWhat Will Make You Stand Out\n\nExperience building…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-28T18:54:41+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324366007"
+    },
+    {
+      "id": "fec015da9a93bded",
+      "title": "Principal Security Management Engineer",
+      "company": "Bybit",
+      "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "CISSP",
+        "CISM",
+        "CISA"
+      ],
+      "responsibilities": [
+        "Build and maintain the group's system access control and permission management framework.",
+        "Conduct regular permission reviews and security risk assessments.",
+        "Optimize access management processes and approval workflows.",
+        "Ensure compliance with security standards such as ISO 27001 and GDPR.",
+        "Collaborate with cross-functional teams to strengthen security governance.",
+        "Configure, manage, and review access rights across the Group’s information systems to ensure that access assignments are appropriate and compliant."
+      ],
+      "qualifications": [
+        "Conduct information security audits and certification activities to ensure that system access controls and security policies meet company requirements and applicable legal and regulatory obligations.",
+        "Support information security audits and certification activities for regulated operations.",
+        "Bachelor’s degree or above, preferably in Computer Science, Information Security, Network Engineering, or a related discipline.",
+        "7–10 years of experience in system access management, security management, or information security within a large enterprise or corporate group.",
+        "Familiarity with commonly used identity and access management technologies and tools, such as LDAP and Okta, as well as access control policies."
+      ],
+      "summary": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading…",
+      "description": "About Us\n\nEstablished in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.\n\n&nbsp;\n\nOur core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.\n\n&nbsp;\n\nToday, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.\n\nThe Role\n\nBuild and maintain the group's system access control and permission management framework.\n\nConduct regular permission reviews and security risk assessments.\n\nOptimize access management processes and approval workflows.\n\nEnsure compliance with security standards such as ISO 27001 and GDPR.\n\nCollaborate with cross-functional teams to strengthen security governance.\n\nKey Responsibilities\n\nConfigure, manage, and review access rights across the Group’s information systems to ensure that access assignments are appropriate and compliant.\n\nConduct regular reviews of system access rights and access controls to ensure that access is granted only to appropriate individuals and roles.\n\nCollaborate with departments across the business to analyse system access requirements, develop access configuration solutions, and implement them.\n\nContinuously improve access management processes and policies to enhance operational efficiency and security.\n\nConduct regular access-related security risk assessments to identify and address potential security issues.\n\nDevelop and implement approval processes for access changes, ensuring that all changes receive appropriate approval.\n\nConduct information security audits and certification activities to ensure that system access controls and security policies meet company requirements and applicable legal and regulatory obligations.\n\nSupport information security audits and certification activities for regulated operations.\n\nRequirements\n\nBachelor’s degree or above, preferably in Computer Science, Information Security, Network Engineering, or a related discipline.\n\n7–10 years of experience in system access management, security management, or information security within a large enterprise or corporate group.\n\nFamiliarity with commonly used identity and access management technologies and tools, such as LDAP and Okta, as well as access control policies.\n\nFamiliarity with information security standards, regulations, and compliance requirements, such as ISO 27001 and GDPR.\n\nFluency in English, including the ability to read and write technical documentation and communicate effectively in English.\n\nStrong analytical and problem-solving skills, with the ability to work effectively as part of a team.\n\nStrong communication skills and experience collaborating across departments.\n\nPreferred Qualifications\n\nRelevant information security certifications, such as CISSP, CISM, or CISA.\n\nExperience managing access rights on cloud platforms such as AWS or Azure.\n\nExperience in risk governance.\n\nWhy Join Us\n\n&nbsp;\n\nAt Bybit, we are committed to fostering a supportive and enriching work environment.&nbsp;Our benefits include:\n\nStudy Growth Fund: We support your professional development and continuous learning.\n\nInternal Events: Participate in regular team-building activities, workshops, and events designed to promote collaboration and innovation.\n\nGlobal Collaboration: Be part of a diverse, international team, working alongside colleagues from around the world.\n\nCareer Advancement: Access opportunities for growth and advancement within a rapidly expanding global company.\n\nInternal Mobility: Grow with us- Your long-term development is important to us. We offer internal job opportunities to help build your career path.",
+      "salary": "",
+      "source": "Bybit (Greenhouse)",
+      "publishedAt": "2026-12-28T18:50:13+00:00",
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5081379101"
+    },
+    {
+      "id": "2c1b8cf9802d9a71",
+      "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+      "company": "PDI Technologies",
+      "location": "US Only",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "LLM / GenAI",
+        "AWS",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead at Scale: Provide strategic direction and technical leadership to the teams building our security products, platforms, and managed services."
+      ],
+      "qualifications": [
+        "Engineering Background: 15+ years of progressive software engineering experience.",
+        "Leadership at Scale: 8+ years in engineering leadership, including at least 3 years leading directors or senior managers across distributed development teams. You have built and scaled large, multi-level engineering organizations."
+      ],
+      "summary": "At PDI Technologies, we empower some of the world's leading convenience retail and petroleum brands with cutting-edge technology solutions that drive growth and operational efficiency. By âConnecting Convenienceâ across the globe, we empower businesses to increase productivity, make more informed decisions, and…",
+      "description": "At PDI Technologies, we empower some of the world's leading convenience retail and petroleum brands with cutting-edge technology solutions that drive growth and operational efficiency. By âConnecting Convenienceâ across the globe, we empower businesses to increase productivity, make more informed decisions, and engage faster with customers through loyalty programs, shopper insights, and unmatched real-time market intelligence via mobile applications, such as GasBuddy.Â  Weâre a global team committed to excellence, collaboration, and driving real impact. Explore our opportunities and become part of a company that values diversity, integrity, and growth.\n\nWe are looking for an AI-First Senior Director of Engineering to lead the engineering organization for our Security Solutions segment. You will set the segment's engineering strategy and roadmap, lead a multi-level organization of directors, managers, and teams, and deliver secure, resilient, and scalable security products and services.\n\nYou will also change how that organization builds software. Our AI-First Engineers use tools such as Claude Code, GitHub Copilot, and agentic frameworks to ship complete products at 3x to 5x traditional velocity. Your job is to make that the way every team works, without lowering the bar on security, quality, or reliability.\n\nThis is a leadership role for someone who still builds. You will use these tools yourself, know where they fail, and make decisions from that experience. As a member of the Security Solutions leadership team, you will partner with executive stakeholders to shape the segment's direction and growth.\n\nWhat You'll Do\n\nLead the AI-first shift\n\nAI-First Operating Model: Redesign how teams plan, build, review, test, and release software around AI agents, including team size, roles, and handoffs.\n\nMeasured Results: Set a baseline, then track delivery speed, quality, and cost. Expand what works and stop what doesn't.\n\nAI in Our Products: Partner with Product to bring AI into our security products and managed services where it improves outcomes for customers.\n\nEvaluation & Guardrails: Require automated evaluations, human review standards, and safety and latency tracking for AI-generated code and AI-powered features.\n\nLegacy Modernization: Use AI to speed up refactoring, test coverage, and documentation, and to pay down technical debt.\n\nLead the organization\n\nLead at Scale: Provide strategic direction and technical leadership to the teams building our security products, platforms, and managed services.\n\nTalent: Hire, coach, and develop directors, managers, and senior technical leaders. Build AI fluency at every level and update hiring and performance expectations to match.\n\nRoadmap: Work with Product, Security Operations, Sales, and Customer Success leaders on a multi-year roadmap focused on threat protection, compliance, reliability, and customer growth.\n\nBudget & Vendors: Own the engineering budget, headcount and staffing plans, vendor strategy, and performance metrics, including spend on AI tools and models.\n\nCompany-Wide Influence: Serve as a senior engineering voice across PDI and share proven AI-first practices with other segments.\n\nProtect the customer\n\nSecure by Design: Run a secure software development lifecycle (SDLC) that covers AI-specific risks such as insecure generated code, prompt injection, data leakage, and over-permissioned agents.\n\nCompliance: Ensure products and services meet relevant standards (e.g., PCI DSS, SOC 2, ISO 27001), including when AI is part of the development process or the product.\n\nReliability & Response: Maintain robust, highly available production systems and lead the engineering response to security incidents and vulnerabilities.\n\nTechnology You'll Work With\n\nAI Assistants: Claude Code, Codex, Cursor, GitHub Copilot\n\nAI Frameworks & APIs: LangChain, LlamaIndex, LangGraph, Anthropic/OpenAI SDKs\n\nCore Stack: Java, C#, JavaScript, Python, React\n\nInfrastructure: AWS, Docker, Serverless frameworks\n\nYou don't need to be an expert in all of these. You do need enough depth to challenge technical decisions and choose the right tools.\n\nWhat We're Looking For\n\nEngineering Background: 15+ years of progressive software engineering experience.\n\nLeadership at Scale: 8+ years in engineering leadership, including at least 3 years leading directors or senior managers across distributed development teams. You have built and scaled large, multi-level engineering organizations.\n\nAI-First…",
+      "salary": "",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-28T12:40:21+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541"
+    },
+    {
+      "id": "2cfc59d60a0e33ec",
+      "title": "Offensive Security & Cyber Technology Lead",
+      "company": "Ghobash Group",
+      "location": "Dubai, Dubai, AE",
+      "regions": [
+        "Dubai / UAE"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [
+        "ai-security",
+        "edr"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "EDR/XDR",
+        "MITRE ATT&CK",
+        "SOAR",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Ensure all testing activities operate under formally authorised scopes, rules of engagement and customer-approved testing procedures.",
+        "Evaluate potential technology partners objectively, based on technical capability and customer requirements rather than vendor relationships.",
+        "Build repeatable methodologies for penetration testing, red and purple teaming, cloud, Active Directory and API security assessments, continuous security validation and AI red teaming.",
+        "Develop rules-of-engagement templates, scoping methodologies, testing standards, evidence requirements, severity methodologies, reporting templates, quality-assurance procedures and retesting processes.",
+        "Help establish appropriate offensive-security laboratories and tooling.",
+        "Scope technical assessments and conduct technical discovery and remediation workshops with customers."
+      ],
+      "qualifications": [
+        "Bachelor's degree in Cybersecurity, Computer Science, Information Technology, Information Systems or Engineering (Computer, Electronics or Telecom).",
+        "Practical offensive-security certifications such as OSCP, OSEP, OSWE, CRTO / CRTO II, PNPT, GPEN, GXPN, GWAPT or CREST CRT/CCT",
+        "7+ years of cybersecurity experience",
+        "Significant hands-on penetration-testing experience in enterprise environments",
+        "Demonstrable red-team experience"
+      ],
+      "summary": "CNS  is a technology company that powers the future by providing digital solutions essential to support all enterprise and human development. While growing and managing a robust pool of supplier-partners for the benefit of our clients has always been a priority, we are constantly re-inventing ourselves. Founded in…",
+      "description": "CNS  is a technology company that powers the future by providing digital solutions essential to support all enterprise and human development. While growing and managing a robust pool of supplier-partners for the benefit of our clients has always been a priority, we are constantly re-inventing ourselves.\n\nFounded in 1987 with more than 30 years of experience, CNS employs over 320 employees including more than 250 certified engineers. We offer in-depth expertise and a range of best-in-class products that support the digital transformation of all major industries. With offices in three countries, we have an extensive reach into, and regional knowledge of the Middle East markets.\n\nA shift into levering our many years of experience to develop pioneering software in-house will add yet another dimension to our highly innovative solutions-portfolio.\n\nJOB SUMMARY\n\nThe Offensive Security & Cyber Technology Lead establishes and leads CNS's technical cybersecurity assurance and offensive-security capability as a core part of the Cybersecurity & Digital Trust practice.\n\nThis highly hands-on role combines deep offensive-security expertise with broad cybersecurity technology knowledge. The jobholder personally performs and leads advanced security assessments, including penetration testing, red teaming and purple teaming, while advising customers on security architecture, cybersecurity platforms, cloud security and modern security technologies.\n\nThe role builds differentiated capabilities in application/API security, attack simulation, continuous security validation and AI security, and develops the repeatable methodologies, standards and tooling that underpin the practice.\n\nDUTIES & RESPONSIBILITIES\n\nLead and personally perform security testing, including external, internal infrastructure and network penetration testing, web application, API and mobile application testing, Active Directory, identity and privilege-escalation testing, cloud penetration testing, wireless assessments, vulnerability assessments, configuration reviews, security architecture validation and authorised social-engineering assessments.\n\nEnsure all testing activities operate under formally authorised scopes, rules of engagement and customer-approved testing procedures.\n\nDesign and lead controlled adversary-simulation (red-team) exercises, including external attack simulation, initial access, credential attacks, privilege escalation, Active Directory attack paths, lateral movement, persistence, security-control evasion, detection validation and objective-based scenarios built on customer threat models and business risks.\n\nWork with customer SOC and defensive teams on purple-team engagements to test detection capabilities, validate SIEM use cases and alerting, evaluate EDR/XDR coverage, map techniques to MITRE ATT&CK, identify telemetry gaps, improve detection engineering and test incident-response processes, translating offensive findings into measurable defensive improvements.\n\nAssess cloud and modern infrastructure (Microsoft Azure, AWS, Google Cloud Platform, Microsoft 365, Entra ID, containers, Kubernetes, hybrid and SaaS environments) for weaknesses in identity, permissions, exposed services, configuration, network controls, secrets and cloud-native security services.\n\nSupport customer security architecture reviews covering network, Zero Trust, cloud, identity, SOC architecture, security telemetry, remote and privileged access, application, data and hybrid environments, and provide practical remediation designs following offensive-security findings.\n\nMaintain strong practical knowledge of enterprise cybersecurity technologies (including SIEM, XDR/EDR, SOAR, NDR, firewalls, SASE/SSE, IAM, PAM, vulnerability management, CSPM/CNAPP, DLP, email security, WAF, API security, threat intelligence, attack-surface management and breach-and-attack simulation).\n\nEvaluate potential technology partners objectively, based on technical capability and customer requirements rather than vendor relationships.\n\nDevelop CNS capability in AI and emerging-technology security, including LLM and AI application security testing, prompt-injection testing, agentic-AI security, AI red teaming, model and application attack surfaces, AI data leakage, AI identity and tool permissions, and AI supply-chain security, supporting future AI-security and AI-assurance propositions.\n\nBuild repeatable methodologies for penetration testing, red and purple teaming, cloud, Active Directory and API…",
+      "salary": "",
+      "source": "Ghobash Group (CNS UAE) (SmartRecruiters)",
+      "publishedAt": "2026-12-28T10:02:40.787000+00:00",
+      "url": "https://jobs.smartrecruiters.com/GhobashGroup/744000169096459-offensive-security-cyber-technology-lead"
+    },
+    {
+      "id": "8da440f36531afc4",
+      "title": "JMP-AI Security Engineer (XC)",
+      "company": "Bosch Group",
+      "location": "Pu Dong Xin Qu, Shang Hai Shi, CN",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "1. Master's degree or higher in Computer Science, Artificial Intelligence, Vehicle Engineering, Information Management, or related field",
+        "2. Demonstrated experience in software security, embedded security, or security software development",
+        "3. Strong programming proficiency in C/C++; solid working knowledge of Python and Bash scripting languages"
+      ],
+      "qualifications": [],
+      "summary": "Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch. 1. AI Security Requirements…",
+      "description": "Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch.\n\n1. AI Security Requirements Analysis and Solution Design: Analyze security requirements and potential threats in AI systems and applications. Collaborate with cross-functional teams to develop and design comprehensive security protection strategies and solutions.\n\n2. AI Security Mechanism Development and Integration: Design, develop, and integrate AI security protection mechanisms. Identify and address security risks in AI models, AI agents, and related applications to ensure system security and reliability.\n\n3. AI Security Testing and Verification: Conduct comprehensive security testing and risk assessments of AI systems. Identify and analyze potential security threats including prompt injection attacks, adversarial attacks, data poisoning, and model tampering. Validate the effectiveness of implemented security countermeasures.\n\n4. Security Software Development and Quality Assurance: Implement security mechanisms according to design specifications. Execute functional verification, unit testing, bug fixes, quality assurance checks (QAC), and compiler warning resolution in compliance with quality standards and coding guidelines.\n\n1. AI 安全需求分析与方案设计：分析 AI 系统及 AI 应用的安全需求和潜在威胁，与相关团队讨论并制定安全防护方案。\n\n2. AI 安全机制开发与集成：设计、开发和集成 AI 安全防护机制，识别并应对 AI 模型、AI Agent 及相关应用中的安全风险，保障系统的安全性与可靠性。\n\n3. AI 安全测试与验证：开展 AI 系统安全测试与风险评估，识别和分析提示词注入（Prompt Injection）、对抗性攻击、数据投毒及模型篡改等潜在安全威胁，并验证相应防护措施的有效性。\n\n4. 安全软件开发与质量保障：根据设计方案实现安全机制，按照质量要求和编码规范执行功能验证、单元测试、Bug 修复、质量保证检查（QAC）和编译器警告修复。\n\n1. Master's degree or higher in Computer Science, Artificial Intelligence, Vehicle Engineering, Information Management, or related field\n\n2. Demonstrated experience in software security, embedded security, or security software development\n\n3. Strong programming proficiency in C/C++; solid working knowledge of Python and Bash scripting languages\n\n1. 计算机/人工智能/车辆工程/信息管理硕士以上学历\n\n2. 有一定软件安全、嵌入式安全或安全软件开发经验\n\n3. 编程能力： 精通 C/C++，熟悉 Python、Bash 等脚本语言。具有基于 Python 开发 AI 安全测试工具、自动化测试脚本或安全分析工具的经验者优先。\n\n博世集团网上招聘数据处理同意声明\n\n个人信息及目的：你的如下个人信息将被处理并用于招聘：姓名、电子邮箱、电话号码、所在地区、经验和教育信息、简历等应聘者自主提交的附件信息、证件号、职位、部门、计划入职日期、劳动合同持续时间、工作地点、月薪、年薪、浮动奖金比例、餐贴、车贴。 博世将依据相关的数据保护法规，在全球范围内对您的数据进行保密。招聘流程中，您的个人信息只有在必须时才会被提供给博世以外的第三方机构(如代理机构)。博世精心挑选了第三方机构并与之签订了保密合同。博世采取了种种保密措施以保护您的数据，确保其不会遭受操纵、丢失、破坏、未经授权的访问或泄漏。我们的安全措施将随着新技术的应用而不断升级。您的本地浏览器和我们的人才招募系统之间的数据传输通过https加密。 特定职位申请：申请博世集团的职位就意味着您将自己的个人信息提供给博世集团旗下相应的法律实体（具体请见博世集团法人清单）。请注意，若有任何文件或资料变更，请在所有申请书里一并变更。人力资源部门的员工可能与您联系，询问您是否同意将您的求职申请转向博世集团内部另一合适职位。如果您申请了特定职位，那么只有在您同意的情况下，博世才会将您的求职申请转向另一职位。 您可以随时撤回求职申请，博世将根据相关法律删除您的个人信息。与您的申请相关的所有资料将被保留至24个月。您的权利：若您希望停止向博世提供您的个人信息，可联系我们或通过博世网上招聘数据隐私声明中的BKMS系统提出申请。您可以在SmartRecruiters平台查阅和修改您的简历。您对您的个人信息的处理享有知情权、决定权，您有权限制或者拒绝我们对您的个人信息进行处理。您还可以更正、补充您的个人信息。 跨境传输：为了实现前述目的，我们所收集的您的个人信息可能会在多个国家或地区间进行跨境转移，例如德国、新加坡。 德国：罗伯特-博世有限公司（德国格宁根市罗伯特博世广场1号（Robert-Bosch-Platz 1, Gerlingen-Schillerhohe, Germany，邮编：70839），用于集团统一招聘管理（博世中国与数据接收方均基于该目的开展数据出境活动； 英国：SmartRecruiters（英国伯克郡温莎亚瑟路圣斯蒂芬大厦 邮政区码: SL4 1RU），用于招聘、后期交流联系及分享职位/活动信息、潜在人才社区邀请。 您可通过上述联系方式依法向境外接收方行使您在个人信息处理活动中的权利。 存储您的个人信息：我们将仅在为实现目的必要的范围内以及法律法规要求的时间内保留您的个人信息。 雇佣：被雇佣后，您提供的数据将被从当前招聘系统转移至职位所属公司的人力资源管理系统。联系方式： 请通过访问博世中国官方主页：博世在中国＞加入博世＞工作机会，在网上招聘数据隐私声明中“9.联系方式” 博世集团法人清单： 请通过访问博世中国官方主页：博世在中国＞加入博世＞工作机会，在网上招聘数据隐私声明中获取现阶段使用网上招聘系统的博世集团法人（第五页）",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-28T05:49:49.893000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169075119-jmp-ai-security-engineer-xc-"
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "date": "2026-11-24",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 6,
+    "remoteCount": 2,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 5,
+      "edr": 0,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 2,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 4
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        5
+      ],
+      [
+        "Cybersecurity Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "SIEM",
+        3
+      ],
+      [
+        "DFIR",
+        3
+      ],
+      [
+        "Rust/C++",
+        3
+      ],
+      [
+        "EDR/XDR",
+        2
+      ],
+      [
+        "AppSec",
+        2
+      ],
+      [
+        "Python",
+        2
+      ],
+      [
+        "IAM / Zero Trust",
+        2
+      ],
+      [
+        "Splunk",
+        1
+      ],
+      [
+        "SOAR",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        1
+      ],
+      [
+        "AI Red Teaming",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "OpenAI",
+        2
+      ],
+      [
+        "Anthropic",
+        1
+      ],
+      [
+        "Recorded Future",
+        1
+      ],
+      [
+        "Zscaler",
+        1
+      ],
+      [
+        "Sutherland",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic Careers (Greenhouse)",
+      "OpenAI (Ashby)",
+      "Recorded Future (Greenhouse)",
+      "Sutherland (SmartRecruiters)",
+      "Zscaler Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "a68d2b62c87828ca",
+      "title": "Engineering Manager, Cybersecurity Products",
+      "company": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "SIEM",
+        "EDR/XDR",
+        "DFIR",
+        "AppSec"
+      ],
+      "responsibilities": [
+        "Lead and grow the team: hiring, performance, and the culture that keeps strong engineers doing their best work",
+        "Stay close to customers, design partners, and the security community; turn what you learn into products and unblock the team on the ones that matter",
+        "Own architectural decisions across the full stack, from agentic systems and model orchestration to product surfaces, integrations, and data infrastructure",
+        "Coordinate with GTM, partnerships, and other product areas",
+        "Grow the next layer of leadership on the team"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nWe are hiring an Engineering Manager to lead a team of engineers building AI-powered cybersecurity products. The work spans research, product, and go-to-market.\n\nYour team will prototype and ship products that use frontier models to defend code and infrastructure. You will set technical direction, partner with research to turn new model capabilities into products, and stay close to customers so the team builds the right things, not just builds things well.\n\nThis is a builder's role. The team is small, the pace is high, and you should expect to be in the code, in customer calls, and in research reviews the same week. You also need to scale the team without losing the prototyping energy that got the product here.\n\nResponsibilities\n\nLead and grow the team: hiring, performance, and the culture that keeps strong engineers doing their best work\n\nStay close to customers, design partners, and the security community; turn what you learn into products and unblock the team on the ones that matter\n\nOwn architectural decisions across the full stack, from agentic systems and model orchestration to product surfaces, integrations, and data infrastructure\n\nCoordinate with GTM, partnerships, and other product areas\n\nGrow the next layer of leadership on the team\n\nMinimum Qualifications\n\nHave shipped cybersecurity products in production (SIEM, EDR, vulnerability management, application security, threat detection, incident response, or security automation)\n\nHave taken a team from prototype through first paying customers to scaled deployment\n\nAre technical and hands-on: comfortable in design reviews and in the team's code\n\nHave strong product instincts and a record of helping teams decide what to build, not just how\n\nCommunicate clearly across functions and keep research, product, GTM, and executive partners aligned through ambiguity\n\nTreat direct customer contact as a primary input to your roadmap\n\nCare deeply about Anthropic's mission and about developing AI responsibly and safely\n\nPreferred Qualifications\n\nHave 8+ years of…",
+      "salary": "",
+      "source": "Anthropic Careers (Greenhouse)",
+      "publishedAt": "2026-11-24T22:52:11+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494120008",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "4d90a8d9b8c559dc",
+      "title": "Associate General Counsel, Security & National Security",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Entry / Junior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Advising on national security and security issues affecting AI development and deployment, including protecting sensitive technology, responding to incidents, and working with government and industry partners.",
+        "Leading or supporting sensitive security and internal investigations, advising on scope, evidence, investigative methods, and practical remediation in partnership with the other legal and operational leads.",
+        "Providing day-to-day counseling on cybersecurity, physical security, insider risk, threat intelligence, and information sharing.",
+        "Building and scaling legal programs, including intake and triage, repeatable business guidance, playbooks, and measures of effectiveness.",
+        "Counseling senior leaders through ambiguous decisions, preparing concise recommendations and executive updates, and managing outside counsel and other resources effectively.",
+        "Partnering with specialists in privacy, product, employment, investigations, law enforcement response, trade compliance, and public-sector matters, and taking on emerging issues across the team's portfolio."
+      ],
+      "qualifications": [
+        "15+ years of relevant legal experience, including substantial in-house experience at a technology company and responsibility for building or scaling legal, security, investigations, or compliance programs.",
+        "Strong expertise in national security, cybersecurity, or investigations and a demonstrated ability to advise effectively across adjacent areas."
+      ],
+      "summary": "About the Team OpenAI's Legal team works on the legal questions that arise from developing and deploying advanced AI. Our Security and Public Sector Legal team helps protect OpenAI's people, technology, and services and supports their safe and responsible use. We partner closely with technical and operational teams…",
+      "description": "About the Team\n\nOpenAI's Legal team works on the legal questions that arise from developing and deploying advanced AI. Our Security and Public Sector Legal team helps protect OpenAI's people, technology, and services and supports their safe and responsible use. We partner closely with technical and operational teams to provide clear advice, navigate sensitive matters, and build practical safeguards.\n\nAbout the Role\n\nWe are seeking an Associate General Counsel to advise across national security, cybersecurity, and platform abuse investigations and help build the programs and processes that support our work as OpenAI continues to scale. You will combine exceptional legal judgment with substantial in-house experience, turning complex requirements into effective day-to-day operations.\n\nYou will own a varied portfolio, lead sensitive matters, and help teams move from individual solutions to consistent, well-run programs. We are looking for someone who enjoys both counseling on difficult questions and doing the detailed work of implementation: defining responsibilities, securing alignment, developing useful processes, and making sure they work in practice.\n\nYou will report to the Deputy General Counsel leading Security and Public Sector Legal and work closely with Security, Product Policy, Global Affairs, and colleagues across Legal.\n\nThis role is based in San Francisco, CA or Washington, DC. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.\n\nYou’ll be responsible for:\n\nAdvising on national security and security issues affecting AI development and deployment, including protecting sensitive technology, responding to incidents, and working with government and industry partners.\n\nLeading or supporting sensitive security and internal investigations, advising on scope, evidence, investigative methods, and practical remediation in partnership with the other legal and operational leads.\n\nProviding day-to-day counseling on cybersecurity, physical security, insider risk, threat intelligence, and information sharing.\n\nBuilding and scaling legal programs, including intake and triage, repeatable business guidance, playbooks, and measures of effectiveness.\n\nCounseling senior leaders through ambiguous decisions, preparing concise recommendations and executive updates, and managing outside counsel and other resources effectively.\n\nPartnering with specialists in privacy, product, employment, investigations, law enforcement response, trade compliance, and public-sector matters, and taking on emerging issues across the team's portfolio.\n\nWe’re looking for someone with:\n\n15+ years of relevant legal experience, including substantial in-house experience at a technology company and responsibility for building or scaling legal, security, investigations, or compliance programs.\n\nStrong expertise in national security, cybersecurity, or investigations and a demonstrated ability to advise effectively across adjacent areas.\n\nA record of personally implementing programs, securing adoption, and improving decisions, execution, or risk management as an organization grew.\n\nSound judgment under pressure and the ability to give clear, practical advice when the facts or legal framework are incomplete.\n\nThe ability to build trust across functions, resolve differences constructively, and combine independent judgment with shared priorities and reliable execution.\n\nClear, concise writing, the ability to learn unfamiliar technical subjects quickly, and comfort moving between strategic counseling and detailed operational work.\n\nA JD and an active license or qualification to practice law in your jurisdiction.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.\n\nFor additional…",
+      "salary": "$381K – $423K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-24T20:36:52.275000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/faaf4418-8fea-4781-95b7-8cfc40f8c818"
+    },
+    {
+      "id": "a045a57a9afd8c00",
+      "title": "Manager, Security Operations",
+      "company": "Recorded Future",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "SIEM",
+        "Splunk",
+        "EDR/XDR",
+        "SOAR",
+        "DFIR",
+        "AWS",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead, mentor, and develop a team of security operations engineers, setting clear priorities and supporting their growth",
+        "Plan team capacity and staffing, including hiring, and manage a blended team of full-time employees and contractors",
+        "Own the operation and improvement of the enterprise security stack, including SIEM, secure web gateway and ZTNA, endpoint, and related tooling",
+        "Oversee the self-hosted infrastructure the team's tooling runs on in AWS, including servers and Lambda functions supporting the SIEM, SOAR, and security validation platforms",
+        "Oversee detection engineering in the SIEM, including correlation searches and risk-based alerting, in partnership with Incident Response",
+        "Manage the team's request intake and ticket queue, set service levels, and report on throughput and outcomes"
+      ],
+      "qualifications": [
+        "6+ years in security operations or security engineering, including 2+ years leading people or teams",
+        "Hands-on experience with a SIEM (Splunk ideally), including building or tuning detection content",
+        "Working knowledge of enterprise security controls such as secure web gateway or SSE, ZTNA, EDR, PKI, and identity platforms",
+        "Experience running an operational team with a request queue, competing priorities, and service levels",
+        "Experience with Splunk Enterprise Security and risk-based alerting"
+      ],
+      "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! The Security Operations Manager will lead the Security Operations (SecOps) team within Enterprise Security at Recorded Future, a Mastercard company. This…",
+      "description": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company!\n\nThe Security Operations Manager will lead the Security Operations (SecOps) team within Enterprise Security at Recorded Future, a Mastercard company. This individual will be responsible for the team that engineers, operates, and continuously improves the security tools used to protect the enterprise, while setting priorities, developing team members, and partnering closely with Incident Response, GRC, and IT. The role balances hands-on technical leadership with planning, stakeholder management, and delivery of security projects.\n\nWhat You'll Do:\n\nLead, mentor, and develop a team of security operations engineers, setting clear priorities and supporting their growth\n\nPlan team capacity and staffing, including hiring, and manage a blended team of full-time employees and contractors\n\nOwn the operation and improvement of the enterprise security stack, including SIEM, secure web gateway and ZTNA, endpoint, and related tooling\n\nOversee the self-hosted infrastructure the team's tooling runs on in AWS, including servers and Lambda functions supporting the SIEM, SOAR, and security validation platforms\n\nOversee detection engineering in the SIEM, including correlation searches and risk-based alerting, in partnership with Incident Response\n\nManage the team's request intake and ticket queue, set service levels, and report on throughput and outcomes\n\nSet annual team goals and roadmaps aligned to Enterprise Security priorities, and lead delivery of security projects from planning through rollout\n\nIdentify and adopt automation and AI-assisted workflows that reduce manual effort and improve the team's effectiveness\n\nManage vendor relationships, evaluate new security technologies, and build business cases for security leadership\n\nWhat You'll Bring (Required Qualifcations):\n\n6+ years in security operations or security engineering, including 2+ years leading people or teams\n\nHands-on experience with a SIEM (Splunk ideally), including building or tuning detection content\n\nWorking knowledge of enterprise security controls such as secure web gateway or SSE, ZTNA, EDR, PKI, and identity platforms\n\nExperience running an operational team with a request queue, competing priorities, and service levels\n\nTrack record of delivering security projects that span multiple teams\n\nAbility to turn technical risk into clear recommendations, with strong written and verbal communication skills\n\nPreferred Qualifications:\n\nExperience with Splunk Enterprise Security and risk-based alerting\n\nExperience administering Zscaler or a similar SSE platform\n\nEngineering experience operating workloads in AWS, such as EC2-hosted applications, Lambda functions, and supporting infrastructure\n\nScripting or automation experience (e.g. Python, SOAR, or agentic AI tooling)\n\nBackground in a threat intelligence or intelligence-driven security organization, or operating within a larger parent company\n\nThe base salary range for this full-time position is $152,000 - $228,500. Our salary ranges are determined by role, level, and location. The salary displayed reflects the range for new hire salaries for the position across all US locations. Within the range, individual pay is determined by state, work location and additional factors, including job-related skills, experience, and relevant education or training. This position may be eligible for incentive compensation, equity, and medical, dental, vision, life insurance and 401K. Your recruiter can share more about the specific details of the compensation and benefit package during the hiring process.\n\n#LI-Remote\n\nWhy should you join Recorded Future?\n\nRecorded Future employees (or “Futurists”), represent over 40 nationalities and embody our core values of having high standards, practicing inclusion, and acting ethically. Our dedication to empowering clients with intelligence to disrupt adversaries has earned us a 4.6-star user rating on G2 and more than 50% of Fortune 100 companies as customers.\n\nWant more info?\n\nBlog & Podcast : Learn everything you want to know (and maybe some things you’d rather not know) about the world of cyber threat intelligence\n\nLinkedin , Instagram  &  Twitter : What’s happening at Recorded Future\n\nThe Record : The Record is a cybersecurity news publication that explores the untold stories in this rapidly changing field\n\nTimeline : History of Recorded…",
+      "salary": "",
+      "source": "Recorded Future (Greenhouse)",
+      "publishedAt": "2026-11-24T19:49:51+00:00",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8958510002"
+    },
+    {
+      "id": "2f4abcedb00e700c",
+      "title": "Cyber AI Partner Director",
+      "company": "OpenAI",
+      "location": "New York City, San Francisco",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "AI Red Teaming",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Improve execution with evidence. Use what you learn from customer evaluations and deployments to improve offerings. Bring recurring needs and practical lessons to OpenAI’s product, technical, and go-to-market teams.",
+        "A record of delivering revenue through enterprise partner sales, alliances, or business development in cybersecurity, cloud, or AI, including personally progressing complex customer opportunities.",
+        "The ability to earn trust with partner executives and champions while working effectively with account teams, alliance leaders, technical teams, Product, and Marketing.",
+        "Strong account planning, opportunity management, and forecasting skills, with the judgment and persistence to build a business in a developing market.",
+        "Revenue growth supported by qualified pipeline, healthy conversion, and accurate forecasting.",
+        "Partner sellers can scope and win the next deal, and their practitioners can deliver the service profitably with less help from OpenAI."
+      ],
+      "qualifications": [
+        "Experience helping enterprise customers adopt a new product while its market was still forming.",
+        "Deeper familiarity with how a model and its harness work together, including how the surrounding software supplies tools and context and enforces permissions.",
+        "Preferred experience Experience working as a security practitioner or sales engineer, or selling AI or developer tools to technical buyers."
+      ],
+      "summary": "About the Role You’ll grow Daybreak revenue across the Americas by helping partners sell our cybersecurity products and build services around them. You’ll teach their teams when a product like Daybreak Defense Factory fits the customer’s needs and when it makes sense to build something of their own with our models…",
+      "description": "About the Role\n\nYou’ll grow Daybreak revenue across the Americas by helping partners sell our cybersecurity products and build services around them. You’ll teach their teams when a product like Daybreak Defense Factory fits the customer’s needs and when it makes sense to build something of their own with our models and tools.\n\nThis is a hands-on partner sales role spanning global system integrators (GSIs), managed security service providers (MSSPs), hyperscalers, security independent software vendors (ISVs), and value-added resellers (VARs). You’ll develop partner capabilities for your assigned territory or portfolio and work alongside partner sellers and OpenAI account teams to sell joint solutions and expand customer adoption.\n\nIn this role, you will:\n\nOwn commercial results. Grow revenue through partner relationships. Build qualified pipeline, progress opportunities, and support sustained customer use and expansion. Maintain accurate opportunity records and a disciplined forecast.\n\nBuild cyber practices with partners. Work with partner executives and technical teams to turn customer demand into commercially viable cybersecurity offerings. Help partners establish the service economics, practitioner capacity, and delivery quality needed to build a repeatable business.\n\nLead the partner side of customer deals. Help partner sellers scope what they’ll sell and deliver. Work with OpenAI account teams from discovery and customer business cases through evaluation, procurement, and close. Coordinate co-sell, marketplace, and channel activity, address buying and delivery barriers, and help customers move into deployment.\n\nDevelop partner champions. Build trusted relationships with executive sponsors, security practice leaders, technical champions, and field sellers. Equip them to explain the customer value, identify opportunities, and sell and deliver supported AI-enabled security solutions.\n\nTurn cyber and AI use cases into credible offers. Explore how AI can support customer needs in areas such as vulnerability assessment, application security, and remediation. Work with specialists to validate capabilities, security outcomes, and delivery readiness before making commitments.\n\nImprove execution with evidence. Use what you learn from customer evaluations and deployments to improve offerings. Bring recurring needs and practical lessons to OpenAI’s product, technical, and go-to-market teams.\n\nHow you’ll work\n\nYou’ll own the cyber business in your territory or portfolio. Where an alliance lead owns the broader partner plan, you’ll lead the cyber part of it. You’ll work with OpenAI account teams on deals and bring in Partner Engineering to validate what we can deliver before the partner commits.\n\nYou might thrive in this role if you have:\n\nA record of delivering revenue through enterprise partner sales, alliances, or business development in cybersecurity, cloud, or AI, including personally progressing complex customer opportunities.\n\nStrong partner business acumen and experience building repeatable offerings. You understand how services firms, managed security providers, cloud providers, security software companies, and resellers invest, make money, and mobilize their sellers and practitioners.\n\nDeep experience in at least one area of security, such as application security, red teaming, or security operations. You’ve used AI in that work and can explain to a CISO why it matters. You can teach a practitioner how the model, harness, and plugin work together and what data and permissions the tools need.\n\nExperience helping enterprise customers adopt a new product while its market was still forming.\n\nThe ability to earn trust with partner executives and champions while working effectively with account teams, alliance leaders, technical teams, Product, and Marketing.\n\nStrong account planning, opportunity management, and forecasting skills, with the judgment and persistence to build a business in a developing market.\n\nDeeper familiarity with how a model and its harness work together, including how the surrounding software supplies tools and context and enforces permissions.\n\nPreferred experience\n\nExperience working as a security practitioner or sales engineer, or selling AI or developer tools to technical buyers.\n\nWhat success looks like:\n\nRevenue growth supported by qualified pipeline, healthy conversion, and accurate forecasting.\n\nPartner sellers can scope and win the next deal, and their practitioners can deliver the service…",
+      "salary": "$297K – $420K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-24T14:44:24.250000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/b6736e0a-db0b-428f-ad14-448353a92243"
+    },
+    {
+      "id": "f4953011199a0e70",
+      "title": "Senior Manager, Software Development Engineering - Networking",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Lead and scale a rapidly growing software engineering team of strong individual contributors by establishing clear goals, running performance reviews, and providing ongoing feedback and career mentorship",
+        "Define the architectural vision and long-term roadmap for distributed services, reviewing system architecture and code to ensure alignment with platform capabilities",
+        "Ensure all systems satisfy rigorous standards across performance, security, scalability, reliability, operational efficiency, and cost optimization",
+        "Spearhead quality processes and technical initiatives throughout the product lifecycle to systematically eliminate architectural, design, and coding defects at the source",
+        "Own service reliability targets (SLOs/SLAs), maintain incident response readiness, and drive thorough post-incident root cause analysis (RCA) follow-through"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole &nbsp;\n\nWe're looking for an experienced Senior Engineering Manager to join our team. This is a Hybrid role in Bangalore reporting to the Sr Director in the Platform Convergence team.&nbsp;In this role, you will lead high-caliber software and platform engineers building managed data stores, internal developer platforms, and automation pipelines.\n\nWhat you’ll do (Role Expectations)\n\nLead and scale a rapidly growing software engineering team of strong individual contributors by establishing clear goals, running performance reviews, and providing ongoing feedback and career mentorship\n\nDefine the architectural vision and long-term roadmap for distributed services, reviewing system architecture and code to ensure alignment with platform capabilities\n\nEnsure all systems satisfy rigorous standards across performance, security, scalability, reliability, operational efficiency, and cost optimization\n\nSpearhead quality processes and technical initiatives throughout the product lifecycle to systematically eliminate architectural, design, and coding defects at the source\n\nOwn service reliability targets (SLOs/SLAs), maintain incident response readiness, and drive thorough post-incident root cause analysis (RCA) follow-through\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity. You're comfortable building the path…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-24T07:32:25+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5306440007",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "679fea308db73e20",
+      "title": "DES - CyberArk Implementation Engineer",
+      "company": "Sutherland",
+      "location": "Hyderabad, TS, IN",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "SIEM",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Implement and configure CyberArk PAM / SWS solutions across applications, servers, databases, service accounts, and enterprise platforms, based on approved designs.",
+        "Install, configure, and harden CyberArk components, including Digital Vault, PVWA, CPM, PSM, and PTA.",
+        "Onboard applications and infrastructure into CyberArk, including vaulting, credential rotation, session management, and privileged session controls.",
+        "Build and configure platforms, safes, access policies, and connection components for different application and platform types.",
+        "Execute integrations with Active Directory, Entra ID, SIEM, ticketing, and other enterprise tools.",
+        "Troubleshoot onboarding, rotation, and integration issues and provide practical remediation."
+      ],
+      "qualifications": [
+        "Follow defined onboarding patterns, standards, and runbooks, and contribute improvements based on implementation experience.",
+        "Strong hands-on experience implementing and configuring CyberArk PAM and SWS solutions.",
+        "Proven experience in CyberArk implementation and application onboarding.",
+        "Experience onboarding privileged accounts, service accounts, APIs, databases, Windows/Linux platforms, and enterprise applications.",
+        "Working knowledge of Digital Vault, PVWA, CPM, PSM, PTA, and related integrations."
+      ],
+      "summary": "Artificial Intelligence. Automation. Cloud Engineering. Advanced Analytics. For Enterprises, these are key factors of success. For us, they're our core expertise. We work with global iconic brands. We bring them a unique value proposition through market-leading technologies and business process excellence. At the…",
+      "description": "Artificial Intelligence. Automation. Cloud Engineering. Advanced Analytics.\n\nFor Enterprises, these are key factors of success. For us, they're our core expertise.\n\nWe work with global iconic brands. We bring them a unique value proposition through market-leading technologies and business process excellence. At the heart of it all is Digital Engineering - the foundation that powers rapid innovation and scalable business transformation.\n\nWe've created 363 unique and independent inventions, 250 of which are AI-based and rolled up under several patent grants in critical technologies. Leveraging our advanced products and platforms, we drive digital transformation at scale, optimize critical business operations, reinvent experiences, and pioneer new solutions, all provided through a seamless \"as-a-service\" model.\n\nFor each company, we provide new keys for their businesses, the people they work with, and the customers they serve. With proven strategies and agile execution, we don't just enable change - we engineer digital outcomes.\n\nSutherland\n\nDigital Outcomes.\n\nExperience: 5+ years\n\nKey Responsibilities\n\nImplement and configure CyberArk PAM / SWS solutions across applications, servers, databases, service accounts, and enterprise platforms, based on approved designs.\n\nInstall, configure, and harden CyberArk components, including Digital Vault, PVWA, CPM, PSM, and PTA.\n\nOnboard applications and infrastructure into CyberArk, including vaulting, credential rotation, session management, and privileged session controls.\n\nBuild and configure platforms, safes, access policies, and connection components for different application and platform types.\n\nExecute integrations with Active Directory, Entra ID, SIEM, ticketing, and other enterprise tools.\n\nFollow defined onboarding patterns, standards, and runbooks, and contribute improvements based on implementation experience.\n\nTroubleshoot onboarding, rotation, and integration issues and provide practical remediation.\n\nSupport testing, UAT, go-live, and hypercare activities for onboarded applications and platforms.\n\nPrepare and maintain LLDs, SOPs, onboarding checklists, and operational handover documentation.\n\nCollaborate with infrastructure, security, application, and business teams to gather onboarding inputs and keep delivery on track.\n\nEnsure implementations align with enterprise security standards, compliance obligations, and operational best practices.\n\nQualifications\n\nStrong hands-on experience implementing and configuring CyberArk PAM and SWS solutions.\n\nProven experience in CyberArk implementation and application onboarding.\n\nExperience onboarding privileged accounts, service accounts, APIs, databases, Windows/Linux platforms, and enterprise applications.\n\nWorking knowledge of Digital Vault, PVWA, CPM, PSM, PTA, and related integrations.\n\nSolid understanding of privileged credential management, password rotation, session isolation, and session recording.\n\nGood knowledge of IAM/PAM concepts and security controls.\n\nExperience with scripting or automation (PowerShell, Python, or REST API) for onboarding and operational tasks.\n\nExperience working with cross-functional teams in complex enterprise environments.\n\nUnderstanding of SWS requirements, integration, and implementation within CyberArk PAM environments.\n\nMandatory Requirements\n\nHands-on experience with CyberArk PAM and SWS.\n\nStrong troubleshooting and problem-solving skills.\n\nGood communication and documentation skills.\n\nAbility to work effectively with client and cross-functional teams.\n\nPreferred Qualifications\n\nExperience in large-scale CyberArk onboarding and transformation programs.\n\nExposure to cloud and hybrid environments.\n\nKnowledge of integrations with Entra ID, Active Directory, cloud platforms, and enterprise applications.\n\nExperience with SWS implementation/integration in enterprise PAM environments.\n\nRelevant CyberArk certifications (e.g., Defender, Sentry) are preferred.",
+      "salary": "",
+      "source": "Sutherland (SmartRecruiters)",
+      "publishedAt": "2026-11-24T07:21:45.884000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Sutherland/744000163393659-des-cyberark-implementation-engineer"
+    }
+  ]
+}

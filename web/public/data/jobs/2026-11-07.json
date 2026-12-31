@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-07",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 1,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 0,
+      "edr": 0,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 1
+    },
+    "topRoles": [
+      [
+        "Cybersecurity Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        1
+      ],
+      [
+        "Azure",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Unio Digital",
+        1
+      ]
+    ],
+    "sources": [
+      "Remotive"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "c59f108aa0998c07",
+      "title": "Tier III Service Desk Engineer",
+      "company": "Unio Digital",
+      "location": "Worldwide",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "Azure"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead and support our helpdesk environment for managed service clients",
+        "Develop project plans for client onboarding and standardization projects, outlining tasks, resources required, and estimated timelines",
+        "Evaluate and anticipate IT trends and recommend strategies and implement improvement initiatives",
+        "Background in providing direct end-user support",
+        "IT-related degree and/or certifications (Cisco, A+, Network+, Microsoft, or equivalent)",
+        "Advanced technical knowledge, including experience with Azure AD, Active Directory, Intune, or other RMM agents"
+      ],
+      "qualifications": [
+        "Maintain and update written client and process documentation to ensure effective knowledge management",
+        "Provide mentorship and guidance to Tier I and Tier II service desk technicians, fostering a collaborative and knowledgeable team environment",
+        "6+ years of experience providing IT services and end-user support",
+        "Prior experience at a managed service provider is critical to understand the fast-paced nature of the industry",
+        "Proven experience leading IT projects"
+      ],
+      "summary": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 Service Desk Technician with…",
+      "description": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating.\n\nWe are looking for an experienced Tier 3 Service Desk Technician with exceptional problem-solving skills. You will serve as the escalation point within the team, resolving complex technical issues while also leading client onboarding and project initiatives. You are expected to be involved in direct end-user support when required. If you have a passion for ensuring top-quality user support and thrive in a collaborative environment, this role is for you.\n\nDuties\n\n·        Lead and support our helpdesk environment for managed service clients\n\n·        Coordinate and manage client projects, acting as a bridge between the technical team and the client to ensure project success\n\n·        Provide above and beyond support to our clients and respond to queries for technical assistance in person, via phone, or electronically as required\n\n·        Provide training and support to clients during the onboarding process to ensure they understand how to effectively use their new IT systems and services.\n\n·        Develop project plans for client onboarding and standardization projects, outlining tasks, resources required, and estimated timelines\n\n·        Install, configure, diagnose, test and resolve technical hardware and software issues\n\n·        Maintain and update written client and process documentation to ensure effective knowledge management\n\n·        Provide mentorship and guidance to Tier I and Tier II service desk technicians, fostering a collaborative and knowledgeable team environment\n\n·        Contribute to the development and improvement of IT service management processes and practices\n\n·        Evaluate and anticipate IT trends and recommend strategies and implement improvement initiatives\n\nOur Technology Stack\n\n·        Helpdesk / Ticketing – HaloPSA\n\n·        Documentation – Hudu\n\n·        RMM – Intune / Immybot\n\n·        Networking – Meraki\n\n·        Email/Calendar/Voice/AD – Microsoft 365\n\n·        Security Cameras – Rhombus / Avigilon\n\n·        Door Access – Avigilon\n\nQualification\n\n·        6+ years of experience providing IT services and end-user support\n\n·        Prior experience at a managed service provider is critical to understand the fast-paced nature of the industry\n\n·        Client-oriented approach with a passion for delivering high-quality customer service\n\n·        Proven experience leading IT projects\n\n·        A self-starter who is eager to expand their qualifications\n\n·        Background in providing direct end-user support\n\n·        High level of attention to detail\n\n·        Excellent verbal and written communication skills\n\n·        IT-related degree and/or certifications (Cisco, A+, Network+, Microsoft, or equivalent)\n\n·        Advanced technical knowledge, including experience with Azure AD, Active Directory, Intune, or other RMM agents\n\nOur Core Values\n\nDream Big, Then Make it Real\n\nWe flex our imagination and challenge ourselves to a higher standard.  Do, rather than talk and tell.\n\nClient Driven Results\n\nClients trust us to find solutions that deliver exceptional results.  When they succeed, we succeed.\n\nOwn Your Progress\n\nWe continuously improve through rapid innovation and embracing our mistakes.  Own it means a relentless pursuit of the solution.\n\nWe Do It Right…even when no one’s watching. Period.",
+      "salary": "",
+      "source": "Remotive",
+      "publishedAt": "2026-11-07T01:10:55+00:00",
+      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
+    }
+  ]
+}

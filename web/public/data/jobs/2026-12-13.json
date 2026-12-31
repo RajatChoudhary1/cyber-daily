@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 1,
+    "remoteCount": 0,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 0,
+      "edr": 0,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 1,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 0
+    },
+    "topRoles": [
+      [
+        "Security Architect",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Azure",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Bosch Group",
+        1
+      ]
+    ],
+    "sources": [
+      "Bosch Group (SmartRecruiters)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "0024e922870aaca7",
+      "title": "Software Architect – Cockpit Domain (Aurix / Classic AUTOSAR / Safety & Security)",
+      "company": "Bosch Group",
+      "location": "bangalore, IN",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Security Architect",
+      "roleGuide": "Defines enterprise-wide security blueprints, defensive reference architectures, and cross-platform cryptographic or network controls.",
+      "skills": [
+        "Azure"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Develop system and software architecture for Aurix-based ECUs covering TriCore, MPU, multicore scheduling, safety mechanisms, and Aurix HSM security (secure boot, key handling).",
+        "Architect AUTOSAR Classic stack with Vector SIP including MCAL, BSW configuration (ComStack, MemStack, OS, Wdg, DEM/DET, NvM), and integration with OEM/platform guidelines.",
+        "Drive ISO 26262 functional safety compliance for cockpit applications including safety concept design, safety mechanism allocation, and ASIL work product creation.",
+        "Own cybersecurity architectural concepts involving Aurix HSM, secure communication, secure updates, and platform hardening.",
+        "Lead requirements, architecture, and design modeling using Enterprise Architect (EA) including UML/SysML diagrams, sequence flows, and BSW/MCAL configuration architecture.",
+        "Support ASPICE Level 2 process compliance, ensuring structured architecture, documented design decisions, reviews, and bidirectional traceability."
+      ],
+      "qualifications": [],
+      "summary": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch…",
+      "description": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.\n\nTechnical Skills:The Software Architect will define, develop, and govern the end-to-end architecture for cockpit domain ECUs built on Infineon Aurix microcontrollers and Classic AUTOSAR platforms. This role provides technical leadership across embedded software, safety, security, and architectural lifecycle management. Develop system and software architecture for Aurix-based ECUs covering TriCore, MPU, multicore scheduling, safety mechanisms, and Aurix HSM security (secure boot, key handling). Architect AUTOSAR Classic stack with Vector SIP including MCAL, BSW configuration (ComStack, MemStack, OS, Wdg, DEM/DET, NvM), and integration with OEM/platform guidelines. Provide guidance for embedded C development, debugging, performance tuning, and design reviews for cross-functional development teams. Drive ISO 26262 functional safety compliance for cockpit applications including safety concept design, safety mechanism allocation, and ASIL work product creation. Own cybersecurity architectural concepts involving Aurix HSM, secure communication, secure updates, and platform hardening. Lead requirements, architecture, and design modeling using Enterprise Architect (EA) including UML/SysML diagrams, sequence flows, and BSW/MCAL configuration architecture. Implement Documentation-as-Code workflows using Markdown/AsciiDoc, Git-based versioning, automated document generation pipelines, and architecture traceability dashboards.Manage and enforce development workflows using Git/Gerrit, including code review, architectural rule enforcement, and branch-based development strategy. Ensure requirements traceability and change management in Next-Gen DOORS (DNG), synchronizing with EA models and AUTOSAR configuration artifacts. Support ASPICE Level 2 process compliance, ensuring structured architecture, documented design decisions, reviews, and bidirectional traceability. Collaborate closely with system, safety, AUTOSAR integrators, validation, and OEM interface teams to ensure architectural alignment from concept to production10+ years with developement and Architecture experienceBE ( ECE / CS ) M.E  or relavantTools & Environment:AUTOSAR configuration tools: EB tresos, Vector DaVinci Configurator etc.,Network test tools: Vector CANoe/CANalyzer, ETAS tools (optional)Version control and CI: Git, Jenkins/Azure DevOps, build systems (Make/CMake)Static analysis tools: PC-lint, Polyspace, Coverity. QAC etc.,Added Advantage:Experience with Complex Device Driver (CDD) development for non-standard peripherals.Knowledge of Bootloader, startup code, linker scripts, and memory sections.Exposure to security basics (HSM, secure boot) for modern ECUs (if applicable).Experience with multi-core MCUs, cache/MMU topics, and performance profiling.Knowledge on Adaptive AUTOSARBehavioral Competencies:Strong problem-solving and root-cause analysis mindset.Clear communication with cross-functional teams.Good documentation habits and quality focus.\n\nBE\n\n10+",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-13T18:45:15.560000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828888-software-architect-cockpit-domain-aurix-classic-autosar-safety-security-"
+    }
+  ]
+}

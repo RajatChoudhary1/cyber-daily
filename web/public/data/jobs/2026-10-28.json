@@ -1,0 +1,127 @@
+{
+  "date": "2026-10-28",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 2,
+    "remoteCount": 2,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 2,
+      "edr": 0,
+      "others": 0
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 2
+    },
+    "topRoles": [
+      [
+        "Detection & Threat Hunting Engineer",
+        1
+      ],
+      [
+        "SOC Analyst",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "DFIR",
+        1
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        1
+      ],
+      [
+        "Rust/C++",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "OpenAI",
+        2
+      ]
+    ],
+    "sources": [
+      "OpenAI (Ashby)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "143d1b225ed6d64b",
+      "title": "Incident Commander, Detection & Response - APAC",
+      "company": "OpenAI",
+      "location": "Australia - Remote, Tokyo, Japan, Singapore, Sydney, Australia, Melbourne, Australia, Seoul, South Korea",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Detection & Threat Hunting Engineer",
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "skills": [
+        "DFIR",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Run incident command from initial assessment through containment, recovery, and closure, establishing severity, scope, response objectives, and escalation needs.",
+        "Assign work stream owners and coordinate investigation, containment, and recovery in parallel. Maintain a decision log and distinguish confirmed facts from assumptions.",
+        "Drive timely containment and recovery decisions with the appropriate owners, weighing security risk, evidence preservation, and operational impact within agreed decision rights.",
+        "Communicate incident status, impact, uncertainty, actions underway, and the next update to technical and nontechnical stakeholders.",
+        "Manage cross-time-zone handoffs with explicit command ownership, current status, outstanding risks, pending decisions, and next actions.",
+        "Improve response readiness through exercises, playbooks, and post-incident reviews; track agreed corrective actions with their owners."
+      ],
+      "qualifications": [],
+      "summary": "About the Team Security is at the foundation of OpenAI’s mission to ensure that artificial general intelligence benefits all of humanity. The Security team protects OpenAI’s technology, people, and products. We are technical in what we build but are operational in how we do our work, and are committed to supporting…",
+      "description": "About the Team\n\nSecurity is at the foundation of OpenAI’s mission to ensure that artificial general intelligence benefits all of humanity.\n\nThe Security team protects OpenAI’s technology, people, and products. We are technical in what we build but are operational in how we do our work, and are committed to supporting all products and research at OpenAI. Our Security team tenets include: prioritizing for impact, enabling researchers, preparing for future transformative technologies, and engaging a robust security culture.\n\nAbout the Role\n\nAs an Incident Commander on Detection & Response, you’ll lead the response to complex security incidents affecting OpenAI’s intellectual property, customer data, and infrastructure. You’ll establish response priorities, coordinate technical work streams, drive containment and recovery decisions within agreed authority, and keep stakeholders informed as facts evolve. You’ll work with security and infrastructure teams across endpoints, identity, cloud, and compute environments, maintaining clear ownership and effective handoffs across time zones. Detection engineering knowledge is a supporting requirement: you’ll use telemetry and detection logic to assess evidence, identify visibility gaps, and guide improvements that make incident response more effective.\n\nIn this role, you will:\n\nRun incident command from initial assessment through containment, recovery, and closure, establishing severity, scope, response objectives, and escalation needs.\n\nAssign work stream owners and coordinate investigation, containment, and recovery in parallel. Maintain a decision log and distinguish confirmed facts from assumptions.\n\nDrive timely containment and recovery decisions with the appropriate owners, weighing security risk, evidence preservation, and operational impact within agreed decision rights.\n\nCommunicate incident status, impact, uncertainty, actions underway, and the next update to technical and nontechnical stakeholders.\n\nManage cross-time-zone handoffs with explicit command ownership, current status, outstanding risks, pending decisions, and next actions.\n\nImprove response readiness through exercises, playbooks, and post-incident reviews; track agreed corrective actions with their owners.\n\nPartner with detection engineers to evaluate telemetry and detection quality, close incident-related visibility gaps, and prioritize practical response automation.\n\nYou might thrive in this role if you:\n\nHave personally led complex security incidents as incident commander or an equivalent response lead, with clear examples of decisions, delegation, escalation, and outcomes.\n\nMake sound decisions with incomplete information and revise them as evidence changes, balancing containment urgency with operational impact.\n\nCoordinate responders across teams and time zones, resolve conflicting priorities, and maintain clear ownership during handoffs.\n\nCommunicate calmly and precisely under pressure, including concise stakeholder updates and explicit statements of uncertainty.\n\nHave the security and infrastructure fundamentals to challenge investigation findings and assess containment and recovery options.\n\nUnderstand detection engineering, including telemetry coverage, detection logic, false positives and false negatives, and validation. Can query and interpret evidence to support response decisions.\n\nTurn incident lessons into practical improvements to readiness, playbooks, detection coverage, and response tooling.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.\n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement .\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants…",
+      "salary": "",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-10-28T22:13:03.928000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/50d89082-42a3-42ca-93f5-2110b87a3be6"
+    },
+    {
+      "id": "1d57c9f045cb2022",
+      "title": "Communications Lead, Cyber",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Define and lead communications strategy for OpenAI’s cybersecurity work, from global narrative development through launches, research, threat reporting, and sustained storytelling.",
+        "Build a clear, differentiated story about how OpenAI can strengthen cyber defense while developing and deploying advanced capabilities responsibly.",
+        "Lead communications for major cybersecurity products, model capabilities, research, partnerships, policy initiatives, and company milestones.",
+        "Own media engagement and build trusted relationships with leading cybersecurity, technology, national-security, policy, and business press.",
+        "Advise senior leadership on positioning, messaging, launch strategy, reputation, and communications for high-visibility or fast-moving security issues.",
+        "Translate complex technical, security, product, and policy decisions into clear and credible communications, while establishing messaging systems and operating rhythms that keep teams aligned."
+      ],
+      "qualifications": [
+        "12+ years of communications experience, with deep experience in cybersecurity, security technology, threat intelligence, national security, infrastructure, or another highly technical field.",
+        "Experience communicating consequential products, research, threat findings, vulnerabilities, incidents, or policy issues in high-scrutiny environments."
+      ],
+      "summary": "About the Team OpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. Our Communications team includes External Communications, Internal Communications, and other strategic communications functions. This team’s ethos is to support OpenAI’s mission and goals by clearly and…",
+      "description": "About the Team\n\nOpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity.\n\nOur Communications team includes External Communications, Internal Communications, and other strategic communications functions. This team’s ethos is to support OpenAI’s mission and goals by clearly and authentically explaining our technology, values, and approach to safely building powerful AI.\n\nAbout the Role\n\nWe’re looking for a senior communications leader to shape how OpenAI communicates about cybersecurity.\n\nThis person will define the global narrative, lead communications for major product, research, and business milestones, and build sustained programs that explain how OpenAI is helping advance cyber defense while managing the risks created by increasingly capable models.\n\nThe role will connect OpenAI’s work across cybersecurity products and capabilities, responsible deployment, threat intelligence, enterprise security, research, and public policy. You will work closely with Security, Product, Research, Preparedness, Safety, Global Affairs, Go-to-Market, Legal, and Marketing to anticipate opportunities and risks, develop coordinated communications, and build trust with security practitioners, customers, policymakers, and the public.\n\nThis is both a strategic and hands-on role. The right person will be comfortable defining a long-term communications strategy, building the systems and relationships needed to execute it, and personally leading through major launches, technical disclosures, and fast-moving issues.\n\nThis role reports to the Head of Communications, Business and is based in San Francisco, CA. We use a hybrid work model of 3 days per week in the office and offer relocation assistance.\n\nIn this role, you will:\n\nDefine and lead communications strategy for OpenAI’s cybersecurity work, from global narrative development through launches, research, threat reporting, and sustained storytelling.\n\nBuild a clear, differentiated story about how OpenAI can strengthen cyber defense while developing and deploying advanced capabilities responsibly.\n\nLead communications for major cybersecurity products, model capabilities, research, partnerships, policy initiatives, and company milestones.\n\nPartner closely with the Product and Research Communications team, along with Security, Product, Research, Preparedness, Safety, Global Affairs, Go-to-Market, Legal, and Marketing, to deliver coordinated communications across earned, owned, executive, and social channels.\n\nOwn media engagement and build trusted relationships with leading cybersecurity, technology, national-security, policy, and business press.\n\nAdvise senior leadership on positioning, messaging, launch strategy, reputation, and communications for high-visibility or fast-moving security issues.\n\nTranslate complex technical, security, product, and policy decisions into clear and credible communications, while establishing messaging systems and operating rhythms that keep teams aligned.\n\nYou might thrive in this role, if you have:\n\n12+ years of communications experience, with deep experience in cybersecurity, security technology, threat intelligence, national security, infrastructure, or another highly technical field.\n\nStrong press instincts and relationships, with a track record of shaping narratives and landing meaningful coverage with cybersecurity, technology, policy, or business media.\n\nEnough technical fluency to work credibly with security researchers, engineers, threat analysts, product leaders, and technical journalists.\n\nExperience communicating consequential products, research, threat findings, vulnerabilities, incidents, or policy issues in high-scrutiny environments.\n\nExceptional judgment about accuracy, transparency, confidentiality, and the risks created by imprecise language.\n\nSkill advising senior executives and technical leaders through high-visibility moments with calm and clarity.\n\nThe ability to move fluidly between setting the strategy and executing the details, while aligning diverse stakeholders behind a coherent story.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must…",
+      "salary": "$297K – $330K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-10-28T17:13:39.781000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/c12ea9bc-8590-4913-a213-1977296fb3db"
+    }
+  ]
+}

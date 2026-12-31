@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 1,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 1,
+      "edr": 0,
+      "others": 0
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 1
+    },
+    "topRoles": [
+      [
+        "Incident Response / DFIR Specialist",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "DFIR",
+        1
+      ],
+      [
+        "LLM / GenAI",
+        1
+      ],
+      [
+        "AppSec",
+        1
+      ],
+      [
+        "Penetration Testing",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Netflix",
+        1
+      ]
+    ],
+    "sources": [
+      "Himalayas"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "2c8bf660b1550d6a",
+      "title": "Security Engineer, Security Incident Response Team (AppSec Focused)",
+      "company": "Netflix",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Incident Response / DFIR Specialist",
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "skills": [
+        "DFIR",
+        "LLM / GenAI",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Proven ability leveraging LLMs and AI agents to augment investigations with human-in-the-loop controls",
+        "You are passionate about bringing order to the chaos of Incident Response and leading large scale incidents as an incident manager",
+        "You have excellent written and verbal communication skills, and can communicate complex concepts to a broad range of cross-functional partners",
+        "You operate effectively across teams and disciplines in highly ambiguous and rapidly changing environments"
+      ],
+      "qualifications": [
+        "At least 5 years of experience across different security domains such as application security, product security incident response, application penetration testing, detection engineering, security incident response",
+        "3+ years of demonstrated experience in Incident Management as an Incident Commander responding to large scale security incidents",
+        "Deep knowledge and expertise with application security or product security incident response",
+        "Demonstrated experience assessing and reproducing exploitability of application vulnerabilities",
+        "Experience with designing, building, testing, deploying, maintaining, and supporting applications in cloud production environments"
+      ],
+      "summary": "Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time. The Team The Security Incident…",
+      "description": "Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time.\n\nThe Team\n\nThe Security Incident Response Team (SIRT) is responsible for handling information security incidents and crises across the business. SIRT leverages training, liaison and tooling to scale incident response and mitigate a broad range of risks. We proactively use our experience and data to drive and advocate for investments that drive down risk.\n\nThe Role\n\nWe are looking for an experienced Security Engineer with strong expertise as an Application Security Incident Commander. This role requires broad domain experience in application and product security, software engineering, and incident response. As a member of SIRT you will triage and investigate security events, and actively lead security incident response as part of our on-call rotation. You will apply lessons learned to improve incident handling and resolution and you will utilize your broad domain expertise to identify points of leverage for automation in our operational response work.\n\nYou will work cross functionally with other teams and stakeholders to drive containment and the remediation of risks identified during security incidents. This role heavily focuses on Application Security Incident Response blended with a traditional security incident commander/manager role and software engineering. You will spend approximately 50% of capacity on security incident response and post-incident actions and 50% spent on engineering tasks and stakeholder engagement.\n\nDesired Background\n\nAt least 5 years of experience across different security domains such as application security, product security incident response, application penetration testing, detection engineering, security incident response\n\n3+ years of demonstrated experience in Incident Management as an Incident Commander responding to large scale security incidents\n\nDeep knowledge and expertise with application security or product security incident response\n\nDemonstrated experience assessing and reproducing exploitability of application vulnerabilities\n\nProven ability leveraging LLMs and AI agents to augment investigations with human-in-the-loop controls\n\nExperience with designing, building, testing, deploying, maintaining, and supporting applications in cloud production environments\n\nYou are passionate about bringing order to the chaos of Incident Response and leading large scale incidents as an incident manager\n\nYou have excellent written and verbal communication skills, and can communicate complex concepts to a broad range of cross-functional partners\n\nYou operate effectively across teams and disciplines in highly ambiguous and rapidly changing environments\n\nGenerally, our compensation structure consists solely of an annual salary; we do not have bonuses. You choose each year how much of your compensation you want in salary versus stock options. To determine your personal top of market compensation, we rely on market indicators and consider your specific job family, background, skills, and experience to determine your compensation in the market range. The range for this role is $400,000.00 - $680,000.00. This compensation range will vary based on location.At Netflix , we believe inclusion unlocks our ability to innovate and be creative. We strive to provide an inclusive, meaningful interview experience for all candidates. To request an accommodation or adjustment for a disability or any other reason during the hiring process, please contact your recruiting partner.We are an equal opportunity employer and celebrate diversity, recognizing that it builds stronger teams. We approach diversity and inclusion seriously and thoughtfully. We do not discriminate on the basis of race, religion, color, ancestry, national origin, caste, sex, sexual orientation, gender, gender identity or expression, age, disability, medical condition, pregnancy, genetic makeup, marital status, or military service.\n\nJob is open for no less than 7 days and will be removed when the position is filled.\n\nOriginally posted on Himalayas",
+      "salary": "USD 400,000–680,000",
+      "source": "Himalayas",
+      "publishedAt": "2026-12-20T05:53:36+00:00",
+      "url": "https://himalayas.app/companies/netflix/jobs/security-engineer-security-incident-response-team-appsec-focused?utm_source=api"
+    }
+  ]
+}

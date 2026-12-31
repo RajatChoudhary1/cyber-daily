@@ -1,0 +1,382 @@
+{
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "mode": "live",
+  "sources": [
+    {
+      "name": "1Password",
+      "type": "ashby",
+      "status": "ok",
+      "fetchedCount": 65,
+      "matchedCount": 7,
+      "error": null
+    },
+    {
+      "name": "Anthropic",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 735,
+      "matchedCount": 133,
+      "error": null
+    },
+    {
+      "name": "Arbeitnow EU",
+      "type": "arbeitnow",
+      "status": "ok",
+      "fetchedCount": 300,
+      "matchedCount": 8,
+      "error": null
+    },
+    {
+      "name": "Arbeitnow UK",
+      "type": "arbeitnow",
+      "status": "ok",
+      "fetchedCount": 100,
+      "matchedCount": 3,
+      "error": null
+    },
+    {
+      "name": "Black Duck",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 49,
+      "matchedCount": 1,
+      "error": null
+    },
+    {
+      "name": "Bosch Group",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "fetchedCount": 100,
+      "matchedCount": 11,
+      "error": null
+    },
+    {
+      "name": "Bugcrowd",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 9,
+      "matchedCount": 2,
+      "error": null
+    },
+    {
+      "name": "Bybit",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 168,
+      "matchedCount": 7,
+      "error": null
+    },
+    {
+      "name": "Careem",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 7,
+      "matchedCount": 0,
+      "error": null
+    },
+    {
+      "name": "Check Point",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "fetchedCount": 2,
+      "matchedCount": 2,
+      "error": null
+    },
+    {
+      "name": "Cloudflare",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 533,
+      "matchedCount": 34,
+      "error": null
+    },
+    {
+      "name": "Cohere",
+      "type": "ashby",
+      "status": "ok",
+      "fetchedCount": 139,
+      "matchedCount": 7,
+      "error": null
+    },
+    {
+      "name": "Cribl",
+      "type": "greenhouse",
+      "status": "error",
+      "fetchedCount": 0,
+      "matchedCount": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Crypto.com",
+      "type": "lever",
+      "status": "ok",
+      "fetchedCount": 114,
+      "matchedCount": 4,
+      "error": null
+    },
+    {
+      "name": "Datadog",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 373,
+      "matchedCount": 11,
+      "error": null
+    },
+    {
+      "name": "Delivery Hero (Talabat)",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "fetchedCount": 48,
+      "matchedCount": 6,
+      "error": null
+    },
+    {
+      "name": "Dragos",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 69,
+      "matchedCount": 16,
+      "error": null
+    },
+    {
+      "name": "Drata",
+      "type": "ashby",
+      "status": "ok",
+      "fetchedCount": 7,
+      "matchedCount": 0,
+      "error": null
+    },
+    {
+      "name": "Elastic",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 295,
+      "matchedCount": 37,
+      "error": null
+    },
+    {
+      "name": "Expel",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 3,
+      "matchedCount": 1,
+      "error": null
+    },
+    {
+      "name": "Ghobash Group (CNS UAE)",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "fetchedCount": 100,
+      "matchedCount": 4,
+      "error": null
+    },
+    {
+      "name": "Himalayas Cybersecurity",
+      "type": "himalayas",
+      "status": "ok",
+      "fetchedCount": 20,
+      "matchedCount": 20,
+      "error": null
+    },
+    {
+      "name": "Himalayas Security Engineer",
+      "type": "himalayas",
+      "status": "ok",
+      "fetchedCount": 20,
+      "matchedCount": 20,
+      "error": null
+    },
+    {
+      "name": "Huntress",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 41,
+      "matchedCount": 8,
+      "error": null
+    },
+    {
+      "name": "Jobicy Security",
+      "type": "jobicy",
+      "status": "ok",
+      "fetchedCount": 50,
+      "matchedCount": 5,
+      "error": null
+    },
+    {
+      "name": "Netskope",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 127,
+      "matchedCount": 9,
+      "error": null
+    },
+    {
+      "name": "Okta",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 307,
+      "matchedCount": 53,
+      "error": null
+    },
+    {
+      "name": "OpenAI",
+      "type": "ashby",
+      "status": "ok",
+      "fetchedCount": 875,
+      "matchedCount": 73,
+      "error": null
+    },
+    {
+      "name": "Orca Security",
+      "type": "ashby",
+      "status": "ok",
+      "fetchedCount": 1,
+      "matchedCount": 0,
+      "error": null
+    },
+    {
+      "name": "Palantir",
+      "type": "lever",
+      "status": "ok",
+      "fetchedCount": 315,
+      "matchedCount": 29,
+      "error": null
+    },
+    {
+      "name": "Razorpay",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 16,
+      "matchedCount": 0,
+      "error": null
+    },
+    {
+      "name": "Recorded Future",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 68,
+      "matchedCount": 16,
+      "error": null
+    },
+    {
+      "name": "RemoteOK",
+      "type": "remoteok",
+      "status": "ok",
+      "fetchedCount": 100,
+      "matchedCount": 15,
+      "error": null
+    },
+    {
+      "name": "Remotive Cyber",
+      "type": "remotive",
+      "status": "ok",
+      "fetchedCount": 10,
+      "matchedCount": 2,
+      "error": null
+    },
+    {
+      "name": "Remotive Security",
+      "type": "remotive",
+      "status": "ok",
+      "fetchedCount": 10,
+      "matchedCount": 2,
+      "error": null
+    },
+    {
+      "name": "Rubrik",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 235,
+      "matchedCount": 16,
+      "error": null
+    },
+    {
+      "name": "Sardine",
+      "type": "ashby",
+      "status": "ok",
+      "fetchedCount": 34,
+      "matchedCount": 1,
+      "error": null
+    },
+    {
+      "name": "Semgrep",
+      "type": "ashby",
+      "status": "ok",
+      "fetchedCount": 16,
+      "matchedCount": 0,
+      "error": null
+    },
+    {
+      "name": "Sicuro Group (Dubai GSOC)",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "fetchedCount": 1,
+      "matchedCount": 1,
+      "error": null
+    },
+    {
+      "name": "Snyk",
+      "type": "ashby",
+      "status": "ok",
+      "fetchedCount": 31,
+      "matchedCount": 2,
+      "error": null
+    },
+    {
+      "name": "Sutherland",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "fetchedCount": 48,
+      "matchedCount": 7,
+      "error": null
+    },
+    {
+      "name": "Tailscale",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 103,
+      "matchedCount": 6,
+      "error": null
+    },
+    {
+      "name": "Tines",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 28,
+      "matchedCount": 0,
+      "error": null
+    },
+    {
+      "name": "Vanta",
+      "type": "ashby",
+      "status": "ok",
+      "fetchedCount": 37,
+      "matchedCount": 3,
+      "error": null
+    },
+    {
+      "name": "We Work Remotely RSS",
+      "type": "wwr_rss",
+      "status": "ok",
+      "fetchedCount": 100,
+      "matchedCount": 3,
+      "error": null
+    },
+    {
+      "name": "Wiz",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 80,
+      "matchedCount": 21,
+      "error": null
+    },
+    {
+      "name": "Zscaler",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 303,
+      "matchedCount": 114,
+      "error": null
+    }
+  ]
+}

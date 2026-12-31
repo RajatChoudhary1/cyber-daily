@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-27",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 3,
+    "remoteCount": 2,
+    "countsByTrack": {
+      "ai-security": 1,
+      "soc": 1,
+      "edr": 0,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 1,
+      "Outside / Global": 2
+    },
+    "topRoles": [
+      [
+        "AI Security Engineer",
+        1
+      ],
+      [
+        "Cybersecurity Engineer",
+        1
+      ],
+      [
+        "SOC Analyst",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Python",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "Kubernetes",
+        1
+      ],
+      [
+        "AppSec",
+        1
+      ],
+      [
+        "Rust/C++",
+        1
+      ],
+      [
+        "IAM / Zero Trust",
+        1
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Cohere",
+        1
+      ],
+      [
+        "American Bureau of Shipping",
+        1
+      ],
+      [
+        "PM Consulting",
+        1
+      ]
+    ],
+    "sources": [
+      "Cohere (Ashby)",
+      "Himalayas"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "887e9335fba458f2",
+      "title": "AI Engineer - Cybersecurity",
+      "company": "Cohere",
+      "location": "Prague",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "AWS",
+        "Kubernetes",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Intuitive understanding of large language models’ inner workings",
+        "High sense of ownership - you care for the end result and like to deliver end-to-end solutions.",
+        "Deliver high-signal security findings to customers through an autonomous code scanning system",
+        "Improve the detection pipeline on various metrics, including defining new ones, and make use of benchmarking and hill-climbing techniques",
+        "Maintain robustness and stability while scanning large (or enormous!) repositories",
+        "Spot blindspots, teach the system to find novel vulnerabilities, and push the frontier of what AI-native detection can achieve"
+      ],
+      "qualifications": [
+        "2+ years of experience building large-scale applications in Python (or similar high-level language)",
+        "Experience with AI product engineering (prompting, tools, harnesses, workflows, …) and evals (datasets, scoring, basic statistics)",
+        "Familiarity with cloud platforms (AWS preferred), containerized environments (Docker, Kubernetes), databases (SQL), durable execution systems (e.g. Temporal, Inngress) and observability (e.g. OpenTelemetry, Prometheus, Grafana)",
+        "Background in cybersecurity (CTFs, bug bounties, application security, cryptography, …)"
+      ],
+      "summary": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is…",
+      "description": "Who are we?\n\nCohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.\n\nWe obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft.\n\nWe are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us!\n\nAbout the Engine team\n\nThe engine is the production system that runs our detection on customer code. It has a roadmap and reliability requirements. The roadmap states outcomes. For the problems you own, you decide the design, you notice what it missed, and you change it when the evidence says it is wrong. We expect you to find broken or missing things and fix them without being asked.\n\nWhat we’re looking for\n\nYou may notice that we are looking for a combination of cybersecurity, software engineering and AI knowledge and skills. A very strong candidate is exceptional in all three, but we will also consider candidates who are strong in two and able to grow quickly in the third.\n\n2+ years of experience building large-scale applications in Python (or similar high-level language)\n\nExperience with AI product engineering (prompting, tools, harnesses, workflows, …) and evals (datasets, scoring, basic statistics)\n\nIntuitive understanding of large language models’ inner workings\n\nFamiliarity with cloud platforms (AWS preferred), containerized environments (Docker, Kubernetes), databases (SQL), durable execution systems (e.g. Temporal, Inngress) and observability (e.g. OpenTelemetry, Prometheus, Grafana)\n\nBackground in cybersecurity (CTFs, bug bounties, application security, cryptography, …)\n\nHigh sense of ownership - you care for the end result and like to deliver end-to-end solutions.\n\nWhat you’ll do\n\nDeliver high-signal security findings to customers through an autonomous code scanning system\n\nImprove the detection pipeline on various metrics, including defining new ones, and make use of benchmarking and hill-climbing techniques\n\nMaintain robustness and stability while scanning large (or enormous!) repositories\n\nSpot blindspots, teach the system to find novel vulnerabilities, and push the frontier of what AI-native detection can achieve\n\nPush deployment to real customers, get feedback and optimize the system end-to-end (including but not limited to the visual presentation of findings)\n\nParticipate in AI-age software engineering practice. Agents write most of our code. You stay accountable for what ships and for whether the codebase is still maintainable in a year. The limiting factor is human attention: specifying work, reviewing it, and verifying it. We treat that as an engineering problem and build to remove it.\n\nFull-Time Employees at Cohere enjoy these Perks:\n\nA weekly lunch stipend of $75/£75 or equivalent in your local currency for lunch.\n\nFull health and dental benefits, including a separate budget for mental health.\n\nRRSP matching, 401K, Pension Scheme.\n\n100% Parental Leave top-up for up to 6 months, for either parent.\n\nAnnual enrichment benefits:\n\nArts & culture, fitness/wellness, quality time, and a workspace improvement credit.\n\nEducation & learning stipend for conferences, courses, and coaching.\n\n6 weeks of paid vacation (30 working days!)\n\nBudget for traveling to other offices if you are remote, plus an annual company offsite.\n\nHow and Where We Work:\n\nCohere is remote-friendly, but we also have offices in Toronto, London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul with more opening soon.\n\nFor those in the office: a daily lunch program, plenty of snacks, and regular community and social events.\n\nFor those not near an office: a co-working benefit so you can work alongside others in your city.\n\nEveryone receives a $500 home office stipend to set up your workspace properly.\n\nIf any of the above doesn’t line up exactly with your experience, we still encourage you to apply.\n\nWe strive to create an inclusive work environment for all; we welcome…",
+      "salary": "",
+      "source": "Cohere (Ashby)",
+      "publishedAt": "2026-11-27T17:07:44.842000+00:00",
+      "url": "https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0"
+    },
+    {
+      "id": "f1f7e2f835e9cc83",
+      "title": "Consultant, Senior Principal (Cybersecurity)",
+      "company": "American Bureau of Shipping",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Serve as senior technical expert on project tasks to ensure quality services are delivered on schedule and within available budget to meet customer requirements.",
+        "Demonstrate a firm understanding of business and implement opportunities for enhancing effectiveness and efficiencies across the organization.",
+        "Develop relationships with existing customers to facilitate development of new business opportunities for current and/or additional services.",
+        "Represent ABS Group and participate in promoting our products and services",
+        "US Citizenship required for roles supporting government contracts",
+        "Ability to mentor/coach mid-level consultants and hone technical skills in others"
+      ],
+      "qualifications": [
+        "Engage frequently for input related to area of expertise to provides valuable insight that helps enhance the business.",
+        "15+ years of relevant professional experience",
+        "Must have an advanced degree or bachelor’s degree and equivalent experience",
+        "Professional certifications required",
+        "Ability to gain, retain, illustrate comprehension of learned technical knowledge, and transfer knowledge to other members of the team"
+      ],
+      "summary": "The Senior Principal Consultant serves as senior technical expert on project tasks to ensure quality services are delivered on schedule and within available budget to meet customer requirements. This includes providing technical expertise to the project manager and project team members with initiating, planning…",
+      "description": "The Senior Principal Consultant serves as senior technical expert on project tasks to ensure quality services are delivered on schedule and within available budget to meet customer requirements. This includes providing technical expertise to the project manager and project team members with initiating, planning, executing, monitoring, and controlling and closing projects. As part of a project team, the Senior Principal Consultant will maintain relationships with clients and key decision makers to help identify new business opportunities.\n\nWhat You Will Do:\n\nServe as senior technical expert on project tasks to ensure quality services are delivered on schedule and within available budget to meet customer requirements.\n\no Provide frequent updates to the project manager.\n\no Assist project manager with defining and sequencing project tasks, estimating task duration and developing a project schedule as part of developing a project plan.\n\no Review project plans to understand the scope, schedule and assigned work.\n\no Participate in client and project team meetings.\n\no Assist with research and data analysis, including assisting with conducting customer or stakeholder analyses.\n\no Prepare written documents, reports, and presentations, and assist with giving presentations to clients.\n\no Track and accurately report hours spent on projects.\n\no Work with individuals at all levels, provide input to reports and other deliverables, execute multiple assignments, meet agreed deadlines, and adjust to changing client demands.\n\no Perform quality assurance on project deliverables.\n\nEngage frequently for input related to area of expertise to provides valuable insight that helps enhance the business.\n\nDemonstrate a firm understanding of business and implement opportunities for enhancing effectiveness and efficiencies across the organization.\n\nDevelop relationships with existing customers to facilitate development of new business opportunities for current and/or additional services.\n\no Understand and be conversant in ABS Group products and services.\n\no Meet with new and existing clients and actively listen to their needs.\n\no Communicate client needs to project managers.\n\no Review published reports and news articles about existing and potential new clients to identify customer intelligence.\n\no Participate in proposal development.\n\nRepresent ABS Group and participate in promoting our products and services\n\no Participate in marketing activities, conference presentations, technical whitepapers.\n\no Networking to meet new potential clients.\n\nICS/OT Cybersecurity Focus\n\no Support ICS/OT cybersecurity activities within capital projects, operational programs, and compliance-related initiatives in industrial environments.\n\no Serve as a cybersecurity advisor to control systems and project teams, helping align security, operational, and client requirements.\n\no Coordinate with cybersecurity, control systems, IT, operations, and other stakeholders to support project execution and client outcomes.\n\no Contribute to cybersecurity-related documentation, compliance support activities, risk assessments, and continuous improvement initiatives.\n\no Support identification of client needs and service opportunities related to industrial cybersecurity, control systems, and operational resilience.\n\nWhat You Will Need:\n\nEducation and Experience\n\n15+ years of relevant professional experience\n\nMust have an advanced degree or bachelor’s degree and equivalent experience\n\nProfessional certifications required\n\nUS Citizenship required for roles supporting government contracts\n\nKnowledge, Skills, and Abilities\n\nAbility to gain, retain, illustrate comprehension of learned technical knowledge, and transfer knowledge to other members of the team\n\nAbility to mentor/coach mid-level consultants and hone technical skills in others\n\nAbility to actively listen to the needs of our clients by receiving shared information and determine context of the information provided and generating probing questions to better understand, retaining the information for future access, engaging with sales team on potential opportunities, suggesting solutions to sales team, and responding with proposed solutions\n\nOpenly accepts change as part of business evolution to meet the needs of our clients, provides recommendations to enhance business, and drives change across the organization.\n\nPossess a firm understanding of key performance indicators and their significance to the business and take action to drive…",
+      "salary": "USD 150,000–190,000",
+      "source": "Himalayas",
+      "publishedAt": "2026-11-27T16:39:43+00:00",
+      "url": "https://himalayas.app/companies/eagle/jobs/consultant-senior-principal-cybersecurity?utm_source=api"
+    },
+    {
+      "id": "a35618b30b6d9bf6",
+      "title": "Lead Cybersecurity Engineer – Security Engineering & Defense",
+      "company": "PM Consulting",
+      "location": "Philippines",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead the implementation, configuration, integration, and continuous improvement of enterprise cybersecurity technologies and controls.",
+        "Oversee security platform administration, including configuration management, upgrades, optimization, troubleshooting, and lifecycle management.",
+        "Drive vulnerability management activities, including assessments, risk prioritization, remediation coordination, and control validation.",
+        "Lead initiatives involving identity and access security, privileged access management (PAM), authentication, and access governance.",
+        "Oversee the implementation and improvement of data protection controls, including Data Loss Prevention (DLP) and information protection.",
+        "Enhance security detection capabilities through alert tuning, detection engineering, security analytics, and threat-informed defense."
+      ],
+      "qualifications": [
+        "Bachelor's degree in Cybersecurity, Information Technology, Computer Science, Engineering, or a related field, or equivalent practical experience.",
+        "At least 5–7 years of relevant cybersecurity experience, preferably in enterprise security engineering environments.",
+        "Proven experience leading cybersecurity engineering projects, technical initiatives, or security platform implementations.",
+        "Strong hands-on experience in several of the following areas: Enterprise Security Engineering and Platform Administration",
+        "Experience implementing, administering, and optimizing enterprise cybersecurity technologies and security controls."
+      ],
+      "summary": "Role Overview We are seeking an experienced and hands-on Lead Cybersecurity Engineer to oversee the implementation, administration, integration, and continuous improvement of enterprise cybersecurity technologies and security controls. This role focuses on security engineering, security platform administration…",
+      "description": "Role Overview\n\nWe are seeking an experienced and hands-on Lead Cybersecurity Engineer to oversee the implementation, administration, integration, and continuous improvement of enterprise cybersecurity technologies and security controls.\n\nThis role focuses on security engineering, security platform administration, vulnerability management, identity and access security, data protection, and detection engineering.\n\nThe successful candidate will provide technical leadership in strengthening enterprise security capabilities, driving security engineering initiatives, and collaborating with cybersecurity, infrastructure, cloud, and technology teams to enhance the organization's overall security posture.\n\nKey Responsibilities\n\nLead the implementation, configuration, integration, and continuous improvement of enterprise cybersecurity technologies and controls.\n\nOversee security platform administration, including configuration management, upgrades, optimization, troubleshooting, and lifecycle management.\n\nDrive vulnerability management activities, including assessments, risk prioritization, remediation coordination, and control validation.\n\nLead initiatives involving identity and access security, privileged access management (PAM), authentication, and access governance.\n\nOversee the implementation and improvement of data protection controls, including Data Loss Prevention (DLP) and information protection.\n\nEnhance security detection capabilities through alert tuning, detection engineering, security analytics, and threat-informed defense.\n\nProvide technical guidance during cybersecurity incident investigations, remediation, and post-incident security improvements.\n\nEstablish and maintain security engineering standards, technical documentation, and operational procedures.\n\nIdentify opportunities for security automation, platform optimization, and operational efficiency.\n\nCollaborate with cross-functional teams and stakeholders to ensure effective implementation of security controls.\n\nProvide technical guidance and mentorship to cybersecurity engineers and support the delivery of security engineering initiatives.\n\nQualifications\n\nBachelor's degree in Cybersecurity, Information Technology, Computer Science, Engineering, or a related field, or equivalent practical experience.\n\nAt least 5–7 years of relevant cybersecurity experience, preferably in enterprise security engineering environments.\n\nProven experience leading cybersecurity engineering projects, technical initiatives, or security platform implementations.\n\nStrong hands-on experience in several of the following areas:\n\nEnterprise Security Engineering and Platform Administration\n\nVulnerability Management and Remediation\n\nIdentity and Access Management (IAM/PAM)\n\nData Protection and Data Loss Prevention (DLP)\n\nSecurity Monitoring and Detection Engineering\n\nEndpoint and Infrastructure Security\n\nCloud Security\n\nExperience implementing, administering, and optimizing enterprise cybersecurity technologies and security controls.\n\nStrong understanding of cybersecurity frameworks, security control standards, risk management, and Zero Trust principles.\n\nFamiliarity with scripting, API integrations, security automation, and workflow optimization.\n\nStrong technical troubleshooting, analytical, problem-solving, and stakeholder management skills.\n\nAbility to provide technical direction and collaborate effectively with cross-functional teams.\n\nPreferred Qualifications\n\nExperience mentoring cybersecurity engineers or leading technical security initiatives.\n\nExperience supporting enterprise-wide security transformation or security improvement projects.\n\nFamiliarity with security architecture, control design, and enterprise security governance.\n\nRelevant industry-recognized cybersecurity certifications in security engineering, cloud security, identity security, or cybersecurity operations.\n\nOriginally posted on Himalayas",
+      "salary": "",
+      "source": "Himalayas",
+      "publishedAt": "2026-11-27T13:13:47+00:00",
+      "url": "https://himalayas.app/companies/pm-consulting/jobs/lead-cybersecurity-engineer-security-engineering-defense?utm_source=api"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-21",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 1,
+    "remoteCount": 0,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 0,
+      "edr": 1,
+      "others": 0
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 1
+    },
+    "topRoles": [
+      [
+        "Malware & Endpoint Researcher",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Go",
+        1
+      ],
+      [
+        "Rust/C++",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "OpenAI",
+        1
+      ]
+    ],
+    "sources": [
+      "OpenAI (Ashby)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "5f41a9adf9be22c3",
+      "title": "Researcher, Cyber Safety Training",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "Malware & Endpoint Researcher",
+      "roleGuide": "Reverse-engineers malware families, analyzes kernel/userland exploits, and turns findings into behavioral endpoint signatures.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "AWS",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Work with cybersecurity researchers to identify situations where context changes what help a model should give.",
+        "Design complex and realistic cyber safety evaluations.",
+        "Research post-training techniques that robustly improves the cyber safety of the frontier models.",
+        "Work with the core post-training team to bring promising methods into large model runs and verify that the safety improvements hold at scale.",
+        "Coordinate and collaborate with cross-functional teams, including T&S, legal, policy and other research teams, to ensure that our products meet the highest safety standards.",
+        "Have trained or fine-tuned models yourself and can describe an experiment where you used the results to change how you trained the next model."
+      ],
+      "qualifications": [],
+      "summary": "About the Team Safety Research at OpenAI is responsible for ensuring our most capable models can be safely deployed in the real world. The Safety Training team develops the research and engineering methods that shape model behavior through post-training, reinforcement learning, evaluation, and deployment feedback…",
+      "description": "About the Team\n\nSafety Research at OpenAI is responsible for ensuring our most capable models can be safely deployed in the real world. The Safety Training team develops the research and engineering methods that shape model behavior through post-training, reinforcement learning, evaluation, and deployment feedback.\n\nOur work focuses on making models helpful, reliable, and aligned with safety policies across model types, modalities, and product surfaces. We work across both longer-term safety research and the core post-training work needed to improve production models.\n\nAbout the Role\n\nYou’ll work directly on the large training runs that shape OpenAI’s frontier models. Your focus will be teaching models to help people do legitimate security work while recognizing when their assistance could enable harm. A model that refuses to help a defender investigate a security issue can fail in a different way from one that helps someone misuse it. You’ll study both kinds of mistakes and use what you learn to improve the next training run.\n\nWe’re looking for someone with hands-on machine learning experience who wants to bring security judgment into model training. You might come from cybersecurity and want to go deeper on post-training, or from reinforcement learning and want to build substantial expertise in cybersecurity.\n\nIn this role, you will\n\nWork with cybersecurity researchers to identify situations where context changes what help a model should give.\n\nDesign complex and realistic cyber safety evaluations.\n\nResearch post-training techniques that robustly improves the cyber safety of the frontier models.\n\nWork with the core post-training team to bring promising methods into large model runs and verify that the safety improvements hold at scale.\n\nCoordinate and collaborate with cross-functional teams, including T&S, legal, policy and other research teams, to ensure that our products meet the highest safety standards.\n\nYou might thrive in this role if you\n\nHave trained or fine-tuned models yourself and can describe an experiment where you used the results to change how you trained the next model.\n\nBring practical security judgment from industry work, a research project, collaboration with a security team, or capture-the-flag competitions. We also welcome reinforcement learning practitioners motivated to develop that judgment alongside security researchers.\n\nCan build and debug the code behind a training experiment, from preparing data to checking whether a change in the results reflects a real change in model behavior.\n\nEnjoy working through ambiguous cases with domain experts and translating what you learn into concrete decisions about how a model should respond.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.\n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement .\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of…",
+      "salary": "$380K – $500K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-21T00:40:42.959000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/0503a31f-5550-44e8-bec3-99b493532000"
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "date": "2026-11-10",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 7,
+    "remoteCount": 4,
+    "countsByTrack": {
+      "ai-security": 1,
+      "soc": 3,
+      "edr": 0,
+      "others": 3
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 1,
+      "Europe": 1,
+      "Outside / Global": 5
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        2
+      ],
+      [
+        "Detection & Threat Hunting Engineer",
+        1
+      ],
+      [
+        "Cybersecurity Engineer",
+        1
+      ],
+      [
+        "Cloud / DevSecOps Security Engineer",
+        1
+      ],
+      [
+        "AI Red Teamer / Safety Researcher",
+        1
+      ],
+      [
+        "GRC / Security Compliance",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        4
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        3
+      ],
+      [
+        "DFIR",
+        2
+      ],
+      [
+        "Kubernetes",
+        1
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "LLM / GenAI",
+        1
+      ],
+      [
+        "AI Red Teaming",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "Penetration Testing",
+        1
+      ],
+      [
+        "EDR/XDR",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Anthropic",
+        2
+      ],
+      [
+        "1Password",
+        2
+      ],
+      [
+        "OpenAI",
+        1
+      ],
+      [
+        "Snyk",
+        1
+      ],
+      [
+        "Ghobash Group",
+        1
+      ]
+    ],
+    "sources": [
+      "1Password (Ashby)",
+      "Anthropic Careers (Greenhouse)",
+      "Ghobash Group (CNS UAE) (SmartRecruiters)",
+      "OpenAI (Ashby)",
+      "Snyk (Ashby)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "772ae008e6ac2c73",
+      "title": "Incident Commander, Detection & Response - US",
+      "company": "OpenAI",
+      "location": "US - Remote",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Detection & Threat Hunting Engineer",
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "skills": [
+        "DFIR",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Run incident command from initial assessment through containment, recovery, and closure, establishing severity, scope, response objectives, and escalation needs.",
+        "Assign work stream owners and coordinate investigation, containment, and recovery in parallel. Maintain a decision log and distinguish confirmed facts from assumptions.",
+        "Drive timely containment and recovery decisions with the appropriate owners, weighing security risk, evidence preservation, and operational impact within agreed decision rights.",
+        "Communicate incident status, impact, uncertainty, actions underway, and the next update to technical and nontechnical stakeholders.",
+        "Manage cross-time-zone handoffs with explicit command ownership, current status, outstanding risks, pending decisions, and next actions.",
+        "Improve response readiness through exercises, playbooks, and post-incident reviews; track agreed corrective actions with their owners."
+      ],
+      "qualifications": [],
+      "summary": "About the Team Security is at the foundation of OpenAI’s mission to ensure that artificial general intelligence benefits all of humanity. The Security team protects OpenAI’s technology, people, and products. We are technical in what we build but are operational in how we do our work, and are committed to supporting…",
+      "description": "About the Team\n\nSecurity is at the foundation of OpenAI’s mission to ensure that artificial general intelligence benefits all of humanity.\n\nThe Security team protects OpenAI’s technology, people, and products. We are technical in what we build but are operational in how we do our work, and are committed to supporting all products and research at OpenAI. Our Security team tenets include: prioritizing for impact, enabling researchers, preparing for future transformative technologies, and engaging a robust security culture.\n\nAbout the Role\n\nAs an Incident Commander on Detection & Response, you’ll lead the response to complex security incidents affecting OpenAI’s intellectual property, customer data, and infrastructure. You’ll establish response priorities, coordinate technical work streams, drive containment and recovery decisions within agreed authority, and keep stakeholders informed as facts evolve. You’ll work with security and infrastructure teams across endpoints, identity, cloud, and compute environments, maintaining clear ownership and effective handoffs across time zones. Detection engineering knowledge is a supporting requirement: you’ll use telemetry and detection logic to assess evidence, identify visibility gaps, and guide improvements that make incident response more effective.\n\nIn this role, you will:\n\nRun incident command from initial assessment through containment, recovery, and closure, establishing severity, scope, response objectives, and escalation needs.\n\nAssign work stream owners and coordinate investigation, containment, and recovery in parallel. Maintain a decision log and distinguish confirmed facts from assumptions.\n\nDrive timely containment and recovery decisions with the appropriate owners, weighing security risk, evidence preservation, and operational impact within agreed decision rights.\n\nCommunicate incident status, impact, uncertainty, actions underway, and the next update to technical and nontechnical stakeholders.\n\nManage cross-time-zone handoffs with explicit command ownership, current status, outstanding risks, pending decisions, and next actions.\n\nImprove response readiness through exercises, playbooks, and post-incident reviews; track agreed corrective actions with their owners.\n\nPartner with detection engineers to evaluate telemetry and detection quality, close incident-related visibility gaps, and prioritize practical response automation.\n\nYou might thrive in this role if you:\n\nHave personally led complex security incidents as incident commander or an equivalent response lead, with clear examples of decisions, delegation, escalation, and outcomes.\n\nMake sound decisions with incomplete information and revise them as evidence changes, balancing containment urgency with operational impact.\n\nCoordinate responders across teams and time zones, resolve conflicting priorities, and maintain clear ownership during handoffs.\n\nCommunicate calmly and precisely under pressure, including concise stakeholder updates and explicit statements of uncertainty.\n\nHave the security and infrastructure fundamentals to challenge investigation findings and assess containment and recovery options.\n\nUnderstand detection engineering, including telemetry coverage, detection logic, false positives and false negatives, and validation. Can query and interpret evidence to support response decisions.\n\nTurn incident lessons into practical improvements to readiness, playbooks, detection coverage, and response tooling.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.\n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement .\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants…",
+      "salary": "$347K – $510K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-10T20:21:15.998000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/6cc80c7c-c4ec-41e8-bbdd-a66be512106b"
+    },
+    {
+      "id": "9fc8076dccc7c6a2",
+      "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
+      "company": "Anthropic",
+      "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++"
+      ],
+      "responsibilities": [
+        "Wireless and device policy by zone: detect which radios are actually present where (cellular, Wi-Fi, Bluetooth, IoT, trunked radio) and produce the evidence that the policy holds on the floor",
+        "Specialist partners: write the scope and the deliverable standard for sweep and assessment work, direct it on site, and decide in the acceptance review whether a report stands",
+        "New sites and leases: carry RF and emanations requirements into design reviews, lease terms and pre-opening reviews, and sign off RF and emanations, including the pre-opening sweep and assessment, before a site opens",
+        "Have built at least one RF monitoring or detection system end to end, from receiver and antenna choice through the software that turns captures into alerts",
+        "Understand RF at the engineering level: propagation, modulation, spectrum analysis and antenna behavior, with hands-on use of the instruments that measure them, such as spectrum analyzers and software-defined radios"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nClaude is trained and served on hardware in data centers Anthropic operates and in sites partners build and run for us. DCSE secures that footprint: the sites, the hardware moving through them, and the people and vendors who touch it. Part of that footprint is the radio spectrum around and inside each site: what transmits there, what listens there, and what the equipment itself gives off. You'll be the engineer who owns that domain end to end: on-site RF monitoring and detection, technical surveillance countermeasures (TSCM) and emanations security, from the threat basis through the systems that make the spectrum observable, to sign-off before a site opens.\n\nThe engineering is in the monitoring and in the tooling that proves the controls hold: the sensors, receivers and their placement, the site baselines, and the detection logic that turns a rogue transmitter or an unexpected emitter into an alert an analyst trusts. External specialist partners do the hands-on sweep and measurement work; you write the scope, direct them on site and decide whether their report stands. The goal is security that runs itself: coverage, sensor health and evidence verified continuously, with tools and AI agents doing the routine triage. We favor simple, standard controls and tools that can be verified over elaborate ones. We use Claude throughout our engineering workflow and expect you to as well.\n\nYou'll work with the rest of DCSE, including its physical security systems engineers and the engineers on its security monitoring platform, with Anthropic's data center operations, construction and legal teams, and directly with site operators and landlords. The role is based in San Francisco, with remote applicants in the US considered, and involves regular travel to data center sites, which are critical infrastructure.\n\nKey responsibilities\n\nOn-site RF monitoring and detection: design and develop the monitoring at each site: sensor, receiver and antenna selection and placement, the spectrum monitoring architecture, site RF baselines…",
+      "salary": "",
+      "source": "Anthropic Careers (Greenhouse)",
+      "publishedAt": "2026-11-10T19:30:58+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476579008",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "bce58adaf27c4680",
+      "title": "Senior Manager, Infrastructure Security",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Rust/C++",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Demonstrated ability to review technical work, identify gaps, and raise the quality of engineering outcomes through effective technical oversight and coaching.",
+        "Ability to navigate ambiguous, complex problems, establish priorities within an area of ownership, and define technical direction without relying on prescribed solutions.",
+        "Proven ability to influence engineering teams through technical credibility, a track record of delivering results, and the development of high-performing engineers.",
+        "Experience using AI to improve individual and team effectiveness, modeling responsible adoption, and ensuring AI-assisted work is reviewed for accuracy, sound judgment, and impact.",
+        "Set the strategic direction and priorities for Infrastructure Security, and own delivery end to end, aligned with the Platform Security strategy",
+        "Define clear goals and metrics so progress is measurable and trade-offs can be argued with evidence"
+      ],
+      "qualifications": [
+        "8+ years of experience in security engineering, including at least 3 years directly managing a team, with demonstrated accountability for team delivery, individual performance, engagement, and professional growth.",
+        "Deep production experience securing a major cloud platform, including identity and trust boundaries, workload isolation, Kubernetes, and infrastructure as code.",
+        "Experience building or improving privileged access programs, including how people and workloads access the systems and resources they need.",
+        "Experience implementing network segmentation, WAF, and zero-trust approaches at scale.",
+        "Hands-on experience securing AI and agentic systems in production, including workload identities, access to infrastructure and data, and security boundaries designed to limit the impact of a compromised agent."
+      ],
+      "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our…",
+      "description": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing.\n\nAbout 1Password\n\nAt 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents work today. As one of the most loved brands in cybersecurity, we take a human-centric approach in everything from product strategy to user experience. Over 200,000 businesses, from Fortune 100 leaders to the world’s most innovative AI companies, trust 1Password to help their teams protect the secrets and credentials they need to do their best work.\n\nIf you're excited about the opportunity to contribute to the digital safety of millions, to work alongside a team of curious, driven individuals, and to solve hard problems in a fast-paced, dynamic environment, then we want to hear from you. Come join us and help shape a safer, simpler digital future.\n\nWe're hiring a Senior Manager, Infrastructure Security to lead the team responsible for securing 1Password's cloud-native platform. Reporting into Platform Security, you'll set the direction for Infrastructure Security, establish priorities, and drive execution aligned with our broader security strategy.\n\nWe're looking for a hands-on engineering leader who combines deep technical expertise with strong judgment and people leadership. You'll help your team tackle complex security challenges, prioritize work that meaningfully reduces risk, and build strong partnerships with engineering teams to make security an integral part of how our platform evolves.\n\nYour team is responsible for security across cloud infrastructure, identity and access management, privileged access, networks, containers, and emerging AI and automated systems. You'll lead and develop a team of security engineers while partnering closely with Platform Security, Threat Operations, and infrastructure engineering leaders to strengthen our security posture.\n\nAs AI and agentic technologies become increasingly integrated into production environments, you'll also help define how we secure these systems, including their identities, access to infrastructure and data, and the controls that limit potential risk.\n\nIn this role, you'll help ensure 1Password's infrastructure remains secure, resilient, and scalable while enabling engineering teams to move quickly and confidently.\n\nHow we’re using AI today\n\nOur Engineering, Product, and Design teams are thoughtfully integrating AI across the full software and product development lifecycle to move faster without sacrificing quality or security. In practice, that looks like engineers using AI-assisted coding tools to accelerate reviews and catch bugs earlier, product managers synthesizing user research at scale, and designers rapidly prototyping and iterating with AI-generated mockups. We approach AI the same way we approach security: with clear principles, human accountability at every consequential decision point, and rigorous evaluation before anything ships to customers.\n\nThis is a remote opportunity within Canada and the US.\n\nWhat we're looking for:\n\nWe're looking for someone who brings strong technical depth, direct people leadership experience, and the ability to turn a security strategy into shipped work.\n\n8+ years of experience in security engineering, including at least 3 years directly managing a team, with demonstrated accountability for team delivery, individual performance, engagement, and professional growth.\n\nDeep production experience securing a major cloud platform, including identity and trust boundaries, workload isolation, Kubernetes, and infrastructure as code.\n\nExperience building or improving privileged access programs, including how people and workloads access the systems and resources they need.\n\nExperience implementing network segmentation, WAF, and zero-trust approaches at scale.\n\nHands-on experience securing AI and agentic systems in production, including workload identities, access to infrastructure and data, and security boundaries designed to limit the…",
+      "salary": "",
+      "source": "1Password (Ashby)",
+      "publishedAt": "2026-11-10T18:27:04.646000+00:00",
+      "url": "https://jobs.ashbyhq.com/1password/21ed0b81-f2e7-47cf-8f8b-74d2fd2790c1"
+    },
+    {
+      "id": "9f15d97e232b48e9",
+      "title": "Senior Security Researcher",
+      "company": "Snyk",
+      "location": "Portugal - Lisbon Office, Portugal - Lisbon Local",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "AWS",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "AI red teaming: Prompt injection, jailbreaks, data leakage, tool abuse, and multi-step adversarial attacks.",
+        "Offensive security: Web/API penetration testing, authentication and authorization flaws, business logic attacks, and exploit chaining.",
+        "LLM fundamentals: Model behavior and limitations, inference, context management, retrieval, and tool calling.",
+        "Harness engineering: Agent orchestration, tool integrations, state management, sandboxed execution, and reproducible runs.",
+        "Agent security: Trust boundaries, permissions, memory poisoning, scope enforcement, and guardrail bypass testing.",
+        "Evals and benchmarks: Realistic attack scenarios, ground truth, reliable graders, dataset quality, and regression suites."
+      ],
+      "qualifications": [
+        "Collaborative research: Experience delivering research in a team and translating findings into actionable recommendations that shape priorities and strategy."
+      ],
+      "summary": "Unleash AI Innovators, Securely Software is being rewritten in real time. AI agents are starting to write more code than humans do, at a speed no security team has ever had to match, and that single shift is opening up the biggest opportunity our industry has seen in a decade. We're not bracing for it, we're building…",
+      "description": "Unleash AI Innovators, Securely\n\nSoftware is being rewritten in real time. AI agents are starting to write more code than humans do, at a speed no security team has ever had to match, and that single shift is opening up the biggest opportunity our industry has seen in a decade. We're not bracing for it, we're building the company that owns it.\n\nSnyk is building the next generation security platform where security isn't a set of tools people operate. It's a team of security agents working alongside your engineers, finding, fixing, and governing risk at the speed software is now built. These agents work alongside both the company build and the agents they adopt. Security stops being a queue of work waiting for people, and becomes a coordinated workforce companies direct and trust.\n\nResearch and exploit weaknesses in LLM applications and autonomous agents. Build attack tooling, agent harnesses, and reproducible evaluations that turn offensive research into measurable improvements in AI security and improve on Snyk’s offensive security product offering.\n\nLooking for candidates with experience in the following areas:\n\nAI red teaming: Prompt injection, jailbreaks, data leakage, tool abuse, and multi-step adversarial attacks.\n\nOffensive security: Web/API penetration testing, authentication and authorization flaws, business logic attacks, and exploit chaining.\n\nLLM fundamentals: Model behavior and limitations, inference, context management, retrieval, and tool calling.\n\nHarness engineering: Agent orchestration, tool integrations, state management, sandboxed execution, and reproducible runs.\n\nAgent security: Trust boundaries, permissions, memory poisoning, scope enforcement, and guardrail bypass testing.\n\nEvals and benchmarks: Realistic attack scenarios, ground truth, reliable graders, dataset quality, and regression suites.\n\nExperimental design: Controlled comparisons, repeated trials, attack success rates, precision/recall, and cost/performance measurement.\n\nResearch engineering: Strong Python, APIs, containers, browser automation, and building maintainable research tools.\n\nFailure analysis: Inspecting prompts, traces, and tool outputs to distinguish model, harness, and environment failures.\n\nExploit validation and reporting: Reproducible proofs of concept, demonstrated impact, false-positive analysis, and actionable remediation.\n\nCollaboration and communication:\n\nCollaborative research: Experience delivering research in a team and translating findings into actionable recommendations that shape priorities and strategy.\n\nWritten and verbal communication: Clearly communicate complex research findings, risks, and tradeoffs to technical and non-technical stakeholders.\n\nAbout Snyk\n\nSnyk is committed to creating an inclusive and engaging environment where our employees can thrive as we rally behind our common mission to make the digital world a safer place. From Snyk employee resource groups, to global benefits that help our employees prioritize their health, wellness, financial security, and a work/life blend, we aim to support our employees along their entire journeys here at Snyk.\n\nEqual Employment Opportunity\n\nSnyk is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran.",
+      "salary": "",
+      "source": "Snyk (Ashby)",
+      "publishedAt": "2026-11-10T15:31:23.678000+00:00",
+      "url": "https://jobs.ashbyhq.com/Snyk/846693b2-f3c5-4b8c-a15f-02909b09a408"
+    },
+    {
+      "id": "aa5d5fed6cae617a",
+      "title": "Security Engineer, GRC",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "EDR/XDR",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Apply one or more security or compliance frameworks, such as SOC 2, ISO 27001, NIST 800-53, CMMC, FedRAMP, PCI DSS, or similar standards.",
+        "Translate framework requirements into clear control activities, policies, procedures, test cases, evidence requirements, and operational workflows.",
+        "Manage GRC initiatives spanning commercial compliance, federal compliance, security risk, vendor risk, policy management, and customer trust."
+      ],
+      "qualifications": [
+        "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing.",
+        "Bring three or more years of experience in security, compliance, risk, audit, GRC, program management, or a related technical discipline.",
+        "Manage moderately complex, cross-functional compliance or security initiatives with a high degree of organization, ownership, and follow-through."
+      ],
+      "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our…",
+      "description": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing.\n\nAbout 1Password\n\nAt 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents work today. As one of the most loved brands in cybersecurity, we take a human-centric approach in everything from product strategy to user experience. Over 200,000 businesses, from Fortune 100 leaders to the world’s most innovative AI companies, trust 1Password to help their teams protect the secrets and credentials they need to do their best work.\n\nIf you're excited about the opportunity to contribute to the digital safety of millions, to work alongside a team of curious, driven individuals, and to solve hard problems in a fast-paced, dynamic environment, then we want to hear from you. Come join us and help shape a safer, simpler digital future.\n\nAs a Security Engineer on the Governance, Risk, and Compliance (GRC) team, you’ll help build and scale programs that support commercial audits, federal compliance, security risk management, vendor risk, policy management, and customer trust. You’ll turn complex requirements into practical controls, reliable workflows, and measurable improvements while partnering across Security, Engineering, Legal, Privacy, and other teams. You’ll be expected to identify opportunities where AI can improve GRC workflows and turn useful experiments into practical, reliable solutions. Your work will help 1Password protect the people, businesses, and digital experiences that depend on secure access every day.\n\nHow we’re using AI today\n\nOur Engineering, Product, and Design teams are thoughtfully integrating AI across the full software and product development lifecycle to move faster without sacrificing quality or security. In practice, that looks like engineers using AI-assisted coding tools to accelerate reviews and catch bugs earlier, product managers synthesizing user research at scale, and designers rapidly prototyping and iterating with AI-generated mockups. We approach AI the same way we approach security: with clear principles, human accountability at every consequential decision point, and rigorous evaluation before anything ships to customers.\n\nThis is a remote opportunity within Canada and the US.\n\nWhat we're looking for:\n\n• Bring three or more years of experience in security, compliance, risk, audit, GRC, program management, or a related technical discipline.\n\n• Manage moderately complex, cross-functional compliance or security initiatives with a high degree of organization, ownership, and follow-through.\n\n• Apply one or more security or compliance frameworks, such as SOC 2, ISO 27001, NIST 800-53, CMMC, FedRAMP, PCI DSS, or similar standards.\n\n• Support FedRAMP or comparable federal compliance programs, ideally in a program management, project management, or cross-functional coordination capacity. Familiarity with authorization boundaries, assessment preparation, Plans of Action and Milestones (POA&Ms), continuous monitoring, Third-Party Assessment Organization (3PAO) coordination, or remediation is valuable.\n\n• Translate framework requirements into clear control activities, policies, procedures, test cases, evidence requirements, and operational workflows.\n\n• Work with GRC platforms such as Drata, Tines, Vanta, ServiceNow, Archer, LogicGate, Secureframe, or comparable tools, and use automation techniques such as APIs, scripts, webhooks, ticketing workflows, and cloud or identity integrations.\n\n• Actively use AI in day-to-day work and show a clear trajectory toward building with it, including experimenting with or configuring AI-assisted workflows for GRC, security, risk, or compliance tasks. Understand the need for validation, human judgment, reliable controls, and appropriate review before relying on AI-generated outputs.\n\nWhat you can expect:\n\n• Manage GRC initiatives spanning commercial compliance, federal compliance, security risk, vendor risk, policy management, and customer trust.\n\n•…",
+      "salary": "",
+      "source": "1Password (Ashby)",
+      "publishedAt": "2026-11-10T15:01:36.995000+00:00",
+      "url": "https://jobs.ashbyhq.com/1password/15658971-e4f4-490b-97fe-5e716ddab770"
+    },
+    {
+      "id": "a5c698bc36691c3a",
+      "title": "OT Security Engineer",
+      "company": "Ghobash Group",
+      "location": "Abu Dhabi, Abu Dhabi, AE",
+      "regions": [
+        "Dubai / UAE"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "DFIR",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "CISSP",
+        "CISA"
+      ],
+      "responsibilities": [
+        " Experience in hardening and securing the Industrial control HMI and Engineering systems",
+        " Working knowledge of IT / Cybersecurity Standards (NESA IAS, ISO 27001, ISA 62443, NIST, etc.).",
+        " Experience in installation and maintain security products, such as, firewalls, intrusion detection systems, anti-virus, Virtual Private Network, Security Information and Event management"
+      ],
+      "qualifications": [
+        "CNS (Computer Network Systems) is a technology company in the middle-east & has over 30 years of successful achievements and long-term partnerships with distinct customers across the region.",
+        " Bachelor’s Degree in Electronics / Instrumentation Engineering or similar discipline",
+        " Hold at least one of the following certifications: GISCP, CISSP, CISA, ISO 27001 LA, ISA 62443 fundamentals",
+        " Experience working with any industrial control system OEM (Honeywell, GE, ABB, Yokogawa etc.)",
+        " Experience in working with Industrial Control System Cyber security projects"
+      ],
+      "summary": "CNS (Computer Network Systems) is a technology company in the middle-east & has over 30 years of successful achievements and long-term partnerships with distinct customers across the region. We are an IT distributor & our expertise are in Banking & Financial Service Insurance, Technology Enablement, IT Outsourcing…",
+      "description": "CNS (Computer Network Systems) is a technology company in the middle-east & has over 30 years of successful achievements and long-term partnerships with distinct customers across the region.\n\nWe are an IT distributor & our expertise are in Banking & Financial Service Insurance, Technology Enablement, IT Outsourcing, Cyber security, Digital Infrastructure, Hybrid Cloud, Digital Workplace, Customer Experience, Digital Transformation, and Block Chain.\n\nWe are a Part of the Ghobash Group of Companies, CNS spread across the region with offices in Abu Dhabi, Dubai, Oman, and Kuwait providing a holistic approach that covers all aspects of information communication technology system integration, consultancy, operation, managed services, and IT outsourcing.\n\nCNS also has state-of-the-art network operation centers in Abu Dhabi and Dubai that develop in-house software and applications providing end-to-end solutions to our customers and partners.\n\nJob Description :\n\nTo coordinate and facilitate the implementation of OT Security Solutions and maintain OT Security Assets to protect Customer Business Operations. Implement recommended Security technologies that will support security requirements for Customer business and protect OT assets.\n\nKey accountabilities:\n\n Responsible for working with automation vendor, control system SMEs and operational staff to design, implement and support the security of OT networked systems.\n\n Responsible for OT security technologies such as diodes, industrial firewalls, switches.\n\n Act as a liaison between site operations, corporate IT security teams and principal/automation vendors.\n\n Develop, maintain security devices asset register and update its classification Profile.\n\n Interface and coordinate with operations, telecom, maintenance, technical Engineering and related assurance functions to effectively perform the required job duties and responsibilities.\n\n Work with the business integration lead(s) to identify technology specific requirements and assess new technologies for applicability\n\nDuties & Responsibilities:\n\n Support the maintenance & sustenance of the deployed OT security solutions\n\n Monitor OT security events as part of continuous system security\n\n Support security Assessments for evaluating compliance to OT Security Policy and regulatory compliance\n\n Support the installation, troubleshooting, configuration and Maintenance of security devices/systems\n\n Monitors logs generated by different OT assets and assists to detect attempts of unauthorized activities as per Customer OT policy\n\n Member of the Process Control Security Incident Response team responding to OT Security Incident\n\n Provide inputs to the method statements, Factory acceptance test (FAT) and Site Acceptance Test (SAT)\n\n Supervise OT Security activities by 3rd Party Contractors / Vendors to be compliant with OT Security Policy and Procedures\n\n Support the OT Security Awareness sessions for all employees handling OT assets\n\n Perform backup of security configuration of Network devices such as switches, firewalls, etc.\n\nQualifications\n\n Bachelor’s Degree in Electronics / Instrumentation Engineering or similar discipline\n\n Hold at least one of the following certifications: GISCP, CISSP, CISA, ISO 27001 LA, ISA 62443 fundamentals\n\n Experience working with any industrial control system OEM (Honeywell, GE, ABB, Yokogawa etc.)\n\n Experience in working with Industrial Control System Cyber security projects\n\n Experience in hardening and securing the Industrial control HMI and Engineering systems\n\nOT\n\nIn depth understanding and expertise of operating systems, network/system architecture, and IT architecture design, operating system configuration, networking & security technologies (router, switch, firewall, active directory etc.).\n\n Deep understanding of IT and OT network communication protocols (including TCP/IP, UDP, DNP3, Modbus, IEC 61850, OPC, OPC UA, and PROFINET) and ability to perform packet analysis\n\n Understanding of threats, vulnerabilities, and exploits in OT environments and appropriate mitigation techniques\n\n Working knowledge of IT / Cybersecurity Standards (NESA IAS, ISO 27001, ISA 62443, NIST, etc.).\n\n Experience in installation and maintain security products, such as, firewalls, intrusion detection systems, anti-virus, Virtual Private Network, Security Information and Event management\n\n Strong verbal/written communication skills to interact with team members, customers, management and support…",
+      "salary": "",
+      "source": "Ghobash Group (CNS UAE) (SmartRecruiters)",
+      "publishedAt": "2026-11-10T06:25:08.372000+00:00",
+      "url": "https://jobs.smartrecruiters.com/GhobashGroup/744000160797944-ot-security-engineer"
+    },
+    {
+      "id": "6fe46986595cbc83",
+      "title": "Security Risk & Compliance, SOX IT",
+      "company": "Anthropic",
+      "location": "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "GRC / Security Compliance",
+      "skills": [],
+      "responsibilities": [
+        "Run system and process risk assessments. Identify control gaps in in-scope systems and processes, and recommend remediation that engineering owners can act on.",
+        "Maintain alignment with the broader compliance portfolio. Support the controls and evidence behind SEC cybersecurity disclosure requirements.",
+        "Thrive at the pace of a hypergrowth company. You're comfortable making calls with incomplete information and reprioritizing as scope shifts.",
+        "Have hands-on IT audit or IT SOX experience designing, testing, and documenting controls across access management, change management, and operations.",
+        "Have hands-on engineering fluency, possibly from an earlier engineering career: you can read code and Terraform, follow a CI/CD pipeline end to end, and challenge a design on its technical merits."
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAnthropic's Security Governance, Risk, and Compliance (GRC) team is the connective tissue that holds the company accountable to its security and control commitments. We translate regulatory, customer, and voluntary obligations into controls that teams act on, and give leadership a bird's-eye view of how well we're meeting them. We're building continuous assurance, to challenge and evidence the performance of controls continuously rather than through periodic audits.\n\nAs Anthropic scales to meet public-company standards, the Sarbanes-Oxley (SOX) control environment over our technology stack is one of the most consequential things this team will drive. Within Security GRC's technical controls assurance function, you will be a hands-on senior contributor on what the IT general controls must achieve to support SOX 404 compliance. You will work as a peer to Internal Audit's IT SOX team: Internal Audit tests independently, and you define the control requirements, monitor that controls operate, and make sure evidence is audit-ready before Internal Audit and our external auditors test it.\n\nYou will pair with Engineering, Security, IT, and Finance as they design and implement against those requirements, and validate that what ships actually meets the bar. You will also work with GRC engineering to automate evidence collection and continuous monitoring, starting with ITGCs and extending into other areas of security and compliance. This role reports to the Head of Security Controls Assurance and is well suited to someone who wants to stay close to the work and change how a frontier AI company builds its compliance infrastructure.\n\nKey responsibilities\n\nDefine control requirements and acceptance criteria across the core ITGC domains of logical access, change management, operations, and program development for SOX in-scope systems, including home-built platforms where the control has to be designed into the system.\n\nSet the bar for in-scope systems from day one. As financially significant systems are built, migrated, or…",
+      "salary": "",
+      "source": "Anthropic Careers (Greenhouse)",
+      "publishedAt": "2026-11-10T01:08:08+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477464008",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Manages security risk programs, SOC 2 / ISO 27001 / NIST audits, vendor security reviews, and regulatory governance."
+    }
+  ]
+}

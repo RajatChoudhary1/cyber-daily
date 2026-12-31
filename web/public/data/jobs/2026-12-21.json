@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-21",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 6,
+    "remoteCount": 3,
+    "countsByTrack": {
+      "ai-security": 2,
+      "soc": 0,
+      "edr": 1,
+      "others": 3
+    },
+    "countsByRegion": {
+      "India": 2,
+      "Dubai / UAE": 0,
+      "Europe": 2,
+      "Outside / Global": 3
+    },
+    "topRoles": [
+      [
+        "AI Security Engineer",
+        2
+      ],
+      [
+        "Cybersecurity Engineer",
+        2
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        1
+      ],
+      [
+        "Threat Intelligence Analyst",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        5
+      ],
+      [
+        "IAM / Zero Trust",
+        3
+      ],
+      [
+        "Python",
+        2
+      ],
+      [
+        "LLM / GenAI",
+        2
+      ],
+      [
+        "AI Red Teaming",
+        2
+      ],
+      [
+        "AWS",
+        2
+      ],
+      [
+        "AppSec",
+        2
+      ],
+      [
+        "Go",
+        1
+      ],
+      [
+        "SIEM",
+        1
+      ],
+      [
+        "Kubernetes",
+        1
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        1
+      ],
+      [
+        "Azure",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Okta",
+        2
+      ],
+      [
+        "Elastic",
+        1
+      ],
+      [
+        "Cohere",
+        1
+      ],
+      [
+        "Vanta",
+        1
+      ],
+      [
+        "OpenAI",
+        1
+      ]
+    ],
+    "sources": [
+      "Cohere (Ashby)",
+      "Elastic (Greenhouse)",
+      "Okta (Greenhouse)",
+      "OpenAI (Ashby)",
+      "Vanta (Ashby)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "e5bff5082f853063",
+      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+      "company": "Elastic",
+      "location": "Poland",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Go",
+        "SIEM"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Run the product operating rhythm. Own program health reviews, OKR tracking, and quarterly reporting for Security product leadership . Replace manual status collection with automated reports built on warehouse data.",
+        "Analyze Salesforce data. Study pipeline, renewals, win and loss patterns, and customer segments to show how product capabilities affect deals and expansion.",
+        "Own metric definitions and request intake. Document the official product metrics, keep them consistent with Finance definitions, and run an intake process for new metric and reporting requests with clear priority and ownership.",
+        "Partner with data engineering. Write requirements for new or changed data models, flag data quality issues, and validate new models before they go into reporting.",
+        "Quantify customer signals. Aggregate enhancement requests, support themes, and field feedback, size them by account and revenue, and bring the results into roadmap prioritization.",
+        "Track launches. Run launch readiness checks with product managers and measure adoption after release."
+      ],
+      "qualifications": [
+        "5+ years in product operations, product analytics, business intelligence, or product management at a B2B SaaS or infrastructure software company.",
+        "Experience with product usage analytics, including adoption, retention, cohort, and funnel analysis.",
+        "Working knowledge of Salesforce data, including opportunity, account, and renewal objects, and where that data is unreliable.",
+        "Experience running management operating cadences such as OKRs, QBRs, or program reviews.",
+        "Experience with security products such as SIEM, endpoint protection, or cloud security"
+      ],
+      "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI…",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nElastic Security's product team makes decisions from two main sources: product telemetry and Salesforce. Today, most analysis from those sources is produced on request for OKR reviews and QBRs. This role makes that work repeatable and runs the operating rhythm of the Security product organization.\n\nYou will own program health reviews, OKR reporting, and the analysis behind product and pricing decisions. You will work on top of governed data models in BigQuery maintained by our data engineering partners, and you will use AI tools such as Claude and Cursor, connected to the warehouse, to query data and automate recurring reporting. You work within Product Operations and work closely with Security product managers, Engineering, Finance, Sales Operations, and Customer Success.\n\nWhat you will be doing\n\nRun the product operating rhythm. Own program health reviews, OKR tracking, and quarterly reporting for Security product leadership . Replace manual status collection with automated reports built on warehouse data.\n\nAnalyze product usage. Measure adoption, usage, retention, and feature health across Elastic Cloud Serverless, Elastic Cloud Hosted, and self-managed deployments. State telemetry coverage alongside every number, since some deployments do not report.\n\nAnalyze Salesforce data. Study pipeline, renewals, win and loss patterns, and customer segments to show how product capabilities affect deals and expansion.\n\nConnect usage to revenue. Link product usage to accounts and opportunities, and propose attribution rules for product areas such as SIEM, endpoint, and cloud security. Many Salesforce fields are sparsely filled, so you will document when telemetry fills the gap and what tradeoffs that creates. Product leadership approves the final rules.\n\nOwn metric definitions and request intake. Document the official product metrics, keep them consistent with Finance definitions, and run an intake process for new metric and reporting requests with clear priority and ownership.\n\nPartner with data engineering. Write requirements for new or changed data models, flag data quality issues, and validate new models before they go into reporting.\n\nQuantify customer signals. Aggregate enhancement requests, support themes, and field feedback, size them by account and revenue, and bring the results into roadmap prioritization.\n\nTrack launches. Run launch readiness checks with product managers and measure adoption after release.\n\nBuild AI-assisted workflows. Use Claude, Cursor, and similar tools linked to BigQuery to automate recurring analysis, and check AI-generated queries for correctness before results are shared.\n\nWhat you bring\n\n5+ years in product operations, product analytics, business intelligence, or product management at a B2B SaaS or infrastructure software company.\n\nExperience with product usage analytics, including adoption, retention, cohort, and funnel analysis.\n\nWorking knowledge of Salesforce data, including opportunity, account, and renewal objects, and where that data is unreliable.\n\nExperience running management operating cadences such as OKRs, QBRs, or program reviews.\n\nHands-on use of AI tools for analysis and automation, with the judgment to verify what they produce.\n\nClear written communication for executive audiences. You state data coverage and uncertainty plainly.\n\nComprehension that product telemetry is collected under customer opt-out and privacy rules, and analysis that respects them.\n\nBonus points\n\nExperience with security products such as SIEM, endpoint protection, or cloud security\n\nAdvanced SQL, ideally in BigQuery. You can read a model and trace how a metric is calculated.\n\nExperience analyzing consumption or usage-based pricing data.\n\nExperience with Elasticsearch, ES|QL, or Kibana.\n\nExperience with BI tools such as Looker or Tableau.\n\nCompensation for this role…",
+      "salary": "",
+      "source": "Elastic (Greenhouse)",
+      "publishedAt": "2026-12-21T22:08:42+00:00",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438"
+    },
+    {
+      "id": "90aaabf68546490f",
+      "title": "Product Security Engineer, North Security",
+      "company": "Cohere",
+      "location": "Toronto, San Francisco, Canada, United States, New York, Ottawa, Montreal",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "AWS",
+        "Kubernetes",
+        "AppSec",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead security reviews. Review architecture, code, and security-sensitive changes. Identify both individual vulnerabilities and the recurring design patterns behind them.",
+        "Secure AI-powered products. Evaluate risks such as prompt injection, unsafe tool use, identity and delegation failures, excessive agency, data exposure, tenant isolation, and sandbox escapes.",
+        "Threat model new capabilities. Identify trust boundaries, abuse cases, and high-impact failure modes before implementation. Translate findings into practical, prioritized mitigations.",
+        "Perform hands-on testing. Investigate suspected vulnerabilities, develop proofs of concept, assess exploitability and impact, and partner with engineers through remediation.",
+        "Build scalable guardrails. Develop secure defaults, approved patterns, reusable controls, review requirements, and automated checks that reduce recurring risks.",
+        "Influence risk decisions. Explain technical findings, business impact, and remediation options clearly to engineers, product leaders, and executives."
+      ],
+      "qualifications": [
+        "Strengthen engineering capability. Pair with engineers, document practical guidance, and help product teams develop durable security expertise.",
+        "You are proficient in at least one of Python, Go, or TypeScript.",
+        "You can reason rigorously about untrusted input, authorization, isolation, identity, delegation, and data boundaries. Direct experience with agentic AI systems is valuable but not required.",
+        "Experience building or operating security tooling such as SAST, DAST, SCA, custom linters, or policy-as-code.",
+        "Experience securing multi-tenant SaaS, enterprise software, or systems that process sensitive customer data."
+      ],
+      "summary": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is…",
+      "description": "Who are we?\n\nCohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.\n\nWe obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft.\n\nWe are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us!\n\nWhy this role\n\nEnterprises hand Cohere their most sensitive data and put our models inside workflows they can't afford to get wrong. Securing that means working on problems the industry hasn't settled yet, what authorization means when an agent acts on a user's behalf, how to contain tools that consume untrusted input, and whether tenant boundaries hold when a model can be steered by the data it reads. The established playbooks only take you so far.\n\nWe're hiring a Senior Product Security Engineer to work these problems alongside the engineers building the products, reviewing architecture and code, threat modeling before implementation, testing what ships, and turning what you learn into defaults other teams inherit. This is a hands-on engineering role, not an advisory one.\n\nWhat you’ll do\n\nLead security reviews. Review architecture, code, and security-sensitive changes. Identify both individual vulnerabilities and the recurring design patterns behind them.\n\nSecure AI-powered products. Evaluate risks such as prompt injection, unsafe tool use, identity and delegation failures, excessive agency, data exposure, tenant isolation, and sandbox escapes.\n\nThreat model new capabilities. Identify trust boundaries, abuse cases, and high-impact failure modes before implementation. Translate findings into practical, prioritized mitigations.\n\nPerform hands-on testing. Investigate suspected vulnerabilities, develop proofs of concept, assess exploitability and impact, and partner with engineers through remediation.\n\nBuild scalable guardrails. Develop secure defaults, approved patterns, reusable controls, review requirements, and automated checks that reduce recurring risks.\n\nStrengthen engineering capability. Pair with engineers, document practical guidance, and help product teams develop durable security expertise.\n\nInfluence risk decisions. Explain technical findings, business impact, and remediation options clearly to engineers, product leaders, and executives.\n\nYou may be a good fit if\n\nYou have strong software engineering fundamentals and can independently understand, test, and contribute fixes to production codebases.\n\nYou are proficient in at least one of Python, Go, or TypeScript.\n\nYou have led security reviews or threat models for complex production systems and can point to meaningful design or risk improvements that resulted.\n\nYou understand common vulnerability classes and their underlying design failures, including injection, authorization flaws, IDOR, SSRF, unsafe deserialization, race conditions, cryptographic misuse, and software supply-chain risks.\n\nYou understand modern application architecture, including web applications, APIs, OAuth/OIDC, cloud platforms, containers, Kubernetes, and CI/CD systems.\n\nYou can reason rigorously about untrusted input, authorization, isolation, identity, delegation, and data boundaries. Direct experience with agentic AI systems is valuable but not required.\n\nYou have driven security improvements involving multiple engineering teams, including situations where influence mattered more than authority.\n\nYou communicate clearly with both technical and non-technical audiences.\n\nNice to have\n\nExperience building or operating security tooling such as SAST, DAST, SCA, custom linters, or policy-as-code.\n\nExperience securing multi-tenant SaaS, enterprise software, or systems that process sensitive customer data.\n\nOffensive security experience through penetration testing, red teaming or security research.\n\nExperience operating or participating in a vulnerability disclosure or bug bounty program.\n\nContributions to open-source security projects, published…",
+      "salary": "CA$230K – CA$330K • Offers Equity • Multiple Ranges",
+      "source": "Cohere (Ashby)",
+      "publishedAt": "2026-12-21T14:58:09.374000+00:00",
+      "url": "https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2"
+    },
+    {
+      "id": "ac50bc56f492f721",
+      "title": "Senior Solutions Engineer, AI Security (EMEA)",
+      "company": "Vanta",
+      "location": "London, UK",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "AppSec",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Serve as a strategic sales partner, owning the technical relationship with prospects and customers across the Vanta platform, from compliance automation and risk management to AI governance and AI security.",
+        "Secure the Solution Win and Alignment: Validate technical feasibility, drive clarity on success criteria, and guide stakeholders toward a shared vision for the end-to-end solution (The Solution Win: Desirable, Viable and Aligned).",
+        "Trials and Proofs of Concept: Support customers throughout their trial of Vanta, and lead structured proofs of concept with clear success criteria, scope and stakeholders.",
+        "Post-Sale Handoff and Continuity: Ensure a seamless transition to the post-sales team by creating and completing a handoff document that captures the finalised solution design, expectations, and any known risks or constraints.",
+        "Market Voice: Represent Vanta at customer events, roundtables and security community meetups across EMEA.",
+        "Cultivate an environment of teamwork, openness, creativity and continuous improvement."
+      ],
+      "qualifications": [],
+      "summary": "At Vanta, our mission is to help businesses earn and prove trust. We believe that security should be monitored and verified continuously, and we empower companies to practice better security and prove it with ease. Vanta has a kind and talented team, and while some have prior security experience, many have been…",
+      "description": "At Vanta, our mission is to help businesses earn and prove trust. We believe that security should be monitored and verified continuously, and we empower companies to practice better security and prove it with ease. Vanta has a kind and talented team, and while some have prior security experience, many have been successful at Vanta without it.\n\nTrust is the defining problem of the AI era, and Vanta is investing heavily in helping companies govern and secure the AI they adopt. If you have spent your career securing systems and want to be at the front of how organisations secure AI, this is the role.\n\nAt Vanta, our mission is to help customers earn and prove trust. More than 20,000 companies use Vanta to automate compliance, manage risk and prove their security posture to customers, auditors and boards. That foundation gives us something most security vendors lack: deep, continuous context on a company’s assets, people, vendors, controls and risks.\n\nIn 2026 we launched AI governance capabilities to help organisations see and control the AI they adopt. In November 2026 we announced the acquisition of Pillar Security, an AI security company whose platform discovers AI agents, red teams them through simulated attacks, monitors their behaviour and blocks unauthorised actions at runtime. Pillar’s security research team, which tracks how attackers target AI systems and turns findings into protections, is joining Vanta.\n\nTogether, Vanta and Pillar are working to turn AI policy into practice: moving AI governance from documents and periodic reviews towards real-time protection while AI systems run. CISOs are under pressure to adopt AI fast while protecting customer data and meeting obligations such as the EU AI Act. We are building the platform that resolves that tension, and EMEA is where much of that regulation is being written.\n\nWe are hiring Senior Solutions Engineers who bring a security practitioner’s instincts and a real curiosity about how AI systems fail. You will be the technical lead in front of CISOs, security architects and AI leaders, selling the full Vanta platform with AI security at its sharpest edge. You will also help shape how Vanta goes to market in AI security across EMEA, and raise the capability of the Solutions Engineering team around you.\n\nThis role will be based from our London or Dublin office with an office-centric hybrid schedule. The standard in-office days are Tuesday, Wednesday, and Thursday.\n\nWhat you’ll do as a Solutions Engineer at Vanta:\n\nServe as a strategic sales partner, owning the technical relationship with prospects and customers across the Vanta platform, from compliance automation and risk management to AI governance and AI security.\n\nStrategic Discovery and Deal Qualification: Partner with Account Executives to uncover technical, operational and business pain points, including how a customer is adopting AI and where that creates risk. Validate use cases, map them to frameworks such as the NIST AI RMF, ISO/IEC 42001, the EU AI Act and the OWASP Top 10 for LLM Applications, and align solutions to measurable customer impact and urgency.\n\nTrusted Security Advisor: Engage CISOs, security architects and AI leaders as a peer. Speak credibly about identity, cloud, data protection and how AI systems are attacked, including prompt injection, data leakage, excessive agency and model supply chain risk.\n\nSecure the Solution Win and Alignment: Validate technical feasibility, drive clarity on success criteria, and guide stakeholders toward a shared vision for the end-to-end solution (The Solution Win: Desirable, Viable and Aligned).\n\nHigh-Impact Technical Validation: Deliver tailored, narrative-driven demonstrations that show how Vanta solves the customer’s specific problem. Validate the feasibility of integrations and confirm alignment with customer environments, workflows and architectures, including how their AI agents, models and tools connect to data and systems.\n\nTrials and Proofs of Concept: Support customers throughout their trial of Vanta, and lead structured proofs of concept with clear success criteria, scope and stakeholders.\n\nSolution Strategy and Deal Shaping: Partner with the Account Executive to align the customer’s success criteria with Vanta’s unique strengths, proactively surface technical risks, and propose clear pathways to ensure focused deal progression and mutual success.\n\nPost-Sale Handoff and Continuity: Ensure a seamless transition to the post-sales team by creating…",
+      "salary": "",
+      "source": "Vanta (Ashby)",
+      "publishedAt": "2026-12-21T10:54:00.721000+00:00",
+      "url": "https://jobs.ashbyhq.com/vanta/988bc3ad-5136-4b64-88dc-b3c75029d8f9"
+    },
+    {
+      "id": "d12ee1b3b5624204",
+      "title": "Senior Engineering Technical Program Manager",
+      "company": "Okta",
+      "location": "Bengaluru",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build and maintain alignment across Security and Engineering for keeping a focus on priorities, execution, continuous improvement, and operational excellence.",
+        "Project manage security initiatives within and beyond Engineering, across multiple teams; taking a hands-on and proactive approach to unblock progress, introduce efficiencies, and provide workflow solutions.",
+        "Contribute to the introduction of new processes / workflows in support of our security initiatives, by bringing proposed solutions to the teams and rolling them out in an iterative manner.",
+        "Provide clear and crisp transparency to the status and progress of security initiatives.",
+        "Drive effective teamwork, communication, collaboration, and commitment across multiple disparate groups with competing priorities.",
+        "Strong leadership skills; able to successfully influence without authority"
+      ],
+      "qualifications": [
+        "Anticipate and mitigate risks - by having close involvement with teams’ goals and challenges, applying past experience, and keeping in mind the big picture.",
+        "Experience collaborating with and influencing the leadership team in situations without authority and with ambiguity.",
+        "Minimum 4 years of Engineering technical program management experience in a product development environment – kicking off and managing cross-organizational programs",
+        "Minimum 2 years of security related technical project management experience in a SaaS product development environment – working hand-in-hand with Engineers to deliver security and compliance efforts",
+        "Excellent verbal and written communication; experience effectively communicating and presenting to teams located across different locations and people ranging from individual team members to C-level executives."
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nTitle of Job:  Senior Engineering Technical Program Manager, Product and Technology group.\n\nPosition Description:\n\nThe Senior Engineering Technical Program Managers own and drive cross-functional initiatives, serving as the point person for clarifying goals, overseeing execution plans to achieve them, and ensuring alignment and transparency with stakeholders and contributors.\n\nIn this role you will own, drive, and oversee security initiatives within the Engineering organization, partnering with key stakeholders in Security, Compliance, and Product Management. You will be a contributor within the Engineering Infrastructure & Security TPM team, focused on efforts to continually advance Okta’s product security.  Employing both a strategic and tactical approach is a requirement in this role.  You will not only have strong Engineering TPM experience, but also experience implementing security and compliance initiatives within Engineering and Infrastructure in a SaaS and agile environment.\n\nJob Duties and Responsibilities:\n\nStructure, kick-off, and run security & compliance initiatives within the Engineering organization by clarifying goals, aligning on priorities, enabling and ensuring the execution of deliverables, defining program process flows, and providing continuous transparency.\n\nBuild and maintain alignment across Security and Engineering for keeping a focus on priorities, execution, continuous improvement, and operational excellence.\n\nProject manage security initiatives within and beyond Engineering, across multiple teams; taking a hands-on and proactive approach to unblock progress, introduce efficiencies, and provide workflow solutions.\n\nContribute to the introduction of new processes / workflows in support of our security initiatives, by bringing proposed solutions to the teams and rolling them out in an iterative manner.\n\nAnticipate and mitigate risks - by having close involvement with teams’ goals and challenges, applying past experience, and keeping in mind the big picture.\n\nProvide clear and crisp transparency to the status and progress of security initiatives.\n\nExperience collaborating with and influencing the leadership team in situations without authority and with ambiguity.\n\nDrive effective teamwork, communication, collaboration, and commitment across multiple disparate groups with competing priorities.\n\nMinimum REQUIRED Knowledge, Skills, and Abilities:\n\nMinimum 4 years of Engineering technical program management experience in a product development environment – kicking off and managing cross-organizational programs\n\nMinimum 2 years of security related technical project management experience in a SaaS product development environment – working hand-in-hand with Engineers to deliver security and compliance efforts\n\nExcellent verbal and written communication; experience effectively communicating and presenting to teams located across different locations and people ranging from individual team members to C-level executives.\n\nStrong leadership skills; able to successfully influence without authority\n\nStrong technical aptitude/affinity; experience working directly with software, test and/or system engineers\n\nSelf-starter; able to work well in an ambiguous and constantly changing, fast paced environment\n\n#REQ5548\n\nThe Okta Experience\n\nSupporting Your Well-Being\n\nDriving Social Impact\n\nDeveloping Talent and Fostering Connection + Community\n\nWe are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.\n\nOkta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or…",
+      "salary": "",
+      "source": "Okta (Greenhouse)",
+      "publishedAt": "2026-12-21T09:47:49+00:00",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505865"
+    },
+    {
+      "id": "affdde901341dadd",
+      "title": "Manager, Engineering",
+      "company": "Okta",
+      "location": "Bengaluru",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Has a track record of leading or managing high-performance software development teams whilst still being technically involved",
+        "Is passionate about automation and leveraging agile software development practices to deliver world-class security and compliance at scale",
+        "Manage and own the delivery of existing and new software-based security solutions:",
+        "Collaborate with TPM, architects, and executive management to align on vision, strategy, requirements, and desired security and risk mitigation outcomes",
+        "Perform detailed resource planning to ensure the team is set up for success - has the right resources identified and assigned to deliver the required outcomes on time and on budget",
+        "Partner with the rest of the Workforce Identify Cloud engineering organization to ensure that any dependencies are identified, committed, and delivered in a timely manner"
+      ],
+      "qualifications": [
+        "Has product or platform development experience with either SaaS or cloud-based infrastructure services - particularly with AWS, however GCP or Azure experience is also welcome (although not required)",
+        "Brings hands-on familiarity with modern AI concepts including AI agents and Retrieval-Augmented Generation (RAG) - and a vision for applying them to solve complex security challenges.",
+        "Has experience working in a hands-on, small-to-medium sized company environment building great engineering teams from the ground up",
+        "Has experience working with global teams, particularly those with significant time zone differences, and understands how to collaborate effectively in those situations",
+        "Mentor and manage a growing team of experienced and motivated software engineers, following an agile development methodology and focused on driving continuous improvement in Okta’s security maturity"
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nOkta’s Workforce Identity Cloud Security Engineering (WISE) group is looking for an experienced and passionate Manager to lead our Bangalore-based software engineering team focused on securing and protecting all of our products & infrastructure. We embrace innovation and pave the way to transform bright ideas into world-class security solutions for large-scale, mission-critical, cloud-based software. The WISE group has a niche skill-set that combines security domain expertise with the ability to design, implement, and support security capabilities within our software products and tools without adding friction to product functionality or performance.\n\nThis is a high-impact role in a security-centric, fast-paced organization that is poised for massive growth and success. You will act as a liaison between the Security org and the Engineering org to build technical leverage and influence the security roadmap and direction. You will deliver automated security and compliance capabilities for all of Okta’s Workforce Identity products. You will be empowered to propose stimulating new projects for our roadmap and rewarded with projects using emerging technologies. Join us and be part of a company that is changing the cloud computing landscape forever.\n\nBring all the passion and dedication along and there’s no telling what you could accomplish!\n\nThe ideal candidate:\n\nHas a track record of leading or managing high-performance software development teams whilst still being technically involved\n\nHas product or platform development experience with either SaaS or cloud-based infrastructure services - particularly with AWS, however GCP or Azure experience is also welcome (although not required)\n\nIs passionate about automation and leveraging agile software development practices to deliver world-class security and compliance at scale\n\nBrings hands-on familiarity with modern AI concepts including AI agents and Retrieval-Augmented Generation (RAG) - and a vision for applying them to solve complex security challenges.\n\nHas experience working in a hands-on, small-to-medium sized company environment building great engineering teams from the ground up\n\nHas experience working with global teams, particularly those with significant time zone differences, and understands how to collaborate effectively in those situations\n\nJob Duties and Responsibilities:\n\nMentor and manage a growing team of experienced and motivated software engineers, following an agile development methodology and focused on driving continuous improvement in Okta’s security maturity\n\nManage and own the delivery of existing and new software-based security solutions:\n\nCollaborate with TPM, architects, and executive management to align on vision, strategy, requirements, and desired security and risk mitigation outcomes\n\nPerform detailed resource planning to ensure the team is set up for success - has the right resources identified and assigned to deliver the required outcomes on time and on budget\n\nPartner with the rest of the Workforce Identify Cloud engineering organization to ensure that any dependencies are identified, committed, and delivered in a timely manner\n\nPartner with Okta Security and other cross-org teams to align on requirements and verify results\n\nParticipate in technical discussions, design reviews, and code reviews as needed to support execution and delivery\n\nTake a hands-on approach and focus mostly on delivery & task execution, delegating when it makes sense, and regularly assessing risks associated with the team's deliverables.\n\nArchitect, build, and manage AI agents tailored to security-related use cases, driving automation across vulnerability management, compliance, and threat mitigation.\n\nChampion the use of AI to scale and accelerate threat modeling across Workforce Identity Cloud products while ensuring robust guardrails for AI-powered tooling.\n\nFacilitate effective communication within the teams and stakeholders building transparency and…",
+      "salary": "",
+      "source": "Okta (Greenhouse)",
+      "publishedAt": "2026-12-21T05:18:22+00:00",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501105"
+    },
+    {
+      "id": "1afa653e535d1dcc",
+      "title": "Technical Threat Investigator (Violent Activities)",
+      "company": "OpenAI",
+      "location": "New York City, San Francisco",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Threat Intelligence Analyst",
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance.",
+      "skills": [
+        "Python",
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Scale, unblock or enable investigations of violent activity, including possible time-sensitive threats in partnership with policy, legal, privacy, and integrity teams.",
+        "Prototype and improve detection pipelines, graders, internal tools, and investigative workflows to increase speed, consistency, and scale while preserving human review for ambiguous, high-risk, or consequential decisions.",
+        "Develop a deep understanding of our products and data, partnering with technical and model safety teams to improve tooling, data, and model safety.",
+        "Communicate findings to technical and non-technical audiences, including senior leadership and external partners.",
+        "Support on-call response through rapid threat triage, investigation, mitigation, sound judgment, and concise leadership briefings.",
+        "Be a supportive, empathetic and collaborative teammate."
+      ],
+      "qualifications": [
+        "Have at least two years of experience in the following: technical investigations, data science, or engineering using SQL and Python",
+        "Have experience presenting analytical work in public or policy settings.",
+        "Bring experience with off-platform research, scraping, open-source intelligence, or external data collection—a plus, not a requirement."
+      ],
+      "summary": "About the Team OpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. We believe that achieving our goal requires real world deployment and iteratively updating based on what we learn. The Intelligence and Investigations team supports this by identifying and investigating…",
+      "description": "About the Team\n\nOpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. We believe that achieving our goal requires real world deployment and iteratively updating based on what we learn.\n\nThe Intelligence and Investigations team supports this by identifying and investigating misuses of our products – especially new types of abuse. This enables our partner teams to develop data-backed product policies and build scaled safety mitigations. Precisely understanding abuse allows us to safely enable users to build useful things with our products.\n\nAbout the Role\n\nAs a Technical Abuse Investigator on the Intelligence and Investigations team, you will identify, investigate, and disrupt malicious activity and harmful uses of our platform, especially activity pertaining to violent activities. Success in this role is measured by your ability to uncover emerging threats, inform technical and strategic decisions, and measurably improve safety outcomes pertaining to violent harms.\n\nThis position requires a deep understanding of our products and data, experience investigating threat actors, and the ability to respond to time-sensitive escalations, including cases that existing tools and safeguards may miss. The role sits between investigations, data science, engineering and research. You will design and implement technical solutions, including detection pipelines and analytical tools, that turn individual investigative findings into repeatable methods for identifying abuse at scale. You will investigate complex and precedent setting cases and help determine which parts of the work can be safely automated versus which require human judgment, turning investigative findings into concrete safety improvements.\n\nThis role requires deep domain-specific expertise in identifying, understanding, and mitigating risk from violent attacks and behavior. You’ll need experience investigating sophisticated and harmful threats and the ability to navigate ambiguous signals in a complex and adversarial threat environment. You’ll need a proven ability to quickly learn new processes, systems and team dynamics while thriving in ambiguous, rapidly changing, and high-pressure environments.\n\nYou should be comfortable unblocking yourself when systems or processes are in flux and collaborating closely with investigators, engineers, data scientists, policy, legal, privacy, and integrity teams.\n\nThis role will work PST. We have a strong preference for someone based in-person in the San Francisco or New York office 3 days a week but may also accommodate someone based in the Washington, DC office.\n\nThe role may include resolving urgent escalations outside of normal work hours and on-call shift work. Investigations will involve sensitive content, including sexual, violent, or otherwise-disturbing material, to include child safety-related content. As such, you should have strong resiliency in managing similar high stress environments in the past.\n\nIn this role, you will:\n\nScale, unblock or enable investigations of violent activity, including possible time-sensitive threats  in partnership with policy, legal, privacy, and integrity teams.\n\nPrototype  and improve detection pipelines, graders, internal tools, and investigative workflows to increase speed, consistency, and scale while preserving human review for ambiguous, high-risk, or consequential decisions.\n\nDevelop a deep understanding of our products and data, partnering with technical and model safety teams to improve tooling, data, and model safety.\n\nCommunicate findings to technical and non-technical audiences, including senior leadership and external partners.\n\nSupport on-call response through rapid threat triage, investigation, mitigation, sound judgment, and concise leadership briefings.\n\nBe a supportive, empathetic and collaborative teammate.\n\nYou might thrive in this role if you:\n\nHave at least two years of experience in the following: technical investigations, data science, or engineering using SQL and Python\n\nHave expertise in violent activity mitigation or high-risk users, ideally in a technical, online safety, trust and safety, threat intelligence, or product environment. This may include threat actor assessment or professional casework involving violent offenders, extremist actors, or high-risk individuals.\n\nHave built or improved internal tools, automated investigative workflows, detection pipelines, classifiers, graders, or investigative systems.\n\nHave…",
+      "salary": "$198K – $320K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-12-21T02:42:02.153000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0"
+    }
+  ]
+}

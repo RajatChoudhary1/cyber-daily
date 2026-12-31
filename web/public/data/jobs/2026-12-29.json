@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 9,
+    "remoteCount": 2,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 3,
+      "edr": 0,
+      "others": 6
+    },
+    "countsByRegion": {
+      "India": 1,
+      "Dubai / UAE": 0,
+      "Europe": 1,
+      "Outside / Global": 7
+    },
+    "topRoles": [
+      [
+        "Cybersecurity Engineer",
+        4
+      ],
+      [
+        "SOC Analyst",
+        2
+      ],
+      [
+        "Cloud / DevSecOps Security Engineer",
+        1
+      ],
+      [
+        "GRC / Security Compliance",
+        1
+      ],
+      [
+        "Incident Response / DFIR Specialist",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        3
+      ],
+      [
+        "AWS",
+        3
+      ],
+      [
+        "DFIR",
+        3
+      ],
+      [
+        "Kubernetes",
+        2
+      ],
+      [
+        "IAM / Zero Trust",
+        2
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        2
+      ],
+      [
+        "Python",
+        2
+      ],
+      [
+        "Go",
+        1
+      ],
+      [
+        "AppSec",
+        1
+      ],
+      [
+        "LLM / GenAI",
+        1
+      ],
+      [
+        "Terraform",
+        1
+      ],
+      [
+        "Linux / Kernel",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Zscaler",
+        2
+      ],
+      [
+        "Cloudflare",
+        1
+      ],
+      [
+        "cyberunity AG",
+        1
+      ],
+      [
+        "Neuroscale AI",
+        1
+      ],
+      [
+        "Ad Hoc",
+        1
+      ],
+      [
+        "Sitsgroup",
+        1
+      ],
+      [
+        "Black Duck",
+        1
+      ],
+      [
+        "Bosch Group",
+        1
+      ]
+    ],
+    "sources": [
+      "Arbeitnow EU",
+      "Black Duck (Greenhouse)",
+      "Bosch Group (SmartRecruiters)",
+      "Cloudflare (Greenhouse)",
+      "RemoteOK",
+      "Zscaler (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "7dd932a44dfcd8e2",
+      "title": "Sr. Staff Software Engineer-Backend Platform (Zero Trust Exchange)",
+      "company": "Zscaler",
+      "location": "Santa Clara, California, USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "Kubernetes",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Architect and deliver scalable microservices on EKS (GoLang): design, build, and operate production services that meet uptime, latency, and scale goals",
+        "Build event-driven pipelines with Kafka and MQTT: implement asynchronous workflows that are resilient, observable, and easy to evolve as product needs change",
+        "Design high-performance data models and access patterns: optimize ingest and querying across RDS MySQL, Neo4J, and ElasticSearch for correctness, speed, and cost efficiency",
+        "Harden production readiness and operational excellence: establish monitoring, alerting, tracing, and on-call standards; drive root-cause fixes and reliability improvements",
+        "Lead cross-team delivery and technical direction: align stakeholders, break down complex work, and execute quickly while maintaining a high bar for quality and security",
+        "You thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful."
+      ],
+      "qualifications": [
+        "Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain",
+        "10+ years of experience in backend engineering designing and shipping highly scalable microservices in production developed in Go",
+        "Proven experience with event-driven, asynchronous architectures using messaging/streaming platforms such as Kafka",
+        "Hands-on experience running services on Kubernetes (ideally EKS), including deployment, troubleshooting, and operational ownership",
+        "Experience leveraging AI-driven development tools, predictive performance modeling, or intelligent microservice telemetry to optimize high-throughput distributed systems"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Sr. Staff Software Development Engineer to join our Zero Trust Exchange department in a hybrid role (3 days/week in our Santa Clara office), reporting to the Senior Manager, Software Engineering. In this role, you will design and build highly scalable backend microservices, event-driven pipelines, and high-performance database architectures that keep our products fast and reliable. You will also lead technical direction and cross-team execution, collaborating closely with multiple groups to deliver high-quality results on tight timelines.\n\nWhat You’ll Do (Role Expectations)\n\nArchitect and deliver scalable microservices on EKS (GoLang): design, build, and operate production services that meet uptime, latency, and scale goals\n\nBuild event-driven pipelines with Kafka and MQTT: implement asynchronous workflows that are resilient, observable, and easy to evolve as product needs change\n\nDesign high-performance data models and access patterns: optimize ingest and querying across RDS MySQL, Neo4J, and ElasticSearch for correctness, speed, and cost efficiency\n\nHarden production readiness and operational excellence: establish monitoring, alerting, tracing, and on-call standards; drive root-cause fixes and reliability improvements\n\nLead cross-team delivery and technical direction: align stakeholders, break down complex work, and execute quickly while maintaining a high bar for quality and security\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful.\n\nYou act like an owner. Your passion for the mission fuels your bias for action. You operate with integrity because you genuinely care about the outcome. True ownership involves leveraging dynamic range: the ability to navigate seamlessly between high-level strategy and hands-on execution.\n\nYou are a problem-solver. You love running towards the challenges because you are laser-focused on finding the solution, knowing that solving the hard problems delivers the biggest impact.\n\nYou are a high-trust collaborator. You are ambitious for the team, not just yourself. You embrace our challenge culture by giving and receiving ongoing feedback—knowing that candor delivered with clarity and respect is the truest form of teamwork and the fastest way to earn trust.\n\nYou are a learner. You have a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose.\n\n&nbsp; What We’re Looking For (Minimum Qualifications)\n\nFoundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain\n\n10+ years of experience in backend engineering designing and shipping highly scalable microservices in production developed in Go\n\nProven experience with event-driven, asynchronous architectures using messaging/streaming platforms such as Kafka\n\nStrong data engineering and persistence skills building efficient ingest and query patterns across relational databases (MySQL) plus at least one of ElasticSearch or Neo4J\n\nHands-on experience running services on Kubernetes (ideally EKS), including deployment, troubleshooting, and operational…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-29T21:32:21+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239544007"
+    },
+    {
+      "id": "7f4a0d25cdcdcffc",
+      "title": "Senior Technical Program Manager, Compliance",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Hybrid",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "GRC / Security Compliance",
+      "roleGuide": "Manages security risk programs, SOC 2 / ISO 27001 / NIST audits, vendor security reviews, and regulatory governance.",
+      "skills": [
+        "AWS",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Partner with the Governance, Risk, and Compliance team as its dedicated Technical Program Manager",
+        "Lead the integrated IL4 roadmap, milestones, dependencies, and execution cadence",
+        "Connect with stakeholders through expert communication and diplomacy to maintain alignment and encourage collaboration",
+        "Establish and maintain a program operating cadence: roadmap, governance forums, decision log, risk/issue register, communications plan, and executive reporting",
+        "Build automations and AI agents to handle routine program administration at scale",
+        "Utilize AI platforms to consolidate diverse project streams into unified roadmaps, generating initial metrics, status updates, and executive reporting dashboards"
+      ],
+      "qualifications": [
+        "8+ years of experience in technical program management, with a track record of continuous improvement",
+        "Experience in cybersecurity or security program management in a technical, fast-moving environment",
+        "BS in Computer Science, Information Technology, Information Security or related field or equivalent experience",
+        "Proven track record of creating realistic project plans, managing dependencies, and overseeing execution to meet commitments with predictability",
+        "Working knowledge of federal cybersecurity and authorization frameworks (for example, NIST SP 800-53, RMF, FedRAMP, and DoD SRGs), with the ability to translate requirements into program plans and measurable delivery"
+      ],
+      "summary": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates…",
+      "description": "About Us\n\nAt Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n\nAt Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n\nAvailable Locations:  Austin,TX; San Francisco, CA; New York City; Washington, D.C.\n\nAbout the Department\n\nSecurity at Cloudflare is a diverse, focused team committed to helping secure both Cloudflare and our customers. The Security Technical Program Management team sits at the intersection of engineering, security, and business. We define, align, and drive the strategic security programs that reduce risk and advance innovation across Cloudflare, while partnering to build the best solutions for our customers.\n\nAbout the Role\n\nCloudflare is seeking a highly skilled, self-motivated Senior Technical Program Manager to lead the company’s strategic Governance, Risk, and Compliance program, initially focused on the Department of Defense Impact Level 4 (IL4) initiative.\n\nAs a Technical Program Manager focused on Governance, Risk, and Compliance, you will define, align, and drive complex security and compliance programs that reduce risk and enable Cloudflare’s regulated business. You will manage stakeholder expectations, proactively identify risks and dependencies, and ensure the delivery of predictable, high-impact outcomes.\n\nThe ideal candidate is process-oriented yet remains flexible and iterative. You excel at navigating ambiguous technical challenges, fostering collaboration across teams, and asking the insightful questions necessary to drive stakeholders toward measurable results. This position requires a professional capable of managing complex tradeoffs and coordinating teams across global time zones.\n\nDue to this position having access to controlled technology and systems, US export control laws require that applicants for this position must be US persons (including US citizens, US nationals, lawful permanent residents, refugees and asylees). Applicants may be required to pass and maintain a government-mandated background investigation as a condition of employment.\n\nKey Responsibilities\n\nPartner with the Governance, Risk, and Compliance team as its dedicated Technical Program Manager\n\nLead the integrated IL4 roadmap, milestones, dependencies, and execution cadence\n\nConnect with stakeholders through expert communication and diplomacy to maintain alignment and encourage collaboration\n\nEstablish and maintain a program operating cadence: roadmap, governance forums, decision log, risk/issue register, communications plan, and executive reporting\n\nBuild automations and AI agents to handle routine program administration at scale\n\nUtilize AI platforms to consolidate diverse project streams into unified roadmaps, generating initial metrics, status updates, and executive reporting dashboards\n\nNavigate ambiguity and shifting priorities by identifying tradeoffs early, applying risk-based judgment, and balancing long-term compliance objectives with urgent security needs\n\nDesirable Skills and Knowledge\n\n8+ years of experience in technical program management, with a track record of continuous…",
+      "salary": "",
+      "source": "Cloudflare (Greenhouse)",
+      "publishedAt": "2026-12-29T17:20:01+00:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8248873?gh_jid=8248873"
+    },
+    {
+      "id": "fb3edd2d366ff424",
+      "title": "Senior Incident Response Specialist 80-100% (a)",
+      "company": "cyberunity AG",
+      "location": "Bern",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Incident Response / DFIR Specialist",
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "skills": [
+        "DFIR"
+      ],
+      "certifications": [
+        "GCIH"
+      ],
+      "responsibilities": [
+        "Cyberangriffe bei Kunden technisch untersuchen, Ursache und Ausmass klären und die richtigen Sofortmassnahmen einleiten.",
+        "Im Ernstfall als technische Ansprechperson Ruhe und Struktur in die Lage bringen, oft direkt vor Ort beim Kunden.",
+        "Angreifer eindämmen und betroffene Systeme zusammen mit dem Kunden sicher wieder in Betrieb nehmen.",
+        "Vorfälle nachvollziehbar dokumentieren und die Erkenntnisse im Debriefing in konkrete Verbesserungen übersetzen.",
+        "Kunden auf den Ernstfall vorbereiten: Strategien und Playbooks erarbeiten, Teams schulen und Angriffe realistisch durchspielen.",
+        "Die Incident-Response-Dienstleistungen fachlich weiterentwickeln und den Verkauf mit technischem Wissen unterstützen."
+      ],
+      "qualifications": [],
+      "summary": "KNOW YOUR TALENTS. Dein künftiger Arbeitgeber ist ein spezialisiertes Schweizer Beratungsunternehmen, das sich ganz auf Informationssicherheit konzentriert. Wenn bei Unternehmen und Organisationen der Ernstfall eintritt, ist dieses Team zur Stelle: Es stoppt den Angriff, klärt ihn auf und bringt den Betrieb zurück…",
+      "description": "KNOW YOUR TALENTS.\n\nDein künftiger Arbeitgeber ist ein spezialisiertes Schweizer Beratungsunternehmen, das sich ganz auf Informationssicherheit konzentriert. Wenn bei Unternehmen und Organisationen der Ernstfall eintritt, ist dieses Team zur Stelle: Es stoppt den Angriff, klärt ihn auf und bringt den Betrieb zurück. Das Incident-Response-Team ist klein und wächst jetzt gezielt. Du kommst zu einem Zeitpunkt dazu, an dem Deine Erfahrung die Arbeitsweise und das Angebot direkt prägt.\n\nMöchtest Du als Senior Incident Response Specialist 80-100% (a) nicht nur Teil des Ganzen sein, sondern aktiv Einfluss nehmen und mitgestalten? Dann freuen wir uns darauf, Dich kennenzulernen.\n\nMeine Herausforderungen\n\nCyberangriffe bei Kunden technisch untersuchen, Ursache und Ausmass klären und die richtigen Sofortmassnahmen einleiten.\n\nIm Ernstfall als technische Ansprechperson Ruhe und Struktur in die Lage bringen, oft direkt vor Ort beim Kunden.\n\nAngreifer eindämmen und betroffene Systeme zusammen mit dem Kunden sicher wieder in Betrieb nehmen.\n\nVorfälle nachvollziehbar dokumentieren und die Erkenntnisse im Debriefing in konkrete Verbesserungen übersetzen.\n\nKunden auf den Ernstfall vorbereiten: Strategien und Playbooks erarbeiten, Teams schulen und Angriffe realistisch durchspielen.\n\nDie Incident-Response-Dienstleistungen fachlich weiterentwickeln und den Verkauf mit technischem Wissen unterstützen.\n\nMeine Kompetenzen\n\nMindestens 3 bis 4 Jahre praktische Hands-on-Erfahrung in Incident Response.\n\nSolide technische Ausbildung und breites Technologieverständnis, idealerweise ergänzt durch Praxis im IT-Betrieb.\n\nAnalytisches und strukturiertes Vorgehen, auch unter hohem Druck.\n\nDeutsch auf Niveau C1 oder höher und fliessendes Englisch.\n\nBereitschaft für 7x24-Pikett, etwa alle drei Wochen, und Flexibilität bei Notfalleinsätzen.\n\nTeamgeist, Loyalität, einwandfreier Leumund und Führerausweis Kategorie B.\n\nVon Vorteil: Zertifizierungen wie GCIH oder GCFA.\n\nMeine Vorteile\n\nGestaltungsspielraum in einem Team, das gerade ausgebaut wird.\n\nArbeitsort Bern oder Zürich mit einem fixen Teamtag pro Woche in Bern.\n\n2 bis 3 Tage Homeoffice pro Woche, solange kein Einsatz läuft.\n\nFixlohn plus Benefits und Reward (erfolgsabhängig).\n\nEigenes Weiterbildungsbudget und dafür reservierte Arbeitszeit.\n\nGrosszügige Mobilitätslösung, auch privat nutzbar.\n\nPikett, das auf viele Schultern verteilt ist.\n\nMein Kontakt\n\nPeter Kosel, Talent Community Manager beantwortet Deine Fragen gerne unter der Nummer +41 78 649 49 01. Bewerbe Dich direkt bei der cyberunity AG.\n\nFür den Erstkontakt genügt Dein CV.\n\nGespräche finden per Videokonferenz statt.\n\nPlug In and Stand Out: hier findest Du die aktuellen Events der Schweizer Cyber-Security-Szene: cyberunity.io/events\n\nVertrauliche Projekte und Security Incidents im CV sichtbar machen: so gelingt es ohne Verletzung der Vertraulichkeit, nachzulesen auf cyberunity.io im Artikel \"NDA, Security Incidents im CV\"\n\nFind more English Speaking Jobs in Switzerland on Arbeitnow",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2026-12-29T16:30:47+00:00",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/senior-incident-response-specialist-80-100-a-bern-210473"
+    },
+    {
+      "id": "e28dd14b7faeb33c",
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "location": "Remote",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "You have design taste, and you know what elegant SaaS looks like.",
+        "You're an ex-founder or ex-founding engineer who's done 0 â 1.",
+        "You pick things up very quickly.",
+        "You intend to make a sh*t ton of money.",
+        "Unlimited tokens. Every engineer gets top models with no budget to watch: Claude, GPT, Gemini, whatever does the job best. If running ten agents at once ships it faster, run ten.",
+        "The codebase is written for agents too. Strict types, one typed contract from database to UI, tests beside every feature, and rules, skills and docs in the repo, so an agent can pick up any task with the context it needs."
+      ],
+      "qualifications": [
+        "Experience with LLM applications: tool calling, retrieval, embeddings, agent orchestration",
+        "Experience with ranking, recommendation or matching systems",
+        "Experience with SSO, SCIM or identity systems (better-auth, Auth0, WorkOS or similar)"
+      ],
+      "summary": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work…",
+      "description": "About Neuroscale\n\nNeuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it.\n\nWe're backed by top operators and investors, and we're growing fast. Our momentum is helped by blue-chip partners and programs, including our active DoD SBIR Phase II award and contract.\n\nWe're hiring Founding Software Engineers to build the agentic infrastructure that will re-write the laws of recruiting as we know it today.\n\nThe Role\n\nYou'll work on things that sit at the center of Arbi.\n\nAI Matching. Arbi captures a huge amount of signal: candidate profiles, jobs, applications, interviews, outreach, and how recruiters and hiring managers actually decide. You'll turn that into agentic recruiting systems that surface strong matches between candidates, companies and recruiters, across hundreds of millions of profiles, and that get better with every hire.\n\nRecruiting OS. You'll build the tools that make Arbi the place where recruiters do their best work: a recruiter CRM, AI-assisted workflows, and deep integrations that take the friction out of every step from first touch to signed offer.\n\nThe whole stack is TypeScript.\n\nWho You Are\n\nYou have design taste, and you know what elegant SaaS looks like.\n\nYou're an ex-founder or ex-founding engineer who's done 0 â 1.\n\nYou pick things up very quickly.\n\nYou ship with AI every day.\n\nYou intend to make a sh*t ton of money.\n\nHow We Build\n\nWe built Arbi AI-first, all the way down, and we don't ration the tools.\n\nUnlimited tokens. Every engineer gets top models with no budget to watch: Claude, GPT, Gemini, whatever does the job best. If running ten agents at once ships it faster, run ten.\n\nAgents write the first draft. Most code here starts with coding agents in Cursor and Claude Code, working in parallel on separate branches and worktrees. Your job is the part agents can't do yet: framing the problem, choosing the architecture and holding the bar.\n\nSelf-verifying loops. We build harnesses that let agents check their own work. They typecheck, run the tests, drive the app in a real browser, read the logs and fix what they broke before a human looks. A change isn't done when it's written; it's done when it's proven.\n\nThe codebase is written for agents too. Strict types, one typed contract from database to UI, tests beside every feature, and rules, skills and docs in the repo, so an agent can pick up any task with the context it needs.\n\nAgents review pull requests, triage CI failures, keep dependencies current and watch production, so people can spend their time on hard problems.\n\nWe build our own tooling. When a workflow is slow, we write the hook, the MCP server or the harness that removes it, and share it with the team.\n\nThe result is a small team that ships like a much larger one. We want someone who finds that exciting and wants to push it further.\n\nWhat You'll Build & Own\n\nBuild the matching engine: agentic systems that read a role and a company, reason about who fits and why, and surface the strongest candidates from hundreds of millions of profiles\n\nBuild search and retrieval on OpenSearch at real scale: indexing pipelines, hybrid keyword and semantic search, filters, ranking and relevance tuning\n\nTurn what happens on the platform (who gets shortlisted, contacted, interviewed and hired) into signal that makes matches sharper over time\n\nRun agents as durable workflows: long-running sourcing runs, enrichment and screening\n\nBuilding MCP servers and tools so AI agents, ours and our customers', can search talent, run workflows and act inside Arbi\n\nBuilding the recruiter CRM: pipelines, talent pools, sequences across email and SMS, and a unified inbox, fast enough to live in all day\n\nDesign AI-assisted workflows that do the busywork, such as drafting outreach, summarizing interviews and scheduling, so recruiters can spend their time on people\n\nBuilding deep integrations with ATS, HRIS, calendar and messaging systems so data flows both ways and nobody copies anything by hand\n\nDesign and grow our typed API contract in oRPC, served to our web app over RPC, to customers over REST and OpenAPI, and to agents over MCP\n\nShip the product end to end in Next.js…",
+      "salary": "USD 150,000–200,000",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-29T16:01:06+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578"
+    },
+    {
+      "id": "a062cc44e7fe741d",
+      "title": "Staff DevOps Eng",
+      "company": "Ad Hoc",
+      "location": "Mc Lean",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Guide the design, development, implementation, operation, and continuous improvement of infrastructure throughout the full solution lifecycle, ensuring alignment with technical requirements and long-term program objectives.",
+        "Ensure infrastructure architecture, engineering processes, and operational practices incorporate defense-in-depth security principles and established security best practices to protect systems, applications, and data.",
+        "Plan, coordinate, and execute migrations to cloud-native data services, evaluating technical dependencies, operational requirements, security considerations, and implementation risks to support successful transitions.",
+        "Travel periodically to collaborate with clients, government partners, and stakeholders, presenting technical strategies, discussing implementation approaches, and supporting program planning and delivery activities.",
+        "Analyze complex or ambiguous product requirements, identifying underlying constraints, technical dependencies, and emerging opportunities to refine solutions and guide effective implementation strategies.",
+        "Proactively engage with stakeholders to identify opportunities for improving software engineering processes, DevOps practices, infrastructure automation, and operational efficiency."
+      ],
+      "qualifications": [
+        "Provide advanced expertise in DevOps practices and cloud-based services, leveraging infrastructure-as-code (IaC) tools to design, provision, configure, and manage reliable, scalable infrastructure environments.",
+        "Provide technical leadership across assigned programs and, as needed, adjacent Business Unit initiatives, supporting consistent engineering practices, knowledge sharing, and effective technical decision-making.",
+        "Participate in technical interviews with prospective candidates, evaluating technical depth, engineering experience, architectural knowledge, and problem-solving capabilities to support recruiting and hiring decisions.",
+        "Bachelor's degree and 9+ years of relevant experience. Additional relevant experience may be substituted for education.",
+        "Demonstrated expert-level knowledge of multiple infrastructure-as-code or configuration management tools, such as Terraform, Ansible, or comparable technologies."
+      ],
+      "summary": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that matter Our collaborations have shaped some of the defining…",
+      "description": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government.\n\nWork on things that matter\n\nOur collaborations have shaped some of the defining moments in public-sector service delivery. Weâve helped build products that connect Veterans to tailored services, help millions access affordable health care, and support important programs like Head Start. As we work with agencies to deliver critical services, weâre also changing how the government approaches technology.\n\nBuilt for a remote life\n\nOur culture, communications, and tools are built for remote work, enabling us to bring together top talent nationwide. At Ad Hoc, remote life empowers our teams to design work environments that fit their lives and that foster flexibility and collaboration to achieve positive outcomes for our customers.\n\nCommitted to high expectations and a welcoming culture\n\nAd Hoc values acceptance, accountability, and humility. We arenât heroes. We learn from our mistakes and improve the process for the next time. We build small, inclusive teams to collaborate closely with our partners to solve the right problems and deliver software that works.\n\nPrimary Responsibilities\n\nAs a Staff DevOps Engineer, you will serve as an emerging subject matter expert and highly trusted individual contributor, exercising significant autonomy and technical judgment while providing leadership across complex infrastructure and software engineering initiatives. With minimal oversight from leadership, you will be responsible for leading and monitoring technical activities to ensure alignment with established program scope, schedule, and delivery requirements. You may also provide technical expertise and support to adjacent programs within the Business Unit.\n\nIn this role, you will serve as a primary technical lead and representative of the Software Engineering practice, collaborating with program leadership, government partners, clients, and cross-functional stakeholders to shape technical strategies and guide critical infrastructure decisions. You will apply strong communication, relationship-building, and influencing skills to advocate for effective technical solutions, evaluate architectural tradeoffs, and translate complex engineering considerations into actionable recommendations that support business and program objectives.\n\nYou will also play a key role in advancing DevOps capabilities, strengthening cloud infrastructure and security practices, and improving the reliability, scalability, and compliance of technical solutions. Through strategic technical leadership, mentorship, proactive stakeholder engagement, and continuous improvement, you will help enhance engineering excellence, support successful program delivery, and advance long-term organizational technology objectives.\n\nPrimary responsibilities for the Staff DevOps Engineer include:\n\nApply strong relationship-building, communication, and influencing skills to guide technical decision-making among clients, government partners, and cross-functional stakeholders, promoting informed decisions that align with program and business objectives.\n\nDevelop and deliver effective technical presentations, clearly articulating architectural recommendations, implementation complexity, operational considerations, and associated costs to support strategic planning and business decisions.\n\nServe as an emerging people leader and technical mentor, demonstrating high levels of trust, autonomy, and accountability while providing guidance, knowledge sharing, and professional development support to engineering team members.\n\nGuide the design, development, implementation, operation, and continuous improvement of infrastructure throughout the full solution lifecycle, ensuring alignment with technical requirements and long-term program objectives.\n\nProvide advanced expertise in DevOps practices and cloud-based services, leveraging infrastructure-as-code (IaC) tools to design, provision, configure, and manage reliable, scalable infrastructure environments.\n\nEnsure infrastructure architecture, engineering processes, and operational practices incorporate defense-in-depth security principles and established security best practices to protect systems, applications, and data.\n\nOversee infrastructure reliability, operational performance, and compliance with…",
+      "salary": "USD 110,000–165,000",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-29T16:00:59+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577"
+    },
+    {
+      "id": "8b919924a0cbc4c9",
+      "title": "Security System Engineer (m/w/d) - PKI",
+      "company": "Sitsgroup",
+      "location": "Basel, Basel-Stadt",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Konzeption, Integration und Konfiguration moderner PKI- und Verschlüsselungslösungen",
+        "Implementierung von Sicherheitslösungen in On-Premises- und Cloud-Umgebungen",
+        "Erstellung kundenspezifischer technischer Dokumentationen",
+        "Qualitätssicherung gemäß internen und kundenspezifischen Richtlinien",
+        "Eigenständige Zusammenarbeit und technische Abstimmung mit Kunden",
+        "Technisches Fachwissen und Interesse an IT-Security sowie Erfahrung in der Projektumsetzung"
+      ],
+      "qualifications": [],
+      "summary": "Willst Du, dass Deine Arbeit eine echte Bedeutung & spürbare Auswirkung für uns als Gesellschaft hat? Hast Du Lust mit einem grossartigen Team eine sichere, digitale Zukunft aufzubauen? Das ist noch nicht alles – b ei uns erwarten Dich 40 Wochenarbeitsstunden mit flexiblen Arbeitszeiten und der Möglichkeit von Remote…",
+      "description": "Willst Du, dass Deine Arbeit eine echte Bedeutung & spürbare Auswirkung für uns als Gesellschaft hat? Hast Du Lust mit einem grossartigen Team eine sichere, digitale Zukunft aufzubauen? Das ist noch nicht alles – b ei uns erwarten Dich 40 Wochenarbeitsstunden mit flexiblen Arbeitszeiten und der Möglichkeit von Remote zu arbeiten.\n\nDu fühlst Dich angesprochen? Unser Team wächst stetig und wir suchen Dich als Security System Engineer  (m/w/d) an unserem Standort  Basel mit Option zum mobilen Arbeiten, um unsere Kunden gemeinsam bestmöglich zu beraten und zu unterstützen.\n\nWAS DU BEI UNS MACHST\n\nKonzeption, Integration und Konfiguration moderner PKI- und Verschlüsselungslösungen\n\nImplementierung von Sicherheitslösungen in On-Premises- und Cloud-Umgebungen\n\nErstellung kundenspezifischer technischer Dokumentationen\n\nQualitätssicherung gemäß internen und kundenspezifischen Richtlinien\n\nEigenständige Zusammenarbeit und technische Abstimmung mit Kunden\n\nWIE DU UNS BEGEISTERST\n\nTechnisches Fachwissen und Interesse an IT-Security sowie Erfahrung in der Projektumsetzung\n\nKenntnisse in PKI, Hardware-Appliances, Webapplikationen und Systemintegration\n\nVertrautheit mit Authentisierung, Autorisierung, Logging, Monitoring und Firewall-Technologien\n\nAnalytisch-konzeptionelle Fähigkeiten, schnelle Auffassungsgabe, Kommunikationsstärke und hohe Lernbereitschaft\n\nGute Deutsch- und Englischkenntnisse in Wort und Schrift sowie Bereitschaft zum Bereitschaftsdienst\n\nFEEL GOOD KULTUR @SITSGROUP\n\nWertschätzung: Eine offen-herzliche, respektvolle und wertschätzende Kommunikationskultur steht bei uns an erster Stelle.\n\nTeamspirit: Es erwarten Dich spannende und vielseitige Aufgaben gepaart mit einem tollen und unterstützenden Team um Dich herum. Wir fördern nicht nur eine gesunde, sondern auch kollegiale Teamstruktur.\n\nOnboarding & Einarbeitung: Wir legen grossen Wert auf ein strukturiertes Onboarding und eine intensive Einarbeitung. Wir möchten, dass Du bei uns gut ankommst!\n\nWork-Life-Blending: Wir bieten Dir die Option auf mobiles Arbeiten und flexible Arbeitszeitmodelle mit Fokus auf eine gesunde Work-Life-Balance.\n\nPerspektiven: Du erhältst vielfältige Freiräume für kreatives Arbeiten, persönliche Entwicklungsoptionen und interessante Weiterbildungsmöglichkeiten – auch im Team.\n\nCorporate Benefits: Auf Dich warten interessante und zahlreiche Mitarbeiterkonditionen.\n\nHire a Friend !: Empfehle Deinen Wunschkollegen! Unser lukratives Mitarbeiterempfehlungsprogramm liegt uns besonders am Herzen und macht sich auch für Dich bezahlt!\n\nModern Workplace: Du erhältst von uns eine moderne IT-Ausstattung (bspw. Firmenlaptop, Headsets, Zweitbildschirm etc.).\n\nGrossartige Unternehmenskultur: Wir pflegen eine offene Du-Kultur und feiern legendäre grössere und kleinere Teamevents!\n\nÜBERZEUGT? SO GEHT’S WEITER\n\nWir freuen uns über Deinen aussagekräftigen CV, den Du über das untenstehende Formular hochladen kannst. Ein Anschreiben darfst Du gerne weglassen.\n\nSolltest Du uns noch weitere Dokumente zur Verfügung stellen wollen, kannst Du sie in diesem Feld einfügen.\n\nWir freuen uns sehr Dich kennenzulernen!\n\nDU WILLST NOCH MEHR ÜBER UNS WISSEN ?\n\nSITS Group - Sicherheit braucht Partner: Als führende Unternehmensgruppe für IT Security stehen wir für eine ganzheitliche Sicherheit. Mit über 700 Mitarbeitenden vereint die SITS Group Erfahrung, Kompetenz, Ressourcen und Services hochkarätiger IT Security-Provider zu einem umfassenden Ganzen. Für unsere Kunden bieten wir mithilfe innovativer Lösungen und Technologien Gesamtkonzepte zur IT Security, die auf den Aspekten Schützen, Erkennen und Abwehren beruhen. Dazu zählen der Einsatz massgeschneiderter Strategien, die Sensibilisierung der Mitarbeitenden sowie weitreichende Servicepakete. Sämtliche Prozesse in Unternehmen werden immer stärker digital vernetzt. Dank aufeinander abgestimmter Maßnahmen und einem mehrschichtigen Schutzsystem sind unsere Kunden für die Zukunft gewappnet.\n\nHilf uns die IT-Sicherheit unserer Kunden zu schützen und werde Teil unserer großartigen Vision mit einem einzigartigen Teamgeist.\n\nKONTAKT\n\nBei Fragen kannst Du Dich gerne per Email an ▶ Sina Aboltakhti (Senior Talent Acquisition Partner) wenden.\n\nFind more English Speaking Jobs in Switzerland on Arbeitnow",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2026-12-29T15:55:50+00:00",
+      "url": "https://www.arbeitnow.ch/jobs/companies/sitsgroup/security-system-engineer-pki-basel-basel-stadt-125467"
+    },
+    {
+      "id": "cc161de905ac6ae7",
+      "title": "Senior Vulnerability Manager",
+      "company": "Black Duck",
+      "location": "Belfast",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "DFIR",
+        "AppSec",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "CISA"
+      ],
+      "responsibilities": [
+        "Apply CVSS, EPSS, and CISA KEV signals for risk-based vulnerability prioritization; codify triage logic into policy, SOPs, and dashboards.",
+        "Enforce remediation SLAs; manage risk acceptances and time-bound exceptions; report exception aging trends to leadership.",
+        "Drive complete and accurate asset coverage across servers, endpoints, containers, cloud services, and applications; partner with CMDB and asset owners to close inventory gaps.",
+        "Design, administer, and optimize enterprise vulnerability scanners for infrastructure, cloud, container, and application layers; integrate scan results into ITSM workflows for timely remediation.",
+        "Collaborate with Threat Intelligence and Incident Response to dynamically adjust priority queues based on active exploitation, KEV entries, and zero-day disclosures.",
+        "Partner with IT/Cloud Ops and Product/SWE teams to integrate patch and mitigation planning into CI/CD and infrastructure-as-code pipelines; champion automated remediation over manual processes."
+      ],
+      "qualifications": [
+        "Serve as a technical resource and mentor for less experienced team members; lead cross-team workstreams and champion engineering best practices and program rigor consistent with senior IC leadership.",
+        "Required Education/Experience & Skills",
+        "5–7+ years in vulnerability management or closely related cybersecurity/IT engineering roles, operating independently and leading others to solve complex, cross-domain problems.",
+        "Proven hands-on experience with enterprise vulnerability scanning technologies (infrastructure, cloud, container, application), authenticated scanning, and…"
+      ],
+      "summary": "Black Duck Software, Inc. helps organizations build secure, high-quality software, minimizing risks while maximizing speed and productivity. Black Duck, a recognized pioneer in application security, provides SAST, SCA, and DAST solutions that enable teams to quickly find and fix vulnerabilities and defects in…",
+      "description": "Black Duck Software, Inc. helps organizations build secure, high-quality software, minimizing risks while maximizing speed and productivity. Black Duck, a recognized pioneer in application security, provides SAST, SCA, and DAST solutions that enable teams to quickly find and fix vulnerabilities and defects in proprietary code, open source components, and application behavior. With a combination of industry-leading tools, services, and expertise, only Black Duck helps organizations maximize security and quality in DevSecOps and throughout the software development life cycle.\n\nThe Senior Vulnerability Management Engineer owns the enterprise vulnerability management program across cloud, endpoint, and application surfaces, driving risk-based identification, prioritization, automated remediation, and verified closure in partnership with IT, Cloud, and Product teams. Operating with minimal guidance, this role combines hands-on technical engineering depth with program ownership—designing and implementing scanning architectures, automated patching workflows, and data pipelines alongside governing the policies, SLAs, and metrics that drive measurable risk reduction. The role leads others to solve complex, cross-domain problems, shapes program methods and measures, and influences adjacent teams to achieve remediation SLAs and reduce measurable exposure. It aligns with company standards for vulnerability governance, remediation schedules, and exception management.\n\nEssential Functions/Responsibilities\n\n• Govern the end-to-end vulnerability management lifecycle—intake, scanning, triage, risk scoring, remediation orchestration, verification, and reporting—in alignment with the company Vulnerability & Patch Management Security Standard.\n\n• Apply CVSS, EPSS, and CISA KEV signals for risk-based vulnerability prioritization; codify triage logic into policy, SOPs, and dashboards.\n\n• Enforce remediation SLAs; manage risk acceptances and time-bound exceptions; report exception aging trends to leadership.\n\n• Drive complete and accurate asset coverage across servers, endpoints, containers, cloud services, and applications; partner with CMDB and asset owners to close inventory gaps.\n\n• Design, administer, and optimize enterprise vulnerability scanners for infrastructure, cloud, container, and application layers; integrate scan results into ITSM workflows for timely remediation.\n\n• Design, implement, and maintain enterprise automated patching capabilities across server, endpoint, and cloud workloads; integrate with change management and ITSM processes; validate patch success rates and drive MTTR reduction aligned to NIST SP 800-40r4.\n\n• Collaborate with Threat Intelligence and Incident Response to dynamically adjust priority queues based on active exploitation, KEV entries, and zero-day disclosures.\n\n• Partner with IT/Cloud Ops and Product/SWE teams to integrate patch and mitigation planning into CI/CD and infrastructure-as-code pipelines; champion automated remediation over manual processes.\n\n• Maintain executive-ready metrics covering exposure, SLA adherence, backlog, exception aging, asset coverage, and patch automation coverage; deliver regular status and risk narratives to Directors and Vice Presidents.\n\n• Tune risk models, scanning frequency, authenticated coverage, change windows, and patch validation methods to continuously reduce exposure and MTTR; lead automation initiatives that eliminate manual toil across the vulnerability lifecycle.\n\n• Serve as a technical resource and mentor for less experienced team members; lead cross-team workstreams and champion engineering best practices and program rigor consistent with senior IC leadership.\n\n• Maintain program evidence—findings, decisions, exceptions, verifications, and patch records—in audit-ready condition to support internal and external compliance reviews.\n\n• Proactively identify, assess, and remediate configuration weaknesses in enterprise SaaS applications and cloud platforms; enforce compliance with security baselines through automated and manual review.\n\n• Other tasks and activities as assigned.\n\nRequired Education/Experience & Skills\n\n• 5–7+ years in vulnerability management or closely related cybersecurity/IT engineering roles, operating independently and leading others to solve complex, cross-domain problems.\n\n• Proven hands-on experience with enterprise vulnerability scanning technologies (infrastructure, cloud, container, application), authenticated scanning, and…",
+      "salary": "",
+      "source": "Black Duck (Greenhouse)",
+      "publishedAt": "2026-12-29T14:25:42+00:00",
+      "url": "https://job-boards.greenhouse.io/blackduck/jobs/5517673008"
+    },
+    {
+      "id": "96672bed541b9dd8",
+      "title": "Senior Cybersecurity Developer",
+      "company": "Bosch Group",
+      "location": "Warszawa, Województwo mazowieckie, PL",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Python",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design & Build Python Solutions: Lead the design, development, and continuous evolution of Python-based automation solutions, tools, and applications supporting global cybersecurity and operational processes.",
+        "Own Solution Architecture: Take ownership of automation solution architecture, ensuring modularity, scalability, reusability, reliability, and long-term maintainability.",
+        "Integrate Systems & Security Tools: Connect internal enterprise systems, applications, and cybersecurity tools through APIs , web services, and modern integration mechanisms.",
+        "Drive AI-Powered Automation: Explore and implement AI-driven solutions to strengthen cybersecurity and operational workflows, automate repetitive tasks, and boost overall process efficiency.",
+        "Embed AI Agents in the SDLC: Integrate AI agents and LLM orchestration into the software development lifecycle—ensuring proper context, validation, and full engineering ownership of agent-generated code and solutions.",
+        "Uphold Engineering Excellence: Ensure high software quality and engineering standards through continuous testing practices, clear documentation, and the creation of reusable components."
+      ],
+      "qualifications": [
+        "AI Agents & LLM Orchestration: Practical experience working with AI agents and LLM orchestration frameworks within the software development lifecycle.",
+        "Databases & SQL: Good working knowledge of SQL and practical experience with relational databases.",
+        "Version Control & CI/CD: Hands-on experience with Git as well as building and maintaining CI/CD pipelines .",
+        "Cybersecurity Domain: Foundational understanding of cybersecurity concepts paired with a strong motivation to deepen expertise in this field.",
+        "Hands-on experience implementing AI solutions to automate business or operational processes."
+      ],
+      "summary": "Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch. Join our global cybersecurity…",
+      "description": "Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch.\n\nJoin our global cybersecurity organization as a Senior Cybersecurity Developer and take end-to-end technical ownership of Python-based automation tools, applications, and AI-driven workflows. In this role, you will design scalable architectures, integrate enterprise security systems, and embed modern AI agents and LLM orchestration directly into operational processes and the software development lifecycle.\n\nTasks\n\nDesign & Build Python Solutions: Lead the design, development, and continuous evolution of Python-based automation solutions, tools, and applications supporting global cybersecurity and operational processes.\n\nOwn Solution Architecture: Take ownership of automation solution architecture, ensuring modularity, scalability, reusability, reliability, and long-term maintainability.\n\nIntegrate Systems & Security Tools: Connect internal enterprise systems, applications, and cybersecurity tools through APIs , web services, and modern integration mechanisms.\n\nDrive AI-Powered Automation: Explore and implement AI-driven solutions to strengthen cybersecurity and operational workflows, automate repetitive tasks, and boost overall process efficiency.\n\nEmbed AI Agents in the SDLC: Integrate AI agents and LLM orchestration into the software development lifecycle—ensuring proper context, validation, and full engineering ownership of agent-generated code and solutions.\n\nUphold Engineering Excellence: Ensure high software quality and engineering standards through continuous testing practices, clear documentation, and the creation of reusable components.\n\nPython & Software Engineering: Proven software development experience backed by strong Python programming skills, a solid grasp of software engineering principles, and hands-on experience designing maintainable, scalable architectures.\n\nProduction-Grade Automation & APIs: Track record in developing production-grade automation solutions, workflows, and system integrations using APIs and web services.\n\nAI Agents & LLM Orchestration: Practical experience working with AI agents and LLM orchestration frameworks within the software development lifecycle.\n\nDatabases & SQL: Good working knowledge of SQL and practical experience with relational databases.\n\nVersion Control & CI/CD: Hands-on experience with Git as well as building and maintaining CI/CD pipelines .\n\nCybersecurity Domain: Foundational understanding of cybersecurity concepts paired with a strong motivation to deepen expertise in this field.\n\nOwnership & Delivery Mindset: Proactive, self-driven approach with strong ownership and the ability to independently deliver end-to-end solutions from initial concept to production.\n\nLanguages: Fluent command of English (spoken and written) for effective collaboration in an international environment.\n\nNice to have\n\nHands-on experience implementing AI solutions to automate business or operational processes.\n\nBenefits:\n\nWe would like to offer you a number of amenities for you and your loved ones.\n\nWork:\n\nContract of employment and a competitive salary (together with an annual bonus);\n\nFlexible working hours alongside a hybrid work model;\n\nReferral Bonus Program;\n\nCanteen in the office with co-financed lunches.\n\nGrow:\n\nComplex working environment, professional support, and the opportunity to share knowledge and best practices;\n\nOngoing development opportunities in a multinational environment;\n\nBroad access to professional trainings, conferences, and webinars;\n\nLanguage courses.\n\nLive:\n\nPrivate medical care and life insurance;\n\nMultiSport card and sports teams;\n\nA range of benefits for families (for instance, summer camps for kids);\n\nAdditional non-working day on December 31st;\n\nDiscounts on Bosch products.",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-29T11:26:44.867000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169218839-senior-cybersecurity-developer"
+    },
+    {
+      "id": "de4e9d90529de1f9",
+      "title": "Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "DFIR",
+        "AWS",
+        "Kubernetes",
+        "Terraform",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build and automate scalable infrastructure for customer-facing Linux/BSD systems, covering cloud provisioning, deployment, operations, and recovery",
+        "Create and evolve monitoring, alerting, dashboards, and observability systems for a large, growing global infrastructure",
+        "Manage cloud operations, deployments, and on-call incident response, diagnosing and resolving complex system, performance, and network issues across distributed Linux/UNIX environments",
+        "Drive post-incident reviews and lasting reliability improvements through code, automation, monitoring, and OS/software packaging and lifecycle management",
+        "Apply SRE practices (SLIs/SLOs, error budgets, toil reduction) while contributing to cross-functional technical designs, feasibility assessments, and clear operational runbooks",
+        "An ownership-driven professional with a bias for action who navigates seamlessly between high-level strategy and hands-on technical execution."
+      ],
+      "qualifications": [
+        "Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain",
+        "3+ years of experience building and troubleshooting large-scale distributed systems across Linux/UNIX environments, including hands-on BSD experience",
+        "Hands-on experience with Linux internals, performance troubleshooting, public cloud and infrastructure-as-code (AWS, Terraform, Ansible), and containerized workloads on Kubernetes (EKS/GKE)",
+        "Solid networking fundamentals with experience diagnosing connectivity issues, alongside a working knowledge of HTTP, TLS/SSL, DNS, and SQL",
+        "Demonstrated experience deploying and supporting distributed production systems using observability frameworks (Grafana, SLIs/SLOs, error budgets) and modern CI/CD tooling (Git, Jenkins, Make, Gradle)"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Senior Site Reliability Engineer to join our team. This is a Hybrid (Bangalore) role, reporting to the Sr. Manager, Site Reliability Engineering in the Engineering department.&nbsp;\n\nJoining our SRE-RR team, you will bring a strong software engineering foundation and hands-on Linux/UNIX systems expertise to build, scale, and operate mission-critical systems globally. In this role, you will apply software engineering rigor to infrastructure, automation, observability, and incident management, partnering cross-functionally with engineering and operations teams to champion the reliability, performance, and security of our customer-facing services.\n\nWhat you’ll do (Role Expectations)\n\nBuild and automate scalable infrastructure for customer-facing Linux/BSD systems, covering cloud provisioning, deployment, operations, and recovery\n\nCreate and evolve monitoring, alerting, dashboards, and observability systems for a large, growing global infrastructure\n\nManage cloud operations, deployments, and on-call incident response, diagnosing and resolving complex system, performance, and network issues across distributed Linux/UNIX environments\n\nDrive post-incident reviews and lasting reliability improvements through code, automation, monitoring, and OS/software packaging and lifecycle management\n\nApply SRE practices (SLIs/SLOs, error budgets, toil reduction) while contributing to cross-functional technical designs, feasibility assessments, and clear operational runbooks\n\nWho You Are (Success Profile)\n\nAn ownership-driven professional with a bias for action who navigates seamlessly between high-level strategy and hands-on technical execution.\n\nA high-trust collaborator who embraces a healthy challenge culture, giving and receiving candid feedback to elevate the entire team.\n\nA customer-obsessed engineer with deep empathy for internal and external stakeholders, anchoring technical decisions in solving real-world challenges.\n\nAn innovation-driven problem-solver fueled by curiosity, energized by building resilient, secure, and scalable architectures.\n\nA principled leader who operates with uncompromised integrity, driving accountability and building trust through transparent action.\n\nWhat We’re Looking for (Minimum Qualifications)\n\nFoundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain\n\n3+ years of experience building and troubleshooting large-scale distributed systems across Linux/UNIX environments, including hands-on BSD experience\n\nSoftware development proficiency in one or more languages such as C, Java, Go, or Python, including writing maintainable, testable production code and utilizing Python for automation\n\nHands-on experience with Linux internals, performance troubleshooting, public cloud and infrastructure-as-code (AWS, Terraform, Ansible), and containerized workloads on Kubernetes (EKS/GKE)\n\nSolid networking fundamentals with experience diagnosing connectivity issues, alongside a working knowledge of HTTP, TLS/SSL, DNS, and SQL\n\nDemonstrated experience deploying and supporting distributed production systems using observability frameworks (Grafana, SLIs/SLOs, error budgets) and modern CI/CD tooling (Git, Jenkins, Make, Gradle)\n\nWhat Will Make You Stand Out (Preferred Qualifications)\n\nProven ability to leverage AI technologies and workflows…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-29T08:05:21+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324348007"
+    }
+  ]
+}

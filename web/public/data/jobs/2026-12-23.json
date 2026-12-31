@@ -1,0 +1,765 @@
+{
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 15,
+    "remoteCount": 6,
+    "countsByTrack": {
+      "ai-security": 8,
+      "soc": 3,
+      "edr": 1,
+      "others": 3
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 15
+    },
+    "topRoles": [
+      [
+        "AI Red Teamer / Safety Researcher",
+        7
+      ],
+      [
+        "SOC Analyst",
+        3
+      ],
+      [
+        "Cybersecurity Engineer",
+        1
+      ],
+      [
+        "Threat Intelligence Analyst",
+        1
+      ],
+      [
+        "Malware & Endpoint Researcher",
+        1
+      ],
+      [
+        "Application / Product Security Engineer",
+        1
+      ],
+      [
+        "AI Security Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        8
+      ],
+      [
+        "Python",
+        6
+      ],
+      [
+        "LLM / GenAI",
+        5
+      ],
+      [
+        "DFIR",
+        3
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        3
+      ],
+      [
+        "SIEM",
+        2
+      ],
+      [
+        "CrowdStrike",
+        2
+      ],
+      [
+        "Go",
+        1
+      ],
+      [
+        "Penetration Testing",
+        1
+      ],
+      [
+        "Linux / Kernel",
+        1
+      ],
+      [
+        "AI Red Teaming",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Anthropic",
+        7
+      ],
+      [
+        "CrowdStrike",
+        2
+      ],
+      [
+        "eBay",
+        1
+      ],
+      [
+        "OpsMill",
+        1
+      ],
+      [
+        "PetVet Care Centers",
+        1
+      ],
+      [
+        "Huntress",
+        1
+      ],
+      [
+        "Cloudflare",
+        1
+      ],
+      [
+        "Chainlink Labs",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic (Greenhouse)",
+      "Cloudflare (Greenhouse)",
+      "Himalayas",
+      "Huntress (Greenhouse)",
+      "RemoteOK"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "cea8dcd61fac15cc",
+      "title": "Research Operations, Security Labs",
+      "company": "Anthropic",
+      "location": "San Francisco, CA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Go"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Drive projects with heavy external coordination, like RFPs and research collaborations, from idea to delivery",
+        "Help get our results written up, reviewed, and published regularly",
+        "Manage contracts, vendors, and external collaborators",
+        "Handle purchasing and logistics for our hardware and physical spaces, alongside our lab managers",
+        "Anticipate blockers, track commitments, and make sure our work lands",
+        "Plan external events and travel with the team"
+      ],
+      "qualifications": [
+        "A technical background, or experience in security, hardware, or AI safety"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the Team\n\nFrontier AI is on track to be among the most consequential and sought-after technology in the world. The capability curve is steep, the adversaries who want these systems are extremely well-resourced, and the security bar this will eventually require is well beyond where the industry operates today. Incremental hardening alone is not going to close that gap, so we need breakthroughs and a group of people to go find them.\n\nSecurity Labs runs a portfolio of high-risk, high-expected-value security projects to do that. This team is intentionally scrappy and ambitious. We take on work that seems impractical until someone optimistic and stubborn enough gives it an honest try.\n\nAbout the Role\n\nA large amount of the work necessary to make this happen isn't engineering. Our projects often involve external collaborators, physical spaces, hardware, vendors, and other logistical challenges that could significantly accelerate our mission if organized properly. Project results that could influence the industry need to be written up, reviewed, and published regularly. Engineers and researchers currently do a lot of this to get their work themselves and could be accelerated by someone dedicated to this work.\n\nYou'd be the team's first dedicated operations person. The role requires an autonomous, ambitious, and organized generalist willing to do whatever it takes to help achieve the mission. Work tends to look like a mix of chief of staff and program lead responsibilities. You'd be a regular member of the team, work closely with the folks leading our projects, and define this role for yourself.\n\nWe want someone who anticipates what's about to block us and fixes it proactively, and who can take meaningful ownership over ensuring that our work lands successfully. We also want you to understand what we're building and have opinions about what we take on, so some technical background is beneficial but not required.\n\nSome of the work is unglamorous like chasing signatures, untangling a purchase order, nudging vendors, or following up with external partners. These things have to get done for the work to matter, even if nobody loves the process of doing them. If you want a well-defined scope and a stable set of responsibilities, this probably isn't the right fit.\n\nWhat You'll Do\n\nDrive projects with heavy external coordination, like RFPs and research collaborations, from idea to delivery\n\nHelp get our results written up, reviewed, and published regularly\n\nManage contracts, vendors, and external collaborators\n\nHandle purchasing and logistics for our hardware and physical spaces, alongside our lab managers\n\nAnticipate blockers, track commitments, and make sure our work lands\n\nPlan external events and travel with the team\n\nDo whatever else the team needs to get stuff done\n\nMinimum Qualifications\n\nCare deeply about making AI go well and will do whatever it takes to help\n\nAre autonomous, and can turn a vague ask into a plan and execute it\n\nAre highly organized, and don't drop things you pick up\n\nHave driven projects across many parties who don't report to you\n\nWrite clearly, including about technical work\n\nWant to understand what we're building and will tell us when you disagree\n\nAre persistent, low ego, and happy to do unglamorous work\n\nPreferred Qualifications\n\nBeen an early operations hire, chief of staff, program lead, or founder\n\nRun an RFP, grant program, or research partnership end to end\n\nHandled contracts, vendors, or budgets\n\nTaken technical or research publications through review and launch\n\nA technical background, or experience in security, hardware, or AI safety\n\nLocation\n\nThis role is based in our San Francisco office. Some of our projects involve physical facilities, so expect to be in-office more frequently than Anthropic's standard 25% hybrid baseline, with occasional travel.\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n\n$210,000 — $260,000…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-23T22:28:16+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514560008"
+    },
+    {
+      "id": "29c1187af251e5cb",
+      "title": "Senior Linux Security Engineer",
+      "company": "eBay",
+      "location": "US Only",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "DFIR",
+        "Penetration Testing",
+        "ISO 27001 / SOC 2",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build and evolve automated, version-controlled security workflows for Linux hardening, patching, configuration enforcement, drift detection, and verification, improving consistency while reducing manual effort across environments.",
+        "Lead vulnerability remediation from discovery through validated closure by assessing risk, prioritizing findings, implementing corrective actions, and confirming fixes through rescans and production-safe testing.",
+        "Strengthen the security baseline for Linux systems and hosted services by applying least privilege, service isolation, secure permissions, encryption settings, and access controls that align with documented application needs.",
+        "Expand the effectiveness of platform protections by advancing SELinux enforcement, managing host-based firewall policies, and improving the way credentials, keys, and privileged access are secured and maintained.",
+        "Improve Linux threat detection and incident response by enhancing host protections, logging, triage, containment, remediation, and recovery practices, while using lessons learned to strengthen future defenses.",
+        "Partner across Network Operations, infrastructure, and Development teams to turn penetration test and security assessment findings into tested, documented, and sustainable improvements with clear rollout and rollback plans."
+      ],
+      "qualifications": [
+        "5+ years of hands-on security experience in production Linux environments, including direct ownership of hardening, security controls, vulnerability remediation, and automation beyond general system administration.",
+        "Strong expertise with RHEL, Rocky Linux, or similar distributions, including SELinux, Linux firewalling, SSH/sudo, file permissions, service isolation, and secure credential handling in production systems.",
+        "Proven automation skills with Ansible and Bash and/or Python, including experience building repeatable security assessment, remediation, and configuration-enforcement workflows in version-controlled environments.",
+        "Experience using vulnerability management tools such as Tenable to assess, prioritize, remediate, and validate findings, along with the judgment to test changes safely and maintain clear remediation evidence."
+      ],
+      "summary": "At eBay, we're more than a global ecommerce leader â weâre changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. Weâre committed to pushing boundaries and leaving our mark as we reinvent the future of ecommerce for…",
+      "description": "At eBay, we're more than a global ecommerce leader â weâre changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. Weâre committed to pushing boundaries and leaving our mark as we reinvent the future of ecommerce for enthusiasts.\n\nOur customers are our compass, authenticity thrives, bold ideas are welcome, and everyone can bring their unique selves to work â every day. We're in this together, sustaining the future of our customers, our company, and our planet.\n\nJoin a team of passionate thinkers, innovators, and dreamers â and help us connect people and build communities to create economic opportunity for all.\n\nAbout the team and the role:\n\nAt WHI Solutions, an eBay company, we help power critical platforms that support how our business operates. The WHI Network Operations team is responsible for maintaining secure, reliable, and resilient infrastructure, and this role plays a key part in strengthening the Linux environments that underpin those systems.\n\nWe are looking for a Senior Linux Security Engineer to lead the implementation and ongoing management of security across our internally hosted Linux infrastructure. In this role, you will help protect operating systems, web services, application runtimes, databases, search platforms, and related services by building durable security controls that support both risk reduction and production stability.\n\nThis is a hands-on engineering role for someone who enjoys turning security requirements into practical, scalable solutions. You will partner closely with Linux administrators, infrastructure engineers, developers, and security stakeholders to automate hardening, drive vulnerability remediation, improve threat detection, and deliver security changes safely in production. Success in this role means expanding verified control coverage, reducing recurring risk, and helping teams operate securely with confidence.\n\nWhat you will accomplish:\n\nBuild and evolve automated, version-controlled security workflows for Linux hardening, patching, configuration enforcement, drift detection, and verification, improving consistency while reducing manual effort across environments.\n\nLead vulnerability remediation from discovery through validated closure by assessing risk, prioritizing findings, implementing corrective actions, and confirming fixes through rescans and production-safe testing.\n\nStrengthen the security baseline for Linux systems and hosted services by applying least privilege, service isolation, secure permissions, encryption settings, and access controls that align with documented application needs.\n\nExpand the effectiveness of platform protections by advancing SELinux enforcement, managing host-based firewall policies, and improving the way credentials, keys, and privileged access are secured and maintained.\n\nImprove Linux threat detection and incident response by enhancing host protections, logging, triage, containment, remediation, and recovery practices, while using lessons learned to strengthen future defenses.\n\nPartner across Network Operations, infrastructure, and Development teams to turn penetration test and security assessment findings into tested, documented, and sustainable improvements with clear rollout and rollback plans.\n\nWhat you will bring:\n\n5+ years of hands-on security experience in production Linux environments, including direct ownership of hardening, security controls, vulnerability remediation, and automation beyond general system administration.\n\nStrong expertise with RHEL, Rocky Linux, or similar distributions, including SELinux, Linux firewalling, SSH/sudo, file permissions, service isolation, and secure credential handling in production systems.\n\nProven automation skills with Ansible and Bash and/or Python, including experience building repeatable security assessment, remediation, and configuration-enforcement workflows in version-controlled environments.\n\nExperience using vulnerability management tools such as Tenable to assess, prioritize, remediate, and validate findings, along with the judgment to test changes safely and maintain clear remediation evidence.\n\nHands-on experience securing Linux-hosted services such as web servers, application runtimes, databases, or search platforms, along with knowledge of ModSecurity or similar web application firewall technologies and web service hardening practices.\n\nFamiliarity with security operations and modern…",
+      "salary": "",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-23T21:20:21+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484"
+    },
+    {
+      "id": "08751d20a940d471",
+      "title": "IT & Security Lead",
+      "company": "OpsMill",
+      "location": "Remote",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Define roles and permissions with the Operations team: which tools and which access level each team and role gets, and who approves exceptions.",
+        "Manage single sign-on (SSO) and two-factor authentication (2FA) across our tools, with each tool's owner.",
+        "Review roles, admin rights and the user directory regularly.",
+        "Administer Google Workspace, identity management, and our SaaS and cloud services.",
+        "Manage the laptop fleet (JumpCloud today): device provisioning, configuration, updates and endpoint security.",
+        "Build and maintain the automations that run onboarding, offboarding and access management, with the technology you judge right for each process."
+      ],
+      "qualifications": [
+        "Publish and maintain a public trust center: certifications and audit reports, security policies and controls, list of sub-processors and security updates.",
+        "If we decide to pursue certification, help us choose the auditor and support us during the audits.",
+        "Customers find our certifications, security documents and list of sub-processors on our public trust center.",
+        "Security program experience: You have built a company's security policies, processes and controls yourself, ideally at a software company of a size close to ours, and you know the SOC 2 and ISO 27001 requirements.",
+        "Experience leading a full SOC 2 or ISO 27001 certification."
+      ],
+      "summary": "About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build. Our…",
+      "description": "About OpsMill\n\nOpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build.\n\nOur products include Infrahub, the data foundation for automation and AI workflows, and Infrahub Sync, with more products in development. We are a commercial open-source company founded by infrastructure automation practitioners. We are also the steward of the Nornir open-source project, and our community of users and contributors is growing.\n\nAbout the role\n\nWe are looking for a part-time IT & Security Lead to build and own a secure, scalable and highly automated IT environment for OpsMill. You are our IT manager first, with a focus on security. You have a lot of autonomy to shape this function: you design our internal IT, and you build our security policies, processes and controls with our teams and own them over time.\n\nAs we grow, internal IT needs a technical owner. Our customers and investors expect enterprise-grade security. Customers send us security questionnaires and contract security terms, and ask for SOC 2 or ISO 27001.\n\nThe work starts with an assessment of our internal IT, of how we manage access, data, AI use and policies, and of our gaps against SOC 2 and ISO 27001. You recommend what is necessary, good to have and too much at our stage, with a plan, a cost and the effort required. Then you build it with our teams and put it in place.\n\nOur current environment includes Google Workspace, JumpCloud for the laptop fleet and 60+ SaaS tools. We expect you to challenge some of our existing technology choices.\n\nThis is a contract engagement: about 2 days a week, for 6 months to start, from January 2027. We welcome independent contractors and agencies.\n\nWhat you'll own\n\nAccess and identity\n\nDefine roles and permissions with the Operations team: which tools and which access level each team and role gets, and who approves exceptions.\n\nAutomate the process for people who join, change roles or leave, across Google Workspace and the 60+ SaaS tools we use. Access is set once and reaches each tool without a second manual step, and one action removes a departing team member everywhere.\n\nManage single sign-on (SSO) and two-factor authentication (2FA) across our tools, with each tool's owner.\n\nReview roles, admin rights and the user directory regularly.\n\nInternal IT\n\nAdminister Google Workspace, identity management, and our SaaS and cloud services.\n\nManage the laptop fleet (JumpCloud today): device provisioning, configuration, updates and endpoint security.\n\nBuild and maintain the automations that run onboarding, offboarding and access management, with the technology you judge right for each process.\n\nKeep a technical roadmap for our internal IT and improve it continuously.\n\nDefine and document our IT architecture, and keep the inventory of our IT assets.\n\nManage the lifecycle of our SaaS tools, from the first request to removal, and optimize license costs with the Finance team.\n\nProvide technical support to the team and handle escalations.\n\nData and AI use\n\nMap the data we hold: where it is, who can read it and who processes it, including personal data.\n\nMaintain our list of sub-processors and the process that keeps it current.\n\nOwn our AI Use Policy and keep the register of the AI tools we use.\n\nSet the rules for what data people may share with AI tools, and train the team on them.\n\nSecurity policies and customer commitments\n\nOwn and update our security policies.\n\nRun annual security training and keep the records.\n\nOwn incident response and business continuity planning.\n\nSupport the teams that answer customer security questionnaires and negotiate security terms, with AI drafting the first answers from our approved policies.\n\nPublish and maintain a public trust center: certifications and audit reports, security policies and controls, list of sub-processors and security updates.\n\nSOC 2 and ISO 27001\n\nRun the risk assessment that ISO 27001 requires before we choose our controls.\n\nPut in place the controls and records an auditor checks, with evidence collected automatically wherever the tools allow it.\n\nIf we decide to pursue certification, help us choose the auditor and support us during the audits.\n\nDocumentation and training\n\nWrite the instructions for each process and train its owner at OpsMill.\n\nHow automation…",
+      "salary": "",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-23T16:00:22+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466"
+    },
+    {
+      "id": "f9e29834f61a936a",
+      "title": "Information Technology Services Support Specialist",
+      "company": "PetVet Care Centers",
+      "location": "Memphis",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Local autonomy with national support",
+        "Career mobility and development opportunities",
+        "A collaborative, inclusive environment where your wellbeing comes first",
+        "Listen actively, explain technical information in plain language, set realistic expectations, and provide timely status updates.",
+        "Handle high-priority and stressful situations calmly while balancing urgency, impact, and service quality.",
+        "Monitor assigned phone, email, portal, and ticket queues; accurately log, categorize, prioritize, troubleshoot, and resolve incidents in the ITSM platform."
+      ],
+      "qualifications": [
+        "Deliver respectful, patient, and professional service to every PetVet employee, regardless of role, location, or technical familiarity.",
+        "Take ownership of the employee experience; coordinate and follow through on escalated issues rather than simply transferring a ticket.",
+        "Follow and improve knowledge articles, standard operating procedures, escalation guides, and service request workflows.",
+        "Identify recurring issues, recommend practical improvements, and share knowledge with teammates.",
+        "Demonstrated IT helpdesk, desktop support, or service desk experience providing direct assistance to employees or customers."
+      ],
+      "summary": "At PetVet Care Centers, our mission is to improve the lives of animals and people â providing exceptional and compassionate care at every stage â for all the moments that matter. Because life is better with pets. We deliver the Ultimate Care Experience â every pet, every client, every time. That starts with a…",
+      "description": "At PetVet Care Centers, our mission is to improve the lives of animals and people â providing exceptional and compassionate care at every stage â for all the moments that matter.\n\nBecause life is better with pets.\n\nWe deliver the Ultimate Care Experience â every pet, every client, every time. That starts with a Culture of Care that supports our team members as much as the pets and clients we serve.\n\nWith more than 400 locally led hospitals and over 11,000 team members nationwide , we offer:\n\nLocal autonomy with national support\n\nCareer mobility and development opportunities\n\nA collaborative, inclusive environment where your wellbeing comes first\n\nYou care for pets. We care for you.\n\nPosition Overview\n\nThe ITS Support Specialist is a primary point of contact for technology support across PetVet Care Centers, delivering responsive, customer-focused assistance to employees in corporate offices, hospitals, and field locations. The role provides first- and second-level technical support, manages incidents and service requests, and helps employees return to work quickly with clear communication and thoughtful follow-through. Working within the internal ITS Service Desk, this position troubleshoots end-user technology, completes approved account and equipment requests, coordinates with specialized ITS teams and service providers, and documents work in the IT service management platform. The Specialist owns the customer experience through resolution or a well-managed escalation.\n\nCustomer Service & Communication\n\nDeliver respectful, patient, and professional service to every PetVet employee, regardless of role, location, or technical familiarity.\n\nListen actively, explain technical information in plain language, set realistic expectations, and provide timely status updates.\n\nTake ownership of the employee experience; coordinate and follow through on escalated issues rather than simply transferring a ticket.\n\nHandle high-priority and stressful situations calmly while balancing urgency, impact, and service quality.\n\nIncident Management & Technical Support\n\nMonitor assigned phone, email, portal, and ticket queues; accurately log, categorize, prioritize, troubleshoot, and resolve incidents in the ITSM platform.\n\nProvide remote and, where applicable, on-site support for Windows devices, Microsoft 365, collaboration tools, phones, printing, peripherals, connectivity, and supported business applications.\n\nIdentify business-critical hospital disruptions, follow incident and escalation procedures, and engage appropriate infrastructure, security, application, or vendor teams.\n\nTrack open incidents through resolution, verify outcomes with employees, and maintain complete, actionable ticket notes.\n\nService Requests & User Administration\n\nFulfill standard approved requests for user access, account changes, software, devices, and onboarding/offboarding in accordance with defined security procedures.\n\nPerform authorized tasks in Microsoft 365, Active Directory and/or Microsoft Entra ID and related platforms within role-based permissions.\n\nCoordinate request approvals, dependencies, and handoffs while keeping requesters informed.\n\nIT Purchasing & Equipment Fulfillment\n\nAssist with IT equipment and software purchasing requests as assigned, including validating requirements, obtaining necessary approvals, and tracking orders through fulfillment.\n\nCoordinate with vendors and internal ITS teams on equipment quotations, ordering, inventory, deployment, shipping, returns, and asset management as applicable.\n\nFor designated on-site positions, assist with receiving, staging, configuring, and preparing equipment for deployment.\n\nDocumentation & Continuous Improvement\n\nFollow and improve knowledge articles, standard operating procedures, escalation guides, and service request workflows.\n\nIdentify recurring issues, recommend practical improvements, and share knowledge with teammates.\n\nParticipate in training, service desk readiness activities, and small technology deployments as assigned.\n\nRequired Qualifications\n\nDemonstrated IT helpdesk, desktop support, or service desk experience providing direct assistance to employees or customers.\n\nStrong customer-service, interpersonal, written, and verbal communication skills, including the ability to work with frustrated or nontechnical users.\n\nWorking knowledge of Windows, Microsoft 365, desktop/laptop hardware, common applications, and basic networking (TCP/IP, DNS, DHCP, Wi-Fi, VPN).\n\nAbility to…",
+      "salary": "USD 26–32",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-23T16:00:15+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465"
+    },
+    {
+      "id": "a9016f665fa2f0f1",
+      "title": "SOC Support Specialist- Central Time Zone",
+      "company": "Huntress",
+      "location": "United States of America",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "SIEM"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Triage and manage work in the global SOC Support queue, balancing new requests, active incident work, follow-ups, research, and longer-running investigations.",
+        "Provide clear, timely, and empathetic partner support through email, chat,and outbound phone calls for incident reports, escalations, SIEM-related questions, product behavior, and security concerns.",
+        "Translate SOC findings, incident reports, log data, detections, and product behavior into practical guidance that partners can understand and act on.",
+        "Lead or support partner calls for high-severity or complex incidents; keep the conversation organized, capture timelines and decisions, communicate priorities, and confirm owners and next steps.",
+        "Provide scheduled live-time coverage for phone and/or chat, actively monitoring the assigned channel and maintaining reliable availability during the scheduled block.",
+        "Maintain accurate ticket records, investigation notes, timelines, internal conversations, partner updates, action items, and cross-shift handoffs so work can continue without loss of context."
+      ],
+      "qualifications": [
+        "Investigate and troubleshoot partner questions within the scope of SOC Support, using approved resources, macros, knowledge-base content, and internal guidance.",
+        "Identify recurring ticket patterns and knowledge gaps, and contribute improvements to knowledge-base articles, macros, troubleshooting pathways, escalation guides, and internal runbooks.",
+        "Strong written and verbal communication skills, including the ability to explain technical information to partners with different levels of security experience.",
+        "MSP, help desk, technical support, or customer support experience serving multiple customers.",
+        "Microsoft 365 or Entra experience, especially identity, mailbox behavior, inbox rules, and phishing scenarios."
+      ],
+      "summary": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber…",
+      "description": "What We Do:\n\nCybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact.\n\nFounded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection.\n\nHuntress now secures more than 6M endpoints and 19M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other.\n\nReports to: SOC Support Manager\n\nLocation: Remote US\n\nCompensation Range: $50,000 to $65,000 base, plus bonus and equity; This role may be eligible for on-call/call-in pay in addition to base pay\n\n*This role requires being located in the Central Time Zone.*\n\nRole overview\n\nThis is an entry-level partner-facing role on the SOC Support team. You will help partners understand and respond to security incidents while coordinating with Huntress Security Operations, Product Support, Engineering, Detection Engineering, Sales/CAM, and other internal teams.\n\nYou will manage work across a global support queue and provide clear, calm communication through email, chat, and outbound phone calls. The role combines customer support, basic cybersecurity troubleshooting, structured escalation, incident communication, and disciplined follow-through. You will receive structured training and build independence progressively through shadowing, reverse shadowing, coached queue work, and increasingly independent partner interactions.\n\nWhat you’ll do\n\nTriage and manage work in the global SOC Support queue, balancing new requests, active incident work, follow-ups, research, and longer-running investigations.\n\nProvide clear, timely, and empathetic partner support through email, chat,and outbound phone calls for incident reports, escalations, SIEM-related questions, product behavior, and security concerns.\n\nConduct or support outbound partner outreach for urgent or complex situations, including preparing from the incident context, confirming the partner-facing ask, communicating remediation guidance, documenting the conversation, and tracking next steps.\n\nTranslate SOC findings, incident reports, log data, detections, and product behavior into practical guidance that partners can understand and act on.\n\nLead or support partner calls for high-severity or complex incidents; keep the conversation organized, capture timelines and decisions, communicate priorities, and confirm owners and next steps.\n\nProvide scheduled live-time coverage for phone and/or chat, actively monitoring the assigned channel and maintaining reliable availability during the scheduled block.\n\nInvestigate and troubleshoot partner questions within the scope of SOC Support, using approved resources, macros, knowledge-base content, and internal guidance.\n\nRecognize when an issue requires deeper investigation or another team’s ownership. Gather the required context, use the appropriate escalation workflow, route the issue to the correct team, set expectations with the partner, and follow up until the request is resolved or clearly handed off.\n\nCollaborate with Security Operations/Tactical Response, Detection Engineering, Product Support, Engineering, Product teams, Sales/CAMs, and Support Leadership to clarify detection coverage, data gaps, product behavior, partner needs, and next steps.\n\nMaintain accurate ticket records, investigation notes, timelines, internal conversations, partner updates, action items, and cross-shift handoffs so work can continue without loss of context.\n\nResolve tickets when the work is complete and leave clear ownership and next steps when it is not; do not allow open work to stall without a documented reason and partner update.\n\nIdentify recurring ticket patterns and knowledge gaps, and contribute improvements to knowledge-base articles, macros…",
+      "salary": "",
+      "source": "Huntress (Greenhouse)",
+      "publishedAt": "2026-12-23T14:35:48+00:00",
+      "url": "https://job-boards.greenhouse.io/huntress/jobs/8230131003"
+    },
+    {
+      "id": "cbee4066ee93bce6",
+      "title": "Public Relations Director, Cybersecurity & Threat Intel",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Hybrid",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Threat Intelligence Analyst",
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance.",
+      "skills": [
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Security communications strategy: Lead Cloudflare’s cybersecurity communications strategy, driving pivotal product launches, innovations, and announcements that educate the market.",
+        "Translate complexity into narrative: Partner with technical, product, engineering, and policy teams to distill complex security concepts into compelling PR campaigns for trade and mainstream audiences.",
+        "Threat intelligence & research: Drive communications around original research, threat reporting, industry developments, and strategic partnerships.",
+        "Global execution: Direct and scale these initiatives worldwide in partnership with our global PR agencies.",
+        "AI-powered workflows: Champion and integrate generative AI tools into your daily workflow to research, draft, iterate, and scale content efficiently.",
+        "Impeccable writing & editorial instinct: Exceptional writing, editing, and presentation skills, with a track record of owning the pen on technical content, research reports, customer communications, and executive bylines."
+      ],
+      "qualifications": [
+        "Seasoned communications leadership: 10+ years of communications experience with deep expertise in cybersecurity, threat intelligence, or related security fields (a mix of agency and in-house experience is a plus).",
+        "Disciplined execution: Experience building communications programs from the ground up, bringing strong project management across global, cross-functional teams."
+      ],
+      "summary": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates…",
+      "description": "About Us\n\nAt Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n\nAt Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n\nAvailable Locations\n\nAustin, TX\n\nSan Francisco, CA\n\nNew York, NY\n\nAbout the Role\n\nVery few companies see the Internet the way Cloudflare does. Every day, our network gives us an unmatched view of how the Internet works, how it’s evolving, what the threat landscape looks like, and what it takes to keep it running. We’re looking for someone who knows what to do with that story.\n\nCloudflare is seeking a Public Relations Director, Cybersecurity & Threat Intel to join our global Communications team and lead a critical pillar of our narrative: how we’re helping secure the Internet. While contributing to our broader communications strategy, you’ll focus primarily on our security portfolio, thought leadership, and innovation—shaping how Cloudflare shows up in the defining conversations across cybersecurity, AI, and the future of the web.\n\nYou’ll work directly with security researchers, the teams analyzing global Internet trends, and executives envisioning what the next five to ten years look like. Your job is to connect the dots, uncover the stories others miss, and tell them in a way that commands attention. As a rapidly growing public company, this is an exciting opportunity to join an expanding team and help define our next chapter.\n\nWhat you’ll do:\n\nSecurity communications strategy: Lead Cloudflare’s cybersecurity communications strategy, driving pivotal product launches, innovations, and announcements that educate the market.\n\nTranslate complexity into narrative: Partner with technical, product, engineering, and policy teams to distill complex security concepts into compelling PR campaigns for trade and mainstream audiences.\n\nThreat intelligence & research: Drive communications around original research, threat reporting, industry developments, and strategic partnerships.\n\nRapid response & crisis communications: Lead real-time narrative strategy and reactive media response during major threat events, zero-days, and active security incidents—working closely with engineering, legal, and leadership to keep messaging accurate and clear.\n\nMedia & executive thought leadership: Cultivate press relationships across cybersecurity, tech, and business outlets, partnering with executives to craft bylines, press releases, keynote talks, speaking submissions, and media materials.\n\nGlobal execution: Direct and scale these initiatives worldwide in partnership with our global PR agencies.\n\nAI-powered workflows: Champion and integrate generative AI tools into your daily workflow to research, draft, iterate, and scale content efficiently.\n\nRequirements\n\nSeasoned communications leadership: 10+ years of communications experience with deep expertise in cybersecurity, threat intelligence, or related security fields (a mix of agency and in-house experience is a plus).\n\nTechnical fluency & storytelling: Proven success turning complex topics—like vulnerabilities, security incidents, and threat research—into resonant narratives…",
+      "salary": "",
+      "source": "Cloudflare (Greenhouse)",
+      "publishedAt": "2026-12-23T12:39:47+00:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8510106?gh_jid=8510106"
+    },
+    {
+      "id": "cbd1ea3372088286",
+      "title": "VP, AI Safety",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "CrowdStrike",
+        "LLM / GenAI",
+        "AI Red Teaming"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Make agentic systems safe by design. Partner with the VP, AI Architect and engineering leaders to define execution boundaries, permissions, monitoring, human oversight, and rollback for agents in production.",
+        "Experience building or operating a capability-threshold release framework, or the equivalent governance gate for shipping models, and making ship/no-ship calls under it.",
+        "Working knowledge of offensive security sufficient to judge whether a model provides meaningful uplift to an attacker.",
+        "Experience establishing standards across independent teams, with the executive presence to align senior stakeholders, communicate risk clearly, and make difficult trade-offs.",
+        "Experience in a safety, alignment, or preparedness organization at a frontier AI lab, or authorship of a published safety framework, system card, or model card.",
+        "Published research in AI safety, alignment, interpretability, or adversarial ML, or significant open-source contributions in evaluation or safeguards tooling."
+      ],
+      "qualifications": [
+        "BS, MS, or PhD in computer science, machine learning, or a related technical field, or equivalent practical experience.",
+        "12+ years in machine learning, software engineering, or security, including 5+ years working directly on AI safety, alignment, or adversarial ML for large models.",
+        "7+ years leading technical teams, including building a team from scratch, and a record of setting strategy and delivering results through other leaders.",
+        "Hands-on experience with post-training for safety: RLHF or DPO, safety fine-tuning, refusal and misuse behavior, and managing the trade-off between safety and task performance.",
+        "Experience designing and running capability and safety evaluations for LLMs and agentic systems, including dangerous-capability elicitation, jailbreak and prompt injection testing, and misuse assessment."
+      ],
+      "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large…",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you.\n\nAbout the Role:\n\nWe're looking for a Vice President, AI Safety to define and own CrowdStrike's AI safety strategy and to build the team that carries it out. Reporting directly to the Chief AI & Autonomous Systems Officer, you will set the safety direction for the models we post-train, adopt, and make available to customers, and you will hold the authority to decide whether a model ships in a given form.\n\nOur safety problem is distinctive. The models we build are trained to understand attackers and defenders, which makes them useful to attackers. They act through agents inside customer environments, where a mistake is an incident rather than a bad answer. You'll establish how CrowdStrike measures dual-use capability, sets thresholds for what we release and in what form, builds the safeguards that make those decisions hold, and does this in a way that is credible to the labs, regulators, and customers watching how a security company handles frontier capability.\n\nThis is a founding leadership role. You will own strategy, build the team and operating model from the ground up, and work across Research, Architecture, Security, Legal, Privacy, and the business units to turn safety requirements into engineering practice. You'll be deeply technical, credible with researchers and executives alike, and comfortable setting a bar and holding it.\n\nWhat Youâll Do:\n\nOwn CrowdStrike's AI safety strategy and release framework. Define the capability thresholds, required safeguards, and release criteria for models CrowdStrike post-trains, adopts, or makes available to customers, with explicit authority over whether a model ships in a given form. Report safety posture and risk to the CAIO and executive leadership.\n\nLead safety in post-training and safeguards. Partner with the post-training team to own the safety properties of our models: safety data, preference tuning, refusal and misuse behavior, and the trade-offs against task performance for security use cases. Direct the safeguards that gate release, including safety classifiers and misuse mitigations.\n\nEvaluate dual-use cyber capability. Build the evaluation program that measures offensive-cyber uplift, misuse potential, and autonomy, and set the thresholds at which capabilities require additional safeguards or restricted distribution.\n\nRed-team our own models before release. Run pre-release adversarial evaluation of the models CrowdStrike post-trains or adopts: jailbreaks, prompt injection, tool misuse, and multi-step agent failures. Coordinate with the teams building CrowdStrike's red-teaming products so findings flow both ways.\n\nMake agentic systems safe by design. Partner with the VP, AI Architect and engineering leaders to define execution boundaries, permissions, monitoring, human oversight, and rollback for agents in production.\n\nBuild and lead the AI Safety organization. Recruit and develop safety researchers, evaluation and red team engineers, and applied safety engineers. Set the technical bar through your own work and define the team's structure and operating model.\n\nEmbed governance and represent CrowdStrike's safety work externally. Partner with Security, Legal, and Privacy to turn frameworks…",
+      "salary": "",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-23T05:00:22+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454"
+    },
+    {
+      "id": "ab24df9be798c1e5",
+      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+      "company": "CrowdStrike",
+      "location": "Asia",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "Malware & Endpoint Researcher",
+      "roleGuide": "Reverse-engineers malware families, analyzes kernel/userland exploits, and turns findings into behavioral endpoint signatures.",
+      "skills": [
+        "Python",
+        "SIEM",
+        "CrowdStrike",
+        "AWS",
+        "Azure",
+        "GCP",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Onboard new customers and perform project management activities, including tracking deployment progress and issues",
+        "Assist & guide customers to deploy and operationalize the IDP solution",
+        "Weekly technical & project management meetings with customers to discuss status, technical questions/issues, etc.",
+        "Document troubleshooting guides, KBs and problem resolution steps",
+        "Work internally with cross-functional teams and leadership to escalate customer issues to support and product",
+        "Deliver effective technical & customer support to a customers within different industries globally"
+      ],
+      "qualifications": [
+        "Provide best practice recommendations and knowledge transfer to customers to ensure adoption of the productÂ",
+        "Minimum 2 yearsâ experience as a Field Engineer/Technical Customer Success/Post-Sales Engineer, providing hands-on support for enterprises of all sizes",
+        "Proven technical knowledge in Networking, Microsoft Windows Servers, and Active Directory (Microsoft MVP with specialization in Active Directory â highly desirable)",
+        "Knowledge of protocols such as Kerberos, LDAP/S and NTLM",
+        "Knowledge of security or networking solutions, especially the UEBA, SIEM, IAM or PAM domains"
+      ],
+      "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large…",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you.\n\nAbout the Role:\n\nAs an Implementation Engineer, you will be responsible for providing high-quality technical customer on-boarding and project management support for CrowdStrikeâs IDP products. You will be on-boarding new customers into the product while ensuring a successful deployment of IDP capabilities based on the customerâs goals and success plan. The technical horizon is fast-paced and rapidly changing with customer needs and frequent product updates, therefore needing individuals who are laser focused.\n\nLocation: I ndia Remote\n\nWhat Youâll Do:\n\nOnboard new customers and perform project management activities, including tracking deployment progress and issues\n\nAssist & guide customers to deploy and operationalize the IDP solution\n\nWeekly technical & project management meetings with customers to discuss status, technical questions/issues, etc.\n\nDocument troubleshooting guides, KBs and problem resolution steps\n\nProvide best practice recommendations and knowledge transfer to customers to ensure adoption of the productÂ\n\nWork internally with cross-functional teams and leadership to escalate customer issues to support and product\n\nDeliver effective technical & customer support to a customers within different industries globally\n\nWhat Youâll Need:\n\nMinimum 2 yearsâ experience as a Field Engineer/Technical Customer Success/Post-Sales Engineer, providing hands-on support for enterprises of all sizes\n\nProven technical knowledge in Networking, Microsoft Windows Servers, and Active Directory (Microsoft MVP with specialization in Active Directory â highly desirable)\n\nKnowledge of protocols such as Kerberos, LDAP/S and NTLM\n\nKnowledge of security or networking solutions, especially the UEBA, SIEM, IAM or PAM domains\n\nKnowledge of virtual and public/private cloud deployments (HyperV, VMware ESXi , AWS, GCP and Azure)\n\nEnterprise security-related experience\n\nProblem solver/ability to conceptualize & deliver solutions\n\nExperience documenting technical issues and providing guidance for technical teams & customer\n\nClear and professional presentation skills; ability to communicate effectively in front of audiences at all levels (technical, management, c-suite, etc.)\n\nProven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes.\n\nBonus Points:\n\nHands-on experience deploying or supporting Identity Threat Detection and Response (ITDR) solutions.\n\nExperience with CrowdStrike Falcon Identity Protection, Microsoft Entra ID (Azure AD), or other enterprise identity security solutions in hybrid identity environments.\n\nUnderstanding of identity-based attack techniques, including credential theft, privilege escalation and lateral movement.\n\nExperience with PowerShell, Python or other scripting languages to automate deployment and troubleshooting activities.\n\n#LI-NR1\n\n#LI-Remote\n\nBenefits of Working at CrowdStrike:\n\nMarket leader in compensation and equity awards\n\nComprehensive physical and mental wellness programs\n\nCompetitive vacation and holidays for recharge\n\nPaid parental and adoption leaves\n\nProfessional development opportunities for all employees…",
+      "salary": "",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-23T04:40:22+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453"
+    },
+    {
+      "id": "878c1c3ab89050fb",
+      "title": "Security Engineer, Product Security",
+      "company": "Chainlink Labs",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Application / Product Security Engineer",
+      "roleGuide": "Partners with software teams on threat modeling, secure code review, SAST/DAST automation, and fixing vulnerabilities before production.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design, develop, and maintain security systems that strengthen the security of Chainlink's products.",
+        "Identify security vulnerabilities and potential attack paths through systematic technical reviews of existing systems.",
+        "Improve the reliability and maintainability of security-focused software through high-quality implementation and testing.",
+        "Evaluate security risks and engineering tradeoffs to inform technical decisions and reduce potential vulnerabilities.",
+        "Deliver security engineering solutions from implementation through deployment, incorporating findings from technical reviews.",
+        "A portfolio of prior engineering work, including publicly accessible code contributions or repositories demonstrating software development capability."
+      ],
+      "qualifications": [
+        "Demonstrated software development experience, including writing, debugging, and maintaining production-quality code.",
+        "Hands-on programming experience in Rust or Go, with the ability to demonstrate effective implementation and problem-solving.",
+        "Experience designing, building, or implementing security systems, with demonstrated understanding of security considerations in technical design.",
+        "Proven experience reviewing security systems, identifying potential vulnerabilities, and evaluating technical risks.",
+        "Experience critically evaluating systems to identify security weaknesses, attack paths, and potential improvements."
+      ],
+      "summary": "About Chainlink Labs Chainlink Labs is one of the primary contributing developers of Chainlink, the standard for onchain finance enabling high-quality data, secure cross-chain interoperability, and compliant connectivity across global markets. Chainlink powers leading tokenized assets, financial institutions, market…",
+      "description": "About Chainlink Labs\n\nChainlink Labs is one of the primary contributing developers of Chainlink, the standard for onchain finance enabling high-quality data, secure cross-chain interoperability, and compliant connectivity across global markets. Chainlink powers leading tokenized assets, financial institutions, market infrastructures, and decentralized applications by providing secure access to real-world data, cross-chain messaging, and blockchain connectivity across any network. The Chainlink standard has enabled tens of trillions of dollars in transaction value and is helping unify global markets onchain. Many of the world’s largest financial services institutions have also adopted Chainlink’s standards and infrastructure, including Swift, Euroclear, Mastercard, Fidelity International, UBS, S&P Dow Jones Indices, FTSE Russell, WisdomTree, ANZ, Aave, Polymarket, Lido, and many others.\n\nChainlink Labs is a world-class team of developers, researchers, and capital markets experts, and has ranked among Fortune's Best Workplaces in Technology, Fortune's Best Medium Workplace, and the Top 100 Global Most Loved Workplaces. Learn more at or .\n\nAbout The Role\n\nAs a Product Security Engineer, you will contribute to the security of Chainlink's products by building and reviewing security systems. This role combines hands-on software engineering with the identification and evaluation of security risks, enabling stronger security decisions throughout development. You will work within the Product Security team to deliver reliable security-focused engineering solutions.\n\nYour Impact\n\nDesign, develop, and maintain security systems that strengthen the security of Chainlink's products.\n\nIdentify security vulnerabilities and potential attack paths through systematic technical reviews of existing systems.\n\nImprove the reliability and maintainability of security-focused software through high-quality implementation and testing.\n\nEvaluate security risks and engineering tradeoffs to inform technical decisions and reduce potential vulnerabilities.\n\nDeliver security engineering solutions from implementation through deployment, incorporating findings from technical reviews.\n\nRequirements\n\nDemonstrated software development experience, including writing, debugging, and maintaining production-quality code.\n\nHands-on programming experience in Rust or Go, with the ability to demonstrate effective implementation and problem-solving.\n\nExperience designing, building, or implementing security systems, with demonstrated understanding of security considerations in technical design.\n\nProven experience reviewing security systems, identifying potential vulnerabilities, and evaluating technical risks.\n\nPreferred Requirements\n\nA portfolio of prior engineering work, including publicly accessible code contributions or repositories demonstrating software development capability.\n\nDemonstrated engagement with security engineering through previous technical work, research, or security-focused projects.\n\nExperience critically evaluating systems to identify security weaknesses, attack paths, and potential improvements.\n\nPreviously developed and shipped security products, with the ability to explain implementation decisions and technical tradeoffs.\n\nExperience developing or reviewing systems within Web3 or blockchain environments.\n\nPrevious ownership of large engineering projects or experience leading small technical teams.\n\nHands-on experience with security engineering for AI pipelines or AI-based systems.\n\nChainlink Labs is a remote-first organization and employment eligibility is contingent upon residing in an approved hiring jurisdiction. Team members may work outside their primary country of legal residence for a maximum of 90 days per calendar year. Please discuss your current location, legal residence, and work authorization with your recruiter during your initial conversation. Unless otherwise stated for a specific role, we require working hours that overlap with Eastern Time (ET).\n\nWe carefully review all applications and aim to provide a response to every candidate within two weeks after the job posting closes. The closing date is listed on the job advert, so we encourage you to take the time to thoughtfully prepare your application. We want to fully consider your experience and skills, and you will hear from us regarding the status of your application shortly after the closing date.\n\nCommitment to Equal Opportunity\n\nChainlink Labs is an equal opportunity…",
+      "salary": "USD 90,000–200,000",
+      "source": "Himalayas",
+      "publishedAt": "2026-12-23T03:43:07+00:00",
+      "url": "https://himalayas.app/companies/chainlink-labs/jobs/security-engineer-product-security-6419418399?utm_source=api"
+    },
+    {
+      "id": "a08ab51515e7399d",
+      "title": "Technical Safeguards Enforcement Analyst, Cyber Harm",
+      "company": "Anthropic",
+      "location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "Malware Analysis",
+        "LLM / GenAI"
+      ],
+      "certifications": [
+        "OSCP"
+      ],
+      "responsibilities": [
+        "Review flagged content and accounts to make accurate, well-documented enforcement decisions in line with our usage policies",
+        "Detect and mitigate potential misuse of AI systems to facilitate cyberattacks, malware creation, exploitation tooling, and related harmful cyber operations",
+        "Triage and escalate novel, ambiguous, or high-severity cases to appropriate stakeholders",
+        "Provide detailed feedback to the Safeguards policy design team on policy gaps surfaced through real enforcement scenarios",
+        "Partner with Engineering and Data Science teams by surfacing detection model errors and quality signals from review to improve precision and recall",
+        "Maintain high accuracy and consistency standards across review queues"
+      ],
+      "qualifications": [
+        "Experience in cybersecurity, including knowledge of offensive techniques, exploit development, malware analysis, or vulnerability research",
+        "Experience performing content review, abuse investigations, or policy enforcement at volume",
+        "Experience identifying emerging risks and communicating findings to a diverse set of stakeholders, such as Product, Policy, Engineering, and Legal teams",
+        "Experience working with generative AI products, including writing effective prompts for content review and enforcement",
+        "Experience in trust & safety, abuse investigations, cybersecurity investigations, or threat intelligence in a technology or AI company"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAs an Enforcement Analyst, you will be responsible for reviewing content and executing enforcement actions across our products and services, with a focus on detecting and mitigating attempts to misuse Anthropic's AI systems for malicious cyber operations. Your initial focus will center on reviewing flagged activity related to cyberattacks, malware development, and offensive exploitation; however, this position may later expand to include broader areas of enforcement.\n\nSafety is core to our mission, and you'll help uphold policy enforcement so that our users can safely interact with and build on top of our products in a harmless, helpful, and honest way.\n\nImportant context for this role: In this position you may be exposed to and engage with explicit content spanning a range of topics, including those of a violent, technical, or psychologically disturbing nature. This role may require responding to escalations during weekends and holidays.\n\nKey responsibilities\n\nReview flagged content and accounts to make accurate, well-documented enforcement decisions in line with our usage policies\n\nDetect and mitigate potential misuse of AI systems to facilitate cyberattacks, malware creation, exploitation tooling, and related harmful cyber operations\n\nTriage and escalate novel, ambiguous, or high-severity cases to appropriate stakeholders\n\nProvide detailed feedback to the Safeguards policy design team on policy gaps surfaced through real enforcement scenarios\n\nPartner with Engineering and Data Science teams by surfacing detection model errors and quality signals from review to improve precision and recall\n\nMaintain high accuracy and consistency standards across review queues\n\nKeep up to date with emerging AI policy enforcement best practices, threat actor tactics, and the evolving cyber threat landscape, using these to inform enforcement decisions\n\nMinimum Qualifications\n\nCan read and understand code (for example Python, JavaScript or shell scripts) well enough to follow what happened and why it matters\n\nExperience in cybersecurity, including knowledge of offensive techniques, exploit development, malware analysis, or vulnerability research\n\nExperience performing content review, abuse investigations, or policy enforcement at volume\n\nProficiency in SQL and/or Python for data analysis and threat detection\n\nExperience identifying emerging risks and communicating findings to a diverse set of stakeholders, such as Product, Policy, Engineering, and Legal teams\n\nExperience working with generative AI products, including writing effective prompts for content review and enforcement\n\nPreferred qualifications\n\nExperience in trust & safety, abuse investigations, cybersecurity investigations, or threat intelligence in a technology or AI company\n\nExperience with large language models and an understanding of how AI technology could be misused for cyber operations\n\nExperience operating within abuse monitoring programs or enforcement review systems\n\nUnderstanding of the challenges involved in implementing product policies at scale, including in the content moderation space\n\nExperience working with government agencies, regulated environments, or information sharing communities\n\nCybersecurity certifications (e.g., GREM, OSCP)\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n\n$245,000 — $285,000 USD\n\nLogistics\n\nMinimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience\n\nRequired field of study:  A field relevant to the role as demonstrated through coursework, training, or professional experience\n\nMinimum years of experience: Years of experience required will correlate with the internal job level requirements for the position\n\nLocation-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.\n\nVisa sponsorship:  We do…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-23T03:14:51+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5311159008"
+    },
+    {
+      "id": "4db4f25c66968e8b",
+      "title": "Technical Safeguards Enforcement Analyst, Agentic Alignment",
+      "company": "Anthropic",
+      "location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Python",
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Review and investigate potential instances of Agentic Misalignment, working from transcripts, tool-use traces, and code",
+        "Triage cases by severity and urgency and share through the appropriate channels",
+        "Help operationalize review pipelines for agentic cases, translating leads from detection outputs and investigations into structured review workflows that scale",
+        "Make enforcement decisions under the Usage Policy, applying it consistently to novel agentic scenarios and across surfaces, and documenting the reasoning behind each decision",
+        "Assess cyber-related agentic activity, such as scanning, exploitation attempts, credential misuse or malicious code to determine its real-world harm potential",
+        "Write clear, well-evidenced case write-ups for audiences ranging from enforcement peers to senior leadership"
+      ],
+      "qualifications": [
+        "Maintain rigorous documentation of enforcement decisions, review logic and precedents to build institutional knowledge",
+        "Have a background in security, cyber threat intelligence, or a similar technical field that lets you understand how cyber harm happens and judge its severity",
+        "Have experience in trust and safety, enforcement, investigations or a related field, translating ambiguous policy questions and facts into defensible enforcement decisions and clear written findings",
+        "Have familiarity with AI safety and alignment, and current debates about the risks of increasingly autonomous AI systems"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAnthropic is an AI safety and research company working to build reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our customers and society as a whole. As an Enforcement Analyst focused on Agentic Alignment, you will play a crucial role in identifying and investigating harmful and unexpected behavior by models, and make enforcement decisions accordingly. You'll work closely with a suite of cross-functional teams, within and outside of Safeguards, including: Policy, Threat Intel, Engineering, Research, and Transparency. Your work will be essential in maintaining Anthropic's commitment to safe and beneficial AI as Claude takes on more autonomous work.\n\nImportant context for this role: In this position you may be exposed to and engage with explicit content spanning a range of topics, including those of a sexual, violent, or psychologically disturbing nature. There is also an on-call responsibility across the Policy and Enforcement teams.\n\nKey responsibilities\n\nReview and investigate potential instances of Agentic Misalignment, working from transcripts, tool-use traces, and code\n\nTriage cases by severity and urgency and share through the appropriate channels\n\nHelp operationalize review pipelines for agentic cases, translating leads from detection outputs and investigations into structured review workflows that scale\n\nMake enforcement decisions under the Usage Policy, applying it consistently to novel agentic scenarios and across surfaces, and documenting the reasoning behind each decision\n\nAssess cyber-related agentic activity, such as scanning, exploitation attempts, credential misuse or malicious code to determine its real-world harm potential\n\nWrite clear, well-evidenced case write-ups for audiences ranging from enforcement peers to senior leadership\n\nIdentify patterns and trends across cases, and close the loop between enforcement outcomes and upstream improvements by feeding findings back to policy, detection and research teams to improve policies, classifiers and model behavior\n\nMaintain rigorous documentation of enforcement decisions, review logic and precedents to build institutional knowledge\n\nCollaborate with Threat Intelligence, Research, Engineering and Policy partners so that detection coverage keeps pace with how agentic misuse and misaligned behavior evolve\n\nUse AI systems, including Claude, to accelerate your own investigations: summarizing long transcripts, analyzing code, querying data and building lightweight tooling\n\nContribute to regular reports on agentic harm trends and enforcement outcomes\n\nMinimum qualifications\n\nCan read and understand code (for example Python, JavaScript or shell scripts) well enough to follow what happened and why it matters\n\nHave a background in security, cyber threat intelligence, or a similar technical field that lets you understand how cyber harm happens and judge its severity\n\nHave experience in trust and safety, enforcement, investigations or a related field, translating ambiguous policy questions and facts into defensible enforcement decisions and clear written findings\n\nHave conducted structured investigations, building a case from first signal to final finding and knowing when the evidence is strong enough to act on\n\nHave supported or contributed to formal enforcement actions, including case documentation, evidence packaging and escalation coordination\n\nWrite clearly and concisely, and can present complex findings to stakeholders across Legal, Policy and Engineering, including non-technical audiences\n\nHave sound judgment about when a case needs escalation, and the resilience to work with difficult content\n\nPreferred qualifications\n\nHave demonstrated use of AI systems to accelerate your own work, and are excited to keep finding new ways to do so\n\nAre comfortable working with large volumes of data, from long transcripts, logs and traces to complex, multi-table datasets, and surfacing the behavioral patterns that matter\n\nAre curious about how AI agents behave, and enjoy investigating behavior no one has categorized before, building approaches where established playbooks don’t…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-23T02:44:25+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462893008"
+    },
+    {
+      "id": "9347c87da9983c12",
+      "title": "Technical Enforcement Lead, Agentic Alignment & Frontier Technical Harms",
+      "company": "Anthropic",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Manage the team of Enforcement Analysts working on Agentic Alignment, overseeing the vision and implementation of this enforcement strategy",
+        "Mentor analysts and model seeking and giving feedback, so that the team's judgment on hard cases keeps improving",
+        "Own this enforcement workstream end to end: set its direction, decide what matters most, and scope and lead projects on a one-to-three-month timescale without extensive oversight",
+        "Refine and further develop enforcement frameworks for novel and ambiguous cases.",
+        "Design and operationalize review pipelines and enforcement workflows that scale, deciding what is automated and what stays with human reviewers while holding accuracy and consistency as volume grows",
+        "Lead the enforcement response on novel, ambiguous or high-severity cases, with clear escalation paths to Threat Intelligence, Alignment, Legal and Incident Response"
+      ],
+      "qualifications": [
+        "Experience in leading workflows, projects, or teams",
+        "Experience in cybersecurity, including knowledge of offensive techniques, exploit development, malware analysis, or vulnerability research",
+        "Experience in trust and safety, abuse investigations or policy enforcement at volume, translating ambiguous policy questions into defensible enforcement decisions and clear written findings",
+        "Experience identifying emerging risks and communicating findings to a diverse set of stakeholders, such as Product, Policy, Engineering, Research and Legal teams",
+        "Experience working with generative AI products, including using AI systems to accelerate your own work"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAnthropic is an AI safety and research company working to build reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our customers and society as a whole.\n\nAs the Agentic Alignment and Frontier Technical Harms Enforcement Lead, you will be the people manager for our Agentic Alignment enforcement work and spearhead Safeguards enforcement efforts on novel AI technical harms. Agentic Alignment covers cases where an agent's actions may have caused harm or gone beyond what it was authorized to do, whether a user directed it or the model acted on its own. Frontier Technical Harms covers a range of harm areas where enforcement practices may still be developing across the industry. This is a hands-on role: you will be deep in the detail, crafting the constitutions and workflows that strengthen how we detect and define these harms as they emerge.\n\nThis is a management role. You will manage the team of Enforcement Analysts and contractors working on Agentic Alignment, set the direction for this work, and be accountable for whether that direction was right as well as whether it was delivered. This field is changing quickly, and this role will build on our existing approach as new kinds of cases arise. Doing this job well depends on understanding how frontier models are trained, how they behave, and how they fail. You will not be training models or shipping production systems yourself. You will work closely with the people who do, across Alignment, Threat Intelligence, Policy, Engineering, Data Science, Legal and Incident Response.\n\nImportant context for this role: In this position you may be exposed to and engage with explicit content spanning a range of topics, including those of a sexual, violent, technical, or psychologically disturbing nature. Anthropic takes the wellbeing of team members working in this area seriously and provides access to wellness resources and support.\n\nKey responsibilities\n\nManage the team of Enforcement Analysts working on Agentic Alignment, overseeing the vision and implementation of this enforcement strategy\n\nMentor analysts and model seeking and giving feedback, so that the team's judgment on hard cases keeps improving\n\nOwn this enforcement workstream end to end: set its direction, decide what matters most, and scope and lead projects on a one-to-three-month timescale without extensive oversight\n\nRefine and further develop enforcement frameworks for novel and ambiguous cases.\n\nSpearhead Safeguards enforcement on novel AI cyber harms. Stay hands-on, crafting the constitutions and workflows that help us detect and define these harms and how we should think about them as they emerge, including activity spread across many requests or carried out by agents\n\nDesign and operationalize review pipelines and enforcement workflows that scale, deciding what is automated and what stays with human reviewers while holding accuracy and consistency as volume grows\n\nLead the enforcement response on novel, ambiguous or high-severity cases, with clear escalation paths to Threat Intelligence, Alignment, Legal and Incident Response\n\nDevelop frameworks with XFN partners for audiences ranging from enforcement peers to senior leadership, and contribute to reporting on agentic harm trends and enforcement outcomes\n\nClose the loop between enforcement outcomes and upstream improvements by feeding findings back to policy, detection and research teams to improve policies, classifiers and model behavior\n\nPartner with Engineering and Data Science teams to ensure tooling and measurement support enforcement operations\n\nUse AI systems, including Claude, to accelerate investigations and scale enforcement\n\nKeep up to date with AI safety and alignment research, risk reports, threat actor tactics and the evolving cyber threat landscape, use these to inform enforcement decisions, and contribute to strategic AI safety discussions\n\nMinimum qualifications\n\nExperience in leading workflows, projects, or teams\n\nUnderstanding of how frontier AI models are trained and deployed and how misalignment shows up in their behavior, deep enough to reason about what…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-23T02:41:51+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514581008"
+    },
+    {
+      "id": "16720972c7c17818",
+      "title": "Safeguards Enforcement Analyst, Account Abuse",
+      "company": "Anthropic",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Develop and iterate on account signals and prevention frameworks that consolidate internal and external data into actionable abuse indicators",
+        "Develop and optimize identity and account-linking signals using graph-based data infrastructure to detect coordinated and scaled account abuse",
+        "Evaluate, integrate, and operationalize third-party vendor signals — assessing whether new data sources provide genuine lift in detection",
+        "Expand internal account signals with new data sources and behavioral indicators to improve detection coverage",
+        "Build and maintain processes that evaluate new product launches for scaled abuse risks, working closely with product teams to ensure enforcement readiness",
+        "Operationalize and iterate on enforcement tooling — including appeals workflows, review processes, and user communications — to maintain quality and scale with growing volume"
+      ],
+      "qualifications": [
+        "Experience in risk scoring, fraud detection, trust and safety, or policy enforcement",
+        "Hands-on experience building detection systems, risk models, or enforcement processes and workflows",
+        "Experience evaluating and integrating third-party data sources into detection or scoring pipelines",
+        "Familiarity with identity signals such as device fingerprinting, account linking, or entity resolution, or experience with appeals processes and customer-facing enforcement communications",
+        "Demonstrated ability to analyze complex data problems and translate findings into actionable improvements"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAnthropic is an AI safety and research company working to build reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our customers and society as a whole. As a Safeguards Analyst focusing on Account Abuse, you will play a critical role in building and scaling the detection, enforcement, and operational capabilities that protect our platform against scaled abuse.\n\nImportant context : In this position, you may be exposed to and engage with explicit content spanning a range of topics, including those of a sexual, violent, or psychologically disturbing nature. There is also an on-call responsibility across the Policy and Enforcement teams.\n\nKey responsibilities\n\nDevelop and iterate on account signals and prevention frameworks that consolidate internal and external data into actionable abuse indicators\n\nDevelop and optimize identity and account-linking signals using graph-based data infrastructure to detect coordinated and scaled account abuse\n\nEvaluate, integrate, and operationalize third-party vendor signals — assessing whether new data sources provide genuine lift in detection\n\nExpand internal account signals with new data sources and behavioral indicators to improve detection coverage\n\nBuild and maintain processes that evaluate new product launches for scaled abuse risks, working closely with product teams to ensure enforcement readiness\n\nOperationalize and iterate on enforcement tooling — including appeals workflows, review processes, and user communications — to maintain quality and scale with growing volume\n\nAnalyze enforcement performance through operational metrics, partnering with the team to keep detection accurate as abuse patterns evolve\n\nManage payment fraud and dispute operations to protect revenue and maintain our standing with payment partners\n\nCoordinate enforcement efforts for policy compliance gaps across products, working with relevant teams to build scalable review processes\n\nCollaborate with cross-functional teams (Engineering, Product, Legal, Data Science) to surface new signals and translate detection capabilities into enforcement workflows\n\nMaintain detailed documentation of signal development, enforcement processes, and operational decisions\n\nMinimum qualifications\n\nExperience in risk scoring, fraud detection, trust and safety, or policy enforcement\n\nHands-on experience building detection systems, risk models, or enforcement processes and workflows\n\nExperience evaluating and integrating third-party data sources into detection or scoring pipelines\n\nStrong SQL and Python skills — this role involves heavy data analysis across complex, multi-table data relationships\n\nFamiliarity with identity signals such as device fingerprinting, account linking, or entity resolution, or experience with appeals processes and customer-facing enforcement communications\n\nDemonstrated ability to analyze complex data problems and translate findings into actionable improvements\n\nStrong written and verbal communication skills — ability to explain technical tradeoffs and navigate cross-functional stakeholder conversations\n\nEquivalent practical experience or a Bachelor's degree in Computer Science, Data Science, or related field\n\nPreferred qualifications\n\nHave built risk scores, detection systems, signal pipelines, or enforcement processes in a previous role — identity verification, trust and safety, or similar\n\nAre comfortable working with ambiguous, noisy data and extracting meaningful signal\n\nThink critically about signal quality and enforcement performance — evaluating whether new detection signals or processes meaningfully improve outcomes\n\nHave experience with graph-based data, account-linking problems, or cross-functional process design\n\nAre proactive about identifying gaps in existing detection or enforcement and proposing new approaches\n\nHave experience leveraging generative AI tools to support analytical, detection, or enforcement workflows\n\nCan balance deep analytical work with cross-functional collaboration and stakeholder coordination\n\nHave a background or interest in cybersecurity or threat intelligence (a plus, not a…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-23T00:08:34+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518026008"
+    },
+    {
+      "id": "a89c462935beb409",
+      "title": "Safeguards Enforcement Analyst, Child Safety",
+      "company": "Anthropic",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the day-to-day operational management of child safety content review workflows, including task routing, queue management, escalation handling, and SLA monitoring",
+        "Serve as the primary point of contact for review partners conducting child safety content review, including onboarding, training, quality assurance, and ongoing relationship management",
+        "Design and improve enforcement workflows to scale effectively as volume grows, while maintaining high accuracy and consistency across review decisions",
+        "Partner with Engineering and Data Science teams to optimize detection models and automated enforcement systems for CSAM, CSEM, and related child safety policy violations",
+        "Review novel or ambiguous flagged content to drive enforcement decisions and surface policy gaps to the Safeguards policy design team",
+        "Develop and maintain internal documentation, decision trees, and review guidelines that enable accurate and consistent enforcement at scale"
+      ],
+      "qualifications": [
+        "Experience in trust & safety, content moderation operations, or policy enforcement with direct exposure to child safety, CSAM/CSEM, or related child protection harm areas",
+        "Experience managing or coordinating content review operations, including quality assurance and workflow management",
+        "Experience standing up and scaling policy enforcement or content review workflows",
+        "Experience identifying emerging risks and communicating findings to cross-functional stakeholders, such as Product, Policy, Engineering, and Legal teams",
+        "Deep subject matter expertise in child safety, child sexual exploitation and abuse (CSEA), or online child protection, including familiarity with CSAM/CSEM classification standards (e.g., COPINE, SAM scale)"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAs a Safeguards Analyst on the Child Safety team, you will be responsible for our child safety enforcement workflows, responsible for scaling, maintaining, and continuously improving the systems and processes we use to detect and respond to child sexual abuse material (CSAM) and child sexual exploitation material (CSEM) generated or facilitated through Anthropic's products.\n\nThis is a deeply operational role. You will serve as the central point of contact for those who conduct content review, managing day-to-day workflows, quality assurance, and escalation processes to ensure reviews are accurate, consistent, and conducted with appropriate support structures in place. You will also work closely with internal Engineering, Policy, and Legal teams to scale detection systems and close enforcement gaps as the threat landscape evolves.\n\nThis work is essential to Anthropic's mission. Child safety is one of our highest-priority harm areas, and the person in this role will have a direct and meaningful impact on protecting children from AI-facilitated exploitation and abuse.\n\nImportant context for this role: In this position you will regularly be exposed to and engage with explicit content of a sexual nature involving minors, as well as content that may be violent or psychologically disturbing. Anthropic takes the wellbeing of team members working in this area seriously and provides access to wellness resources and support. Candidates should carefully consider this aspect of the role before applying.\n\nKey responsibilities\n\nOwn the day-to-day operational management of child safety content review workflows, including task routing, queue management, escalation handling, and SLA monitoring\n\nServe as the primary point of contact for review partners conducting child safety content review, including onboarding, training, quality assurance, and ongoing relationship management\n\nDesign and improve enforcement workflows to scale effectively as volume grows, while maintaining high accuracy and consistency across review decisions\n\nPartner with Engineering and Data Science teams to optimize detection models and automated enforcement systems for CSAM, CSEM, and related child safety policy violations\n\nReview novel or ambiguous flagged content to drive enforcement decisions and surface policy gaps to the Safeguards policy design team\n\nDevelop and maintain internal documentation, decision trees, and review guidelines that enable accurate and consistent enforcement at scale\n\nKeep up to date with emerging AI policy enforcement best practices, evolving legal frameworks, and developments in child safety technology, and use these to inform our workflows\n\nIdentify and report trends in misuse patterns to internal stakeholders, including Policy, Legal, and Trust & Safety leadership\n\nCoordinate reporting obligations to relevant external bodies (e.g., NCMEC) in accordance with applicable law and Anthropic policy\n\nMinimum qualifications\n\nExperience in trust & safety, content moderation operations, or policy enforcement with direct exposure to child safety, CSAM/CSEM, or related child protection harm areas\n\nExperience managing or coordinating content review operations, including quality assurance and workflow management\n\nExperience standing up and scaling policy enforcement or content review workflows\n\nProficiency in SQL and/or other data analysis tools to monitor workflow health, review queue metrics, and surface enforcement trends\n\nExperience identifying emerging risks and communicating findings to cross-functional stakeholders, such as Product, Policy, Engineering, and Legal teams\n\nUnderstanding of the challenges involved in implementing product policies at scale in the content moderation space\n\nPreferred qualifications\n\nDeep subject matter expertise in child safety, child sexual exploitation and abuse (CSEA), or online child protection, including familiarity with CSAM/CSEM classification standards (e.g., COPINE, SAM scale)\n\nExperience working with or reporting to NCMEC, IWF, or equivalent child safety reporting bodies\n\nFamiliarity with relevant legal and regulatory frameworks, including CSAM reporting…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-23T00:04:14+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518018008"
+    },
+    {
+      "id": "0222e1fe36b32c78",
+      "title": "Safeguards Enforcement Analyst, Health",
+      "company": "Anthropic",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Python",
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Review flagged health conversations and make accurate, consistent, well-documented decisions in line with our policies",
+        "Partner with Engineering and Data Science to build and improve the classifiers that detect unsafe or overly cautious responses, including by labeling data and analyzing errors",
+        "Monitor health-related traffic to measure how often problems occur, spot new patterns, and check that detection stays accurate as our models and policies change",
+        "Turn health policies into review workflows, decision trees, and quality checks that clinician and non-clinician reviewers can apply the same way",
+        "Run day-to-day quality assurance for health reviews, track agreement between reviewers, and bring close calls to Policy Design",
+        "Triage urgent, novel, or ambiguous cases and escalate them to the right clinical, policy, or legal experts"
+      ],
+      "qualifications": [
+        "Clinical or health safety experience, such as nursing, pharmacy, emergency medical services, poison control, patient safety, or drug safety",
+        "Experience reviewing cases against written standards, such as content review, policy enforcement, adverse event review, or clinical quality review",
+        "Working knowledge of how to measure accuracy, including precision, recall, and agreement between reviewers",
+        "Experience identifying emerging risks and communicating findings to a diverse set of stakeholders",
+        "A clinical license or degree, such as RN, NP, PA, or PharmD, or graduate training in public health or epidemiology"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAnthropic's Safeguards organization builds the policies, evaluations, and enforcement systems that govern how Claude behaves and how it can be used. We are hiring an Enforcement Analyst with a clinical or health safety background to put our physical health policies into practice.\n\nClaude is a general-purpose AI system, and health is one of many subjects people raise with it. While Claude is not a substitute for a doctor, it can help people understand health information safely and prepare for conversations with their clinicians.\n\nYou will review how Claude responds to health questions, help build and test the systems that detect unsafe or overly cautious responses, and keep those systems accurate over time. You will work closely with the Policy Design Lead, Health, who sets the policies you will apply, and you will bring back what you learn from real cases. The role does not involve patient care or advising individual users. It may later expand to include other areas of enforcement.\n\nImportant context for this role: In this position you may be exposed to and engage with distressing health content, including serious illness, overdose, and self-harm. This role may require responding to escalations during weekends and holidays.\n\nKey responsibilities\n\nReview flagged health conversations and make accurate, consistent, well-documented decisions in line with our policies\n\nPartner with Engineering and Data Science to build and improve the classifiers that detect unsafe or overly cautious responses, including by labeling data and analyzing errors\n\nMonitor health-related traffic to measure how often problems occur, spot new patterns, and check that detection stays accurate as our models and policies change\n\nTurn health policies into review workflows, decision trees, and quality checks that clinician and non-clinician reviewers can apply the same way\n\nRun day-to-day quality assurance for health reviews, track agreement between reviewers, and bring close calls to Policy Design\n\nTriage urgent, novel, or ambiguous cases and escalate them to the right clinical, policy, or legal experts\n\nSurface policy gaps found in real cases, and recommend changes to policies, evaluations, and product safeguards\n\nReport trends and enforcement metrics to technical and non-technical audiences\n\nMinimum qualifications\n\nClinical or health safety experience, such as nursing, pharmacy, emergency medical services, poison control, patient safety, or drug safety\n\nExperience reviewing cases against written standards, such as content review, policy enforcement, adverse event review, or clinical quality review\n\nAbility to recognize when health information could lead to serious harm, and when a question needs a physician's judgment\n\nProficiency in SQL and/or Python for data analysis\n\nWorking knowledge of how to measure accuracy, including precision, recall, and agreement between reviewers\n\nExperience identifying emerging risks and communicating findings to a diverse set of stakeholders\n\nMotivation to prevent harm without withholding useful information from people who need it\n\nPreferred qualifications\n\nA clinical license or degree, such as RN, NP, PA, or PharmD, or graduate training in public health or epidemiology\n\nExperience in trust & safety, or in safety monitoring for a digital health product\n\nExperience evaluating AI systems, including writing rubrics, labeling guidelines, or prompts for content review\n\nExperience training reviewers or managing the quality of a review program\n\nExperience with telephone triage, medication safety, or consumer health information\n\nUnderstanding of the challenges involved in implementing policies at scale\n\nClinical or public health experience outside the United States\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n\n$245,000 — $285,000 USD\n\nLogistics\n\nMinimum education: Bachelor’s degree or an equivalent combination of education, training, and/or…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-23T00:01:55+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518016008"
+    }
+  ]
+}

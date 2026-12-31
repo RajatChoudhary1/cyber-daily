@@ -1,0 +1,345 @@
+{
+  "date": "2026-11-13",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 7,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 1,
+      "soc": 3,
+      "edr": 0,
+      "others": 3
+    },
+    "countsByRegion": {
+      "India": 2,
+      "Dubai / UAE": 0,
+      "Europe": 1,
+      "Outside / Global": 4
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        3
+      ],
+      [
+        "Cybersecurity Engineer",
+        2
+      ],
+      [
+        "IAM / Zero Trust Engineer",
+        1
+      ],
+      [
+        "AI Security Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        5
+      ],
+      [
+        "IAM / Zero Trust",
+        5
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        2
+      ],
+      [
+        "EDR/XDR",
+        1
+      ],
+      [
+        "DFIR",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Okta",
+        2
+      ],
+      [
+        "Zscaler",
+        2
+      ],
+      [
+        "Sutherland",
+        1
+      ],
+      [
+        "Cloudflare",
+        1
+      ],
+      [
+        "Netskope",
+        1
+      ]
+    ],
+    "sources": [
+      "Cloudflare Careers (Greenhouse)",
+      "Netskope (Greenhouse)",
+      "Okta Careers (Greenhouse)",
+      "Sutherland (SmartRecruiters)",
+      "Zscaler Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "4ac348718cec981e",
+      "title": "Staff Software Engineer - Okta Identity Governance",
+      "company": "Okta",
+      "location": "San Francisco, CA, United States",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Take end-to-end ownership of feature areas — from technical design through implementation, testing, deployment, and post-launch monitoring",
+        "Design, build, and ship high-quality, production-ready features across the OIG system, with a focus on correctness, reliability, and performance",
+        "Quickly deliver high-quality bug fixes and handle customer-reported issues",
+        "Write clean, well-tested, maintainable code and hold yourself and teammates to a high bar for engineering quality",
+        "Partner with our Product Development, QA, and Site Reliability Engineering teams for scoping the development and deployment work"
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nOpportunity\n\nAs a Staff Engineer on the OIG team, you will be involved into development, design, and maintenance of our product to serve enterprise customers at scale. You will involve the architecture and evolution of our product features — spanning the across different access governance personas — and work collaboratively across engineering, product, and design to deliver features that are secure, scalable, and delightful to use.\n\nThis is a role for someone who thinks in systems, leads with craft, and is energized by the challenge of building enterprise-grade software that millions of users depend on.\n\nThis is a rare opportunity to join a team where your technical decisions will directly shape how thousands of enterprises manage access governance at scale, where the technical challenges are genuinely hard, and where the work you ship will be seen and felt by real users every day.\n\nJob Duties And Responsibilities\n\nTake end-to-end ownership of feature areas — from technical design through implementation, testing, deployment, and post-launch monitoring\n\nDesign, build, and ship high-quality, production-ready features across the OIG system, with a focus on correctness, reliability, and performance\n\nQuickly deliver high-quality bug fixes and handle customer-reported issues\n\nWrite clean, well-tested, maintainable code and hold yourself and teammates to a high bar for engineering quality\n\nPartner with our Product Development, QA, and Site Reliability Engineering teams for scoping the development and deployment work\n\nRequired Knowledge, Skills, And Abilities\n\n8+ years of software engineering experience, with a demonstrated ability to independently own and deliver complex features in a production environment\n\nProven track record of architecting and delivering large-scale, distributed systems in production environments serving enterprise customers\n\nDeep…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-11-13T22:17:09+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8373834?gh_jid=8373834",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts."
+    },
+    {
+      "id": "e8c06f24963da869",
+      "title": "Senior Staff Security Researcher",
+      "company": "Zscaler",
+      "location": "Remote - USA; Santa Clara, California, USA",
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "Rust/C++",
+        "EDR/XDR",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Define necessary telemetry fields and contextual requirements for analyst-grade investigations while ensuring the content layer reliably surfaces required data across all detection surfaces",
+        "Research, analyze, and onboard end-to-end telemetry from emerging security vendor APIs and log schemas, mapping them seamlessly into a unified security data model",
+        "Architect telemetry normalization, multi-source correlation, and governance frameworks to maintain strict data integrity and consistency across hundreds of vendor mappings",
+        "Design, implement, and benchmark incident rules and triage logic to eliminate false positives and validate the precision of alert grouping",
+        "You are a recognized technical authority in threat detection and security telemetry who establishes strategic technical standards rather than merely executing defined tasks."
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are seeking a Senior Staff Security Researcher to join our Agentic Security Operations Center (SOC) Content-Layer Research team in a remote position within the United States (with an in-office preference for Santa Clara, CA), reporting directly to the Director of Security Research. In this critical individual contributor role, you will lead the content layer, architecting the connectors, normalization mappings, and security data models that transform raw telemetry from dozens of enterprise vendors across EDR, identity, cloud, network, and vulnerability feeds into structured context our AI agents can reason over. Partnering closely with AI engineers, platform architects, product managers, and global research teams, you will directly govern data quality and drive measurable improvements in the accuracy and reliability of agentic conclusions.\n\nWhat You'll Do\n\nMonitor, inspect, and evaluate agentic incidents and investigations across customer environments, performing root-cause analysis across source alerts, data pipelines, and agent reasoning to supply evidence-backed feedback to the AI team\n\nDefine necessary telemetry fields and contextual requirements for analyst-grade investigations while ensuring the content layer reliably surfaces required data across all detection surfaces\n\nResearch, analyze, and…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-13T19:08:24+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267237007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "0ede127c27a91a4c",
+      "title": "Security & Safety Lead",
+      "company": "Sutherland",
+      "location": "Manila, NCR, PH",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Implements company and client security and safety policies and procedures among employees, contractors, clients and other third parties.",
+        "Enforces access control: badging, visitor management and escorts, key control, and restricted-zone access (e.g., production floor), with periodic access-rights reviews.",
+        "Ensures contractors and vendors are pre-registered, escorted in restricted areas and follow work-order protocols.",
+        "Performing Level 1 troubleshooting and escalating repairs to vendors;",
+        "Coordinating preventive maintenance and repairs with the site facilities team.",
+        "Supervises the security guard force: deployment, shift coverage and handover, opening and closing procedures, training and regular performance reviews."
+      ],
+      "qualifications": [
+        "At least 3 years of experience in security and safety; experience in a BPO, contact center or other PCI-regulated environment preferred.",
+        "A recognized security professional certification (e.g., ASIS) is preferred.",
+        "Working knowledge of CCTV, access control and visitor management, intrusion alarm and fire safety systems, including basic troubleshooting.",
+        "Familiarity with physical security controls under PCI DSS, ISO 27001 and client audit requirements.",
+        "Working knowledge of computers and MS Office; clear, accurate incident and report writing."
+      ],
+      "summary": "This position will protect the employees, assets, information and reputation of the organization at the assigned site(s). He will Implement and monitor physical security and safety policies, procedures and guidelines in line with the Global Security Manual (GSM), the company’s health and safety standards and…",
+      "description": "This position will protect the employees, assets, information and reputation of the organization at the assigned site(s). He will Implement and monitor physical security and safety policies, procedures and guidelines in line with the Global Security Manual (GSM), the company’s health and safety standards and client-specific directives (e.g., PCI DSS),and serve as the site’s Local Safety Officer.\n\nSite Security Management\n\nImplements company and client security and safety policies and procedures among employees, contractors, clients and other third parties.\n\nEnforces access control: badging, visitor management and escorts, key control, and restricted-zone access (e.g., production floor), with periodic access-rights reviews.\n\nEnsures contractors and vendors are pre-registered, escorted in restricted areas and follow work-order protocols.\n\nEnsures 99.9% uptime of security systems (CCTV, access control, intrusion alarm) and fire safety systems (fire alarm and detection, fire extinguishers, emergency lighting, emergency doors, FM200, VESDA, etc.) by:\n\nCompleting the manufacturers’ recommended maintenance;\n\nPerforming Level 1 troubleshooting and escalating repairs to vendors;\n\nCoordinating preventive maintenance and repairs with the site facilities team.\n\nSupervises the security guard force: deployment, shift coverage and handover, opening and closing procedures, training and regular performance reviews.\n\nConducts floor checks, including clean-desk and media/document-handling inspections, and follows up on violations and corrective actions.\n\nConducts a monthly internal compliance audit of client physical security requirements in accordance with the MSA or SOW, and maintains audit-ready records and evidence (e.g., PCI DSS, ISO 27001, client audits) through to closure of findings.\n\nReviews access logs and CCTV footage to support investigations while preserving evidence, and documents incidents with root cause and corrective actions.\n\nCollates daily and monthly site security and safety reports, escalates issues promptly and recommends security technology improvements.\n\nSupports emergency drills and evacuation exercises, and liaises with law enforcement, emergency and fire services as required.\n\nAssists the Geo Head – Security & Safety with incident investigations and reports, and with the security system design of new projects within the area of responsibility.\n\nPromotes security and safety awareness, including through new hire orientation (NHO), and stays current through security and safety meetings and forums.\n\nHealth & Safety Management (Local Safety Officer)\n\nWorks directly with the Global Health & Safety Manager to:\n\nMonitor the site’s compliance with the company’s OHS policy and procedures.\n\nConduct site safety inspections and resolve unsafe or unhealthy conditions immediately.\n\nInvestigate incidents and ensure approved corrective and preventive actions are implemented on time.\n\nDeliver safety induction for all new outsourced staff and vendors.\n\nEducation & Experience\n\nBachelor’s degree or armed forces veteran status.\n\nAt least 3 years of experience in security and safety; experience in a BPO, contact center or other PCI-regulated environment preferred.\n\nFluency in English and the local language(s) of the site.\n\nAbility to work rotating shifts and respond to after-hours incidents.\n\nCertifications & Training\n\nTraining in first aid, fire safety and emergency management.\n\nA recognized security professional certification (e.g., ASIS) is preferred.\n\nKnowledge & Skills\n\nWorking knowledge of CCTV, access control and visitor management, intrusion alarm and fire safety systems, including basic troubleshooting.\n\nFamiliarity with physical security controls under PCI DSS, ISO 27001 and client audit requirements.\n\nWorking knowledge of computers and MS Office; clear, accurate incident and report writing.\n\nReliable supervision of outsourced guard teams, with attention to detail, composure and sound judgment during incidents.",
+      "salary": "",
+      "source": "Sutherland (SmartRecruiters)",
+      "publishedAt": "2026-11-13T15:44:02.575000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Sutherland/744000161518603-security-safety-lead"
+    },
+    {
+      "id": "3a7c21fe51587499",
+      "title": "Senior Response Engineer (SOC - Application & Network Security)",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "workMode": "Hybrid",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [],
+      "responsibilities": [
+        "Cloudflare Managed Defense (CMD): Network and application security monitoring for 'Under Attack' mitigation support.",
+        "PhishGuard: Managed email threat detection and response service.",
+        "Detection Engineering: ML model development and detection optimization.",
+        "Act as the technical lead and incident commander during high-impact, multi-vector security events, designing and deploying bespoke mitigation strategies when standard runbooks do not suffice.",
+        "Perform deep-dive forensic analysis into complex Layer 3/4 and Layer 7 traffic anomalies, identifying zero-day attack patterns, sophisticated bot networks, and novel evasion techniques."
+      ],
+      "summary": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and…",
+      "description": "About Us\n\nAt Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n\nAt Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n\nAvailable Location: Singapore\n\nAbout the Department\n\nCloudforce One is Cloudflare's threat operations and research team, responsible for identifying and disrupting cyber threats ranging from sophisticated cyber criminal activity to nation-state sponsored advanced persistent threats (APTs). Cloudforce One works in close partnership with external organizations and internal Cloudflare teams, continuously developing operational tradecraft and expanding ever-growing sources of threat intelligence to enable expedited threat hunting and remediation.\n\nMembers of Cloudforce One are at the helm of leveraging an incredibly vast and varied set of data points that only one of the world's largest global networks can provide. The team analyzes these unique data points at massive scale and efficiency, synthesizing findings into actionable threat…",
+      "salary": "",
+      "source": "Cloudflare Careers (Greenhouse)",
+      "publishedAt": "2026-11-13T04:23:43+00:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8376867?gh_jid=8376867",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "c66d51719d43f176",
+      "title": "Senior Principal Engineer – Agentic AI & Distributed Systems",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Architect and implement highly scalable, fault-tolerant, and low-latency distributed platforms powering enterprise AI agents",
+        "Advance agentic AI capabilities, including production-grade multi-agent collaboration, tool execution, contextual intelligence, and automated workflows",
+        "Establish reusable architectural patterns, foundational frameworks, and engineering standards across the organization",
+        "Maintain a hands-on technical approach by writing production code, building prototypes, leading critical technical implementations, and troubleshooting complex systems",
+        "Drive technical alignment and mentor engineering talent across teams without relying on hierarchical authority"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for an exceptional hands-on architect and engineering leader to shape the next generation of enterprise agentic AI platforms at Zscaler in Bengaluru, India. Operating at the critical intersection of distributed systems, agentic AI, cloud infrastructure, and enterprise security, you will play a pivotal role in architecting and delivering an intelligent, production-grade platform that enables autonomous agents to reason, collaborate, leverage enterprise context, and execute secure actions across our global ecosystem.\n\nWhat you’ll do (Role Expectations)\n\nArchitect and implement highly scalable, fault-tolerant, and low-latency distributed platforms powering enterprise AI agents\n\nAdvance agentic AI capabilities, including production-grade multi-agent collaboration, tool execution, contextual intelligence, and automated workflows\n\nEstablish reusable architectural patterns, foundational frameworks, and engineering standards across the organization\n\nMaintain a hands-on technical approach by writing production code, building prototypes, leading critical technical implementations, and troubleshooting complex systems\n\nDrive technical alignment and mentor engineering talent across teams without relying on hierarchical authority\n\nWho You Are (Success Profile)\n\nYou are a builder at heart and an architect…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-13T02:03:53+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5290020007",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "0535ce38872ce64b",
+      "title": "Director, Product Security, PSIRT",
+      "company": "Okta",
+      "location": "Bellevue, Washington; San Francisco, California",
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Lead Okta's PSIRT program across all business units, defining its strategy, roadmap and operating model",
+        "Own the vulnerability-handling lifecycle, from intake and triage through remediation, coordinated disclosure and post-incident review, and keep our procedures and runbooks current",
+        "Act as senior incident lead on Critical and high-profile vulnerabilities, including industry-wide issues, and make clear calls under pressure",
+        "Partner with Engineering leaders to drive fixes and hotfixes on time, while engineering owns remediation",
+        "Run coordinated disclosure with researchers and partners, and own Okta's CVE and security advisory process with Customer Trust and Security Communications"
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nWithin the Product Security team, our Product Security Incident Response Team (PSIRT) owns Okta's response when a security vulnerability in our products is reported, exploited, or puts customers at risk, across Okta, Auth0 and the systems they run on. PSIRT triages reports from researchers, customers, our bug bounty program and our own automated discovery, leads each incident from intake to closure, drives fixes with engineering and leadership, and publishes CVEs and security advisories as Okta's CVE Numbering Authority.\n\nAI is changing how vulnerabilities are found, by us and by attackers, and the volume of high-impact reports is rising quickly. We seek a director to lead PSIRT through that change: run day-to-day incident response, build the team and the agentic workflows that let it scale, and be the steady, credible voice for Okta when a vulnerability matters to our customers.\n\nWhat You Will Do\n\nLead Okta's PSIRT program across all business units, defining its strategy, roadmap and operating model\n\nOwn the vulnerability-handling lifecycle, from intake and triage through remediation, coordinated disclosure and post-incident review, and keep our procedures and runbooks current\n\nAct as senior incident lead on Critical and high-profile vulnerabilities, including industry-wide issues, and make clear calls under pressure\n\nPartner with Engineering leaders to drive fixes and hotfixes on time, while engineering owns remediation\n\nRun coordinated disclosure with researchers and partners, and own Okta's CVE and security advisory process with Customer Trust and Security Communications\n\nWork closely with Cyber Defense, Identity Defense, Legal and Federal teams on exploitation analysis, customer impact and regulatory obligations\n\nOwn the bug bounty program and relationships with the security research community\n\nScale the team with automation and AI…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-11-13T00:08:01+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8383373?gh_jid=8383373",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "6f9a24ffe4bcac7d",
+      "title": "Staff/Principal Compliance Manager",
+      "company": "Netskope",
+      "location": "Spain",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "EU AI Act. Support AI governance for Netskope’s AI-enabled features: AI inventory, risk classification, transparency obligations, and alignment with ISO/IEC 42001, tracking phased obligations and amendments as they take effect.",
+        "BSI C5. Own Netskope’s C5 attestation, including the move to C5:2025, which aligns with EUCS and NIS2 and is increasingly used as a cloud security benchmark beyond Germany; track its evolution toward broader EU adoption.",
+        "Regulatory change. Track guidance from the European Commission, ENISA, the EDPB, and national authorities (e.g., AEPD, CCN-CERT, NCSC); translate changes into gap assessments, owners, and remediation plans.",
+        "Evidence, interviews, and findings. Validate evidence for completeness, accuracy, and currency; prepare control owners and participate in auditor interviews; triage findings and nonconformities and track remediation to closure.",
+        "Customer and regulator-driven audits. Coordinate customer audits and on-site or remote assessments, including those exercised under DORA and NIS2 supply-chain requirements.",
+        "Excellent written and verbal communication, with confidence presenting to senior security leadership and vendor risk teams in plain language."
+      ],
+      "qualifications": [
+        "8+ years in security compliance, GRC, audit, or regulatory advisory, ideally with a SaaS, cloud, or security provider or a Big Four advisory practice.",
+        "Solid understanding of cloud and network security architectures; SSE/SASE experience strongly preferred.",
+        "Relevant certifications preferred: ISO 27001 Lead Auditor or Lead Implementer, CISSP, CISM, CISA, CCSP, CIPP/E, or ISO/IEC 42001."
+      ],
+      "summary": "Join the Future of Security at Netskope Netskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero…",
+      "description": "Join the Future of Security at Netskope\n\nNetskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs.\n\nAt Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers innovation, and success is both personal and organizational. We embrace differences in gender, ethnicity, beliefs, ability, and identity, creating an environment where every voice is heard and respected. We empower our employees to bring their authentic selves to work, grow their careers through continuous education and mentorship, and lead with transparency and curiosity. Join a team where you belong, where you are encouraged to be an entrepreneur, and where together, we continue to redefine the landscape of security.\n\nVisit Careers at Netskope to learn more. Follow us on  LinkedIn and  Instagram .\n\nAbout the position:\n\nNetskope is seeking a Staff/Principal Compliance Manager to join the Global Information Security (GIS) Governance, Risk & Compliance team as our EU Regulatory and Sovereignty lead. You will work closely with the CISO, the Global GRC Officer, Privacy, Legal, Compliance Product Management, and the EMEA sales organization to keep the Netskope platform aligned with EU and UK regulatory, security, and data sovereignty requirements, and to help customers understand how Netskope supports their own compliance obligations.\n\nThis is a customer-facing role. You will be a trusted voice in conversations with customer CISOs, senior security leadership, and third-party vendor risk management teams across Europe, explaining both how Netskope meets these requirements as a provider and how customers can use their Netskope deployment to meet them. The role is based in Spain, with periodic travel across the EU and UK.\n\nResponsibilities:\n\nEU REGULATORY & SOVEREIGNTY PROGRAM\n\nControl and regulatory mapping. Build and maintain mappings between Netskope’s control framework (ISO 27001/27017/27018/27701, SOC 2, CSA STAR) and EU and UK regulatory requirements, including DORA, NIS2, the EU Cyber Resilience Act (CRA), the EU AI Act, GDPR and member-state privacy laws, and the EU Data Act, so a single control set evidences many obligations.\n\nDORA. Support Netskope’s posture as an ICT third-party service provider to EU financial entities: contractual requirements, customer audit and access rights, incident notification support, exit and resilience provisions, and customer register-of-information requests.\n\nCyber Resilience Act. Partner with Product Security and PSIRT on CRA readiness, including vulnerability handling, actively exploited vulnerability and severe incident reporting, SBOM practices, and conformity assessment preparation for in-scope Netskope products such as endpoint clients and appliances.\n\nEU AI Act. Support AI governance for Netskope’s AI-enabled features: AI inventory, risk classification, transparency obligations, and alignment with ISO/IEC 42001, tracking phased obligations and amendments as they take effect.\n\nData and service sovereignty. Partner with Product, Platform Engineering, and Privacy to document how Netskope’s NewEdge data centers, data processing, storage, and metadata handling meet EU and member-state sovereignty and residency expectations; maintain accurate customer-facing sovereignty documentation, data-flow descriptions, and sub-processor information.\n\nBSI C5. Own Netskope’s C5 attestation, including the move to C5:2025, which aligns with EUCS and NIS2 and is increasingly used as a cloud security benchmark beyond Germany; track its evolution toward broader EU adoption.\n\nNational and sector schemes. Support alignment with other national and emerging EU schemes as needed, including Spain’s Esquema Nacional de Seguridad (ENS), France’s SecNumCloud, and the EU Cybersecurity Certification Scheme for Cloud Services (EUCS).\n\nRegulatory change. Track guidance from the European Commission, ENISA, the EDPB, and national authorities (e.g., AEPD, CCN-CERT, NCSC); translate changes into gap assessments, owners, and remediation plans.\n\nUK & EU AUDITS AND CERTIFICATIONS\n\nAudit execution. Lead or support external audits and assessments for UK and EU frameworks, including ISO…",
+      "salary": "",
+      "source": "Netskope (Greenhouse)",
+      "publishedAt": "2026-11-13T00:05:56+00:00",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8354493"
+    }
+  ]
+}

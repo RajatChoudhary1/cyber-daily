@@ -1,0 +1,655 @@
+{
+  "date": "2026-11-23",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 13,
+    "remoteCount": 4,
+    "countsByTrack": {
+      "ai-security": 2,
+      "soc": 3,
+      "edr": 3,
+      "others": 5
+    },
+    "countsByRegion": {
+      "India": 2,
+      "Dubai / UAE": 0,
+      "Europe": 2,
+      "Outside / Global": 9
+    },
+    "topRoles": [
+      [
+        "EDR / Endpoint Security Engineer",
+        3
+      ],
+      [
+        "SOC Analyst",
+        3
+      ],
+      [
+        "AI Security Engineer",
+        2
+      ],
+      [
+        "Security Architect",
+        1
+      ],
+      [
+        "IAM / Zero Trust Engineer",
+        1
+      ],
+      [
+        "Cybersecurity Engineer",
+        1
+      ],
+      [
+        "GRC / Security Compliance",
+        1
+      ],
+      [
+        "Cloud / DevSecOps Security Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        9
+      ],
+      [
+        "IAM / Zero Trust",
+        5
+      ],
+      [
+        "Linux / Kernel",
+        4
+      ],
+      [
+        "AWS",
+        3
+      ],
+      [
+        "LLM / GenAI",
+        2
+      ],
+      [
+        "DFIR",
+        2
+      ],
+      [
+        "Kubernetes",
+        2
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "Azure",
+        1
+      ],
+      [
+        "GCP",
+        1
+      ],
+      [
+        "Terraform",
+        1
+      ],
+      [
+        "AppSec",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Zscaler",
+        3
+      ],
+      [
+        "Netskope",
+        2
+      ],
+      [
+        "Datadog",
+        2
+      ],
+      [
+        "OpenAI",
+        1
+      ],
+      [
+        "Black Duck",
+        1
+      ],
+      [
+        "Doordash",
+        1
+      ],
+      [
+        "NVIDIA",
+        1
+      ],
+      [
+        "Delivery Hero",
+        1
+      ]
+    ],
+    "sources": [
+      "Black Duck (Greenhouse)",
+      "Cloudflare Careers (Greenhouse)",
+      "Datadog (Greenhouse)",
+      "Delivery Hero (Talabat) (SmartRecruiters)",
+      "Himalayas",
+      "Netskope (Greenhouse)",
+      "OpenAI (Ashby)",
+      "Zscaler Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "be657ad3317de970",
+      "title": "Principal Software Development Engineer, AI Security (C++/Rust/Go)",
+      "company": "Zscaler",
+      "location": "Bellevue, Washington, USA; Santa Clara, California, USA",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "responsibilities": [
+        "Architect, develop, and optimize a low-latency, high-throughput AI Security plane utilizing systems languages such as C++/Rust/Go, leveraging asynchronous I/O models and service-oriented architectures",
+        "Build resilient, distributed, and horizontally scalable systems, emphasizing concurrency, fault tolerance, and robust messaging protocols",
+        "Implement and maintain gRPC services and APIs to ensure seamless integration of the AI Security plane with control and orchestration infrastructure",
+        "Systematically enhance performance across the entire stack, including LLM models, by employing profiling tools for both kernel-space and user-space components",
+        "Lead complex, multi-functional technical initiatives, driving architectural roadmaps, system design reviews, technical documentation, code reviews, and mentorship of engineering staff"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\n&nbsp;\n\nRole\n\nWe are looking for a Principal Software Development Engineer, AI Security to join our team as a founding member and foundational architect of our AI Security team. In this high-impact Hybrid role (based in Santa Clara, CA or Bellevue, WA with a 3 days in office requirement), you will report to the Director of Software Development Engineering in the AI Security department. You will be responsible for designing resilient, low-latency security infrastructure and distributed systems engineered to scale for hundreds of millions of users.\n\nWhat You’ll Do (Role Expectations)\n\nArchitect, develop, and optimize a low-latency, high-throughput AI Security plane utilizing systems languages such as C++/Rust/Go, leveraging asynchronous I/O models and service-oriented architectures\n\nBuild resilient, distributed, and horizontally scalable systems, emphasizing concurrency, fault tolerance, and robust messaging protocols\n\nImplement and maintain gRPC services and APIs to ensure seamless integration of the AI Security plane with control and orchestration infrastructure\n\nSystematically enhance performance across the entire stack, including LLM models, by employing profiling tools for both kernel-space and user-space components\n\nLead complex, multi-functional technical initiatives, driving architectural roadmaps, system…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-23T23:53:59+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291926007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+    },
+    {
+      "id": "fea6330bd2ee9c2e",
+      "title": "Cyber Partner Applied AI Architect",
+      "company": "OpenAI",
+      "location": "Washington, DC, US - Remote",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Security Architect",
+      "roleGuide": "Defines enterprise-wide security blueprints, defensive reference architectures, and cross-platform cryptographic or network controls.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Partner closely with the broader partnerships team as one virtual team, aligning partner strategy, technical priorities, joint customer opportunities, and measures of success.",
+        "Develop the technical strategy and plan for each partner , identifying priority solutions, use cases, technical capabilities, enablement needs, delivery risks, and opportunities to drive customer adoption.",
+        "Assess prospective and existing partners’ cybersecurity capabilities and delivery readiness , identifying strengths, gaps, and the investments required to successfully deliver OpenAI-powered solutions.",
+        "Lead technical discovery with partners and joint customers to identify, qualify, and prioritize cybersecurity use-cases.",
+        "Develop clear Applied AI architectures spanning models, applications, enterprise data, integrations, identity, security, privacy, governance, evaluation, reliability, and deployment.",
+        "Build partner capability and technical self-sufficiency through tailored enablement, architectural guidance, reusable solution patterns, technical workshops, and mentorship."
+      ],
+      "qualifications": [
+        "Have significant experience in senior cybersecurity roles either at firms specializing in providing cybersecurity solutions or technology, or as a senior cybersecurity leader at an enterprise company with meaningful scale",
+        "Have experience enabling technical organizations at scale , turning your own expertise into repeatable architectures, training, patterns, and practices that others can successfully apply."
+      ],
+      "summary": "About the Team Frontier AI is changing how organizations discover vulnerabilities, remediate risk and defend their environments. Realizing that potential at scale will take an ecosystem of partners who can put the technology to work. The Cyber Partnerships Team works to bring together providers of cybersecurity…",
+      "description": "About the Team\n\nFrontier AI is changing how organizations discover vulnerabilities, remediate risk and defend their environments. Realizing that potential at scale will take an ecosystem of partners who can put the technology to work. The Cyber Partnerships Team works to bring together providers of cybersecurity products, systems integrators, and our hyperscaler partners to accelerate deployment of this technology to enterprises around the world.\n\nWithin the team, Partner Applied AI Architects work with strategic partners—including global and regional system integrators, consulting and advisory firms, and technology partners—to extend OpenAI’s technical reach and help partners deliver high-quality AI solutions for our joint customers. We bring together technical strategy, partner enablement, architecture expertise, and practical deployment experience, working closely with Partnerships, Sales, Product, Engineering, Research, Security, and specialist cybersecurity teams.\n\nAbout the Role\n\nAs a Cyber Partner Applied AI Architect, you will be a senior technical advisor to a portfolio of strategic cybersecurity partners and the primary technical counterpart to their leadership and delivery organizations. You will shape how partners build practices around OpenAI, develop solutions using our products, and take joint customers from unmet cybersecurity needs and technical evaluation through production adoption and measurable business impact.\n\nYou will own the technical strategy and architecture across partner engagements involving our Daybreak access programs, specialized cybersecurity products, existing non-cybersecurity product portfolio, and other agentic AI solutions. In close partnership with the broader partnerships team, you will translate joint business priorities into technical strategies, solution patterns, enablement plans, and a focused portfolio of high-value customer opportunities.\n\nYou will work directly with partners on strategic customer engagements—leading discovery, shaping architectures, navigating complex technical decisions, and helping secure technical wins—while building the partner capabilities required to deliver successfully and independently at scale.\n\nYou will remain accountable for the technical quality and outcomes of the partnership while bringing in the right specialists across deployment, implementation, security, product, enablement, and other teams when deeper expertise is needed. The role calls for strong architectural judgment, executive presence, partner leadership, and the ability to move confidently between business strategy and hands-on technical conversations.\n\nIn this role, you will:\n\nServe as the primary technical advisor and long-term technical relationship owner for cybersecurity practices across a portfolio of strategic partners, building trusted relationships with their executives, AI leaders, architects, engineering teams, and delivery organizations.\n\nPartner closely with the broader partnerships team as one virtual team, aligning partner strategy, technical priorities, joint customer opportunities, and measures of success.\n\nDevelop the technical strategy and plan for each partner , identifying priority solutions, use cases, technical capabilities, enablement needs, delivery risks, and opportunities to drive customer adoption.\n\nAssess prospective and existing partners’ cybersecurity capabilities and delivery readiness , identifying strengths, gaps, and the investments required to successfully deliver OpenAI-powered solutions.\n\nLead technical discovery with partners and joint customers to identify, qualify, and prioritize cybersecurity use-cases.\n\nDevelop clear Applied AI architectures spanning models, applications, enterprise data, integrations, identity, security, privacy, governance, evaluation, reliability, and deployment.\n\nGuide partners through their initial and most strategic cybersecurity deployments , helping them navigate technical tradeoffs and production dependencies while ensuring solutions meet a high bar for quality, security, reliability, and responsible deployment.\n\nBuild partner capability and technical self-sufficiency through tailored enablement, architectural guidance, reusable solution patterns, technical workshops, and mentorship.\n\nEstablish clear standards and mechanisms for partner-delivered solution quality , identifying risks early and intervening when architecture, implementation, security, evaluation, or adoption issues threaten customer…",
+      "salary": "$311K – $375K • Offers Equity • Offers Commission",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-23T23:10:45.050000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/aa22d0b6-38e9-4853-aff6-bc891ccc9747"
+    },
+    {
+      "id": "054c6cbba3f1b40b",
+      "title": "Sr. Staff Engineer, Windows OS Client",
+      "company": "Netskope",
+      "location": "Bengaluru, Karnataka, India",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Working with a group of brilliant engineers to build Windows OS client security endpoint agent technologies that enable a holistic data security solution.",
+        "Writing multi-threaded/multi-platform code in C++ using the latest software development techniques.",
+        "Understanding requirement specs, researching/finding appropriate solutions, designing/implementing the feature with high quality ensuring reliability, sustainability, scalability, and observability.",
+        "Working with Product Management to understand requirements.",
+        "Writing and executing dev unit test routines for your modules.",
+        "Working with QA to help them better test our product."
+      ],
+      "qualifications": [
+        "12+ years of work experience in the areas of endpoint, network or cloud security solutions product development.",
+        "Expertise in data structures and algorithms.",
+        "Working experience of creating software on Windows",
+        "Knowledge of cryptography techniques.",
+        "Experience with writing multi-platform code."
+      ],
+      "summary": "Join the Future of Security at Netskope Netskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero…",
+      "description": "Join the Future of Security at Netskope\n\nNetskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs.\n\nAt Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers innovation, and success is both personal and organizational. We embrace differences in gender, ethnicity, beliefs, ability, and identity, creating an environment where every voice is heard and respected. We empower our employees to bring their authentic selves to work, grow their careers through continuous education and mentorship, and lead with transparency and curiosity. Join a team where you belong, where you are encouraged to be an entrepreneur, and where together, we continue to redefine the landscape of security.\n\nVisit Careers at Netskope to learn more. Follow us on  LinkedIn and  Instagram .\n\nAbout the role\n\nPlease note, this team is hiring across all levels and candidates are individually assessed and appropriately leveled based upon their skills and experience.\n\nThe client team creates and enhances the client software that runs on Windows, Mac, Linux, iOS, Android, or other operating systems. Easy to use, light-weight, and deployed to perform at a high throughput, Netskope Client steers user traffic through Netskope’s enterprise security products (Secure Web Gateway (SWG), Cloud Access Security Broker (CASB), Zero Trust Network Access (ZTNA), Cloud Firewall (CFW), Endpoint DLP) enabling holistic data protection and facilitating SASE deployments. Netskope Client’s centralized configuration, deployment, support, and troubleshooting delivers comprehensive security and control across the borderless modern threat landscape.\n\nWhat’s in it for you\n\nAs a Staff Engineer in the Client team, you will be responsible for designing, implementing, and enhancing client software for Netskope Cloud Security solutions, and solving some of the most challenging cloud access & data security problems for enterprise customers.\n\nWhat you will be doing\n\nWorking with a group of brilliant engineers to build  Windows OS client security endpoint agent technologies that enable a holistic data security solution.\n\nWriting multi-threaded/multi-platform code in C++ using the latest software development techniques.\n\nUnderstanding requirement specs, researching/finding appropriate solutions, designing/implementing the feature with high quality ensuring reliability, sustainability, scalability, and observability.\n\nWorking with Product Management to understand requirements.\n\nWriting and executing dev unit test routines for your modules.\n\nWorking with QA to help them better test our product.\n\nRequired skills and experience\n\n12+ years of work experience in the areas of endpoint, network or cloud security solutions product development.\n\nStrong programming skills with C++\n\nExpertise in data structures and algorithms.\n\nDeep Understanding of TCP/IP Networking Protocols\n\nDeep Understanding on Windows internals\n\nWorking experience of creating software on Windows\n\nKnowledge of cryptography techniques.\n\nExperience with writing multi-platform code.\n\nFamiliarity with web data formats like JSON, XML, MIME, etc.\n\nKnowledge of CI/CD tools such as Jenkins.\n\nStrong verbal and written communication skills. Able to communicate in an open, transparent and consistent manner with team and co-workers.\n\nEducation\n\nBS Computer Science required, MS Computer Science strongly preferred\n\n#LI-AB1\n\nNetskope is committed to implementing equal employment opportunities for all employees and applicants for employment. Netskope does not discriminate in employment opportunities or practices based on religion, race, color, sex, marital or veteran statues, age, national origin, ancestry, physical or mental disability, medical condition, sexual orientation, gender identity/expression, genetic information, pregnancy (including childbirth, lactation and related medical conditions), or any other characteristic protected by the laws or regulations of any jurisdiction in which we operate.\n\nNetskope respects your privacy and is committed to protecting the personal information you share with us, please refer to  Netskope's Privacy Policy  for more…",
+      "salary": "",
+      "source": "Netskope (Greenhouse)",
+      "publishedAt": "2026-11-23T22:38:48+00:00",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8070840"
+    },
+    {
+      "id": "6b37aa841094c15a",
+      "title": "Senior Professional Services Consultant - Zero Trust Branch Specialist",
+      "company": "Zscaler",
+      "location": "Remote - USA",
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Lead end-to-end customer engagements from discovery and architectural assessment through design, wave-based rollouts, cutover, and operational handover",
+        "Design and deploy Zscaler Zero Trust Branch solutions across distributed sites, including Internet breakout, private application access, segmentation, hybrid connectivity, and migrations from legacy firewalls or SD-WAN",
+        "Apply expertise across the Zscaler Zero Trust Exchange portfolio, including ZIA, ZPA, ZDX, and Data Protection capabilities.",
+        "Leverage automation, REST APIs, and Infrastructure as Code to build scalable, repeatable deployment workflows and reusable technical deliverables",
+        "Lead technical workshops, validation testing, and knowledge-transfer sessions while partnering with Support, Product, and Engineering to resolve complex deployment issues"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole&nbsp;\n\nWe are looking for a Senior Professional Services Consultant – Zero Trust Branch Specialist to join our team. This is a Remote (United States) role reporting to the Director, Professional Services in the Professional Services department. As a key field resource, you will deliver deployment advisory and implementation services to enterprise customers adopting the Zscaler Zero Trust Exchange platform, focusing on Zero Trust Branch, Branch Connector, and distributed site transformation. You will partner closely with customer Network, Security, and Infrastructure teams, delivery partners, and internal stakeholders across Sales, Customer Success, Support, Product, and Engineering to design and deploy scalable solutions—traveling to customer locations as needed for short-term engagements to drive successful customer outcomes.\n\nWhat you’ll do (Role Expectations)\n\nLead end-to-end customer engagements from discovery and architectural assessment through design, wave-based rollouts, cutover, and operational handover\n\nDesign and deploy Zscaler Zero Trust Branch solutions across distributed sites, including Internet breakout, private application access, segmentation, hybrid connectivity, and migrations from legacy firewalls or SD-WAN\n\nApply expertise across the Zscaler Zero Trust Exchange portfolio, including…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-23T21:44:20+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5297257007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts."
+    },
+    {
+      "id": "3f10665db72de262",
+      "title": "Senior Cloud Security Specialist",
+      "company": "Black Duck",
+      "location": "Belfast; Calgary",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "DFIR",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Terraform",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Contribute to and maintain Black Duck's cloud security baseline: standards, guardrails, and reference configurations for GCP, Azure, and AWS, written so engineering teams can actually apply them.",
+        "Triage posture, vulnerability, and identity findings by real exposure and exploitability, not by raw severity, then partner with resource owners to prioritize and complete remediation, tracked against policy SLAs.",
+        "Conduct security reviews and provide recommendations for new cloud services, architectures, and third-party integrations, using threat modeling and proofs of concept, before they reach production.",
+        "Secure containerized and Kubernetes platforms (GKE, AKS, EKS): cluster hardening, RBAC, admission control and policy as code, image provenance, and runtime protection.",
+        "Build security into CI/CD and infrastructure-as-code workflows (IaC scanning, image scanning, secrets detection, policy gates) so issues are caught before deployment rather than found in production.",
+        "Contribute to software supply chain integrity for build and deployment pipelines, consistent with Black Duck's position as a software supply chain security company."
+      ],
+      "qualifications": [
+        "Provide technical guidance to less experienced team members, participate in peer reviews, and share cloud security best practices.",
+        "Experience: typically 5 or more years in information security, including at least 3 years hands-on securing production cloud environments at scale.",
+        "Kubernetes and containers: hands-on experience securing Kubernetes clusters and container workloads in production.",
+        "Hands-on experience with CSPM/ CNAPP tool especially for policy development, custom controls, and runtime sensor deployment; plus, cloud logging, monitoring, and vulnerability management platforms at scale.",
+        "Infrastructure as code: practical experience with Terraform, Helm, or equivalent, including reviewing IaC for security issues."
+      ],
+      "summary": "Black Duck Software, Inc. helps organizations build secure, high-quality software, minimizing risks while maximizing speed and productivity. Black Duck, a recognized pioneer in application security, provides SAST, SCA, and DAST solutions that enable teams to quickly find and fix vulnerabilities and defects in…",
+      "description": "Black Duck Software, Inc. helps organizations build secure, high-quality software, minimizing risks while maximizing speed and productivity. Black Duck, a recognized pioneer in application security, provides SAST, SCA, and DAST solutions that enable teams to quickly find and fix vulnerabilities and defects in proprietary code, open source components, and application behavior. With a combination of industry-leading tools, services, and expertise, only Black Duck helps organizations maximize security and quality in DevSecOps and throughout the software development life cycle.\n\nPosition Summary\n\nThis role secures the multi-cloud infrastructure behind Black Duck's SaaS platforms. The Sr Cloud Security Specialist will work on cloud security controls from design to operation: maintaining the baseline, finding where the environment departs from it, and working with engineering and platform teams until the risk is closed. The role is hands-on in the tooling and in the code, and automates anything done more than twice. This role works with broad autonomy and carries project-level technical leadership. The role leads cloud security projects or parts of larger initiatives, act as a technical resource for less experienced team members, and communicates risk clearly to technical teams and management.\n\nEssential Functions/Responsibilities\n\nContribute to and maintain Black Duck's cloud security baseline: standards, guardrails, and reference configurations for GCP, Azure, and AWS, written so engineering teams can actually apply them.\n\nDesign, build, and operate preventive and detective controls for SaaS workloads, including identity and access (IAM, workload identity, service accounts), network segmentation, encryption and key management, secrets handling, and logging coverage.\n\nOperate, tune, and enhance the cloud-native application protection platform (Wiz or comparable CNAPP): onboarding cloud accounts and Kubernetes clusters, writing and tuning policies and custom controls, cutting noise, and maturing coverage from agentless scanning to runtime sensors.\n\nTriage posture, vulnerability, and identity findings by real exposure and exploitability, not by raw severity, then partner with resource owners to prioritize and complete remediation, tracked against policy SLAs.\n\nConduct security reviews and provide recommendations for new cloud services, architectures, and third-party integrations, using threat modeling and proofs of concept, before they reach production.\n\nSecure containerized and Kubernetes platforms (GKE, AKS, EKS): cluster hardening, RBAC, admission control and policy as code, image provenance, and runtime protection.\n\nBuild security into CI/CD and infrastructure-as-code workflows (IaC scanning, image scanning, secrets detection, policy gates) so issues are caught before deployment rather than found in production.\n\nContribute to software supply chain integrity for build and deployment pipelines, consistent with Black Duck's position as a software supply chain security company.\n\nDevelop and maintain cloud detections from audit logs, control-plane events, and CNAPP signals; validate that the telemetry they depend on is actually collected.\n\nSupport the CSIRT on cloud incidents: scoping, containment, evidence preservation, cloud forensics, and remediation, including post-incident hardening.\n\nAutomate controls, enrichment, and remediation workflows using Python, Bash, cloud APIs, and infrastructure as code (Terraform, Helm).\n\nLead defined cloud security projects and contribute to workstreams within complex cross-functional initiatives across engineering, platform, IT, and vendor partners.\n\nProvide technical guidance to less experienced team members, participate in peer reviews, and share cloud security best practices.\n\nCommunicate cloud security risks and recommended actions to technical teams and management, supporting senior-level discussions as needed.\n\nProduce evidence and control documentation that supports SOC 2 and ISO 27001 audits and customer security reviews.\n\nKeep current on cloud attack techniques, provider security changes, and emerging threats, and recommend systematic improvements.\n\nOther tasks and activities as assigned\n\nRequired Education/Experience & Skills\n\nExperience: typically 5 or more years in information security, including at least 3 years hands-on securing production cloud environments at scale.\n\nCloud depth: in-depth conceptual and practical knowledge of at least one major provider (GCP, Azure, or…",
+      "salary": "",
+      "source": "Black Duck (Greenhouse)",
+      "publishedAt": "2026-11-23T20:38:52+00:00",
+      "url": "https://job-boards.greenhouse.io/blackduck/jobs/5289720008"
+    },
+    {
+      "id": "560a9fa7564e0285",
+      "title": "Manager, Corporate Security",
+      "company": "Datadog",
+      "location": "New York, New York, USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Manage daily safety and security operations at Datadog’s New York City headquarters, including contract security personnel, access control, visitor management, internal events and incident response.",
+        "Coordinate with building management, property security and internal teams to coordinate lobby operations, emergency response, life-safety matters and headquarters security incidents..",
+        "Develop Security risk mitigation strategies. Support the implementation and management of access control, video surveillance, intrusion detection, visitor management and other technical security systems.",
+        "Advance Datadog’s GSOC as its central hub for global security monitoring, incident intake, triage, escalation, communication and response coordination.",
+        "Develop and maintain GSOC standard operating procedures, escalation protocols, incident classifications, notification requirements, service levels and quality standards to ensure consistent global operations.",
+        "Oversee resources supporting GSOC operations, including staffing, training, performance management, vendor relationships and operational readiness."
+      ],
+      "qualifications": [
+        "Oversee contract security personnel and vendors, including staffing, training, post orders, service levels, performance reviews and corrective actions. while maintaining a safe, professional and welcoming employee experience.",
+        "Experienced in managing corporate safety and security operations, ideally within a fast-paced technology environment, with a focus on headquarters security, GSOC operations and executive protection.",
+        "Experienced in developing or managing a GSOC, security operations center, command center or similar 24/7 monitoring and incident response capability.",
+        "Knowledgeable about GSOC operating standards, including incident intake, triage, escalation, communications, reporting, service levels, performance metrics and after-action reviews.",
+        "Experienced in executive protection program management, including protective intelligence, threat monitoring, executive travel, advance planning, event security and third-party provider management."
+      ],
+      "summary": "Manager, Corporate Security – New York City (HQ) based The Global Safety & Security Team falls under the Operations team that runs many day-to-day operational functions that help keep our employees safe, happy and productive. We work closely with leadership and employees to ensure that Datadog continues to scale…",
+      "description": "Manager, Corporate Security – New York City (HQ) based\n\nThe Global Safety & Security Team falls under the Operations team that runs many day-to-day operational functions that help keep our employees safe, happy and productive. We work closely with leadership and employees to ensure that Datadog continues to scale rapidly, yet smoothly and remains a fantastic place to work.\n\nWe’re seeking an experienced team member to join our growing global team and play a critical role in keeping Datadogs and our assets safe and secure. You will work directly with the Global Safety & Security Sr Manager - AMER and cross-functional teams to support safety and security operations across the enterprise. Ideal candidates will be passionate about security operations, program development, leadership, project management, customer service and collaboration.\n\nThis position is based in our New York City headquarters and may require occasional domestic and international travel. The role will focus particularly on three core pillars: Headquarters Security, Global Security Operations Center operations and occasional management of the executive protection program\n\nAt Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. This position requires being in-office 5 days a week.\n\nWhat You’ll Do:\n\nHeadquarters Security:\n\nManage daily safety and security operations at Datadog’s New York City headquarters, including contract security personnel, access control, visitor management, internal events and incident response.\n\nOversee contract security personnel and vendors, including staffing, training, post orders, service levels, performance reviews and corrective actions. while maintaining a safe, professional and welcoming employee experience.\n\nCoordinate with building management, property security and internal teams to coordinate lobby operations, emergency response, life-safety matters and headquarters security incidents..\n\nIdentify and address risks associated with operating in a high-profile urban environment, including protests, demonstrations, workplace violence, suspicious activity, property crime and other incidents that may affect Datadogs, visitors or business operations.\n\nDevelop Security  risk mitigation strategies. Support the implementation and management of access control, video surveillance, intrusion detection, visitor management and other technical security systems.\n\nGlobal Security Operations Center:\n\nAdvance Datadog’s GSOC as its central hub for global security monitoring, incident intake, triage, escalation, communication and response coordination.\n\nDevelop and maintain GSOC standard operating procedures, escalation protocols, incident classifications, notification requirements, service levels and quality standards to ensure consistent global operations.\n\nOversee resources supporting GSOC operations, including staffing, training, performance management, vendor relationships and operational readiness.\n\nMonitor global events, emerging threats and incidents that could affect Datadog’s employees, offices, executives, travelers, events or operations.  Ensure timely and accurate communication during critical incidents, including security alerts, situation reports, leadership briefings and updates to impacted teams.\n\nReview incident trends, performance metrics and recurring risks to identify opportunities to improve processes, tools and response capabilities. Lead post-incident reviews and track corrective actions through completion.\n\nExecutive Protection:\n\nManage and advance Datadog’s executive protection program, including protective intelligence, executive threat monitoring, travel and event security and response to identified or emerging threats.\n\nPartner with executives, executive assistants and internal stakeholders to provide security support that is discreet, practical and aligned with Datadog’s culture and business needs when necessary.\n\nManage vendors, ensuring that providers meet Datadog’s expectations for professionalism, confidentiality, service and operational performance.\n\nWho You Are:\n\nExperienced in managing corporate safety and security operations, ideally within a fast-paced technology environment, with a focus on headquarters security, GSOC operations and executive protection.\n\nSkilled in managing all aspects of a physical security program, including contract security personnel, access control, video surveillance, visitor management, event…",
+      "salary": "",
+      "source": "Datadog (Greenhouse)",
+      "publishedAt": "2026-11-23T19:55:14+00:00",
+      "url": "https://careers.datadoghq.com/detail/8400860/?gh_jid=8400860"
+    },
+    {
+      "id": "ddf342b298f7a143",
+      "title": "Principal Technical Program Manager",
+      "company": "Zscaler",
+      "location": "Santa Clara, California, USA",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Drive a portfolio of data security initiatives from concept to GA, ensuring clear ownership, timelines, dependencies, and launch readiness",
+        "Create cross-functional accountability across Engineering, Product, GTM, Legal, Customer Success, provisioning, partners, and field teams",
+        "Surface risks early, challenge weak assumptions, and escalate with clear impact, owners, dates, asks, and recommendations",
+        "Strengthen the existing launch process with lightweight mechanisms that improve speed, clarity, accountability, and predictability without adding bureaucracy",
+        "Provide executive-ready visibility into portfolio status, risks, decisions needed, and readiness gaps"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Principal Technical Program Manager to join our team. This is a Hybrid role, reporting to the Senior Director, Field PM- AI in the Product Management- Security AI department. In this role, you will drive critical data security (DSPM and DLP) initiatives from concept to GA by establishing execution discipline, cross-functional accountability, and early visibility into risks and dependencies while ensuring that Engineering, Product, GTM, Legal, and Customer Success teams are fully aligned and launch-ready.\n\nWhat you’ll do (Role Expectations)\n\nDrive a portfolio of data security initiatives from concept to GA, ensuring clear ownership, timelines, dependencies, and launch readiness\n\nCreate cross-functional accountability across Engineering, Product, GTM, Legal, Customer Success, provisioning, partners, and field teams\n\nSurface risks early, challenge weak assumptions, and escalate with clear impact, owners, dates, asks, and recommendations\n\nStrengthen the existing launch process with lightweight mechanisms that improve speed, clarity, accountability, and predictability without adding bureaucracy\n\nProvide executive-ready visibility into portfolio status, risks, decisions needed, and readiness gaps\n\nWho You Are (Success Profile)\n\nThrive in ambiguity, comfortable building the path forward in a…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-23T18:59:26+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291936007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "ef6bac6210fedcb9",
+      "title": "Staff Security Engineer, Proactive Security - Dasher",
+      "company": "Doordash",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead the technical direction and roadmap for hardening of Dasher Security Products at DoorDash.",
+        "Execute rigorous cross-brand AI enabled vulnerability discovery, multi-level harnesses and automated remediation to protect the company against Mythos-era equipped adversaries.",
+        "Mentor and coach earlier career engineers, setting and enforcing exceptional standards for Operational Excellence and Software Engineering.",
+        "Demonstrated technical leadership in Ai Security, Account Security, Product Security Engineering across Business to Consumer, Business to Business, and Business to Vendor security controls.",
+        "Demonstrated builder in one or more object oriented languages (e.g. Go, Java) designing technical Security Engineering controls and processes to meet business and regulatory requirements.",
+        "Demonstrated technical leadership in designing scalable, AI enabled and ergonomic Security Review threat modeling."
+      ],
+      "qualifications": [
+        "10+ years of experience as a Security Product Engineer at an Internet scale organization of demonstrated technical leadership building outcomes at global scale.",
+        "Master’s degree in Computer Science, Security Engineering, a related field or equivalent work experience.",
+        "Hands-on experience securing large scale consumer application ecosystems that handle millions of transactions per day.",
+        "Exceptional analytical and investigative abilities with hands-on experience leading root cause analysis for security incidents and driving long term roadmaps to remediate."
+      ],
+      "summary": "About the Team At DoorDash we’re building the industry’s most scalable and reliable delivery network to support our three-sided marketplace of consumers, merchants, and Dashers. Security Engineering is paramount to the success of our business, and DoorDash Security aspires to be one the world’s most admired Security…",
+      "description": "About the Team\n\nAt DoorDash we’re building the industry’s most scalable and reliable delivery network to support our three-sided marketplace of consumers, merchants, and Dashers. Security Engineering is paramount to the success of our business, and DoorDash Security aspires to be one the world’s most admired Security Engineering team. We are committed to building the world's most trusted on-demand, logistics engine for delivery! We're expanding our team of great minds to help us secure and maintain a 24x7, no downtime, global infrastructure system that powers DoorDash’s multi-sided marketplace of consumers, merchants, and drivers.\n\nAbout the Role\n\nOur Proactive Security Engineering team is looking for a Staff Security Engineer, Proactive Security to execute on Dasher Security Product Engineering following a forward deployed engineering Pod model.You will be a part of our inclusive, collaborative forward deployed engineering team responsible for building “paved road” Security Product controls directly into our Dasher products to ensure a safe, secure and resilient delivery network. This is not a classic Product Security role performing reviews and operating platform products, this is a forward deployed model where we operate in Pods that focus on domain code bases to build and ship Dasher Security Products focusing on application hardening, anti-app reversing, and payment security in our global Dasher ecosystem.This is a US remote position reporting directly to the Manager of our Proactive Security Engineering team.\n\nYou’re excited about this opportunity because you will…\n\nLead the technical direction and roadmap for hardening of Dasher Security Products at DoorDash.\n\nPartner cross-functionally with Product Engineering, Legal, Security Engineering Platform, Data teams and XFN partners to build “paved road” proactive security controls that enable secure by design AI products into DoorDash eco-system. Examples of Dasher Security Products this team will focus on include application hardening, anti-app reversing, and payment security of our global Dasher ecosystem\n\nExecute rigorous cross-brand AI enabled vulnerability discovery, multi-level harnesses and automated remediation to protect the company against Mythos-era equipped adversaries.\n\nMentor and coach earlier career engineers, setting and enforcing exceptional standards for Operational Excellence and Software Engineering.\n\nWe’re excited about you because…\n\n10+ years of experience as a Security Product Engineer at an Internet scale organization of demonstrated technical leadership building outcomes at global scale.\n\nMaster’s degree in Computer Science, Security Engineering, a related field or equivalent work experience.\n\nDemonstrated technical leadership in Ai Security, Account Security, Product Security Engineering across Business to Consumer, Business to Business, and Business to Vendor security controls.\n\nDemonstrated builder in one or more object oriented languages (e.g. Go, Java) designing technical Security Engineering controls and processes to meet business and regulatory requirements.\n\nDemonstrated technical leadership in designing scalable, AI enabled and ergonomic Security Review threat modeling.\n\nHands-on experience securing large scale consumer application ecosystems that handle millions of transactions per day.\n\nDemonstrated builder in one or more object oriented languages (e.g. Go, Java) designing technical Security Engineering controls and processes to meet business and regulatory requirements.\n\nExceptional problem solving of complex, systemic issues that require audacious thinking, rigor and creativity.\n\nExceptional analytical and investigative abilities with hands-on experience leading root cause analysis for security incidents and driving long term roadmaps to remediate.\n\nExceptional verbal and written communication skills - you will confidently shape and lead the Security Product Engineering within your assigned AI Security domain across core engineering and product teams to security preserving control outcomes.\n\nCompensation\n\nThe successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee’s work location. Ranges are market-dependent and may be modified in the future.\n\nIn addition to base salary, the compensation for this role…",
+      "salary": "USD 159,800–235,000",
+      "source": "Himalayas",
+      "publishedAt": "2026-11-23T16:49:49+00:00",
+      "url": "https://himalayas.app/companies/doordash/jobs/staff-security-engineer-proactive-security-dasher?utm_source=api"
+    },
+    {
+      "id": "803979c7363f84fe",
+      "title": "Senior Security Engineer, Infrastructure Security Engineering - DGX Cloud",
+      "company": "NVIDIA",
+      "location": "Canada",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++",
+        "Kubernetes",
+        "ISO 27001 / SOC 2",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Automated Policy Enforcement: Shift security \"left\" by developing Infrastructure as Code and Policy as Code to automate security enforcement and compliance at the speed of cloud-scale deployment.",
+        "Threat Modeling & System Design: Conduct deep-dive threat models on complex distributed systems and the DGX Cloud stack, identifying architectural gaps in security and engineering the solutions to close them.",
+        "Production-Grade Coding: A strong software engineering background with the ability to write clean, maintainable, and well-tested code. You should be comfortable building and maintaining production service at scale.",
+        "HPC/AI Security: Experience securing high-performance computing environments, RDMA-based networks, or GPU-specific security challenges.",
+        "Cloud-Native Identity: Expertise in workload identity frameworks (e.g., SPIFFE/SPIRE) and hardware-root-of-trust (TPM/HSM) integration.",
+        "Open Source Impact: Notable contributions to security-focused open-source projects or a track record of engineering-focused security research. How have you represented and helped advance the industry?"
+      ],
+      "qualifications": [
+        "Infrastructure Engineering: Experience (typically 8+ years) in SRE, Software Engineering, and Infrastructure Security. You focus on building systemic solutions rather than performing manual operations or \"tool administration.\"",
+        "Distributed Systems Expertise: Understanding of cloud-native architecture, container orchestration (Kubernetes), and the security challenges inherent in high-throughput, low-latency environments.",
+        "Security Product Integration: Proven track record of taking complex security products (AuthN/AuthZ, Vaulting, Scanning, IDS) and integrating them into an automated infrastructure via APIs and custom glue-code.",
+        "Linux Internals: Strong hands-on experience with Linux systems security, including kernel-level primitives (eBPF, AppArmor, or SELinux).",
+        "Foundation: Bachelor’s degree in Computer Science, Engineering, or a related technical field (or equivalent experience)."
+      ],
+      "summary": "NVIDIA DGX Cloud is the AI supercomputing-as-a-service substrate designed to power the next generation of AI and industrial-scale breakthroughs. As a Security Engineer within our Infrastructure Security Engineering organization, you will not just help \"secure\" our platform—you will architect and build the…",
+      "description": "NVIDIA DGX Cloud is the AI supercomputing-as-a-service substrate designed to power the next generation of AI and industrial-scale breakthroughs. As a Security Engineer within our Infrastructure Security Engineering organization, you will not just help \"secure\" our platform—you will architect and build the foundational security primitives that protect massive-scale GPU clusters. You will design automated, resilient security systems that help ensure the integrity of our omni-cloud and on-premise AI infrastructure.\n\nWhat You Will Be Doing:\n\nSecurity Engineering: Design, build, and integrate production-grade security services. You will focus on the engineering of security products—transforming third-party and open-source tools into seamless, API-driven components of the DGX Cloud security stack.\n\nAutomated Policy Enforcement: Shift security \"left\" by developing Infrastructure as Code and Policy as Code to automate security enforcement and compliance at the speed of cloud-scale deployment.\n\nOrchestration Security & Guardrails: Architect and implement the security control plane. You will engineer automated guardrails, controllers, and runtime security policies that validate and enforce the integrity of tenant boundaries.\n\nSecurity-as-a-Service Approach: Designing and operating security services as a scalable platform. Building \"self-service\" security primitives (e.g., Identity-as-a-Service, automated secrets management, and real-time scanning APIs) that allow developer teams to move fast.\n\nSecurity Tooling & Lifecycle: Develop internal security frameworks and automated response systems. Responsible for the full software development lifecycle (SDLC) of the security tools, including testing, deployment, and maintenance.\n\nThreat Modeling & System Design: Conduct deep-dive threat models on complex distributed systems and the DGX Cloud stack, identifying architectural gaps in security and engineering the solutions to close them.\n\nMulti-Functional Collaboration: Partner with DGX Cloud platform teams, broader NVIDIA security teams, and product engineering to understand their needs and build paved paths that seamlessly embed security into the CI/CD pipeline and the hardware lifecycle.\n\nWhat We Need to See:\n\nWe are looking for high-caliber engineers with deep spikes of expertise in a few of these areas and the intellectual curiosity to dive into the rest. If your experience aligns with the core of this role—building resilient security systems—and you can show us how, we want to hear from you!\n\nInfrastructure Engineering: Experience (typically 8+ years) in SRE, Software Engineering, and Infrastructure Security. You focus on building systemic solutions rather than performing manual operations or \"tool administration.\"\n\nProduction-Grade Coding: A strong software engineering background with the ability to write clean, maintainable, and well-tested code. You should be comfortable building and maintaining production service at scale.\n\nDistributed Systems Expertise: Understanding of cloud-native architecture, container orchestration (Kubernetes), and the security challenges inherent in high-throughput, low-latency environments.\n\nPlatformizing Security: Transform complex security requirements into consumable internal services. You will focus on the \"Developer Experience\" of security, ensuring that our infrastructure security controls are delivered as robust, API-first platforms that integrate seamlessly with NVIDIA ’s internal engineering workflows.\n\nSecurity Product Integration: Proven track record of taking complex security products (AuthN/AuthZ, Vaulting, Scanning, IDS) and integrating them into an automated infrastructure via APIs and custom glue-code.\n\nLinux Internals: Strong hands-on experience with Linux systems security, including kernel-level primitives (eBPF, AppArmor, or SELinux).\n\nFoundation: Bachelor’s degree in Computer Science, Engineering, or a related technical field (or equivalent experience).\n\nWays To Stand Out from the Crowd:\n\nHPC/AI Security: Experience securing high-performance computing environments, RDMA-based networks, or GPU-specific security challenges.\n\nCloud-Native Identity: Expertise in workload identity frameworks (e.g., SPIFFE/SPIRE) and hardware-root-of-trust (TPM/HSM) integration.\n\nOpen Source Impact: Notable contributions to security-focused open-source projects or a track record of engineering-focused security research. How have you represented and helped advance the industry?\n\nYour base salary will be…",
+      "salary": "CAD 170,000–275,000",
+      "source": "Himalayas",
+      "publishedAt": "2026-11-23T16:39:44+00:00",
+      "url": "https://himalayas.app/companies/nvidia/jobs/senior-security-engineer-infrastructure-security-engineering-dgx-cloud?utm_source=api"
+    },
+    {
+      "id": "a8cecabe27dee924",
+      "title": "Senior People Systems Specialist, Workday Security & Governance - (People Systems, People & Culture)",
+      "company": "Delivery Hero",
+      "location": "Berlin, DE",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "GRC / Security Compliance",
+      "roleGuide": "Manages security risk programs, SOC 2 / ISO 27001 / NIST audits, vendor security reviews, and regulatory governance.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Own and continuously improve Workday security and governance across modules, countries and business areas, setting the standards and processes that keep our environment secure, scalable and compliant.",
+        "Run periodic access reviews, and find and fix excessive access, security risks and control gaps before they become incidents or audit findings.",
+        "Act as the Workday Security SME for internal and external audits, keeping controls, documentation and evidence audit-ready, and own security remediation and release impact assessments.",
+        "Build security reports and dashboards, using Google Apps Script and other automation, that make access and risk insights easy to understand and act on.",
+        "Strong stakeholder management and communication skills, able to simplify complex security models and challenge requirements while balancing security, compliance and business needs.",
+        "An ownership-driven mindset: you spot risks and opportunities on your own and drive scalable improvements."
+      ],
+      "qualifications": [
+        "8+ years of hands-on Workday experience across HCM, security, business processes, reporting and calculated fields.",
+        "Deep expertise in Workday security, including security groups, domains, business process security, intersection security, access controls and least-privilege principles.",
+        "Experience designing and driving security governance: periodic access reviews, risk identification, audit readiness, evidence preparation and sustainable control improvements.",
+        "Strong understanding of Workday integrations, APIs, service accounts and release management, including assessing security and access impacts.",
+        "Hands-on experience with Google Apps Script or similar tools to automate reporting and processes."
+      ],
+      "summary": "As the world’s pioneering local delivery platform, our mission is to deliver an amazing experience, fast, easy, and to your door. We operate in around 65 countries worldwide, powered by tech, designed by people. As one of Europe’s largest tech platforms, headquartered in Berlin, Germany, Delivery Hero has been listed…",
+      "description": "As the world’s pioneering local delivery platform, our mission is to deliver an amazing experience, fast, easy, and to your door. We operate in around 65 countries worldwide, powered by tech, designed by people. As one of Europe’s largest tech platforms, headquartered in Berlin, Germany, Delivery Hero has been listed on the Frankfurt Stock Exchange since 2017 and is part of the MDAX stock market index. We push hard, learn quickly and stay human along the way. It’s this wonderful mix of high performance and real community that makes Delivery Hero a place where ambition and belonging grow side by side. If you’re curious, collaborative and ready to dive deep into meaningful work, you’ll fit right in.\n\nBig systems. Exciting challenges. Real impact. As a Senior People Systems Specialist, you’ll own the security and governance of the Workday landscape that our people and processes run on globally. You’ll decide who can access what, keep us audit-ready, and turn complex security concepts into practical, scalable solutions.\n\nYou’ll join our 30+ strong People Technology (Workday) team, working across functional, integrations and AI teams. You’ll collaborate closely with product teams and CoEs covering Talent Acquisition, Talent, Total Rewards, People Operations Excellence and Data to build secure, scalable solutions for the whole organisation.\n\nJoin the team that champions the employee experience at Delivery Hero. As part of the People & Culture Team, you’ll help attract, develop, and retain top talent, creating a workplace where people feel valued, supported, and empowered to grow. With each initiative you support, you’ll be building a positive culture that fuels innovation, teamwork, and a sense of belonging across our global organization.\n\nOwn and continuously improve Workday security and governance across modules, countries and business areas, setting the standards and processes that keep our environment secure, scalable and compliant.\n\nDesign, configure and maintain Workday security, including roles, security groups, domains, business process security and intersection security, applying least-privilege principles and challenging access requests that aren’t justified.\n\nRun periodic access reviews, and find and fix excessive access, security risks and control gaps before they become incidents or audit findings.\n\nAct as the Workday Security SME for internal and external audits, keeping controls, documentation and evidence audit-ready, and own security remediation and release impact assessments.\n\nPartner with Workday functional and technical teams, the Integrations team, HR, Information Security, Audit and Compliance to design secure solutions that use Workday’s out-of-the-box capabilities, and set best practices for integrations, APIs and service accounts, with hands-on remediation where needed.\n\nBuild security reports and dashboards, using Google Apps Script and other automation, that make access and risk insights easy to understand and act on.\n\n8+ years of hands-on Workday experience across HCM, security, business processes, reporting and calculated fields.\n\nDeep expertise in Workday security, including security groups, domains, business process security, intersection security, access controls and least-privilege principles.\n\nExperience designing and driving security governance: periodic access reviews, risk identification, audit readiness, evidence preparation and sustainable control improvements.\n\nStrong understanding of Workday integrations, APIs, service accounts and release management, including assessing security and access impacts.\n\nStrong stakeholder management and communication skills, able to simplify complex security models and challenge requirements while balancing security, compliance and business needs.\n\nAn ownership-driven mindset: you spot risks and opportunities on your own and drive scalable improvements.\n\nNice to have\n\nHands-on experience with Google Apps Script or similar tools to automate reporting and processes.\n\nExperience building or remediating Workday integrations yourself.\n\nExperience supporting security and access controls across multiple countries in a global Workday environment.\n\nEnsuring you and all our Heroes are looked after, happy, and healthy is always on the menu. Because if you’re in good shape, then we’re in good shape.\n\nMake the most of our  hybrid working model  and join the team for face-to-face connection and collaboration in our beautiful Berlin campus 2 days a week\n\nWe offer…",
+      "salary": "",
+      "source": "Delivery Hero (Talabat) (SmartRecruiters)",
+      "publishedAt": "2026-11-23T16:31:03.582000+00:00",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000163269515-senior-people-systems-specialist-workday-security-governance-people-systems-people-culture-"
+    },
+    {
+      "id": "226574740939c9db",
+      "title": "Senior Software Engineer (Threat Intelligence), Cloudforce One",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "workMode": "Hybrid",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [],
+      "responsibilities": [
+        "United States: Austin, TX; San Francisco, CA; New York City; Washington D.C.",
+        "This role may require flexibility to be on-call outside of standard working hours to address technical issues as needed.",
+        "Design, build, run, and scale distributed tools and services that support both cyber threat disruption and platform abuse efforts.",
+        "Collaborate closely with Threat Intelligence, Trust & Safety, Legal, and Product teams to understand goals and translate complex technical requirements into elegant, scalable solutions.",
+        "Improve system design and architecture to ensure stability, performance, and maintainability of both internal and customer-facing compliance and security services."
+      ],
+      "summary": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and…",
+      "description": "About Us\n\nAt Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n\nAt Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n\nAvailable Locations:\n\nUnited States: Austin, TX; San Francisco, CA; New York City; Washington D.C.\n\nUnited Kingdom: London\n\nAbout the Role\n\nCloudforce One is Cloudflare’s threat operations and research team, responsible for identifying and disrupting cyber threats ranging from sophisticated cyber criminal activity to nation-state sponsored advanced persistent threats (APTs).  Cloudforce One works in close partnership with external organizations and internal Cloudflare teams, continuously developing operational tradecraft and expanding ever-growing sources of threat intelligence to enable expedited threat hunting and remediation.  Members of Cloudforce One are at the helm of leveraging an incredibly vast and varied set of data points that only one of the world’s largest global networks can provide.  The team is able to analyze these unique…",
+      "salary": "",
+      "source": "Cloudflare Careers (Greenhouse)",
+      "publishedAt": "2026-11-23T13:11:36+00:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8397865?gh_jid=8397865",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "469ea7daaf0b3cfa",
+      "title": "Group Product Management, Cloud Security and Shared Capabilities",
+      "company": "Datadog",
+      "location": "Paris, France",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Ensure predictable roadmap execution across direct and partner teams to achieve product roadmap and business goals.",
+        "Manage and grow individual contributor (IC) Product Managers, ensuring they are motivated, delivering high quality work and finding high fulfillment.",
+        "Model and contribute to a culture of learning and collaboration across product management and the broader organization",
+        "Raise the bar of PM leadership through leadership in strategy development, roadmap planning and execution, GTM and overall product-leader responsibilities.",
+        "Passionate about GTM and have demonstrated success in developing GTM programs and achieving GTM targets with counterparts in sales, sales engineering, channels, marketing and customer success.",
+        "Excellent at cross-functional alignment and ensuring all partner organizations are fully aligned and committed to delivering what is needed to achieve roadmap and business goals."
+      ],
+      "qualifications": [
+        "An experienced leader in Product Management with demonstrated experience driving shared platform capabilities in service of multiple products, as well as business growth and customer adoption success.",
+        "A seasoned team leader with experience directly managing product management teams and mentoring talent into sustained high performers.",
+        "Highly customer-centric and a convincing champion of the needs of the customer to deliver a compelling, high value and high quality customer experience across all phases of the customer lifecycle",
+        "Previously an software engineer, security engineer or have demonstrated technical knowledge to be able to discuss technical concepts with customers and engineering counterparts"
+      ],
+      "summary": "About Datadog: We're on a mission to build the best platform in the world to defend the enterprise from code-to-SOC. Used by thousands of companies globally, Datadog security products uniquely leverage Datadog’s unified security and observability platform so Security, DevOps and SRE can collaborate rapidly and…",
+      "description": "About Datadog:\n\nWe're on a mission to build the best platform in the world to defend the enterprise from code-to-SOC. Used by thousands of companies globally, Datadog security products uniquely leverage Datadog’s unified security and observability platform so Security, DevOps and SRE can collaborate rapidly and seamlessly to deliver better detection, prioritization and remediation. Our product and engineering culture values pragmatism, honesty, and simplicity to solve hard problems the right way.\n\n&nbsp;\n\nThe Opportunity:\n\nIn this competitive market, the Group Product Manager (GPM) for Shared Security Platform Capabilities will play a mission-critical role in providing product, strategy and team leadership to grow Datadog’s security market share through differentiation, innovation and compelling customer value enabled through platform capabilities supporting critical security use cases and workflows across the entire Datadog Security product portfolio.\n\n&nbsp;\n\nYou Will:&nbsp;\n\nLead and own product strategy and roadmap for shared security platform capabilities supporting the complete Datadog security portfolio, including the autonomous loop foundations, security graph, common data models, MCP , workflows and unified platform UX.\n\nEnsure predictable roadmap execution across direct and partner teams to achieve product roadmap and business goals.\n\nManage and grow individual contributor (IC) Product Managers, ensuring they are motivated, delivering high quality work and finding high fulfillment.\n\nModel and contribute to a culture of learning and collaboration across product management and the broader organization\n\nRaise the bar of PM leadership through leadership in strategy development, roadmap planning and execution, GTM and overall product-leader responsibilities.\n\n&nbsp;\n\nYou Are:\n\nAn experienced leader in Product Management with demonstrated experience driving shared platform capabilities in service of multiple products, as well as business growth and customer adoption success.\n\nA seasoned team leader with experience directly managing product management teams and mentoring talent into sustained high performers.&nbsp;\n\nPassionate about GTM and have demonstrated success in developing GTM programs and achieving GTM targets with counterparts in sales, sales engineering, channels, marketing and customer success.&nbsp;\n\nExcellent at cross-functional alignment and ensuring all partner organizations are fully aligned and committed to delivering what is needed to achieve roadmap and business goals.\n\nHighly customer-centric and a convincing champion of the needs of the customer to deliver a compelling, high value and high quality customer experience across all phases of the customer lifecycle\n\nPreviously an software engineer, security engineer or have demonstrated technical knowledge to be able to discuss technical concepts with customers and engineering counterparts\n\nA compelling presenter with excellent verbal and written communication skills with a proven track record of presenting and defending your ideas to executive, technical and non-technical audiences, as well as external audiences including industry analysts.\n\nHighly data-driven with an advanced analytical aptitude that can draw critical insights through synthesizing market, competitive, usage, pipeline and other data sources.\n\n&nbsp;\n\nWhy You Should Apply:&nbsp;\n\nNew hire stock equity (RSUs) and employee stock purchase plan (ESPP)\n\nContinuous professional development, product training, and career pathing\n\nIntra-departmental mentor and buddy program for in-house networking\n\nAn inclusive company culture, ability to join our Community Guilds\n\nAccess to Inclusion Talks, our Internal panel discussions\n\nFree, global Spring Health benefits for employees and dependents age 6+\n\nCompetitive global benefits\n\n#LI-Hybrid\n\nAbout Datadog:&nbsp;\n\nDatadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center.\n\nEqual Opportunity at Datadog:\n\nDatadog is proud to offer equal employment opportunity to…",
+      "salary": "",
+      "source": "Datadog (Greenhouse)",
+      "publishedAt": "2026-11-23T12:29:17+00:00",
+      "url": "https://careers.datadoghq.com/detail/8405975/?gh_jid=8405975"
+    },
+    {
+      "id": "b65d25a244fb26f3",
+      "title": "Staff/Sr.Staff Engineer,Mac/LinuxOS- Endpoint Client",
+      "company": "Netskope",
+      "location": "Bengaluru, Karnataka, India",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Working with a group of brilliant engineers to build MAC OS client security endpoint agent technologies that enable a holistic data security solution.",
+        "Writing multi-threaded/multi-platform code in C++ using the latest software development techniques.",
+        "Understanding requirement specs, researching/finding appropriate solutions, designing/implementing the feature with high quality ensuring reliability, sustainability, scalability, and observability.",
+        "Working with Product Management to understand requirements.",
+        "Writing and executing dev unit test routines for your modules.",
+        "Working with QA to help them better test our product."
+      ],
+      "qualifications": [
+        "10+ years of work experience in the areas of endpoint, network or cloud security solutions product development.",
+        "Expertise in data structures and algorithms.",
+        "Experience developing software on macOS/Linux",
+        "Knowledge of cryptography techniques",
+        "Experience with writing multi-platform code"
+      ],
+      "summary": "Join the Future of Security at Netskope Netskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero…",
+      "description": "Join the Future of Security at Netskope\n\nNetskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs.\n\nAt Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers innovation, and success is both personal and organizational. We embrace differences in gender, ethnicity, beliefs, ability, and identity, creating an environment where every voice is heard and respected. We empower our employees to bring their authentic selves to work, grow their careers through continuous education and mentorship, and lead with transparency and curiosity. Join a team where you belong, where you are encouraged to be an entrepreneur, and where together, we continue to redefine the landscape of security.\n\nVisit Careers at Netskope to learn more. Follow us on  LinkedIn and  Instagram .\n\nAbout the role\n\nPlease note, this team is hiring across all levels and candidates are individually assessed and appropriately leveled based upon their skills and experience.\n\nThe client team creates and enhances the client software that runs on Windows, Mac, Linux, iOS, Android, or other operating systems. Easy to use, light-weight, and deployed to perform at a high throughput, Netskope Client steers user traffic through Netskope’s enterprise security products (Secure Web Gateway (SWG), Cloud Access Security Broker (CASB), Zero Trust Network Access (ZTNA), Cloud Firewall (CFW), Endpoint DLP) enabling holistic data protection and facilitating SASE deployments. Netskope Client’s centralized configuration, deployment, support, and troubleshooting delivers comprehensive security and control across the borderless modern threat landscape.\n\nWhat’s in it for you\n\nAs a Staff Engineer in the Client team, you will be responsible for designing, implementing, and enhancing client software for Netskope Cloud Security solutions, and solving some of the most challenging cloud access & data security problems for enterprise customers.\n\nWhat you will be doing\n\nWorking with a group of brilliant engineers to build MAC OS client security endpoint agent technologies that enable a holistic data security solution.\n\nWriting multi-threaded/multi-platform code in C++ using the latest software development techniques.\n\nUnderstanding requirement specs, researching/finding appropriate solutions, designing/implementing the feature with high quality ensuring reliability, sustainability, scalability, and observability.\n\nWorking with Product Management to understand requirements.\n\nWriting and executing dev unit test routines for your modules.\n\nWorking with QA to help them better test our product.\n\nRequired skills and experience\n\n10+ years of work experience in the areas of endpoint, network or cloud security solutions product development.\n\nStrong programming skills with C++\n\nExpertise in data structures and algorithms.\n\nDeep Understanding of TCP/IP Networking Protocols\n\nDeep understanding of macOS internals/ Linux OS Internals\n\nExperience developing software on macOS/Linux\n\nKnowledge of cryptography techniques\n\nExperience with writing multi-platform code\n\nFamiliarity with web data formats like JSON, XML, MIME, etc.\n\nKnowledge of CI/CD tools such as Jenkins.\n\nStrong verbal and written communication skills. Able to communicate in an open, transparent and consistent manner with team and co-workers.\n\nEducation\n\nBS Computer Science required, MS Computer Science strongly preferred\n\n#LI-AB1\n\nNetskope is committed to implementing equal employment opportunities for all employees and applicants for employment. Netskope does not discriminate in employment opportunities or practices based on religion, race, color, sex, marital or veteran statues, age, national origin, ancestry, physical or mental disability, medical condition, sexual orientation, gender identity/expression, genetic information, pregnancy (including childbirth, lactation and related medical conditions), or any other characteristic protected by the laws or regulations of any jurisdiction in which we operate.\n\nNetskope respects your privacy and is committed to protecting the personal information you share with us, please refer to  Netskope's Privacy Policy  for more…",
+      "salary": "",
+      "source": "Netskope (Greenhouse)",
+      "publishedAt": "2026-11-23T05:56:23+00:00",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8070841"
+    }
+  ]
+}

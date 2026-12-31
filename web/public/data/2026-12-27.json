@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 1,
+    "criticalCount": 0,
+    "cveCount": 0,
+    "topCves": [],
+    "topTags": [
+      [
+        "patch",
+        1
+      ]
+    ],
+    "sources": [
+      "SANS ISC Diary"
+    ],
+    "highlights": [
+      {
+        "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+        "source": "SANS ISC Diary",
+        "url": "https://isc.sans.edu/diary/rss/33656",
+        "severity": "medium"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "a92b9aedac3d6773",
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-27T09:37:43+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+      "cves": [],
+      "tags": [
+        "patch"
+      ],
+      "severity": "medium"
+    }
+  ]
+}

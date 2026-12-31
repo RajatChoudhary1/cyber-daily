@@ -1,0 +1,95 @@
+{
+  "greenhouse": [
+    { "name": "Huntress", "token": "huntress" },
+    { "name": "Cloudflare", "token": "cloudflare" },
+    { "name": "Datadog", "token": "datadog" },
+    { "name": "Elastic", "token": "elastic" },
+    { "name": "Zscaler", "token": "zscaler" },
+    { "name": "Okta", "token": "okta" },
+    { "name": "Anthropic", "token": "anthropic" },
+    { "name": "Rubrik", "token": "rubrik" },
+    { "name": "Netskope", "token": "netskope" },
+    { "name": "Tailscale", "token": "tailscale" },
+    { "name": "Bugcrowd", "token": "bugcrowd" },
+    { "name": "Expel", "token": "expel" },
+    { "name": "Recorded Future", "token": "recordedfuture" },
+    { "name": "Dragos", "token": "dragos" },
+    { "name": "Cribl", "token": "cribl" },
+    { "name": "Wiz", "token": "wizinc" },
+    { "name": "Tines", "token": "tines" },
+    { "name": "Careem", "token": "careem" },
+    { "name": "Razorpay", "token": "razorpaysoftwareprivatelimited" },
+    { "name": "Bybit", "token": "bybit" },
+    { "name": "Black Duck", "token": "blackduck" }
+  ],
+  "ashby": [
+    { "name": "OpenAI", "token": "openai" },
+    { "name": "Vanta", "token": "vanta" },
+    { "name": "Semgrep", "token": "semgrep" },
+    { "name": "1Password", "token": "1password" },
+    { "name": "Drata", "token": "drata" },
+    { "name": "Orca Security", "token": "orca" },
+    { "name": "Snyk", "token": "snyk" },
+    { "name": "Cohere", "token": "cohere" },
+    { "name": "Sardine", "token": "sardine" }
+  ],
+  "lever": [
+    { "name": "Palantir", "token": "palantir" },
+    { "name": "Crypto.com", "token": "crypto" }
+  ],
+  "smartrecruiters": [
+    { "name": "Bosch Group", "token": "BoschGroup", "query": "security" },
+    { "name": "Ghobash Group (CNS UAE)", "token": "GhobashGroup", "query": "" },
+    { "name": "Delivery Hero (Talabat)", "token": "DeliveryHero", "query": "security" },
+    { "name": "Sutherland", "token": "Sutherland", "query": "security" },
+    { "name": "Check Point", "token": "CheckPointSoftwareTechnologies", "query": "" },
+    { "name": "Sicuro Group (Dubai GSOC)", "token": "SicuroGroup", "query": "" }
+  ],
+  "apis": [
+    {
+      "name": "Remotive Security",
+      "type": "remotive",
+      "url": "https://remotive.com/api/remote-jobs?search=security"
+    },
+    {
+      "name": "Remotive Cyber",
+      "type": "remotive",
+      "url": "https://remotive.com/api/remote-jobs?search=cyber"
+    },
+    {
+      "name": "RemoteOK",
+      "type": "remoteok",
+      "url": "https://remoteok.com/api"
+    },
+    {
+      "name": "Arbeitnow EU",
+      "type": "arbeitnow",
+      "url": "https://www.arbeitnow.com/api/job-board-api"
+    },
+    {
+      "name": "Arbeitnow UK",
+      "type": "arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/api/job-board-api"
+    },
+    {
+      "name": "Himalayas Cybersecurity",
+      "type": "himalayas",
+      "url": "https://himalayas.app/jobs/api/search?q=cybersecurity"
+    },
+    {
+      "name": "Himalayas Security Engineer",
+      "type": "himalayas",
+      "url": "https://himalayas.app/jobs/api/search?q=security+engineer"
+    },
+    {
+      "name": "Jobicy Security",
+      "type": "jobicy",
+      "url": "https://jobicy.com/api/v2/remote-jobs?count=50&tag=security"
+    },
+    {
+      "name": "We Work Remotely RSS",
+      "type": "wwr_rss",
+      "url": "https://weworkremotely.com/remote-jobs.rss"
+    }
+  ]
+}

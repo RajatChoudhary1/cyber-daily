@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 18,
+    "criticalCount": 1,
+    "cveCount": 3,
+    "topCves": [
+      "CVE-2026-97631",
+      "CVE-2026-125812",
+      "CVE-2026-61500"
+    ],
+    "topTags": [
+      [
+        "vulnerability",
+        6
+      ],
+      [
+        "patch",
+        5
+      ],
+      [
+        "malware",
+        3
+      ],
+      [
+        "ai-security",
+        3
+      ],
+      [
+        "cloud",
+        2
+      ],
+      [
+        "breach",
+        2
+      ],
+      [
+        "supply-chain",
+        1
+      ],
+      [
+        "phishing",
+        1
+      ]
+    ],
+    "sources": [
+      "Dark Reading",
+      "SANS ISC Diary",
+      "The Hacker News"
+    ],
+    "highlights": [
+      {
+        "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+        "severity": "critical"
+      },
+      {
+        "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+        "severity": "high"
+      },
+      {
+        "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+        "severity": "high"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "3b27b0de8c142ac0",
+      "title": "Canada Spots AI Threats to Government Networks",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-01T21:33:10+00:00",
+      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "f513367d418b4634",
+      "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-01T21:09:18+00:00",
+      "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "summary": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "c703e7c4e607a050",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T16:50:26+00:00",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "malware",
+        "patch"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "8fa00f315dca2190",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T16:31:45+00:00",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before…",
+      "cves": [
+        "CVE-2026-97631"
+      ],
+      "tags": [
+        "vulnerability",
+        "ai-security"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "64c0dc4f74a394a4",
+      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-01T15:42:30+00:00",
+      "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+      "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "a1aca16857ec81b8",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T15:40:23+00:00",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud",
+        "ai-security",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "5afb0e976e6843f0",
+      "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-01T13:13:06+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33564",
+      "summary": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series of diaries throughout December, in addition to the usual diaries dealing with various aspects of cyber security. In these short articles, a…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "b852217eb127e542",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T12:36:27+00:00",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's…",
+      "cves": [],
+      "tags": [
+        "malware",
+        "supply-chain"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "df5b3d4ba44f30e3",
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T11:33:30+00:00",
+      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "956b0d2e2aecd3cf",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T10:23:27+00:00",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested…",
+      "cves": [],
+      "tags": [
+        "breach"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "cab8c362c90d91f6",
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T09:37:01+00:00",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing…",
+      "cves": [],
+      "tags": [
+        "malware",
+        "phishing"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "60f5397ddda86f7e",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T07:38:25+00:00",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "32213a0307af4ca8",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T06:26:48+00:00",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on…",
+      "cves": [],
+      "tags": [
+        "breach"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "403dd4f2ca743033",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T06:20:22+00:00",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the…",
+      "cves": [
+        "CVE-2026-125812"
+      ],
+      "tags": [
+        "vulnerability",
+        "apt",
+        "patch"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "667033c327404be6",
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T05:27:31+00:00",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in…",
+      "cves": [],
+      "tags": [
+        "ai-security",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "f8ae97dd429d302f",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T05:10:24+00:00",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak…",
+      "cves": [
+        "CVE-2026-61500"
+      ],
+      "tags": [
+        "vulnerability",
+        "cloud",
+        "cisa-kev"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "5f77d822e913974c",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-01T02:29:47+00:00",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "3e226e3a7cc1c4bf",
+      "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-01T02:00:02+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33560",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    }
+  ]
+}

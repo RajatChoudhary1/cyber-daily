@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-26",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 1,
+    "criticalCount": 0,
+    "cveCount": 0,
+    "topCves": [],
+    "topTags": [
+      [
+        "apt",
+        1
+      ]
+    ],
+    "sources": [
+      "Dark Reading"
+    ],
+    "highlights": [
+      {
+        "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
+        "source": "Dark Reading",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
+        "severity": "medium"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "9bbd9ec06777c5b8",
+      "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
+      "summary": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
+      "cves": [],
+      "tags": [
+        "apt"
+      ],
+      "severity": "medium"
+    }
+  ]
+}

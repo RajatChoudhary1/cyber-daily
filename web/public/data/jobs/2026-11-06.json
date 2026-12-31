@@ -1,0 +1,357 @@
+{
+  "date": "2026-11-06",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 6,
+    "remoteCount": 2,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 2,
+      "edr": 0,
+      "others": 4
+    },
+    "countsByRegion": {
+      "India": 1,
+      "Dubai / UAE": 0,
+      "Europe": 2,
+      "Outside / Global": 3
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        2
+      ],
+      [
+        "Threat Intelligence Analyst",
+        1
+      ],
+      [
+        "Offensive Security / Pentester",
+        1
+      ],
+      [
+        "Cybersecurity Engineer",
+        1
+      ],
+      [
+        "IAM / Zero Trust Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        5
+      ],
+      [
+        "IAM / Zero Trust",
+        3
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "MITRE ATT&CK",
+        1
+      ],
+      [
+        "Sigma/YARA",
+        1
+      ],
+      [
+        "Malware Analysis",
+        1
+      ],
+      [
+        "LLM / GenAI",
+        1
+      ],
+      [
+        "AI Red Teaming",
+        1
+      ],
+      [
+        "Penetration Testing",
+        1
+      ],
+      [
+        "Linux / Kernel",
+        1
+      ],
+      [
+        "DFIR",
+        1
+      ],
+      [
+        "Azure",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Recorded Future",
+        2
+      ],
+      [
+        "Dragos",
+        1
+      ],
+      [
+        "Anthropic",
+        1
+      ],
+      [
+        "Zscaler",
+        1
+      ],
+      [
+        "Tailscale",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic Careers (Greenhouse)",
+      "Dragos (Greenhouse)",
+      "Recorded Future (Greenhouse)",
+      "Tailscale (Greenhouse)",
+      "Zscaler Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "4af7d1535c56311c",
+      "title": "Threat Intelligence Analyst",
+      "company": "Recorded Future",
+      "location": "London, England, UK",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "MITRE ATT&CK",
+        "Sigma/YARA",
+        "Malware Analysis",
+        "LLM / GenAI",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Conduct proactive hunting for threat actors by establishing methods to identify, signature, and validate malicious infrastructure;",
+        "Conduct technical research into nation-state and cybercriminal threat actors, dissecting their tools and TTPs to produce high-impact finished intelligence for clients and the Recorded Future public blog;",
+        "Represent Insikt Group as a subject matter expert through customer briefings, media engagements, and public research dissemination, focusing on malicious infrastructure and regional threat landscapes;",
+        "Collaborate with geopolitical and regional analysis teams to support cross-functional research",
+        "Stay up to date on evolving Threat Actor tradecraft and the global malware landscape by monitoring technical publications, blogs, and trusted sharing communities.",
+        "A passion for threat hunting and threat intelligence."
+      ],
+      "qualifications": [
+        "Mentor and guide analysts within the team, fostering a culture of knowledge sharing, skill development, and professional growth, ensuring the team's collective expertise is continually advancing.",
+        "Demonstrable experience conducting technical threat analysis and research",
+        "Demonstrable experience with structured analytical techniques, the intelligence cycle, and intelligence writing techniques and methodologies",
+        "Experience working directly with customers, with strong written and verbal communication skills to clearly convey complex technical and non-technical concepts",
+        "Practical experience using common threat intelligence analysis models such as MITRE ATT&CK, the Diamond Model, and the Cyber Kill Chain"
+      ],
+      "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Threat Intelligence Analyst: Threat Research & Analysis (TR&A), Insikt Group, Recorded Future This role requires working from the Recorded Future office in…",
+      "description": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company!\n\nThreat Intelligence Analyst: Threat Research & Analysis (TR&A), Insikt Group, Recorded Future\n\nThis role requires working from the Recorded Future office in London, England, UK at least 3 days per week\n\nThis Role: Recorded Future's Insikt Group is seeking a Threat Intelligence Analyst to join our Threat Research & Analysis (TR&A) team, focusing on tracking nation-state and cybercriminal threat actors and the emerging cyber threats that matter most to our clients. TR&A is a distributed team of experienced analysts monitoring, reporting on, and writing detections for state-sponsored and financially motivated threat actors.\n\nThis role involves both proactive monitoring and in-depth research into threat actor infrastructure, tools, and TTPs, as well as producing high-impact, actionable finished intelligence and detections. You will track new and evolving nation-state and cyber threats as they emerge, adapting focus as the threat landscape and our clients' priorities shift.\n\nWhat You’ll Do:\n\nConduct proactive hunting for threat actors by establishing methods to identify, signature, and validate malicious infrastructure;\n\nConduct technical research into nation-state and cybercriminal threat actors, dissecting their tools and TTPs to produce high-impact finished intelligence for clients and the Recorded Future public blog;\n\nRepresent Insikt Group as a subject matter expert through customer briefings, media engagements, and public research dissemination, focusing on malicious infrastructure and regional threat landscapes;\n\nCollaborate with geopolitical and regional analysis teams to support cross-functional research\n\nMentor and guide analysts within the team, fostering a culture of knowledge sharing, skill development, and professional growth, ensuring the team's collective expertise is continually advancing.\n\nContinuously improve and optimize threat intelligence processes, tools, and methodologies to enhance the team's ability to detect and respond to emerging threats, and proactively identify opportunities for automation and efficiency gains.\n\nStay up to date on evolving Threat Actor tradecraft and the global malware landscape by monitoring technical publications, blogs, and trusted sharing communities.\n\nWhat You’ll Bring:\n\nA passion for threat hunting and threat intelligence.\n\nDemonstrative understanding of malicious infrastructure detection to include C2s, botnets, etc., in the context of cybersecurity, pivoting, network defense, and business risk.\n\nAbility to leverage AI/LLMs to automate \"busy work\" and accelerate workflows while maintaining the rigorous human-in-the-loop required to ensure high-fidelity, verified intelligence.\n\nDemonstrable experience conducting technical threat analysis and research\n\nDemonstrable experience with structured analytical techniques, the intelligence cycle, and intelligence writing techniques and methodologies\n\nFluency in common CTI research and data analysis platforms/tools such as the Elastic Stack (ElasticSearch, Kibana), Maltego, Modat, Shodan, Censys, DomainTools, or other similar tools/datasets\n\nIn-depth understanding of TCP/IP and other networking protocols and network traffic analysis techniques\n\nExperience working directly with customers, with strong written and verbal communication skills to clearly convey complex technical and non-technical concepts\n\nPractical experience using common threat intelligence analysis models such as MITRE ATT&CK, the Diamond Model, and the Cyber Kill Chain\n\nExcellent interpersonal and teamwork skills; ability to work with globally distributed team members\n\n2+ years of experience in Information Security and/or Threat Intelligence\n\nAbility to work from the Recorded Future office in London at least 3 days per week\n\nPreferred Qualifications:\n\nProficiency in a foreign language (Mandarin highly preferred; Arabic, Turkish or Persian/Farsi somewhat preferred) to support regional-specific research;\n\nMA/MS or equivalent experience in Computer Science, Computer Engineering, Information Security, or a related field\n\nScripting capabilities (Python preferred)\n\nExperience writing network and/or endpoint signature detections using Suricata, Snort, YARA, SIGMA, etc.\n\nExperience with business risk analysis / communicating business risks to executives\n\n#LI-Hybrid\n\nWhy should you join Recorded Future?\n\nRecorded…",
+      "salary": "",
+      "source": "Recorded Future (Greenhouse)",
+      "publishedAt": "2026-11-06T19:46:16+00:00",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8917968002"
+    },
+    {
+      "id": "e8000e7887c5920b",
+      "title": "Senior Threat Intelligence Analyst",
+      "company": "Recorded Future",
+      "location": "Remote - USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Threat Intelligence Analyst",
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Research, track, and author finished intelligence reports on cybercriminal threat actors, malicious tools and services, source types, Tactics, Techniques, and Procedures (TTPs), campaigns, and other cybercriminal-related topics.",
+        "Drive sourcing, collecting, and curating new data into the Recorded Future Intelligence Cloud, using AI-assisted triage to cut through volume faster than manual review.",
+        "Create and maintain access to underground sources and personas to achieve net-new intelligence.",
+        "Contribute ideas for new automations or AI-assisted workflows to improve the speed and consistency of the team's production process, and share lessons learned/best practices broadly.",
+        "Fluency or professional proficiency in Russian",
+        "Be able to document and cogently explain to customers research findings. Be comfortable and confident in presenting research findings to customers and at conferences."
+      ],
+      "qualifications": [
+        "Strong knowledge and experience with analytic tradecraft, the intelligence cycle, open-source intelligence gathering techniques, and strong intelligence writing skills, techniques, and methodologies.",
+        "3+ years of professional experience in roles in cyber intelligence, cybersecurity more broadly, cyber and cybercriminal investigations, or other related disciplines.",
+        "Advanced knowledge of operational security (OPSEC) procedure and practices.",
+        "Demonstrated experience operating on dark web sources (forums, marketplaces, and shops) and mediums of communication.",
+        "Experience in engaging with cybercriminals and participating in covert operations in handling sensitive information."
+      ],
+      "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Senior Threat Intelligence Analyst, Advanced Cybercrime and Engagements Team, Insikt Group, Recorded Future Location: Remote USA (Preference for Boston, MA or…",
+      "description": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company!\n\nSenior Threat Intelligence Analyst, Advanced Cybercrime and Engagements Team, Insikt Group, Recorded Future\n\nLocation: Remote USA (Preference for Boston, MA or Washington, DC)\n\nThe Role:  You will research and analyze criminal activity on dark web/underground platforms, such as forums, shops, marketplaces, and secure communication channels, to identify cybercrime trends and threat actors. You will also help identify sources, maintain persistence on those sources, and interact with threat actors to obtain information not publicly available. You will be engaged in proactive research, with the flexibility to respond to requests from Recorded Future colleagues and customers related to cybercriminal activities. You will use open-source intelligence (OSINT), internal tools such as the Recorded Future Intelligence Operations Platform, and artificial intelligence (AI) to inform customers and internal stakeholders about the latest cybercriminal threat activities and trends, ensuring timely, actionable insights.\n\nWho You'll Work With: The Advanced Cybercrime and Engagement team is a group of subject matter experts specializing in identifying, tracking, and mitigating cybercriminal threat actors and their activities. The team supports a variety of Recorded Future products, teams, services, and initiatives for both internal stakeholders and customers. You will also cross-collaborate with other Insikt Group teams on research projects and some customer requests.\n\nWhat You'll Do:\n\nResearch, track, and author finished intelligence reports on cybercriminal threat actors, malicious tools and services, source types, Tactics, Techniques, and Procedures (TTPs), campaigns, and other cybercriminal-related topics.\n\nIdentify, propose, and publish proactive Analyst Notes and reports on new and emerging threats, cybercriminal activities, and campaigns, specifically on dark web threat actors, money laundering operations, hacktivists, and threat groups associated with different types of cybercriminality for customer and public consumption.\n\nDrive sourcing, collecting, and curating new data into the Recorded Future Intelligence Cloud, using AI-assisted triage to cut through volume faster than manual review.\n\nCreate and maintain access to underground sources and personas to achieve net-new intelligence.\n\nContribute ideas for new automations or AI-assisted workflows to improve the speed and consistency of the team's production process, and share lessons learned/best practices broadly.\n\nWhat You'll Bring (Required Qualifications):\n\nFluency or professional proficiency in Russian\n\nStrong knowledge and experience with analytic tradecraft, the intelligence cycle, open-source intelligence gathering techniques, and strong intelligence writing skills, techniques, and methodologies.\n\nBe able to document and cogently explain to customers research findings. Be comfortable and confident in presenting research findings to customers and at conferences.\n\n3+ years of professional experience in roles in cyber intelligence, cybersecurity more broadly, cyber and cybercriminal investigations, or other related disciplines.\n\nAdvanced knowledge of operational security (OPSEC) procedure and practices.\n\nDemonstrated experience operating on dark web sources (forums, marketplaces, and shops) and mediums of communication.\n\nExperience in engaging with cybercriminals and participating in covert operations in handling sensitive information.\n\nKnowledge of the structure and trends within the cybercriminal economy and landscape in different/specific regions: common communications vectors, source locations, operational security considerations, and more.\n\nExperience with handling, transacting in, and tracing cryptocurrencies.\n\nKnowledge of and ability to conduct blockchain and cryptocurrency investigations.\n\nKnowledge of money laundering, fraud, and current cybercrime TTPs.\n\nAbility to work collaboratively with others in a globally distributed environment.\n\nRegular, hands-on use of AI tools such as Claude or ChatGPT in your own research and writing, and the instinct to reach for them to speed up or automate a task.\n\nAbility to write clear, specific AI prompts and iterate as needed, and to fact-check and edit AI output for validity and objectivity.\n\nPreferred Qualifications:\n\nBA/BS or MA/MS degree or equivalent experience in…",
+      "salary": "",
+      "source": "Recorded Future (Greenhouse)",
+      "publishedAt": "2026-11-06T19:31:11+00:00",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8917956002"
+    },
+    {
+      "id": "de5c996645d17551",
+      "title": "Principal Penetration Tester",
+      "company": "Dragos",
+      "location": "United Kingdom",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Offensive Security / Pentester",
+      "roleGuide": "Simulates real-world attackers via penetration testing, red teaming, and exploit chaining to uncover security gaps.",
+      "skills": [
+        "Rust/C++",
+        "AI Red Teaming",
+        "Penetration Testing",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Represent Dragos as an industry thought leader through original research, top-tier conference presentations, whitepapers, and public engagements that advance OT security with unique insights and innovation.",
+        "Mentor engineering, threat intelligence, and consulting teams across functions, cultivating future leaders and a culture of continuous learning, technical curiosity, and mission-driven execution.",
+        "Deep understanding of OT-specific architectures and services, including DCS, historians, SCADA networks, transmission/distribution management, AMI, related communication protocols, and other control systems.",
+        "Strong report-writing and presentation skills, with the ability to communicate findings clearly to both technical and non-technical audiences.",
+        "Ability to work independently in a remote environment and coordinate across distributed teams, with willingness to travel up to 30-40% (domestic and international) to support customer engagements."
+      ],
+      "qualifications": [
+        "Extensive knowledge of OT cyber threats, attack paths, exploits, and adversary TTPs.",
+        "Hands-on experience with offensive security tooling such as Metasploit, Nmap, Kali Linux, Cobalt Strike, Burp Suite, common LOTL toolsets, and C2 frameworks.",
+        "Advanced experience with networking components (routers, switches, load balancers, firewalls), plus the ability to analyze network traffic and host data in a cybersecurity context."
+      ],
+      "summary": "About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those…",
+      "description": "About the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately  at risk.  We are the global leader in  xOT  cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand  what is  at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place.\n\nAbout the Role :\n\nOur Professional Services Team is seeking Associate Principal OT Penetration Tester who will provide technical leadership across vulnerability assessments, penetration testing, and adversary emulation activities supporting customer services engagements. You will shape engagement strategy and uncover real‑world attack paths across ICS/OT networks through hands‑on exploitation and deep technical analysis, working closely with customers across critical infrastructure sectors such as oil and gas, electric, water treatment, and manufacturing. You will also translate findings into clear, actionable remediation guidance, influencing detection and platform development. You will mentor team members and be an advisor and representative of Dragos within the broader OT security community.\n\nResponsibilities :\n\nServe as primary technical lead and trusted advisor for Dragos’s most complex, high-impact industrial penetration testing, purple teaming, and vulnerability assessment engagements, shaping engagement direction and aligning deep technical execution with client business goals.\n\nSet the technical bar for OT penetration testing excellence by defining methodologies, assessment frameworks, and red team tactics informed by threat intelligence and adversary emulation. Design and lead offensive campaigns modeled on known and unknown TTPs to uncover complex attack paths across IT/OT boundaries and within industrial environments.\n\nTranslate hands-on findings into strategic R&D priorities, guiding the development of proprietary tools, behavioral analytics, and detection content by identifying gaps in visibility, response, and prevention in customer environments.\n\nEvolve internal playbooks, runbooks, and operating procedures, applying field lessons, threat intelligence, and emerging adversary behaviors to improve the efficiency, scalability, and effectiveness of the penetration testing practice.\n\nEngage executive stakeholders, internally and externally, with strategic cybersecurity guidance, risk prioritization, and remediation recommendations tied to business objectives, delivering clear, authoritative presentations to C-suites, boards, and technical leadership.\n\nRepresent Dragos as an industry thought leader through original research, top-tier conference presentations, whitepapers, and public engagements that advance OT security with unique insights and innovation.\n\nMentor engineering, threat intelligence, and consulting teams across functions, cultivating future leaders and a culture of continuous learning, technical curiosity, and mission-driven execution.\n\nQualifications :\n\n8+ years of hands-on cybersecurity experience in vulnerability assessment, penetration testing, or red teaming within the OT space, with in-depth knowledge of OT penetration testing methodologies in white, gray, and black-box contexts.\n\nDeep understanding of OT-specific architectures and services, including DCS, historians, SCADA networks, transmission/distribution management, AMI, related communication protocols, and other control systems.\n\nExtensive knowledge of OT cyber threats, attack paths, exploits, and adversary TTPs.\n\nHands-on experience with offensive security tooling such as Metasploit, Nmap, Kali Linux, Cobalt Strike, Burp Suite, common LOTL toolsets, and C2 frameworks.\n\nAdvanced experience with networking components (routers, switches, load balancers, firewalls), plus the ability to analyze network traffic and host data in a cybersecurity context.\n\nProven experience using large language models (e.g., Claude) to support penetration testing execution and reporting, including…",
+      "salary": "",
+      "source": "Dragos (Greenhouse)",
+      "publishedAt": "2026-11-06T15:47:43+00:00",
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5455171008"
+    },
+    {
+      "id": "d9d8bdb3a74ae09a",
+      "title": "Research Engineer, Cybersecurity RL (Reinforcement Learning)",
+      "company": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "Rust/C++",
+        "DFIR"
+      ],
+      "responsibilities": [
+        "Partner with researchers and safety teams across Anthropic to understand their analytical needs and build solutions",
+        "Develop agentic integrations that allow AI systems to autonomously investigate and act on analytical findings",
+        "Contribute to the strategic direction of the team, including decisions about what to build, what to partner on, and where to invest",
+        "This role may require participation in an on-call rotation.",
+        "Have experience with machine learning."
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the Team\n\nThe Security team protects Anthropic's AI systems and maintains the trust of our users and society.\n\nAbout the Role\n\nAt Anthropic, we are pioneering new frontiers in AI that have the potential to greatly benefit society. However, developing advanced AI also comes with risks if not properly safeguarded. As a Research Engineer, you'll help to safely advance the capabilities of our models in incident response, security analysis, vulnerability remediation, and other areas of defensive cybersecurity.\n\nThis role blends research and engineering, requiring you to both develop novel approaches and realize them in code. Your work will include designing and implementing RL environments, conducting experiments and evaluations, delivering your work into production training runs, and collaborating with other researchers, engineers, and cybersecurity specialists across and outside Anthropic.\n\nThis role requires ML experience combined with domain expertise in cybersecurity. You might be an ML researcher with a history of cybersecurity work, or a security professional with a background in ML.\n\nResponsibilities\n\nPartner with researchers and safety teams across Anthropic to understand their analytical needs and build solutions\n\nDevelop agentic integrations that allow AI systems to autonomously investigate and act on analytical findings\n\nContribute to the strategic direction of the team, including decisions about what to build, what to partner on, and where to invest\n\nThis role may require participation in an on-call rotation.\n\nYou may be a good fit if you\n\nHave experience with machine learning.\n\nHave experience in cybersecurity research.\n\nHave strong software engineering skills.\n\nCan balance research exploration with engineering implementation.\n\nAre passionate about AI's potential and committed to developing safe and beneficial systems.\n\nStrong candidates may also have\n\nProfessional experience in security engineering, fuzzing, detection and response, or other applied defensive work.\n\nExperience participating in or building…",
+      "salary": "",
+      "source": "Anthropic Careers (Greenhouse)",
+      "publishedAt": "2026-11-06T08:10:22+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5463598008",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "0da81d8db2fd37ed",
+      "title": "Manager, Software Development Engineering",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Provide active architectural oversight, reviewing and challenging system designs, microservices patterns, and distributed data store strategies to ensure high availability, low latency, and minimal tech debt",
+        "Work shoulder-to-shoulder with senior engineers and tech leads, using your past coding background to debug complex system bottlenecks, evaluate code health, and drive engineering excellence",
+        "Build, scale, and mentor high-performing software engineering teams across platform engineering, distributed systems, automation, and AI/ML infrastructure",
+        "Drive the delivery of internal developer platforms, automated cloud infrastructure, and operational tooling that power enterprise-grade reliability and security",
+        "Bridge execution between the India hub and global engineering stakeholders, fostering a culture of ownership, first-principles thinking, and rapid iteration"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole &nbsp;\n\nWe are seeking a hands-on, visionary Engineering Manager to lead and grow a core segment of our platform engineering team in the India region. This is a hybrid role based in Bangalore, reporting to the Senior Manager, Software Development Engineering&nbsp;in the Engineering department. We are looking for a technical leader who has deep software engineering roots, is comfortable diving into codebases, reviews architecture decisions, and actively guides technical trade-offs rather than just managing from a distance.\n\nIn this role, you will lead high-caliber software and platform engineers building managed data stores, internal developer platforms, and automation pipelines.\n\nWhat you’ll do (Role Expectations)\n\nProvide active architectural oversight, reviewing and challenging system designs, microservices patterns, and distributed data store strategies to ensure high availability, low latency, and minimal tech debt\n\nWork shoulder-to-shoulder with senior engineers and tech leads, using your past coding background to debug complex system bottlenecks, evaluate code health, and drive engineering excellence\n\nBuild, scale, and mentor high-performing software engineering teams across platform engineering, distributed systems, automation, and AI/ML infrastructure\n\nDrive the delivery of internal developer…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-06T07:39:03+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279071007",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "4543277cbd67293b",
+      "title": "Product Manager, Identity",
+      "company": "Tailscale",
+      "location": "Remote (United States)",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "Rust/C++",
+        "Azure",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Authentication: Integrating with external Identity Providers (IdPs) so users can log in using the credentials they already have (Okta, Azure AD, Google Workspace, etc.).",
+        "Authorization: Defining how roles, groups, and attributes translate into granular network access policies.",
+        "Lifecycle Management: Automating the onboarding, offboarding, and synchronization (SCIM) of users and devices as they change roles or leave organizations.",
+        "Own the vision, strategy, and roadmap for Tailscale's Identity portfolio: workload and agent identity, SSO integrations, Directory Sync (SCIM), access controls and policy, user management.",
+        "Partner closely across engineering, product, and design org to ensure Tailscale’s identity service meets the needs of the broader organization and integrates tightly with other platform components.",
+        "Build systematic customer insight across the full spread of Tailscale users, from a homelab operator exposing a media server through Funnel to a regulated enterprise routing traffic across multi-region datacenters."
+      ],
+      "qualifications": [
+        "Build a best-in-class authentication experience for end-users: Save our users time and money by making every auth flow fast, secure, and intuitive.",
+        "4–7 years in product management, with direct ownership of an identity product or platform.",
+        "Experience shipping products for developer or security-focused audiences: You understand the friction points of modern IAM and know how to build tools that admins and developers actually enjoy using.",
+        "Demonstrated ability to own a product area end to end: Strategy, roadmap, execution, and the customer relationships that keep you honest.",
+        "Hands-on experience with Tailscale at work or home."
+      ],
+      "summary": "Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp; Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that…",
+      "description": "Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp; Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale&nbsp;\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital.\n\nAbout the Role\n\nWe are seeking a Product Manager to own Tailscale's Identity ecosystem — the bridge between our \"Zero Trust\" networking philosophy and the existing identity infrastructure our customers already rely on. Identity is the foundation of access control in Tailscale; if a user cannot authenticate or authorize correctly, the network cannot be secure. In this role, you will bridge the gap between complex security protocols (OIDC, SAML, SCIM) and a seamless, \"it just works\" user experience.\n\nThe Identity portfolio covers the end-to-end lifecycle of a user and device within the tailnet:\n\nAuthentication: Integrating with external Identity Providers (IdPs) so users can log in using the credentials they already have (Okta, Azure AD, Google Workspace, etc.).\n\nAuthorization: Defining how roles, groups, and attributes translate into granular network access policies.\n\nLifecycle Management: Automating the onboarding, offboarding, and synchronization (SCIM) of users and devices as they change roles or leave organizations.\n\nThese capabilities are where Tailscale meets the customer's existing security stack. Nearly every enterprise deployment begins with an identity integration, grows through complex multi-IdP setups, and increasingly depends on automated lifecycle management for production security.\n\nKey Responsibilities\n\nOwn the vision, strategy, and roadmap for Tailscale's Identity portfolio: workload and agent identity, SSO integrations, Directory Sync (SCIM), access controls and policy, user management.\n\nOwn the operator experience for admins: How IT and security teams configure identity providers, audit authentication events, and manage user, workload, and agent access policies at scale, across the admin console, API, and clients.\n\nBuild a best-in-class authentication experience for end-users: Save our users time and money by making every auth flow fast, secure, and intuitive.\n\nPartner closely across engineering, product, and design org to ensure Tailscale’s identity service meets the needs of the broader organization and integrates tightly with other platform components.\n\nBuild systematic customer insight across the full spread of Tailscale users, from a homelab operator exposing a media server through Funnel to a regulated enterprise routing traffic across multi-region datacenters.\n\nTurn customer signal, support patterns, cross-product requests, and competitive dynamics into roadmap priorities\n\nWhat We Are Looking For\n\n4–7 years in product management, with direct ownership of an identity product or platform.\n\nStrong technical fluency in identity protocols: Comfortable engaging engineers as a peer on OIDC, SAML, SCIM, WebAuthn, and OAuth flows.\n\nExperience shipping products for developer or security-focused audiences: You understand the friction points of modern IAM and know how to build tools that admins and developers actually enjoy using.\n\nDemonstrated ability to own a product area end to end: Strategy, roadmap, execution, and the customer relationships that keep you honest.\n\nOperational mindset: You understand that for an identity product, downtime or misconfiguration isn't just a bug—it’s a security event.\n\nNice to Have\n\nHands-on experience with Tailscale at work or home.\n\nBackground working with specific Identity Providers (Okta, Azure Entra ID/Active Directory, Google Workspace) or Identity-Aware Proxy (IAP) architectures.\n\nExperience with cloud-native identity concepts: service mesh, workload identity federation\n\nPublic technical writing, conference talks, or open-source contributions in the security or identity space.\n\nAs a company, we strive to…",
+      "salary": "",
+      "source": "Tailscale (Greenhouse)",
+      "publishedAt": "2026-11-06T04:50:12+00:00",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4751755005"
+    }
+  ]
+}

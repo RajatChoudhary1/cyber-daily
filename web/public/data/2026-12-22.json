@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 7,
+    "criticalCount": 2,
+    "cveCount": 2,
+    "topCves": [
+      "CVE-2026-138442",
+      "CVE-2026-145459"
+    ],
+    "topTags": [
+      [
+        "vulnerability",
+        4
+      ],
+      [
+        "cisa-kev",
+        2
+      ],
+      [
+        "zero-day",
+        2
+      ],
+      [
+        "patch",
+        2
+      ],
+      [
+        "ransomware",
+        1
+      ],
+      [
+        "breach",
+        1
+      ],
+      [
+        "cloud",
+        1
+      ]
+    ],
+    "sources": [
+      "CISA KEV",
+      "Dark Reading",
+      "SANS ISC Diary"
+    ],
+    "highlights": [
+      {
+        "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-145459: Apple iOS and iPadOS — Apple iOS and iPadOS SQL Injection Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+        "severity": "critical"
+      },
+      {
+        "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+        "source": "Dark Reading",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+        "severity": "high"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "a9e7537bd023a9b5",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-22T22:27:55+00:00",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+      "cves": [],
+      "tags": [
+        "ransomware",
+        "breach"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "674cefa5fe43f06c",
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-22T21:30:16+00:00",
+      "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "320c4a6b64f254af",
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-22T19:22:06+00:00",
+      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+      "cves": [],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "e29618e1463f727a",
+      "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04…",
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "0e7c030233d22998",
+      "title": "CVE-2026-145459: Apple iOS and iPadOS — Apple iOS and iPadOS SQL Injection Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s…",
+      "cves": [
+        "CVE-2026-145459"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "025cf71ee1e7c23a",
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-22T06:48:16+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[ 1 ]. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins)…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "e751f62ed517f95a",
+      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-22T02:00:02+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33646",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    }
+  ]
+}

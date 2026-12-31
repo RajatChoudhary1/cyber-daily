@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-27",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 4,
+    "criticalCount": 3,
+    "cveCount": 6,
+    "topCves": [
+      "CVE-2026-120705",
+      "CVE-2026-129243",
+      "CVE-2026-129244",
+      "CVE-2026-129242",
+      "CVE-2026-129245",
+      "CVE-2026-136716"
+    ],
+    "topTags": [
+      [
+        "cisa-kev",
+        3
+      ],
+      [
+        "zero-day",
+        3
+      ],
+      [
+        "vulnerability",
+        3
+      ],
+      [
+        "patch",
+        1
+      ]
+    ],
+    "sources": [
+      "CISA KEV",
+      "Dark Reading"
+    ],
+    "highlights": [
+      {
+        "title": "CVE-2026-120705: OSGeo GeoServer — OSGeo GeoServer XML Injection Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-129243: OSGeo GeoServer — OSGeo GeoServer Incorrect Authorization Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-136716: Drupal Core — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+        "severity": "critical"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "cc6b1f3c94a66008",
+      "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-27T15:27:20+00:00",
+      "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+      "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "6e02fb95ac73468a",
+      "title": "CVE-2026-120705: OSGeo GeoServer — OSGeo GeoServer XML Injection Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-27T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243…",
+      "cves": [
+        "CVE-2026-120705",
+        "CVE-2026-129243",
+        "CVE-2026-129244"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "4f574f90b88738e9",
+      "title": "CVE-2026-129243: OSGeo GeoServer — OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-27T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+      "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve…",
+      "cves": [
+        "CVE-2026-120705",
+        "CVE-2026-129242",
+        "CVE-2026-129243",
+        "CVE-2026-129244",
+        "CVE-2026-129245"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "4a8eea59835ec10a",
+      "title": "CVE-2026-136716: Drupal Core — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-27T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+      "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD…",
+      "cves": [
+        "CVE-2026-136716"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    }
+  ]
+}

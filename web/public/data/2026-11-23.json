@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-23",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 8,
+    "criticalCount": 2,
+    "cveCount": 2,
+    "topCves": [
+      "CVE-2026-133968",
+      "CVE-2026-134624"
+    ],
+    "topTags": [
+      [
+        "vulnerability",
+        5
+      ],
+      [
+        "zero-day",
+        3
+      ],
+      [
+        "cisa-kev",
+        2
+      ],
+      [
+        "patch",
+        2
+      ],
+      [
+        "ransomware",
+        1
+      ]
+    ],
+    "sources": [
+      "CISA KEV",
+      "Dark Reading",
+      "Google Project Zero"
+    ],
+    "highlights": [
+      {
+        "title": "CVE-2026-133968: Project MONAI MONAI Label — Project MONAI MONAI Label Path Traversal Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-134624: N-able MailAssure — N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
+        "severity": "critical"
+      },
+      {
+        "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
+        "source": "Dark Reading",
+        "url": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
+        "severity": "high"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "65ec879c983c2c95",
+      "title": "Industrial Serial Gateways Broadcast That They're Insecure",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-23T22:02:46+00:00",
+      "url": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
+      "summary": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "ce2c122eeb6fc68a",
+      "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-23T21:21:42+00:00",
+      "url": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
+      "summary": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "a64057d195d2c130",
+      "title": "US Cyber Director Pick Signals Shift Toward Expertise",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-23T20:13:48+00:00",
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
+      "summary": "Trump named Kirsten Davies as Acting National Cyber Director, bringing greater industry experience to the role amid recent outages and rising geopolitical tensions.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "a7dc0a77e742af20",
+      "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-23T17:45:52+00:00",
+      "url": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
+      "summary": "Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.",
+      "cves": [],
+      "tags": [
+        "ransomware",
+        "vulnerability"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "c76177176ec3d7bf",
+      "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-23T16:17:21+00:00",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
+      "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.",
+      "cves": [],
+      "tags": [
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "69ac86b50da2fca1",
+      "title": "CVE-2026-133968: Project MONAI MONAI Label — Project MONAI MONAI Label Path Traversal Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-23T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
+      "summary": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on…",
+      "cves": [
+        "CVE-2026-133968"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "e70684d9c8f1c18b",
+      "title": "CVE-2026-134624: N-able MailAssure — N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-23T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
+      "summary": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance…",
+      "cves": [
+        "CVE-2026-134624"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "b52ab9745287bc27",
+      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+      "source": "Google Project Zero",
+      "category": "research",
+      "publishedAt": "2026-11-23T08:00:00+00:00",
+      "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+      "summary": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the…",
+      "cves": [],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "medium"
+    }
+  ]
+}

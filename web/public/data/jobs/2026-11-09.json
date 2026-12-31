@@ -1,0 +1,375 @@
+{
+  "date": "2026-11-09",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 7,
+    "remoteCount": 3,
+    "countsByTrack": {
+      "ai-security": 1,
+      "soc": 3,
+      "edr": 0,
+      "others": 3
+    },
+    "countsByRegion": {
+      "India": 1,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 6
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        3
+      ],
+      [
+        "Cybersecurity Engineer",
+        2
+      ],
+      [
+        "Offensive Security / Pentester",
+        1
+      ],
+      [
+        "AI Red Teamer / Safety Researcher",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        4
+      ],
+      [
+        "IAM / Zero Trust",
+        3
+      ],
+      [
+        "DFIR",
+        2
+      ],
+      [
+        "SIEM",
+        1
+      ],
+      [
+        "AI Red Teaming",
+        1
+      ],
+      [
+        "AppSec",
+        1
+      ],
+      [
+        "Penetration Testing",
+        1
+      ],
+      [
+        "LLM / GenAI",
+        1
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "Malware Analysis",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "Azure",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Zscaler",
+        3
+      ],
+      [
+        "Huntress",
+        1
+      ],
+      [
+        "OpenAI",
+        1
+      ],
+      [
+        "Anthropic",
+        1
+      ],
+      [
+        "Upwind Security",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic Careers (Greenhouse)",
+      "Himalayas",
+      "Huntress Careers (Greenhouse)",
+      "OpenAI (Ashby)",
+      "Zscaler Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "4a8de3b039a40f85",
+      "title": "Principal Security Operations Center Analyst",
+      "company": "Huntress",
+      "location": "Australia",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "SIEM",
+        "DFIR"
+      ],
+      "responsibilities": [
+        "Own complex, multi-host intrusions end to end, from triage through forensic timelining, root cause and remediation, across endpoint, identity (Microsoft 365 / Google Workspace) and SIEM telemetry",
+        "Act as the SOC's technical partner to Product, Product Research and DE&TH: turn recurring floor pain points into lasting detection, suppression and product fixes rather than workarounds",
+        "Perform advanced static and dynamic malware analysis, research emerging tradecraft, and publish findings through Huntress content",
+        "Be a cultural driver for the team: model Give a $hit, Warrior Spirit and Outcome-Obsessed, keep a low-ego, share-everything team culture, and champion the “agents handle volume, humans own quality” mindset",
+        "Handle threat-related escalations from SOC Support, writing clear explanations of complex activity and its business risk for technical and non-technical audiences"
+      ],
+      "summary": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA…",
+      "description": "What We Do:\n\nCybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact.\n\nFounded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection.\n\nHuntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other.\n\nReports to: Manager, Security Operations Center\n\nLocation: Remote Australia\n\nCompensation Range: $180,000 to $215,000 AUD base plus bonus and equity.\n\nWhat You’ll Do:\n\nAs our Principal SOC Analyst in Australia, you're the most senior technical voice on the APAC SOC floor, working Monday to Friday. You'll take ownership of the hardest intrusions, turn what the floor sees every day into durable detection and product improvements, and raise the bar for every analyst around you. You'll lead by example as a cultural driver for the team, and you'll help build our Human Led Agentic SOC, where agents handle volume and humans own quality. You'll work closely with Product, Product Research and Detection Engineering & Threat Hunting. We'll also support you in publishing your research through Huntress blogs, webinars and conference talks.\n\nResponsibilities:\n\nOwn complex, multi-host intrusions end to end, from triage through forensic timelining, root cause and remediation, across endpoint, identity (Microsoft 365 / Google Workspace) and SIEM telemetry\n\nAct as the SOC's technical partner to Product, Product Research and DE&TH: turn recurring floor pain points into lasting detection, suppression and product fixes rather than workarounds\n\nPerform advanced static and dynamic…",
+      "salary": "",
+      "source": "Huntress Careers (Greenhouse)",
+      "publishedAt": "2026-11-09T23:08:59+00:00",
+      "url": "https://job-boards.greenhouse.io/huntress/jobs/8199536003",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "e6756764e2117864",
+      "title": "Novel Abuse Red Teamer",
+      "company": "OpenAI",
+      "location": "San Francisco, Seattle",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Offensive Security / Pentester",
+      "roleGuide": "Simulates real-world attackers via penetration testing, red teaming, and exploit chaining to uncover security gaps.",
+      "skills": [
+        "AI Red Teaming",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design and execute high-fidelity, realistic attack simulations that emulate sophisticated threat actor methodologies, uncovering hidden exploitation vectors through advanced red teaming and application testing techniques.",
+        "Analyze testing outcomes and generate actionable insights to refine our detection mechanisms, ultimately bolstering our overall security posture.",
+        "Serve as a crucial technical bridge between our security, product, and policy teams, ensuring that insights from adversarial testing inform broader defense strategies and remediation efforts.",
+        "Develop and integrate automation tools to streamline testing workflows and enable rapid iteration in response to emerging threats.",
+        "Collaborate closely with internal stakeholders to align testing strategies with evolving product needs and security objectives.",
+        "An attacker mindset and a passion for identifying novel abuse vectors in live environments, along with the ability to translate complex technical findings into actionable insights."
+      ],
+      "qualifications": [
+        "Experience in application security, penetration testing, or red team operations, with a proven track record of executing adversarial testing and simulation protocols.",
+        "A strong technical background in web application security, coupled with hands-on expertise performing security testing of web applications, AI systems, and highly unique attack surfaces."
+      ],
+      "summary": "About the Team The Intelligence and Investigations team is dedicated to ensuring the safe, responsible deployment of AI by rapidly detecting and mitigating abuse. Our team leverages cutting-edge testing methodologies to uncover vulnerabilities and emerging threats, helping safeguard OpenAI’s products and users. We…",
+      "description": "About the Team\n\nThe Intelligence and Investigations team is dedicated to ensuring the safe, responsible deployment of AI by rapidly detecting and mitigating abuse. Our team leverages cutting-edge testing methodologies to uncover vulnerabilities and emerging threats, helping safeguard OpenAI’s products and users. We work closely with cross-functional partners across product, policy, and engineering to drive a comprehensive defense strategy against evolving adversarial challenges.\n\nAbout the Role\n\nAs a Novel Abuse Red Teamer, you’ll advance our pre- and post-deployment testing efforts at OpenAI, ensuring our models and products remain resilient against evolving, real-world adversarial threats.\n\nWe are seeking a self-starter to design, execute, and refine innovative adversarial testing and simulation protocols that leverage state-of-the-art tools and a hands-on red team approach. In this role, you will simulate threat actor methodologies and conduct rigorous application testing to uncover novel abuse vectors.\n\nYou will serve as a critical technical bridge between our security, product, and policy teams by employing an attacker mindset and advanced red team tactics to drive actionable insights that strengthen our detection mechanisms and overall product defenses. The ideal candidate will have a strong background in application security or penetration testing, with hands-on experience in web application security and proficiency in tools such as Burp Suite, Metasploit, and similar.\n\nWe value professionals with excellent communication skills, a commitment to continuous learning, and a passion for securing AI technologies through innovative testing methodologies.\n\nThis role is based in San Francisco, CA. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.\n\nIn this role, you will:\n\nDesign and execute high-fidelity, realistic attack simulations that emulate sophisticated threat actor methodologies, uncovering hidden exploitation vectors through advanced red teaming and application testing techniques.\n\nAnalyze testing outcomes and generate actionable insights to refine our detection mechanisms, ultimately bolstering our overall security posture.\n\nServe as a crucial technical bridge between our security, product, and policy teams, ensuring that insights from adversarial testing inform broader defense strategies and remediation efforts.\n\nDevelop and integrate automation tools to streamline testing workflows and enable rapid iteration in response to emerging threats.\n\nCollaborate closely with internal stakeholders to align testing strategies with evolving product needs and security objectives.\n\nYou might thrive in this role if you have / are:\n\nExperience in application security, penetration testing, or red team operations, with a proven track record of executing adversarial testing and simulation protocols.\n\nA strong technical background in web application security, coupled with hands-on expertise performing security testing of web applications, AI systems, and highly unique attack surfaces.\n\nAn attacker mindset and a passion for identifying novel abuse vectors in live environments, along with the ability to translate complex technical findings into actionable insights.\n\nDemonstrated success in working cross-functionally within fast-paced, dynamic environments, managing complex product ecosystems, and driving rapid security enhancements.\n\nCommitted to continuous learning, innovation, and the pursuit of cutting-edge security methodologies to protect and advance AI technologies.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.\n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement…",
+      "salary": "$158.4K – $320K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-09T21:15:11.647000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/9e7c3009-6a91-4927-b242-3d5aa766c722"
+    },
+    {
+      "id": "ceeee64e675de6ae",
+      "title": "Staff+ Software Engineer, Safeguards Evals",
+      "company": "Anthropic",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI"
+      ],
+      "responsibilities": [
+        "Experience building and maintaining data pipelines",
+        "Experience working with LLMs and a working understanding of their capabilities and failure modes — especially agentic systems with tool use and multi-step reasoning",
+        "Strong data analysis skills — you can draw reliable insights from large datasets",
+        "Ability to move fluidly between research prototyping and production-quality code",
+        "Ability to translate ambiguous problems into concrete, testable experiments"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nHow do we know whether a model is safe - and how do we know whether the systems we built to catch misuse actually catch it?\n\nAnthropic answers both questions with evaluations. We measure model behavior across misuse, prompt injection, and user well-being to inform training and deployment decisions. We also use AI to investigate potential misuse of Claude, analyzing real-world traffic to surface bad actors and emerging threats that drive enforcement actions. Neither is worth much unless the evaluations behind them are representative, robust, and trustworthy.\n\nThis role builds the methods and infrastructure that make them so. Sitting at the intersection of applied ML research and engineering, you'll design experiments to improve how we evaluate both model behavior and the agentic systems that govern it, build datasets that represent real abuse rather than clean approximations of it, and ship those methods into the pipelines that gate model training, agent changes, and launch decisions.\n\nResponsibilities\n\nEvaluation research and methodology. Design and run experiments to improve evaluation quality — developing methods to generate representative test data, simulate realistic user behavior, and validate grading accuracy. Research how different factors (multi-turn conversations, tools, long context, user diversity) impact model safety behavior. Analyze evaluation coverage to identify measurement gaps, and evolve evals so they remain unsaturated and high-signal as model and agent capabilities advance.\n\nAgentic investigation evals. Build and own the evaluation harness for an agentic investigation system — defining metrics, test cases, and grading approaches for a complex, long-horizon agent. Measure agent performance end-to-end (detection precision and recall, investigation quality, robustness) and drive hill-climbing on the hardest harm areas. Construct RL environments to improve Claude's safety investigation capabilities.\n\nDatasets grounded in real harm. Construct high-quality eval datasets representing…",
+      "salary": "",
+      "source": "Anthropic Careers (Greenhouse)",
+      "publishedAt": "2026-11-09T20:05:14+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477379008",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses."
+    },
+    {
+      "id": "4add528111de5ce4",
+      "title": "Security Engineer",
+      "company": "Upwind Security",
+      "location": "Australia",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "DFIR",
+        "Malware Analysis",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Assist in fine-tuning Upwind's detection and response mechanisms.",
+        "Support proactive reviews of customer environments to identify risks, exposed attack surfaces, and recommend improvements.",
+        "Lead and conduct in-depth security investigations — including supply chain, API, malware, and runtime attack scenarios — documenting outcomes and developing playbooks to enhance future detection and response.",
+        "Collaborate with Security Analysts, Research, and Backend teams to enhance detection quality.",
+        "Own the handling of complex or critical incidents escalated from Tier 1/2, including live, high-pressure engagements with customers.",
+        "Participate in recurring customer meetings, helping translate security findings into clear, actionable recommendations — and maintain composure when conversations get tense."
+      ],
+      "qualifications": [
+        "Solid, hands-on experience in cybersecurity, ideally from a leading cloud or cloud security company, with real-world exposure to cloud environments.",
+        "Strong working knowledge of detection engineering, incident response, and threat analysis, with the ability to explain attack techniques (supply chain, API, malware, runtime) in depth.",
+        "Hands-on experience with at least one major cloud platform (AWS, GCP, or Azure) and container technologies (Docker/Kubernetes).",
+        "Comfortable and hands-on with Linux; Windows knowledge is a plus.",
+        "Familiarity with networking fundamentals and scripting (Python/Bash)."
+      ],
+      "summary": "Description Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights…",
+      "description": "Description\n\nUpwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwind ensures end-to-end, cost-effective cloud infrastructure protection. At Upwind, you’ll have the opportunity to think creatively, explore new ideas, and use your skills to make a meaningful impact on our growth.\n\nWe are looking for a Security Engineer to join our MDR team as the founding Australia member of the Security organization. In this role, you will be part of our security function, focusing on proactive reviews and providing advanced guidance to customers, while independently owning AUS hours coverage. This is an opportunity to bring deep cloud security expertise to a fast-growing team, working closely with analysts, researchers, and engineers — with a clear path toward technical or team leadership as the AUS presence scales.\n\nResponsibilities\n\nAssist in fine-tuning Upwind's detection and response mechanisms.\n\nSupport proactive reviews of customer environments to identify risks, exposed attack surfaces, and recommend improvements.\n\nLead and conduct in-depth security investigations — including supply chain, API, malware, and runtime attack scenarios — documenting outcomes and developing playbooks to enhance future detection and response.\n\nCollaborate with Security Analysts, Research, and Backend teams to enhance detection quality.\n\nOwn the handling of complex or critical incidents escalated from Tier 1/2, including live, high-pressure engagements with customers.\n\nParticipate in recurring customer meetings, helping translate security findings into clear, actionable recommendations — and maintain composure when conversations get tense.\n\nStay up to date with emerging threats, attack techniques, attack surfaces, and best practices in cloud security.\n\nContribute to the development and training of AI-driven detection models, leveraging machine learning to improve investigation accuracy and response efficiency.\n\nRequirements\n\nThis role includes participating in a shared on-call rotation. While escalations are infrequent, team members are expected to be available for nights, weekends, or holidays during their rotation week.\n\nSolid, hands-on experience in cybersecurity, ideally from a leading cloud or cloud security company, with real-world exposure to cloud environments.\n\nStrong working knowledge of detection engineering, incident response, and threat analysis, with the ability to explain attack techniques (supply chain, API, malware, runtime) in depth.\n\nHands-on experience with at least one major cloud platform (AWS, GCP, or Azure) and container technologies (Docker/Kubernetes).\n\nComfortable and hands-on with Linux; Windows knowledge is a plus.\n\nFamiliarity with networking fundamentals and scripting (Python/Bash).\n\nStrong communication and presentation skills, with proven ability to engage directly with customers — including staying composed under pressure or pushback.\n\nSelf-directed and comfortable operating independently in a fast-paced, high-ownership startup environment.\n\nCuriosity, problem-solving mindset, and a genuine personal interest in security beyond the day job.\n\nB.Sc. in Computer Science / Information Security — an advantage.\n\nOriginally posted on Himalayas",
+      "salary": "",
+      "source": "Himalayas",
+      "publishedAt": "2026-11-09T18:15:39+00:00",
+      "url": "https://himalayas.app/companies/upwind-security/jobs/security-engineer?utm_source=api"
+    },
+    {
+      "id": "9c87f467f1dbffc3",
+      "title": "Security Compliance Specialist",
+      "company": "Zscaler",
+      "location": "Remote - USA",
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Support federal certification and authorization activities by coordinating and executing compliance assessments with independent assessors and internal stakeholders",
+        "Drive continuous monitoring efforts by coordinating and executing remediation efforts and ongoing compliance obligations",
+        "Contribute to the development, refinement, and execution of scalable compliance processes to support business growth",
+        "You thrive in ambiguity, easily building the path as you walk it and viewing a dynamic environment as a prime opportunity to build something meaningful.",
+        "You act like an owner with a strong bias for action and a deep care for the outcomes of your work, navigating seamlessly between high-level compliance strategy and hands-on execution."
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Security Compliance Specialist to join our team. This is a Remote to US role, reporting to the Director, Technology Risk & Compliance in the Exposure Management & Security Operations department. This role supports federal governance, risk, and compliance activities by coordinating certification and authorization efforts, executing assessments with independent assessors, and helping drive continuous monitoring across the federal environment. The role enables business growth by supporting the addition of new services into the authorization boundary and contributing to the development of scalable, effective compliance processes.\n\nWhat you’ll do (Role Expectations)\n\nSupport federal certification and authorization activities by coordinating and executing compliance assessments with independent assessors and internal stakeholders\n\nDrive continuous monitoring efforts by coordinating and executing remediation efforts and ongoing compliance obligations\n\nContribute to the development, refinement, and execution of scalable compliance processes to support business growth\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity, easily building the path as you walk it and viewing a dynamic environment as a prime opportunity to build something meaningful.\n\nYou act like an owner with a strong bias for…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-09T17:53:42+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239707007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "a53a06235cab3d98",
+      "title": "Sr. Staff Software Development Engineer",
+      "company": "Zscaler",
+      "location": "Santa Clara, California, USA",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Take the Zscaler Client Connector Cloud service to the next level in terms of reliability, availability and scalability",
+        "Be a key decision-maker for all things related to product architecture",
+        "Be a great teammate and help us maintain our positive culture",
+        "Collaborate closely with architects from other product areas on the roadmaps",
+        "You act like an owner, bringing a deep passion for the mission and a strong bias for action while seamlessly navigating between high-level strategy and hands-on execution."
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\n&nbsp;\n\n&nbsp;\n\nRole\n\nWe are looking for a Senior Staff Software Development Engineer - Java, API to join our team. This is a Santa Clara, CA role, reporting to the Sr. Director, Software Engineering in the Zero Trust Exchange department. We are looking for a dynamic and inspired individual who will support and assist in driving the visionary innovation of Zscaler over the next decade. In this role, you will have the opportunity to shape the future of Zscaler technology, especially with the Zscaler Client Cloud Platform. You will work closely with our executive team and lead a team to drive cutting-edge services into the industry.\n\nWhat you’ll do (Role Expectations)\n\nTake the Zscaler Client Connector Cloud service to the next level in terms of reliability, availability and scalability\n\nBe a key decision-maker for all things related to product architecture\n\nBe a great teammate and help us maintain our positive culture\n\nCollaborate closely with architects from other product areas on the roadmaps\n\nWho You Are (Success Profile)\n\nYou act like an owner, bringing a deep passion for the mission and a strong bias for action while seamlessly navigating between high-level strategy and hands-on execution.\n\nYou are a problem-solver who is energized by complex challenges and focused on delivering high-impact, elegant…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-09T16:00:46+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253941007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "9d305e402888ed1e",
+      "title": "Staff Software Development Engineer",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Designing and implementing scalable, high-performance backend services and APIs",
+        "Ensuring code quality by writing and maintaining unit, integration, and performance tests; monitor, debug, and optimize system performance",
+        "Mentoring junior engineers, fostering their growth, and upholding best practices through active participation in code reviews",
+        "Collaborating with cross-functional teams to deliver integrated solutions and contribute to Agile/Scrum processes like sprint planning and retrospectives",
+        "Participating in on-call rotation to support a highly available engineering platform and ensure compliance with federal guidelines"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\n&nbsp;\n\n&nbsp;\n\nRole\n\nWe are looking for a Staff Engineer to join our team. This is a Hybrid role, reporting to the Senior Manager, Software Engineering in the Federal and Sovereign Clouds department. As a passionate engineer you will work with a team of cloud architects in building scalable, high performance backend applications for our cloud engineering org. You will play a pivotal role in enhancing our multitenant architecture and global footprint for the world’s largest cloud security platform.\n\nWhat you’ll do (Role Expectations)\n\nDesigning and implementing scalable, high-performance backend services and APIs\n\nEnsuring code quality by writing and maintaining unit, integration, and performance tests; monitor, debug, and optimize system performance\n\nMentoring junior engineers, fostering their growth, and upholding best practices through active participation in code reviews\n\nCollaborating with cross-functional teams to deliver integrated solutions and contribute to Agile/Scrum processes like sprint planning and retrospectives\n\nParticipating in on-call rotation to support a highly available engineering platform and ensure compliance with federal guidelines\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-09T08:03:29+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279066007",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    }
+  ]
+}

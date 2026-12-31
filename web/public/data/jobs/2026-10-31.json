@@ -1,0 +1,90 @@
+{
+  "date": "2026-10-31",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 1,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 1,
+      "edr": 0,
+      "others": 0
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 1,
+      "Outside / Global": 1
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        1
+      ],
+      [
+        "DFIR",
+        1
+      ],
+      [
+        "AppSec",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Cohere",
+        1
+      ]
+    ],
+    "sources": [
+      "Cohere (Ashby)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "7e1de21f3a76930c",
+      "title": "Member of Technical Staff, Security",
+      "company": "Cohere",
+      "location": "Toronto, San Francisco, London, New York, Montreal",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Serve as trusted advisor to team’s leadership and partner teams by clearly articulating business risks associated with security issues",
+        "Lead security operation functions – including vulnerability management, SAST, DAST, detection engineering, and incident response – in CI/CD and cloud-native production environments",
+        "Integrate security into our applications throughout the software development lifecycle",
+        "Collaborate with product and development teams, driving the success of larger projects to ensure that software is built and deployed securely without compromising agility and speed",
+        "Driving and supporting bug bounty program, application security reviews and threat modeling, including code review and dynamic testing",
+        "Assess and integrate security tools to automate and scale security processes, i.e: evaluate open-source vs vendor solutions"
+      ],
+      "qualifications": [
+        "5+ years previous experience in Application/Product Security or Security Operations with a strong focus on security tool onboarding and optimization"
+      ],
+      "summary": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is…",
+      "description": "Who are we?\n\nCohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.\n\nWe obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft.\n\nWe are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us!\n\nAs a Senior Security Engineer you will:\n\nServe as trusted advisor to team’s leadership and partner teams by clearly articulating business risks associated with security issues\n\nLead security operation functions – including vulnerability management, SAST, DAST, detection engineering, and incident response – in CI/CD and cloud-native production environments\n\nIntegrate security into our applications throughout the software development lifecycle\n\nCollaborate with product and development teams, driving the success of larger projects to ensure that software is built and deployed securely without compromising agility and speed\n\nDriving and supporting bug bounty program, application security reviews and threat modeling, including code review and dynamic testing\n\nAssess and integrate security tools to automate and scale security processes, i.e: evaluate open-source vs vendor solutions\n\nGather and analyze security metrics to address security issues with cross-team dependencies\n\nBe a problem solver who is empathetic to developer concerns and will employ constructive and flexible approach to building innovative solutions\n\nYou may be a good fit if:\n\n5+ years previous experience in Application/Product Security or Security Operations with a strong focus on security tool onboarding and optimization\n\nYou have an understanding of vulnerability management, network security, cloud security concepts, and industry best practices across many fields of security\n\nYou are comfortable with ambiguity and are able to make informed decisions with little data\n\nYou employ a flexible and constructive approach when solving problems\n\nYou are able to make trade-offs between build vs. buy decisions - help build solutions and able to review what tools are available\n\nYou understand secure engineering best practices, can articulate problem statements and propose solutions to both technically savvy and non-technical audiences\n\nYou have a deep technical understanding of common security vulnerabilities and risks, as well as countermeasures and compensating controls\n\nYou’re a hands-on security engineer interested in automating controls\n\nFull-Time Employees at Cohere enjoy these Perks:\n\nA weekly lunch stipend of $75/£75 or equivalent in your local currency for lunch.\n\nFull health and dental benefits, including a separate budget for mental health.\n\nRRSP matching, 401K, Pension Scheme.\n\n100% Parental Leave top-up for up to 6 months, for either parent.\n\nAnnual enrichment benefits:\n\nArts & culture, fitness/wellness, quality time, and a workspace improvement credit.\n\nEducation & learning stipend for conferences, courses, and coaching.\n\n6 weeks of paid vacation (30 working days!)\n\nBudget for traveling to other offices if you are remote, plus an annual company offsite.\n\nHow and Where We Work:\n\nCohere is remote-friendly, but we also have offices in Toronto, London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul with more opening soon.\n\nFor those in the office: a daily lunch program, plenty of snacks, and regular community and social events.\n\nFor those not near an office: a co-working benefit so you can work alongside others in your city.\n\nEveryone receives a $500 home office stipend to set up your workspace properly.\n\nIf any of the above doesn’t line up exactly with your experience, we still encourage you to apply.\n\nWe strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, please submit an Accommodations Request Form , and we will work together…",
+      "salary": "CA$230K – CA$320K • Offers Equity • Multiple Ranges",
+      "source": "Cohere (Ashby)",
+      "publishedAt": "2026-10-31T15:33:10.669000+00:00",
+      "url": "https://jobs.ashbyhq.com/cohere/cb981ecd-a161-482c-8d8e-5f19bb6e7fdd"
+    }
+  ]
+}

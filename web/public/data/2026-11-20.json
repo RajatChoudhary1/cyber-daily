@@ -1,0 +1,207 @@
+{
+  "date": "2026-11-20",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 9,
+    "criticalCount": 4,
+    "cveCount": 5,
+    "topCves": [
+      "CVE-2026-129448",
+      "CVE-2026-82384",
+      "CVE-2026-123890",
+      "CVE-2025-42884",
+      "CVE-2026-76466"
+    ],
+    "topTags": [
+      [
+        "zero-day",
+        5
+      ],
+      [
+        "patch",
+        4
+      ],
+      [
+        "cisa-kev",
+        4
+      ],
+      [
+        "vulnerability",
+        4
+      ],
+      [
+        "cloud",
+        2
+      ]
+    ],
+    "sources": [
+      "CISA KEV",
+      "Dark Reading"
+    ],
+    "highlights": [
+      {
+        "title": "CVE-2026-129448: Apache Roller — Apache Roller Deserialization of Untrusted Data Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-123890: Broadcom VMware vCenter — VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2025-42884: SAP NetWeaver — SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-42884",
+        "severity": "critical"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "66f04c9a5869de8f",
+      "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-20T21:03:27+00:00",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
+      "summary": "During the last wave of major VMware vCenter security updates, a China-nexus threat group likely already had its next zero-day up its sleeve.",
+      "cves": [],
+      "tags": [
+        "zero-day",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "1c016e2b3d406746",
+      "title": "Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-20T20:43:45+00:00",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian",
+      "summary": "Det er ikke påvist noen konkret sammenheng mellom de to hendelsene, selv om de helt klart har mange likhetstrekk.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "fdc780d56a7ef660",
+      "title": "In Security, Words Matter as Much as Tools — Maybe More",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-20T18:35:40+00:00",
+      "url": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
+      "summary": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
+      "cves": [],
+      "tags": [
+        "cloud"
+      ],
+      "severity": "info"
+    },
+    {
+      "id": "6932b88861c68844",
+      "title": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-20T17:04:04+00:00",
+      "url": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage.",
+      "cves": [],
+      "tags": [
+        "cloud"
+      ],
+      "severity": "info"
+    },
+    {
+      "id": "e1daa22363421f59",
+      "title": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-20T13:51:30+00:00",
+      "url": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
+      "summary": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "b3ceefa789bdda4f",
+      "title": "CVE-2026-129448: Apache Roller — Apache Roller Deserialization of Untrusted Data Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-20T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
+      "summary": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions. Action…",
+      "cves": [
+        "CVE-2026-129448",
+        "CVE-2026-82384"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "f525959031eaca05",
+      "title": "CVE-2026-123890: Broadcom VMware vCenter — VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-20T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890",
+      "summary": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s…",
+      "cves": [
+        "CVE-2026-123890"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "e0e826dbd01429f5",
+      "title": "CVE-2025-42884: SAP NetWeaver — SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-20T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-42884",
+      "summary": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance…",
+      "cves": [
+        "CVE-2025-42884"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "30cd1f952db9abe9",
+      "title": "CVE-2026-76466: Cisco Expressway Series — Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-20T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76466",
+      "summary": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security…",
+      "cves": [
+        "CVE-2026-76466"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    }
+  ]
+}

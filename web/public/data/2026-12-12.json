@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 8,
+    "criticalCount": 0,
+    "cveCount": 0,
+    "topCves": [],
+    "topTags": [
+      [
+        "vulnerability",
+        4
+      ],
+      [
+        "breach",
+        2
+      ],
+      [
+        "apt",
+        2
+      ],
+      [
+        "patch",
+        2
+      ],
+      [
+        "cloud",
+        1
+      ],
+      [
+        "malware",
+        1
+      ]
+    ],
+    "sources": [
+      "BleepingComputer",
+      "SecurityWeek",
+      "The Hacker News"
+    ],
+    "highlights": [
+      {
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
+        "severity": "high"
+      },
+      {
+        "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+        "severity": "high"
+      },
+      {
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "severity": "high"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "cbda86b3e5946192",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2026-12-12T17:50:56+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "cves": [],
+      "tags": [
+        "breach",
+        "apt"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "f103eedf879afb15",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2026-12-12T15:16:54+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "ddf1f4c9064a7a79",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2026-12-12T14:10:19+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "33205b2c90ccf9f7",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:48:35+00:00",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "4e897eff3b0ce097",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-12T10:53:27+00:00",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a…",
+      "cves": [],
+      "tags": [
+        "breach"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "483f937385b5f7fd",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-12T10:10:06+00:00",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "e3da77ab42768fbc",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "source": "SecurityWeek",
+      "category": "news",
+      "publishedAt": "2026-12-12T10:06:50+00:00",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million",
+      "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "1522aea5f2ad1804",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-12T09:44:28+00:00",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "malware",
+        "apt"
+      ],
+      "severity": "high"
+    }
+  ]
+}

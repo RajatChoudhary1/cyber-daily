@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-24",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 8,
+    "criticalCount": 3,
+    "cveCount": 3,
+    "topCves": [
+      "CVE-2026-132224",
+      "CVE-2026-131914",
+      "CVE-2026-132165"
+    ],
+    "topTags": [
+      [
+        "vulnerability",
+        6
+      ],
+      [
+        "cisa-kev",
+        3
+      ],
+      [
+        "zero-day",
+        3
+      ],
+      [
+        "patch",
+        2
+      ],
+      [
+        "apt",
+        1
+      ],
+      [
+        "cloud",
+        1
+      ]
+    ],
+    "sources": [
+      "CISA KEV",
+      "Dark Reading"
+    ],
+    "highlights": [
+      {
+        "title": "CVE-2026-132224: Optimizely Web Experimentation — Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-131914: Idunno AntiCsrf — Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-132165: Drupal Core — Drupal Core Remote Code Execution Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
+        "severity": "critical"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "c8a3b87b2f68a2cf",
+      "title": "What Chasing the Holy Grail of Hacking Was Like",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-24T23:30:19+00:00",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+      "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+      "cves": [],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "1b2736ce04512a98",
+      "title": "Satellites Have a Ground-Level Cybersecurity Problem",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-24T22:05:34+00:00",
+      "url": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
+      "summary": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "c83402675689447e",
+      "title": "Webworm APT Slithers Into Networks With Customized SoftEther VPN",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-24T21:48:06+00:00",
+      "url": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
+      "summary": "The China-aligned espionage group rebuilt the open source VPN software from source, stripping out the artifacts that would normally expose it to defenders.",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "apt"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "716dc2a9a70db274",
+      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-24T21:36:11+00:00",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
+      "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "25b3992c050fc9a6",
+      "title": "How Southeastern University Got a Handle on Its Data",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-24T15:46:46+00:00",
+      "url": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
+      "summary": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "1340676df7240a1f",
+      "title": "CVE-2026-132224: Optimizely Web Experimentation — Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-24T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
+      "summary": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting…",
+      "cves": [
+        "CVE-2026-132224"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "346631fca73b7c1b",
+      "title": "CVE-2026-131914: Idunno AntiCsrf — Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-24T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
+      "summary": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version. Action: Apply mitigations in accordance with…",
+      "cves": [
+        "CVE-2026-131914"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "0c17185f66a83fba",
+      "title": "CVE-2026-132165: Drupal Core — Drupal Core Remote Code Execution Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-24T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
+      "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance…",
+      "cves": [
+        "CVE-2026-132165"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    }
+  ]
+}

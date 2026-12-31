@@ -1,0 +1,424 @@
+{
+  "date": "2026-11-12",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 8,
+    "remoteCount": 3,
+    "countsByTrack": {
+      "ai-security": 1,
+      "soc": 3,
+      "edr": 1,
+      "others": 3
+    },
+    "countsByRegion": {
+      "India": 3,
+      "Dubai / UAE": 0,
+      "Europe": 1,
+      "Outside / Global": 4
+    },
+    "topRoles": [
+      [
+        "Cybersecurity Engineer",
+        2
+      ],
+      [
+        "SOC Analyst",
+        1
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        1
+      ],
+      [
+        "Detection & Threat Hunting Engineer",
+        1
+      ],
+      [
+        "Incident Response / DFIR Specialist",
+        1
+      ],
+      [
+        "AI Security Engineer",
+        1
+      ],
+      [
+        "Threat Intelligence Analyst",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        6
+      ],
+      [
+        "IAM / Zero Trust",
+        5
+      ],
+      [
+        "Linux / Kernel",
+        3
+      ],
+      [
+        "Python",
+        2
+      ],
+      [
+        "DFIR",
+        2
+      ],
+      [
+        "AI Red Teaming",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "Kubernetes",
+        1
+      ],
+      [
+        "AppSec",
+        1
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        1
+      ],
+      [
+        "Go",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Zscaler",
+        3
+      ],
+      [
+        "OpenAI",
+        2
+      ],
+      [
+        "Palantir",
+        1
+      ],
+      [
+        "1Password",
+        1
+      ],
+      [
+        "Okta",
+        1
+      ]
+    ],
+    "sources": [
+      "1Password (Ashby)",
+      "Okta Careers (Greenhouse)",
+      "OpenAI (Ashby)",
+      "Palantir (Lever)",
+      "Zscaler Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "e49b654a0f17d953",
+      "title": "Information Security Engineer - Infrastructure Security",
+      "company": "Palantir",
+      "location": "London, United Kingdom",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "AI Red Teaming",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design, implement, and improve security controls across endpoints, servers, identity systems, cloud services, SaaS applications, networks, and data flows.",
+        "Drive security posture improvements through hardening standards, configuration management, vulnerability remediation, access controls, monitoring, and ongoing validation.",
+        "Assess security risks in new platforms, products, architectures, vendors, and services, and turn findings into practical recommendations and engineering work.",
+        "Build and maintain automation for security operations, including configuration validation, drift monitoring, patching, access reviews, policy enforcement, alert triage, and security hygiene.",
+        "Partner with Identity, Infrastructure, Engineering, Legal, and other Information Security teams to strengthen security architecture and address recurring risks.",
+        "Turn insights from assessments, red team exercises, incident investigations, and operational reviews into durable fixes, such as configuration changes, architectural improvements, policy updates, and automation."
+      ],
+      "qualifications": [
+        "Build expertise in one or more security domains while contributing across the broader infrastructure security lifecycle.",
+        "Experience securing one or more major infrastructure domains, such as Windows, macOS, Linux, Active Directory, cloud platforms, SaaS applications, networking, identity systems, or enterprise endpoints.",
+        "A broad infrastructure security mindset and curiosity about systems beyond your primary area of expertise.",
+        "Familiarity with common infrastructure attack paths, adversary tactics, techniques, and procedures, and the controls used to prevent, detect, and contain them.",
+        "Experience evaluating security tools and validating that controls are deployed effectively and continue to work as intended."
+      ],
+      "summary": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role We're…",
+      "description": "A World-Changing Company\n\nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\nThe Role\n\nWe're looking for an Information Security Engineer who can think broadly about how infrastructure is built, attacked, defended, and improved. You may have deep experience in one area—such as endpoint security, Active Directory, Data Loss Prevention, cloud security, identity, or detection and response—but you’re motivated by solving security problems across the environment.\n\nAs an Information Security Engineer focused on infrastructure security, you'll help protect Palantir's global endpoints, servers, identity systems, applications, networks, and data flows. You'll work across teams to reduce attack surface, improve defensive controls, investigate security events, and turn security findings into durable architectural and operational improvements.\n\nThis is not just a corporate security role; the adversaries we face are sophisticated. We need someone who understands both the details and the broader system: how a weakness in one part of the environment can create risk somewhere else, how controls interact, and how to build security improvements that hold up in practice.\n\nCore Responsibilities\n\nDesign, implement, and improve security controls across endpoints, servers, identity systems, cloud services, SaaS applications, networks, and data flows.\n\nDrive security posture improvements through hardening standards, configuration management, vulnerability remediation, access controls, monitoring, and ongoing validation.\n\nAssess security risks in new platforms, products, architectures, vendors, and services, and turn findings into practical recommendations and engineering work.\n\nBuild and maintain automation for security operations, including configuration validation, drift monitoring, patching, access reviews, policy enforcement, alert triage, and security hygiene.\n\nPartner with Identity, Infrastructure, Engineering, Legal, and other Information Security teams to strengthen security architecture and address recurring risks.\n\nTurn insights from assessments, red team exercises, incident investigations, and operational reviews into durable fixes, such as configuration changes, architectural improvements, policy updates, and automation.\n\nBuild expertise in one or more security domains while contributing across the broader infrastructure security lifecycle.\n\nWhat We're Looking For\n\nExperience securing one or more major infrastructure domains, such as Windows, macOS, Linux, Active Directory, cloud platforms, SaaS applications, networking, identity systems, or enterprise endpoints.\n\nA broad infrastructure security mindset and curiosity about systems beyond your primary area of expertise.\n\nFamiliarity with common infrastructure attack paths, adversary tactics, techniques, and procedures, and the controls used to prevent, detect, and contain them.\n\nThe ability to assess complex environments and recognize how weaknesses across identity, endpoints, applications, networks, cloud services, or data flows can combine to create risk.\n\nExperience evaluating security tools and validating that controls are deployed effectively and continue to work as intended.\n\nFamiliarity with infrastructure-as-code, configuration management, CI/CD, or other approaches to making security controls repeatable and scalable.\n\nWhat We Value\n\nThe ability to own projects, make progress through ambiguity, and balance competing priorities while working well with colleagues.\n\nExperience in complex, high-assurance, regulated, or rapidly changing environments.\n\nComfort moving between strategic problem-solving and hands-on technical work.\n\nStrong written and verbal communication skills, including the ability to explain technical risks and work with partner teams to drive remediation.\n\nContributions to security programs, tooling, automation, incident investigations, or technical research—whether public or internal.\n\nWhat We Require\n\n5+ years of hands-on experience in information security, infrastructure security, security engineering, security operations, or a closely related field.\n\nDemonstrated experience securing at least one major infrastructure or security domain, with the ability and interest to work across multiple domains.\n\nActive TS/SCI security clearance…",
+      "salary": "",
+      "source": "Palantir (Lever)",
+      "publishedAt": "2026-11-12T21:20:57.434000+00:00",
+      "url": "https://jobs.lever.co/palantir/36b26f06-1e25-4c33-8548-c9e70add0784"
+    },
+    {
+      "id": "d443414ca19ddf59",
+      "title": "Security Engineer, Corporate Security",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "AWS",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build with AI as well as use it: work comfortably in an integrated development environment (IDE), understand the Model Context Protocol (MCP) and agentic tooling, and create automation or workflows that use AI thoughtfully.",
+        "Use tools such as structured query language (SQL) and Amazon Web Services (AWS) infrastructure to support scheduled services, reporting, and security automation.",
+        "Balance security goals with business needs, explain technical risks and trade-offs clearly, and collaborate effectively with IT, Engineering, Product, and other security teams.",
+        "Bring curiosity, ownership, and a growth mindset to a remote-first environment, with an interest in broadening your scope over time and giving actionable feedback when using security products internally.",
+        "Build and automate controls across identity and access, endpoint and device security, internal tools, SaaS, and AI and agentic usage.",
+        "Take well-scoped security engineering problems from design through implementation and steady-state operation."
+      ],
+      "qualifications": [
+        "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing.",
+        "Bring 3+ years of combined experience in information technology or security engineering, along with a track record of building and shipping your own solutions."
+      ],
+      "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our…",
+      "description": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing.\n\nAbout 1Password\n\nAt 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents work today. As one of the most loved brands in cybersecurity, we take a human-centric approach in everything from product strategy to user experience. Over 200,000 businesses, from Fortune 100 leaders to the world’s most innovative AI companies, trust 1Password to help their teams protect the secrets and credentials they need to do their best work.\n\nIf you're excited about the opportunity to contribute to the digital safety of millions, to work alongside a team of curious, driven individuals, and to solve hard problems in a fast-paced, dynamic environment, then we want to hear from you. Come join us and help shape a safer, simpler digital future.\n\n1Password helps people use technology safely. As a Security Engineer on the Corporate Security team, you’ll build and automate practical controls across identity, devices, internal tools, Software as a Service (SaaS), and the safe adoption of artificial intelligence (AI). Reporting to the Manager, Corporate Security, you’ll help protect the company while enabling teams to work securely and move quickly.\n\nHow we’re using AI today\n\nOur Engineering, Product, and Design teams are thoughtfully integrating AI across the full software and product development lifecycle to move faster without sacrificing quality or security. In practice, that looks like engineers using AI-assisted coding tools to accelerate reviews and catch bugs earlier, product managers synthesizing user research at scale, and designers rapidly prototyping and iterating with AI-generated mockups. We approach AI the same way we approach security: with clear principles, human accountability at every consequential decision point, and rigorous evaluation before anything ships to customers.\n\nThis is a remote opportunity within Canada and the US.\n\nWhat we're looking for:\n\n• Bring 3+ years of combined experience in information technology or security engineering, along with a track record of building and shipping your own solutions.\n\n• Write strong, maintainable code in Python, Bash, Go, or a similar language, and use application programming interfaces (APIs), webhooks, configuration as code, and continuous integration and continuous delivery (CI/CD) to build reliable tooling.\n\n• Apply hands-on knowledge across areas such as identity and access—including single sign-on (SSO), Security Assertion Markup Language/OpenID Connect (SAML/OIDC), multifactor authentication (MFA), and role-based access control (RBAC)—as well as endpoint and device security.\n\n• Build with AI as well as use it: work comfortably in an integrated development environment (IDE), understand the Model Context Protocol (MCP) and agentic tooling, and create automation or workflows that use AI thoughtfully.\n\n• Use tools such as structured query language (SQL) and Amazon Web Services (AWS) infrastructure to support scheduled services, reporting, and security automation.\n\n• Balance security goals with business needs, explain technical risks and trade-offs clearly, and collaborate effectively with IT, Engineering, Product, and other security teams.\n\n• Bring curiosity, ownership, and a growth mindset to a remote-first environment, with an interest in broadening your scope over time and giving actionable feedback when using security products internally.\n\nWhat you can expect:\n\n• Build and automate controls across identity and access, endpoint and device security, internal tools, SaaS, and AI and agentic usage.\n\n• Take well-scoped security engineering problems from design through implementation and steady-state operation.\n\n• Create integrations, visibility, detection, and reporting that make security work more reliable and reduce manual effort.\n\n• Help evaluate and de-risk new AI tools and workflows, including how agents access systems and use tools, then translate those…",
+      "salary": "",
+      "source": "1Password (Ashby)",
+      "publishedAt": "2026-11-12T20:58:07.937000+00:00",
+      "url": "https://jobs.ashbyhq.com/1password/13200311-77c5-49ed-a3ce-8460d5c72d91"
+    },
+    {
+      "id": "668575e567e15598",
+      "title": "Threat Detection and Response Engineering Manager",
+      "company": "OpenAI",
+      "location": "San Francisco, US - Remote",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Detection & Threat Hunting Engineer",
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "skills": [
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Hire, coach, and develop engineers. Set clear expectations, provide regular feedback, grow technical leadership, and build a team that reviews work rigorously and learns from missed detections and noisy signals.",
+        "Have managed security or software engineers and can demonstrate how you have hired, coached, developed technical judgment, and improved a team’s ability to deliver.",
+        "Are a hands-on builder who can prototype tools, write and review code, and guide engineers through complex detection, investigation, and response designs.",
+        "Have built or operated threat detections and led technical investigations. You understand adversary tradecraft and can assess evidence, scope, and uncertainty across complex environments."
+      ],
+      "qualifications": [
+        "Contribute during incidents. The Security Incident Response Team (SIRT) leads formal incident response. Your team contributes investigative expertise and uses incident findings to improve detections."
+      ],
+      "summary": "About the team OpenAI’s mission depends on developing and deploying powerful AI responsibly. Security makes that possible by protecting our research, people, products, and users while enabling progress. We defend sensitive research and other intellectual property, customer data, and the infrastructure behind frontier…",
+      "description": "About the team\n\nOpenAI’s mission depends on developing and deploying powerful AI responsibly. Security makes that possible by protecting our research, people, products, and users while enabling progress. We defend sensitive research and other intellectual property, customer data, and the infrastructure behind frontier AI—from GPU supercomputing and multicloud environments to datacenters and emerging agent systems. Threat Detection Engineering builds and operates the detections and investigative workflows that turn adversary activity into effective response.\n\nAbout the role\n\nWe’re looking for a hands-on technical leader to guide the engineers who identify and investigate threats to OpenAI and build the capabilities to contain them. You’ll hire and develop engineers, set technical direction, and prioritize risks to OpenAI’s intellectual property, customer data, and critical infrastructure.\n\nYour team will take an agent-first approach across the detection and response lifecycle, using OpenAI’s models to develop detections, triage signals, investigate suspicious activity, and support bounded response and continuous improvement. You’ll turn advances in model capability into dependable defenses, own their effectiveness, and work with security, research, and infrastructure partners to ensure findings lead to effective action. You’ll establish where agents can act independently and where human judgment and approval are essential.\n\nIn this role, you will:\n\nHire, coach, and develop engineers. Set clear expectations, provide regular feedback, grow technical leadership, and build a team that reviews work rigorously and learns from missed detections and noisy signals.\n\nSet a threat-informed roadmap. Prioritize detection work based on how external and internal actors could target the systems where we train and evaluate frontier models, the production services that run inference and power our products worldwide, the datacenter hardware and networks that support both, and the devices, identities, and applications employees rely on. Balance investment in emerging threats with closing known coverage gaps and keeping existing detections effective.\n\nOwn detection and investigation as a complete workflow. Embed agent-driven triage and investigation in the detections your team operates. Surface findings when the evidence points to a likely threat that warrants action. When a finding warrants formal incident response, bring the evidence to the Security Incident Response Team (SIRT) and support the investigation SIRT leads.\n\nBuild response and containment capabilities tailored to our infrastructure. Work with infrastructure and system owners to develop and test the controls responders need to contain threats in their environments. Define when human approval is required and how to verify that containment worked.\n\nApply models across the detection engineering lifecycle. Use OpenAI’s models to help develop threat hypotheses, author and test detections, deploy and tune them, and incorporate investigation findings into better coverage. Evaluate the effectiveness of individual agents and the complete workflows they support.\n\nTurn model advances into tested defenses. Prototype new approaches using OpenAI’s models, evaluate them against realistic adversary behavior and analyst baselines, and move successful experiments into production. Use operational evidence to identify model limitations and partner with Research and Engineering to address them.\n\nAnticipate emerging threats. Translate adversary intelligence and incident findings into testable detection hypotheses. Work with researchers and infrastructure owners on risks specific to a frontier AI lab, such as increasingly capable agents operating across systems with access to sensitive research. Determine what evidence would reveal compromise and what response would be effective.\n\nEstablish the visibility needed to detect, investigate, and respond. Partner with Security Observability and infrastructure owners to define telemetry and forensic data requirements. Drive improvements where missing evidence, unreliable data, or limited controls prevent the team from identifying threats or taking effective action.\n\nEngineer for measurable security outcomes. Use replay, adversarial validation, and regression testing to assess whether workflows find intended threats, distinguish benign activity, and reach defensible conclusions. Establish code review, documentation, staged rollout, monitoring, and…",
+      "salary": "$401K – $510K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-12T17:00:03.556000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/b8ee8378-63a1-4741-a07f-647ece282dea"
+    },
+    {
+      "id": "78a3c5cc4abcacb7",
+      "title": "Security Incident Response Team Manager",
+      "company": "OpenAI",
+      "location": "San Francisco, US - Remote",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "Incident Response / DFIR Specialist",
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Drive incidents to verified closure. Work with accountable owners to validate containment and recovery, document remaining risk, and track corrective actions that reduce the likelihood or impact of recurrence.",
+        "Build sustainable on-call coverage, escalation paths, and handoffs across regions. Balance urgent response with training and planned improvements, and protect the team’s ability to recover after demanding incidents.",
+        "Build readiness into new research and infrastructure capabilities with their owners. Exercise playbooks, escalation paths, and containment options, including scenarios involving agents operating across systems at scale.",
+        "Prioritize improvements using incident outcomes and readiness evidence. Measure response quality and effectiveness, make tradeoffs explicit, and address recurring friction without reducing success to ticket volume or speed alone.",
+        "You have managed security responders or a closely related technical operations team, with a record of hiring, coaching, delivering candid feedback, and helping people grow.",
+        "You communicate clearly with engineers, executives, and legal or privacy partners. You can explain uncertainty, document decision rationale, and keep stakeholders aligned as facts change."
+      ],
+      "qualifications": [],
+      "summary": "About the team Ensuring that advanced AI benefits humanity requires protecting the research, infrastructure, and trust that make its development and deployment possible. OpenAI Security defends our model IP, people, products, and users against sophisticated adversaries across GPU supercomputing, multicloud…",
+      "description": "About the team\n\nEnsuring that advanced AI benefits humanity requires protecting the research, infrastructure, and trust that make its development and deployment possible. OpenAI Security defends our model IP, people, products, and users against sophisticated adversaries across GPU supercomputing, multicloud environments, datacenters, and emerging agent systems. The Security Incident Response Team (SIRT) leads the response when those defenses are tested—establishing what happened, limiting harm, and strengthening our ability to protect frontier AI.\n\nAbout the role\n\nWe’re looking for a hands-on technical leader to build the incident response team that protects OpenAI as AI capabilities and the threats surrounding them evolve. You will command consequential incidents, lead technically demanding investigations, and make containment and recovery decisions when evidence is incomplete and the stakes are high. You will also shape how frontier models change incident response: using OpenAI’s own technology to help responders connect evidence, test hypotheses, and act effectively at a scale that manual workflows cannot support. Partnering with Research, Infrastructure, Product Security, Enterprise Security, IT, and Engineering, you will build exceptional responders, dependable AI-powered capabilities, and stronger defenses through every investigation.\n\nIn this role, you will:\n\nHire, coach, and develop exceptional incident responders who combine investigative depth, engineering ability, and sound judgment. Build a team that challenges assumptions, surfaces uncertainty early, and uses AI to expand its capabilities. Develop technical leaders who can make and explain difficult decisions under pressure.\n\nLead incident command for complex threats to OpenAI’s research, products, and infrastructure. Establish severity and scope, coordinate investigation workstreams, and weigh containment options against ongoing exposure and disruption to research or production.\n\nBuild and ship agentic capabilities using OpenAI’s models for evidence collection, investigation context, response coordination, and bounded response workflows. Partner with platform engineers to integrate tools and data, evaluate accuracy and failure modes, and ensure reliable, auditable operation with human approval for consequential actions.\n\nSet investigation standards for sophisticated adversaries and insider threats across identity, endpoints, cloud, Kubernetes, and large-scale compute. Help responders reconstruct activity, test competing hypotheses, preserve evidence, and make uncertainty explicit.\n\nDrive incidents to verified closure. Work with accountable owners to validate containment and recovery, document remaining risk, and track corrective actions that reduce the likelihood or impact of recurrence.\n\nCoordinate with engineering, infrastructure, legal, privacy, and other stakeholders throughout an incident. Give executives clear updates on impact, uncertainty, decisions, and the next update without overstating what the evidence supports.\n\nBuild sustainable on-call coverage, escalation paths, and handoffs across regions. Balance urgent response with training and planned improvements, and protect the team’s ability to recover after demanding incidents.\n\nBuild readiness into new research and infrastructure capabilities with their owners. Exercise playbooks, escalation paths, and containment options, including scenarios involving agents operating across systems at scale.\n\nTurn incident evidence into stronger defenses with Detection Engineering, Threat Intelligence, Security Observability, and security platform teams. Identify what should have exposed an intrusion earlier, what prevented a faster or more confident investigation, and which capabilities would have changed the outcome. Translate those findings into tested improvements with clear owners.\n\nPrioritize improvements using incident outcomes and readiness evidence. Measure response quality and effectiveness, make tradeoffs explicit, and address recurring friction without reducing success to ticket volume or speed alone.\n\nYou might thrive if you:\n\nYou are motivated by the responsibility of protecting frontier AI. You want to understand how powerful new systems can fail or be compromised, help their builders move forward securely, and use the same advances in AI to strengthen defenders.\n\nYou have managed security responders or a closely related technical operations team, with a record of hiring, coaching…",
+      "salary": "$401K – $510K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-12T16:57:25.001000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/f23e6564-d8a4-403c-87ac-5c77c810bf3d"
+    },
+    {
+      "id": "7f372c8b3f885630",
+      "title": "Senior Product Manager AI Security",
+      "company": "Zscaler",
+      "location": "Zagreb, HRV",
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "skills": [
+        "Rust/C++",
+        "AppSec",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "responsibilities": [
+        "Own the AI-SPM roadmap and strategy end to end, defining product direction across discovery, risk assessment, data lineage, and remediation workflows",
+        "Translate the modern AI stack and threat landscape into shippable posture capabilities and controls aligned with industry standards like OWASP and NIST",
+        "Build working prototypes and data-backed proofs of concept using Claude and other AI tooling to streamline engineering development",
+        "Scale the product from design partners to GA, driving pricing, packaging, and operational maturity",
+        "Lead go-to-market efforts and serve as the external voice of the product in CISO briefings and analyst engagements"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\n&nbsp;\n\n&nbsp;\n\nRole\n\nWe are looking for a Senior Product Manager, AI Security to join our team. This is a Remote role, reporting to the Director, Product Management in the PM - Security AI department. Enterprises are deploying AI faster than they can secure it, making AI Security Posture Management (AI-SPM) the critical control plane for discovering, scoring, and remediating AI estate risks. In this high-visibility, builder-focused role, you will own the AI-SPM roadmap end to end, ship key posture capabilities, and serve as the definitive expert on where enterprise AI risk lives.\n\nWhat you’ll do (Role Expectations)\n\nOwn the AI-SPM roadmap and strategy end to end, defining product direction across discovery, risk assessment, data lineage, and remediation workflows\n\nTranslate the modern AI stack and threat landscape into shippable posture capabilities and controls aligned with industry standards like OWASP and NIST\n\nBuild working prototypes and data-backed proofs of concept using Claude and other AI tooling to streamline engineering development\n\nScale the product from design partners to GA, driving pricing, packaging, and operational maturity\n\nLead go-to-market efforts and serve as the external voice of the product in CISO briefings and analyst engagements\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-12T11:36:25+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267169007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+    },
+    {
+      "id": "80fe779086d6068c",
+      "title": "Staff Software Engineer - Backend, Identity Threat Protection",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Threat Intelligence Analyst",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Architect and Lead: Command the design, development, delivery, and supportability of cloud-native security products—leading the charge from initial concept to final, production-ready implementation.",
+        "Drive Collaboration: Build solid, cross-group partnerships and demonstrate exceptional interpersonal communication, working closely with engineering, product management, design, support, and documentation teams.",
+        "Uphold Excellence: Commit to the highest programming standards through rigorous code reviews and the creation of comprehensive unit and functional tests.",
+        "Lead Remote Teams: Excel at working with remote teams and individuals while relentlessly ensuring product quality, agility, and velocity.",
+        "Mentor and Empower: Act as a player-coach to mentor, groom, and educate junior engineers."
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nStaff Backend Engineer, Identity Threat Protection\n\nThe Identity Threat Protection Team\n\nIdentity Threat Protection (ITP), powered by cutting-edge Okta AI, shatters the mold of traditional login security. We deliver real-time, surgical defense against the most sophisticated and rapidly evolving threats. By deeply integrating with existing security infrastructure, ITP relentlessly analyzes user behavior and system data to proactively hunt down and neutralize risks before they impact our customers.\n\nJoin an elite team of full-stack engineers, visionary data scientists, and pioneering ML engineers. We are not just redefining cloud authentication—we are engineering the next-gen security platform that continuously evaluates global threats and constructs a comprehensive, dynamic risk. ITP stands as the uncompromising guardian of trust and security, placing decisive risk prioritization at the core of every authentication and authorization decision.\n\nIdentity Threat Protection with Okta AI\n\nThe Staff Software Engineer Opportunity\n\nOkta is seeking a Staff Software Engineer to be a driving force on the ITP engineering team. This is your chance to dive into the deep end and solve the most critical and complex security challenges facing enterprises today. We seek a candidate who has not just experience, but a proven record of designing, building, launching, and scaling world-class security products—from concept to global deployment.\n\nYou will be a technical cornerstone of a team that lives and breathes elegant solutions and uncompromising quality. Our philosophy is rooted in relentless automated testing, rigorous code reviews, and the design of systems for massive, planetary-scale operations. As a Staff Engineer, you are a player-coach and a standard-setter, demonstrating absolute excellence in software engineering.Our environment is high-speed, fiercely…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-11-12T06:07:09+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8358096?gh_jid=8358096",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance."
+    },
+    {
+      "id": "01c6b5dc1b5e89b1",
+      "title": "Sr. Staff Software Development Engineer - Networking + Go",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "responsibilities": [
+        "Design, develop and optimize high-performance network system architecture, control plane services, and WAN failover mechanisms to ensure high availability and rapid convergence.",
+        "Develop kernel-level networking features (eBPF, NFLOG rate limiting) and perform advanced packet tracing, performance tuning, and troubleshooting.",
+        "Harden system security for public sector infrastructure, implementing TPM2, FIPS-certified cryptography, secure bootstrapping, and strict compliance standards.",
+        "Expand containerized platforms and Python-based control plane orchestration, managing image creation pipelines and activation across physical and cloud deployments.",
+        "Partner with cross-functional teams to review PRDs, author technical specifications, and drive comprehensive unit, integration, and automated testing."
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\n&nbsp;\n\n&nbsp;\n\nRole &nbsp;\n\nWe are looking for a Senior Staff Software Development Engineer to join our team. This is a hybrid role based in Bangalore, India reporting to the Director, Software Engineering in the Engineering department. You will join the team that built the world’s largest cloud security platform from the ground up, enabling organizations worldwide to harness speed and agility with a cloud-first strategy. With more than 100 patents and 15 million users across 185 countries, you will bring your vision to a team of experts dedicated to enhancing our multitenant architecture and global footprint.\n\nWhat you’ll do (Role Expectations)\n\nDesign, develop and optimize high-performance network system architecture, control plane services, and WAN failover mechanisms to ensure high availability and rapid convergence.\n\nDevelop kernel-level networking features (eBPF, NFLOG rate limiting) and perform advanced packet tracing, performance tuning, and troubleshooting.\n\nHarden system security for public sector infrastructure, implementing TPM2, FIPS-certified cryptography, secure bootstrapping, and strict compliance standards.\n\nExpand containerized platforms and Python-based control plane orchestration, managing image creation pipelines and activation across physical and cloud deployments.\n\nPartner with…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-12T04:36:44+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279060007",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "8806ac05d87f30bd",
+      "title": "Sr. Software Development Engineer (Backend Dev - C)",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "responsibilities": [
+        "Develop and maintain software components using the C programming language",
+        "Implement and optimize data structures for efficient problem-solving",
+        "Work on Linux/FreeBSD-based systems, including basic configuration and scripting",
+        "Collaborate with senior engineers to understand, debug, and resolve system and application-level issues",
+        "Debug code using tools like GDB to identify and resolve issues in a timely manner"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\n&nbsp;\n\n&nbsp;\n\nRole &nbsp;\n\nWe are looking for a Senior Software Development Engineer to join our team. This is a Hybrid role, reporting to the Manager, Software Development Engineering in the Engineering department. In this position, you will serve as a core software development engineer, driving key engineering initiatives and taking ownership of designing, building, and maintaining high-performance system components.\n\nWhat you’ll do (Role Expectations)\n\nDevelop and maintain software components using the C programming language\n\nImplement and optimize data structures for efficient problem-solving\n\nWork on Linux/FreeBSD-based systems, including basic configuration and scripting\n\nCollaborate with senior engineers to understand, debug, and resolve system and application-level issues\n\nDebug code using tools like GDB to identify and resolve issues in a timely manner\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity and feel comfortable building the path forward, viewing dynamic environments as an opportunity to construct something meaningful.\n\nYou act like an owner with a strong bias for action and integrity, seamlessly navigating between high-level strategy and hands-on execution.\n\nYou are an energized problem-solver who actively seeks out complex challenges, knowing that tackling tough problems yields the…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-12T04:21:02+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271582007",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    }
+  ]
+}

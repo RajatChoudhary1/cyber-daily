@@ -1,0 +1,933 @@
+{
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 19,
+    "remoteCount": 5,
+    "countsByTrack": {
+      "ai-security": 3,
+      "soc": 11,
+      "edr": 3,
+      "others": 2
+    },
+    "countsByRegion": {
+      "India": 4,
+      "Dubai / UAE": 0,
+      "Europe": 7,
+      "Outside / Global": 9
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        11
+      ],
+      [
+        "AI Security Engineer",
+        3
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        3
+      ],
+      [
+        "Cybersecurity Engineer",
+        2
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        9
+      ],
+      [
+        "IAM / Zero Trust",
+        8
+      ],
+      [
+        "DFIR",
+        6
+      ],
+      [
+        "Python",
+        6
+      ],
+      [
+        "AppSec",
+        6
+      ],
+      [
+        "Terraform",
+        6
+      ],
+      [
+        "Go",
+        5
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        5
+      ],
+      [
+        "Kubernetes",
+        5
+      ],
+      [
+        "AWS",
+        4
+      ],
+      [
+        "Azure",
+        4
+      ],
+      [
+        "GCP",
+        4
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Zscaler",
+        4
+      ],
+      [
+        "Bosch Group",
+        3
+      ],
+      [
+        "Nexgencloud",
+        3
+      ],
+      [
+        "SwissPeak Partners GmbH",
+        2
+      ],
+      [
+        "Dragos",
+        1
+      ],
+      [
+        "Sutherland",
+        1
+      ],
+      [
+        "Delivery Hero",
+        1
+      ],
+      [
+        "Upstart",
+        1
+      ]
+    ],
+    "sources": [
+      "Arbeitnow EU",
+      "Arbeitnow UK",
+      "Bosch Group (SmartRecruiters)",
+      "Delivery Hero (Talabat) (SmartRecruiters)",
+      "Dragos (Greenhouse)",
+      "Jobicy",
+      "Sutherland (SmartRecruiters)",
+      "We Work Remotely",
+      "Zscaler (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "09518bf5b5d5532a",
+      "title": "Staff OT Security Analyst",
+      "company": "Dragos",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Expert understanding of networking concepts and packet analysis, including TCP/IP, routing, firewalls, DNS, and PCAP.",
+        "Ability to work independently in a remote environment, coordinate across distributed teams, and work shift-based coverage (four 10-hour shifts per week, Sun-Wed or Wed-Sun)."
+      ],
+      "qualifications": [
+        "5–8 years of experience in network security, security operations, or incident response, including at least 2 years leading investigations or mentoring other analysts.",
+        "Deep experience with security monitoring and detection platforms (e.g., IDS/IPS, SIEM, network traffic analyzers), including writing or tuning detection logic.",
+        "Working knowledge of ICS/OT environments and protocols (e.g., Modbus, DNP3, EtherNet/IP) and how OT safety and availability constraints shape investigation and remediation.",
+        "Demonstrated ability to lead complex investigations end to end and make sound decisions with incomplete information.",
+        "Excellent written and verbal communication skills, including presenting technical findings and risk to customer executives, plus experience mentoring analysts and creating documentation, playbooks, or training."
+      ],
+      "summary": "About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those…",
+      "description": "About the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately &nbsp;at risk.&nbsp; We are the global leader in&nbsp; xOT &nbsp;cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand&nbsp; what is &nbsp;at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place. &nbsp;\n\nAbout the Role : &nbsp;\n\nAs a Staff OT Security Analyst on the OT Watch Complete team, you will be the technical lead for our frontline monitoring, triage, and investigation team, which identifies adversary activity in customer operational technology (OT) environments. You will serve as the primary escalation point for complex investigations, set the methods and standards other analysts follow, and drive improvements to detection quality, tooling, and service delivery. Working alongside threat hunters, incident responders, Detection Engineering, Product, and customer-facing teams, you will shape how the Dragos Platform is operated, tuned, and hardened. This is a great fit for an experienced industrial defender who wants to solve the hardest problems in OT security operations and raise the bar for the whole team.\n\nResponsibilities : &nbsp;\n\nServe as the primary escalation point for complex alert triage and investigations across customer OT environments, providing technical oversight of daily security monitoring. Make and document escalation decisions to Dragos Incident Responders and threat hunters on high-severity or ambiguous findings.\n\nLead the most complex investigations into suspicious activity, misconfigurations, and potential malicious behavior, setting investigative methods where no procedure exists, and run hypothesis-based hunts in OT Watch Complete telemetry, handing validated leads to OT Watch threat hunters.\n\nReview detection quality across customers, lead tuning initiatives that measurably reduce false positives, and partner with Detection Engineering on new detections and Detection Playbooks. Report Dragos Platform bugs and detection gaps to Product with reproducible detail.\n\nOwn platform health and content deployment for assigned customers, driving recurring issues to root cause with Technical Account Managers and Technical Support, and lead zoning, baselining, asset enrichment, and vulnerability management, applying regulatory requirements (e.g., NERC CIP, ISA/IEC 62443) to data handling and reporting.\n\nAct as a trusted technical advisor to customers: lead the OT Watch Complete portion of monthly cadence calls for key accounts, deliver executive-ready hardening and response recommendations, escalate at-risk customers to leadership, and support critical event escalations, renewals, and expansion opportunities.\n\nMentor and coach analysts at all levels, perform quality control on investigations, tickets, and customer deliverables, serve as Rotation Lead for your region, and support OT Watch leadership with scheduling and operational coordination.\n\nCreate and maintain playbooks, SOPs, and runbooks and train the team, build tooling, automation, and integrations that make monitoring and triage faster and more consistent. Share your expertise through blogs, conference talks, workshops, and tabletop exercises.\n\nQualifications : &nbsp;\n\n5–8 years of experience in network security, security operations, or incident response, including at least 2 years leading investigations or mentoring other analysts.\n\nExpert understanding of networking concepts and packet analysis, including TCP/IP, routing, firewalls, DNS, and PCAP.\n\nDeep experience with security monitoring and detection platforms (e.g., IDS/IPS, SIEM, network traffic analyzers), including writing or tuning detection logic.\n\nWorking knowledge of ICS/OT environments and protocols (e.g., Modbus, DNP3, EtherNet/IP) and how OT safety and availability constraints shape investigation and remediation.\n\nDemonstrated ability to lead complex investigations end to end and make sound…",
+      "salary": "",
+      "source": "Dragos (Greenhouse)",
+      "publishedAt": "2026-12-08T22:58:52+00:00",
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5490021008"
+    },
+    {
+      "id": "f6085bcb6ef65c68",
+      "title": "Senior Staff Software Development Engineer, ZIA Control Plane",
+      "company": "Zscaler",
+      "location": "Santa Clara, California, USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Collaborate with cross-functional teams during design, development, and maintenance of cloud-based software solutions",
+        "Architect, design, develop, and maintain a scalable system test automation infrastructure for a cloud product processing 400B+ transactions per day",
+        "Build repeatable automation suites to validate L4–L7 technologies, including cloud firewall, IPsec/GRE tunneling, load balancers, IPS/IDS, and routing/switching",
+        "Mentor and guide junior engineers, take full ownership of features, and continuously optimize the regression cycle",
+        "You are a pragmatic builder obsessed with creating, iterating, and shipping, balancing technical excellence with the need to deliver value to users quickly.",
+        "You act like an owner with a deep passion for the mission, operating with integrity and seamlessly navigating between high-level strategy and hands-on execution."
+      ],
+      "qualifications": [
+        "Act as an owner and advocate for testing at scale, pushing the limits of the software under test through proficient coding methodologies and strong debugging/troubleshooting",
+        "Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain",
+        "12+ years of overall experience with strong programming skills in building test automation frameworks in Python",
+        "Strong background in L3, L4, and L7 filtering policies, with hands-on exposure to load balancers, IPS/IDS, and routers",
+        "Proven experience in manual and automated functional, integration, performance, and scale testing for cloud security/SaaS products, including test plan and test case creation"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Senior Staff Software Development Engineer, ZIA Core Datapath to join our team. This is a hybrid (3 days per week in San Jose, CA office) role, reporting to the Sr Manager, Software Engineering, QA in the ZIA Engineering team. In this role you will own the architecture, development, and maintenance of a high-scale system test automation infrastructure for ZIA Core Datapath, a cloud security platform processing 400B+ transactions daily. You will build repeatable automation suites for L4-L7 technologies, validate cloud firewall and tunneling stacks, diagnose customer issues, and mentor engineers while driving continuous regression optimization.\n\nWhat you’ll do (Role Expectations)\n\nCollaborate with cross-functional teams during design, development, and maintenance of cloud-based software solutions\n\nArchitect, design, develop, and maintain a scalable system test automation infrastructure for a cloud product processing 400B+ transactions per day\n\nBuild repeatable automation suites to validate L4–L7 technologies, including cloud firewall, IPsec/GRE tunneling, load balancers, IPS/IDS, and routing/switching\n\nAct as an owner and advocate for testing at scale, pushing the limits of the software under test through proficient coding methodologies and strong debugging/troubleshooting\n\nMentor and guide junior engineers, take full ownership of features, and continuously optimize the regression cycle\n\nWho You Are (Success Profile)\n\nYou are a pragmatic builder obsessed with creating, iterating, and shipping, balancing technical excellence with the need to deliver value to users quickly.\n\nYou act like an owner with a deep passion for the mission, operating with integrity and seamlessly navigating between high-level strategy and hands-on execution.\n\nYou are driven by innovation and technical curiosity, continuously energized by solving complex challenges and finding scalable, secure solutions.\n\nYou operate with urgency and a bias for action, understanding that speed and quality go hand in hand to deliver high-impact results.\n\nYou are a high-trust collaborator who thrives on open feedback and clarity, driving collective success and building strong team alignment.\n\nWhat We’re Looking for (Minimum Qualifications)\n\nFoundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain\n\n12+ years of overall experience with strong programming skills in building test automation frameworks in Python\n\nSolid understanding of the TCP/IP protocol stack, HTTP(S), TLS, PKI, DNS, DHCP, VPN, HA, routing and switching, and tunneling methods such as IPsec/GRE\n\nStrong background in L3, L4, and L7 filtering policies, with hands-on exposure to load balancers, IPS/IDS, and routers\n\nProven experience in manual and automated functional, integration, performance, and scale testing for cloud security/SaaS products, including test plan and test case creation\n\nExcellent debugging/troubleshooting skills to diagnose and resolve complex network infrastructure, HTTP/SSL, and firewall issues in customer environments\n\nWhat Will Make You Stand Out (Preferred Qualifications)\n\nExperience leveraging AI-assisted coding, static/dynamic analysis, or intelligent automation tools to improve test coverage and engineering productivity\n\nHands-on experience with traffic generators, performance/load testing…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-08T19:38:54+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5212224007"
+    },
+    {
+      "id": "d5e3d0557e22c069",
+      "title": "Director, Software Engineering",
+      "company": "Zscaler",
+      "location": "Santa Clara, California, USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build and expand the US Exposure Management team while leading and mentoring engineering teams in Israel and India",
+        "Champion high-quality engineering outputs, system reliability, and robust microservices architecture while systematically reducing technical debt",
+        "Establish operational rigor (CI/CD, automated testing, observability, and postmortems) to optimize performance, troubleshoot incidents, and guarantee high availability for critical systems",
+        "Manage performance, professional career development, and succession planning for managers and key individual contributors across global locations",
+        "You thrive in ambiguity, comfortably building the path as you walk it and viewing dynamic challenges as raw material to construct meaningful solutions.",
+        "You act like an owner, demonstrating a strong passion for the mission, navigating seamlessly between high-level strategy and hands-on execution, and operating with deep integrity because you care about outcomes."
+      ],
+      "qualifications": [
+        "Bachelor's degree or higher in Computer Science, Engineering, or a related technical field",
+        "12+ years of software engineering experience, including 4+ years leading and scaling multi-geo engineering organizations",
+        "4+ years of hands-on leadership experience building and scaling enterprise Security Platforms or SecOps applications",
+        "Experience modernizing legacy systems, reducing technical debt, and migrating platform architectures while maintaining high delivery velocity"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Director of Engineering, Exposure Management, SecOps to join our team. This is an On-site (Santa Clara - HQ) role, reporting to the VP of Engineering in the SecOps department. The Director of Engineering builds the US Exposure Management team while leading and mentoring Exposure Management teams in Israel and India. This leader collaborates with cross-functional teams including Product, Support, Field, and Infrastructure.\n\nWhat you’ll do (Role Expectations)\n\nBuild and expand the US Exposure Management team while leading and mentoring engineering teams in Israel and India\n\nCollaborate cross-functionally with Product, Support, Field and Infrastructure leadership to drive the roadmap and multi-quarter execution for Exposure Management capabilities, including Unified Vulnerability Management (UVM) and Asset Exposure Management (AEM)\n\nChampion high-quality engineering outputs, system reliability, and robust microservices architecture while systematically reducing technical debt\n\nEstablish operational rigor (CI/CD, automated testing, observability, and postmortems) to optimize performance, troubleshoot incidents, and guarantee high availability for critical systems\n\nManage performance, professional career development, and succession planning for managers and key individual contributors across global locations\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity, comfortably building the path as you walk it and viewing dynamic challenges as raw material to construct meaningful solutions.\n\nYou act like an owner, demonstrating a strong passion for the mission, navigating seamlessly between high-level strategy and hands-on execution, and operating with deep integrity because you care about outcomes.\n\nYou are a high-trust collaborator who is ambitious for the team, embracing ongoing feedback with candor, clarity, and respect to accelerate teamwork.\n\nYou are customer-obsessed, anchoring your decisions in solving real-world problems and championing user needs from start to finish to ensure mutual success.\n\nYou operate with urgency, maintaining a relentless focus on execution and delivering high-impact results quickly without ever compromising on quality.\n\nWhat We’re Looking for (Minimum Qualifications)\n\nDemonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving\n\nBachelor's degree or higher in Computer Science, Engineering, or a related technical field\n\n12+ years of software engineering experience, including 4+ years leading and scaling multi-geo engineering organizations\n\nProven technical depth in distributed system design, multi-cloud services (AWS, GCP, Azure), data pipelines, and platform observability frameworks\n\nStrong track record of translating high-level business goals into predictable execution cadences through close partnership with Product Management and Architecture leaders\n\nWhat Will Make You Stand Out (Preferred Qualifications)\n\n4+ years of hands-on leadership experience building and scaling enterprise Security Platforms or SecOps applications\n\nProven ability to leverage AI technologies and workflows to drive measurable operational efficiency\n\nDemonstrated success leading teams delivering large-scale microservices and data platforms across polyglot ecosystems (Java, Go, Python, React, JavaScript)\n\nExperience modernizing legacy…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-08T19:00:31+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5230409007"
+    },
+    {
+      "id": "379b2dacdda293a5",
+      "title": "IAM Architect",
+      "company": "Sutherland",
+      "location": "Hyderabad, TS, IN",
+      "regions": [
+        "India",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "SIEM",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead IAM assessments and define target-state identity architecture.",
+        "Design authoritative identity source, identity-provider strategy, persona and lifecycle models.",
+        "Design JML, third-party and contractor identity processes.",
+        "Architect and configure solutions using Microsoft Entra ID Governance, SailPoint Identity Security Cloud or equivalent .",
+        "Define and, when needed, implement integrations with AD, Entra ID, Google Workspace, HR systems and enterprise applications.",
+        "Produce HLD/LLD, integration designs, workflows and implementation roadmaps."
+      ],
+      "qualifications": [
+        "Define roles, entitlements, access requests, approvals, certifications and SoD controls.",
+        "Strong enterprise IAM / IGA architecture experience.",
+        "Hands-on implementation experience , not just advisory/design.",
+        "RBAC, roles, entitlements, access reviews and certifications.",
+        "Experience configuring IAM/IGA workflows, connectors and integrations."
+      ],
+      "summary": "About Sutherland Artificial Intelligence. Automation. Cloud engineering. Advanced analytics. For business leaders, these are key factors of success. For us, they’re our core expertise. We work with iconic brands worldwide. We bring them a unique value proposition through market-leading technology and business process…",
+      "description": "About Sutherland\n\nArtificial Intelligence. Automation. Cloud engineering. Advanced analytics. For business leaders, these are key factors of success. For us, they’re our core expertise.\n\nWe work with iconic brands worldwide. We bring them a unique value proposition through market-leading technology and business process excellence.\n\nWe’ve created over 200 unique inventions under several patents across AI and other critical technologies. Leveraging our advanced products and platforms, we drive digital transformation, optimize critical business operations, reinvent experiences, and pioneer new solutions, all provided through a seamless “as a service” model.\n\nFor each company, we provide new keys for their businesses, the people they work with, and the customers they serve. We tailor proven and rapid formulas, to fit their unique DNA. We bring together human expertise and artificial intelligence to develop digital chemistry. This unlocks new possibilities, transformative outcomes and enduring relationships.\n\nSutherland\n\nUnlocking digital performance. Delivering measurable results.\n\nExperience: 12+ years overall, with strong IAM/IGA architecture and implementation experience\n\nLocation: India / Remote, aligned to UK working hours\n\nRole Summary\n\nWe are looking for a Senior IAM / IGA Solution Architect who can lead architecture and design, while also being hands-on when required during configuration, integration, troubleshooting, PoCs and implementation.\n\nThe role will cover enterprise identity architecture, identity lifecycle management, third-party identity governance, multi-role access and IGA tooling.\n\nKey Responsibilities\n\nLead IAM assessments and define target-state identity architecture.\n\nDesign authoritative identity source, identity-provider strategy, persona and lifecycle models.\n\nDesign JML, third-party and contractor identity processes.\n\nDefine roles, entitlements, access requests, approvals, certifications and SoD controls.\n\nArchitect and configure solutions using Microsoft Entra ID Governance, SailPoint Identity Security Cloud or equivalent .\n\nDefine and, when needed, implement integrations with AD, Entra ID, Google Workspace, HR systems and enterprise applications.\n\nProduce HLD/LLD, integration designs, workflows and implementation roadmaps.\n\nSupport hands-on configuration, connector setup, workflow creation, troubleshooting, testing and PoCs where required.\n\nLead customer workshops and provide technical guidance to implementation engineers.\n\nMandatory Skills\n\nStrong enterprise IAM / IGA architecture experience.\n\nHands-on implementation experience , not just advisory/design.\n\nMicrosoft Entra ID and Entra ID Governance .\n\nSailPoint Identity Security Cloud / Identity Now or equivalent IGA platform.\n\nActive Directory.\n\nJML and identity lifecycle management.\n\nRBAC, roles, entitlements, access reviews and certifications.\n\nThird-party / non-employee identity management.\n\nSAML, OIDC, OAuth, SCIM, LDAP, REST APIs and Microsoft Graph.\n\nExperience configuring IAM/IGA workflows, connectors and integrations.\n\nStrong troubleshooting and problem-solving capability.\n\nStrong customer-facing communication and workshop facilitation skills.\n\nGood to Have\n\nCyberArk PAM / CyberArk Identity experience\n\nGoogle Workspace / Cloud Identity.\n\nServiceNow / ITSM integration.\n\nSIEM / security monitoring integration\n\nIdeal Candidate\n\nA hands-on enterprise IAM / IGA architect who can move comfortably between whiteboarding architecture, producing design artefacts and getting directly involved in configuration, integration and troubleshooting when needed.\n\nAll your information will be kept confidential according to EEO guidelines.",
+      "salary": "",
+      "source": "Sutherland (SmartRecruiters)",
+      "publishedAt": "2026-12-08T17:47:24.121000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Sutherland/744000166037230-iam-architect"
+    },
+    {
+      "id": "7b1b36391cbada76",
+      "title": "Senior Cyber Security GRC Engineer",
+      "company": "Delivery Hero",
+      "location": "Barcelona, ES",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "MITRE ATT&CK",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AppSec",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "CISSP",
+        "CISM",
+        "CISA"
+      ],
+      "responsibilities": [
+        "Develop, implement, and maintain security policies and procedures in line with relevant compliance frameworks (e.g., ISO 27001, NIST, PCI DSS, GDPR, NIS2, EU AI Act).",
+        "Develop, execute and deliver security awareness programs to educate employees on best practices and compliance requirements.",
+        "Conduct security assessment risks, recommending and implementing mitigation strategies, maintaining a risk register and monitoring the status of remediation plans.",
+        "Coordinate and respond to customer security inquiries and due diligence questionnaires (e.g., SIG, CAIQ). Review and provide input on contract modifications related to security, data protection, and privacy.",
+        "Propose, develop and implement processes and tools for continuous monitoring of security monitoring to ensure ongoing adherence to policies.",
+        "Assist with internal assessments to identify gaps, weaknesses, or non-compliance issues within our security controls."
+      ],
+      "qualifications": [
+        "Assist with the end-to-end security certification and re-certification process (such as PCI DSS, ISO 27001, NIS2, among others).",
+        "Professional security certifications (CISSP, CISM, CISA, ISO 27001 Lead Implementer or equivalent).",
+        "Minimum 7 years of experience in the field or in a related area.",
+        "Solid understanding and previous experience of security control frameworks (NIST, PCI DSS, GDRP, ISO 27001, NIS2)",
+        "Hands-on experience with GRC platforms (e.g. RSA Archer, SAP GRC, StandardFusion, ServiceNow, OneTrust, etc)."
+      ],
+      "summary": "Glovo is part of the Delivery Hero Group, the world’s pioneering local delivery platform, our mission is to deliver an amazing experience—fast, easy, and to your door. We operate in around 65 countries worldwide. Headquartered in Berlin, Germany. Delivery Hero has been listed on the Frankfurt Stock Exchange since…",
+      "description": "Glovo is part of the Delivery Hero Group, the world’s pioneering local delivery platform, our mission is to deliver an amazing experience—fast, easy, and to your door. We operate in around 65 countries worldwide. Headquartered in Berlin, Germany. Delivery Hero has been listed on the Frankfurt Stock Exchange since 2017 and is part of the MDAX stock market index.\n\nGlovo is seeking a proactive Sr. Cyber   Security GRC Engineer to help strengthen our global security posture and navigate a rapidly evolving regulatory environment. In this multifaceted role, you will support compliance frameworks (PCI DSS, ISO 27001, NIS2), internal and external audits, drive risk assessment and remediation, and pioneer security awareness programs within our organization. Acting as a strategic bridge between technical engineering, legal, and business stakeholders, you will translate complex legal and regulatory demands into robust, actionable security controls. The ideal candidate brings deep cybersecurity risk expertise,  hands-on experience with GRC tools, and the collaborative mindset needed to foster a security-first culture across Glovo.\n\nBe a part of a team where you will:\n\nDevelop, implement, and maintain security policies and procedures in line with relevant compliance frameworks (e.g., ISO 27001, NIST, PCI DSS, GDPR, NIS2, EU AI Act).\n\nDevelop, execute and deliver security awareness programs to educate employees on best practices and compliance requirements.\n\nConduct security assessment risks, recommending and implementing mitigation strategies,  maintaining a risk register and monitoring the status of remediation plans.\n\nCoordinate and respond to customer security inquiries and due diligence questionnaires (e.g., SIG, CAIQ). Review and provide input on contract modifications related to security, data protection, and privacy.\n\nPropose, develop and implement processes and tools for continuous monitoring of security monitoring to ensure ongoing adherence to policies.\n\nAssist with the end-to-end security certification and re-certification process (such as PCI DSS, ISO 27001, NIS2, among others).\n\nAssist with internal assessments to identify gaps, weaknesses, or non-compliance issues within our security controls.\n\nSupport external and internal audits by preparing documentation and coordinating with auditors, follow ups and findings remediation.\n\nServe as a key liaison between technical teams, legal, internal audit, and business units to ensure a unified approach to security and compliance\n\nYou have:\n\nBA/BS in Computer Science, Information Systems, or similar field.\n\nProfessional security certifications (CISSP, CISM, CISA, ISO 27001 Lead Implementer or equivalent).\n\nMinimum 7 years of experience in the field or in a related area.\n\nSolid understanding and previous experience of security control frameworks (NIST, PCI DSS, GDRP, ISO 27001, NIS2)\n\nHands-on experience with GRC platforms (e.g. RSA Archer, SAP GRC, StandardFusion, ServiceNow, OneTrust, etc).\n\nStrong ability to manage and report on multiple projects, prioritizing efforts, managing time effectively, and requiring minimal direction in the execution.\n\nProven problem solving, analytical and investigative skills combined with the ability to develop creative solutions and navigate through ambiguity in a fast-paced, agile environment.\n\nProven team player, collaborating well with others to tackle problems in a team-focused dynamic.\n\nExcellent written and communications skills, as well as strong interpersonal and relationship building skills.\n\nExperience with compliance in cloud environments (AWS, Azure, GCP) and knowledge of frameworks like the Cloud Controls Matrix (CCM).\n\nExperience in risk quantification methodologies (e.g., FAIR) to assess financial and operational impact of security risks.\n\nStrong background in designing and delivering effective security awareness programs to foster a security-first culture.\n\nNice-to-haves:\n\nDevelopment skills to automate integrations or processes (e.g. python).\n\nExperience with developing, documenting, and testing Business Continuity Plans (BCP) and Disaster Recovery (DR) plans.\n\nWorking knowledge of the EU AI Act, including its risk-based approach and requirements for high-risk and general-purpose AI models. Familiarity with AI security threats and relevant frameworks (NIST AI RMF, MITRE ATLAS).\n\nAt Glovo, your success is defined by both results and behaviors. We hire for excellence in craft and for the Leadership Principles that shape how we…",
+      "salary": "",
+      "source": "Delivery Hero (Talabat) (SmartRecruiters)",
+      "publishedAt": "2026-12-08T15:20:33.997000+00:00",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000166006349-senior-cyber-security-grc-engineer"
+    },
+    {
+      "id": "04ed24a55f26a65a",
+      "title": "Security Expert",
+      "company": "Bosch Group",
+      "location": "bangalore, IN",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Education: Bachelor's/ Master’s degree in Electronics, Computer Science, or a related field."
+      ],
+      "qualifications": [
+        "Experience:  12 to 14 years in embedded software development.",
+        "Solid knowledge of fundamental cryptographic principles and Public Key Infrastructure (PKI).",
+        "Experience with automotive security controls such as Secure Boot, Secure Storage, and Secure Diagnostics.",
+        "Hands-on experience with Hardware Security Modules (HSM).",
+        "Experience with embedded software development processes (ASPICE knowledge is essential)."
+      ],
+      "summary": "Bosch Global Software Technologies Private Limited  is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch…",
+      "description": "Bosch Global Software Technologies Private Limited  is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.\n\nDomain: ADAS (Radar, Video)\n\nExperience:  12 to 14 years in embedded software development.\n\nProgramming: Strong proficiency in Embedded C/C++.\n\nCybersecurity Fundamentals:\n\nDeep understanding of the Secure Software Development Lifecycle (SSDLC).\n\nSolid knowledge of fundamental cryptographic principles and Public Key Infrastructure (PKI).\n\nExperience with automotive security controls such as Secure Boot, Secure Storage, and Secure Diagnostics.\n\nHands-on experience with Hardware Security Modules (HSM).\n\nProcess & Tools:\n\nExperience with embedded software development processes (ASPICE knowledge is essential).\n\nProficiency with development and collaboration tools like Jira and Confluence.\n\nEducation: Bachelor's/ Master’s degree in Electronics, Computer Science, or a related field.\n\n12 to 14 Yrs",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-08T14:38:45.515000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165995918-security-expert"
+    },
+    {
+      "id": "5370db825118e536",
+      "title": "Design & Proposal Engineer Safety & Security | Bosch Building Technologies",
+      "company": "Bosch Group",
+      "location": "Nieuwegein, UT, NL",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "EDR/XDR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Klantvragen analyseren: technische en commerciële wensen en eisen van klanten inventariseren en verduidelijken.",
+        "Stakeholders verbinden: afstemmen met verschillende stakeholders bij de klant en binnen Bosch.",
+        "Oplossingsrichtingen bepalen: samen met architecten, Engineers en andere technische specialisten bepalen welke oplossing bij de klantvraag past.",
+        "Ontwerpen voorbereiden: voorlopige en definitieve ontwerpen voorbereiden in afstemming met de betrokken technische disciplines.",
+        "Calculeren: kostprijscalculaties opstellen voor de voorgestelde oplossingen.",
+        "Aanbiedingen uitwerken: conceptoffertes en definitieve technisch-commerciële aanbiedingen voorbereiden."
+      ],
+      "qualifications": [
+        "Specialisten betrekken: bepalen wanneer aanvullende technische expertise nodig is en de juiste collega's aansluiten.",
+        "een afgeronde bacheloropleiding in een technische of bedrijfseconomische richting, bijvoorbeeld Elektrotechniek of Bedrijfseconomie;"
+      ],
+      "summary": "Van complexe klantvraag naar een geïntegreerde technische oplossing Een klant wil camerabeveiliging en toegangscontrole vernieuwen. Binnen dezelfde omgeving spelen ook vraagstukken rond brandveiligheid, ontruiming of monitoring. Of verschillende bestaande technische systemen moeten binnen één oplossing bij elkaar…",
+      "description": "Van complexe klantvraag naar een geïntegreerde technische oplossing\n\nEen klant wil camerabeveiliging en toegangscontrole vernieuwen. Binnen dezelfde omgeving spelen ook vraagstukken rond brandveiligheid, ontruiming of monitoring. Of verschillende bestaande technische systemen moeten binnen één oplossing bij elkaar worden gebracht.\n\nBinnen Key Accounts van Bosch Building Technologies werken we aan grotere en complexere klantomgevingen waarin verschillende technische disciplines samen kunnen komen.\n\nAls Design & Proposal Engineer Safety & Security vertaal jij deze klantvragen naar een technisch haalbare én commercieel passende oplossing.\n\nJe brengt wensen en eisen in kaart, werkt samen met technische specialisten aan de oplossingsrichting en vertaalt deze naar ontwerp, calculatie en aanbieding.\n\nJe bent betrokken vanaf het commerciële en technische voortraject tot het moment waarop een opdracht wordt overgedragen aan de implementatieteams.\n\nBreng techniek, klantvraag en commercie bij elkaar\n\nAls Design & Proposal Engineer ben je de verbindende schakel tussen klant, sales, engineering en de teams die de uiteindelijke oplossing realiseren.\n\nBinnen Key Accounts kan één klantvraag meerdere technische domeinen raken.\n\nBinnen Safety kan het bijvoorbeeld gaan om brandmeldinstallaties, ontruimingsinstallaties en beheer- en monitoringsoplossingen. Binnen Security kun je denken aan camerabeveiliging, toegangscontrole, perimeterbeveiliging en geïntegreerde beveiligingssystemen.\n\nJij houdt overzicht over het geheel en zorgt dat technische mogelijkheden, klantwensen en commerciële afspraken samenkomen in één voorstel.\n\nWat je gaat doen\n\nKlantvragen analyseren: technische en commerciële wensen en eisen van klanten inventariseren en verduidelijken.\n\nStakeholders verbinden: afstemmen met verschillende stakeholders bij de klant en binnen Bosch.\n\nOplossingsrichtingen bepalen: samen met architecten, Engineers en andere technische specialisten bepalen welke oplossing bij de klantvraag past.\n\nOntwerpen voorbereiden: voorlopige en definitieve ontwerpen voorbereiden in afstemming met de betrokken technische disciplines.\n\nCalculeren: kostprijscalculaties opstellen voor de voorgestelde oplossingen.\n\nAanbiedingen uitwerken: conceptoffertes en definitieve technisch-commerciële aanbiedingen voorbereiden.\n\nOffertetrajecten coördineren: het proces rondom aanbiedingen bewaken en zorgen dat technische en commerciële informatie bij elkaar komt.\n\nAanbiedingen begeleiden: voorstellen opvolgen en wijzigingen verwerken wanneer de klantvraag verandert.\n\nSpecialisten betrekken: bepalen wanneer aanvullende technische expertise nodig is en de juiste collega's aansluiten.\n\nOpdrachten bevestigen: zorgen dat gemaakte afspraken duidelijk en correct worden vastgelegd.\n\nOverdracht organiseren: na opdrachtverlening zorgen voor een volledige overdracht richting de implementatieteams.\n\nVeilig werken: werken volgens de geldende richtlijnen op het gebied van veiligheid, gezondheid en welzijn, waaronder ARBO en VCA.\n\nJe verantwoordelijkheid stopt daarmee niet bij het maken van een offerte. Je zorgt dat er uiteindelijk een voorstel ligt dat technisch uitvoerbaar, commercieel passend en duidelijk overdraagbaar is.\n\nJe begrijpt dat een goede technische oplossing soms verder gaat dan één systeem of discipline. Je houdt overzicht, stelt de juiste vragen en kunt verschillende technische en commerciële belangen met elkaar verbinden.\n\nJe brengt mee:\n\neen afgeronde bacheloropleiding in een technische of bedrijfseconomische richting, bijvoorbeeld Elektrotechniek of Bedrijfseconomie;\n\nbij voorkeur aanvullende technisch-commerciële opleidingen;\n\nkennis van producten en diensten op het gebied van gebouwgebonden technologie;\n\nkennis van Safety & Security en bijbehorende technische systemen;\n\nkennis van projectietechnieken;\n\nervaring met het opstellen van kostprijscalculaties;\n\naffiniteit met contracten en aanbestedingstrajecten;\n\ngoede communicatieve vaardigheden in contacten met klanten en collega's.\n\nErvaring vanuit één technisch specialisme kan een goede basis zijn. Je hoeft niet zelf specialist te zijn in ieder onderdeel van Safety en Security. Wel moet je het grotere technische geheel kunnen begrijpen en weten wanneer aanvullende expertise nodig is.\n\nDaarnaast ben je commercieel, accuraat, flexibel en organisatorisch sterk. Je werkt zelfstandig, neemt initiatief en weet verschillende belangen met elkaar te verbinden.\n\nWerken aan projecten waarin verschillende disciplines…",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-08T09:55:49.155000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165942849-design-proposal-engineer-safety-security-bosch-building-technologies-"
+    },
+    {
+      "id": "a3de9328a8def7ba",
+      "title": "Staff Software Engineer, Windows Endpoint Agent & Browser Integration",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++",
+        "EDR/XDR",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design and harden security-critical flows: device posture collection and attestation, TPM-backed key management, device-bound session binding, and secure storage (DPAPI/CNG).",
+        "TLS interception and inspection, PAC/WPAD and system proxy configuration, mTLS to our cloud, and coexistence with VPNs, other security agents, and the Windows network stack (WFP, Winsock LSPs, and similar).",
+        "Raise the bar on testing and release quality across a matrix of Windows versions, hardware (TPM 1.2/2.0, ARM64), and third-party security software.",
+        "You act like an owner with a passion for the mission and a strong bias for action, operating with integrity and navigating seamlessly between high-level strategy and hands-on execution.",
+        "You are a high-trust collaborator who embraces a culture of candid feedback delivered with clarity and respect to build team success and mutual trust.",
+        "You are customer-obsessed, anchoring your decisions in solving real-world problems and championing user needs from start to finish."
+      ],
+      "qualifications": [
+        "7+ years of software engineering, including leading multi-quarter projects across teams at staff scope.",
+        "Experience building endpoint agents: EDR, device posture, MDM, DLP, or ZTNA clients, including service lifecycle, privilege separation, and self-protection.",
+        "Experience with Windows network internals: WFP, WinHTTP/WinINet, system proxy and PAC handling, certificate trust-store management, and TLS inspection."
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole&nbsp;\n\nWe are looking for a Staff software Development Engineer to join our Enterprise Browser team. This is a Hybrid (Bangalore) role, reporting to the Sr Manager, Software Engineer in the Engineering department.&nbsp;\n\nWhat you’ll do (Role Expectations)\n\nDesign and harden security-critical flows: device posture collection and attestation, TPM-backed key management, device-bound session binding, and secure storage (DPAPI/CNG).\n\nTLS interception and inspection, PAC/WPAD and system proxy configuration, mTLS to our cloud, and coexistence with VPNs, other security agents, and the Windows network stack (WFP, Winsock LSPs, and similar).\n\nDefine and secure the trust chain between extension, Native Messaging Host, and agent. This covers caller verification, IPC authentication (named pipes, ALPC, or local RPC), message schema versioning, and protection against spoofed or replayed posture signals.\n\nKeep us shippable with as much automation as possible. Own the installer and auto-update pipeline (MSI/MSIX), code signing, staged rollouts across the Windows fleet, and Chrome/Edge/Firefox extension and manifest changes (such as Manifest V3).\n\nRaise the bar on testing and release quality across a matrix of Windows versions, hardware (TPM 1.2/2.0, ARM64), and third-party security software.\n\nWho You Are (Success Profile)\n\nYou act like an owner with a passion for the mission and a strong bias for action, operating with integrity and navigating seamlessly between high-level strategy and hands-on execution.\n\nYou are a high-trust collaborator who embraces a culture of candid feedback delivered with clarity and respect to build team success and mutual trust.\n\nYou are customer-obsessed, anchoring your decisions in solving real-world problems and championing user needs from start to finish.\n\nYou are driven by innovation and energized by complex technical challenges, constantly seeking better, more secure, and scalable solutions.\n\nYou lead with integrity by holding yourself and others to high standards of accountability and building trust through consistent, transparent action.\n\nWhat We’re Looking for (Minimum Qualifications)\n\nWindows systems engineering: production C++ (or Rust/C#) on Windows, including services, Win32 and COM, IPC, and the Windows security stack (CNG, TPM, DPAPI, certificate store, Windows Hello), with build systems such as CMake or MSBuild.\n\nOR\n\nNetwork and proxy engineering: real work on proxies, TLS/PKI, mTLS, or traffic interception, preferably on endpoints (for example, forward proxies, VPN clients, ZTNA agents, or secure web gateways)\n\n7+ years of software engineering, including leading multi-quarter projects across teams at staff scope.\n\nWhat Will Make You Stand Out (Preferred Qualifications)\n\nExperience building endpoint agents: EDR, device posture, MDM, DLP, or ZTNA clients, including service lifecycle, privilege separation, and self-protection.\n\nHands-on work with TPM-backed key attestation, Windows device health attestation, mTLS, or device-bound sessions.\n\nExperience with Windows network internals: WFP, WinHTTP/WinINet, system proxy and PAC handling, certificate trust-store management, and TLS inspection.\n\n#LI-GL2&nbsp;\n\n#LI-Hybrid\n\nAt Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-08T06:47:19+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5184110007"
+    },
+    {
+      "id": "491206ec59cda3ba",
+      "title": "Staff DevOps Engineer",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "GCP",
+        "Kubernetes",
+        "Terraform",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Provision Zscaler services on public cloud (AWS, GCP) using Kubernetes, helm and terraform",
+        "Ensure security compliance of service deployment",
+        "Work with the team to control costs and optimize cloud utilization",
+        "Design and implement CI/CD pipelines",
+        "Evangelize and instruct Software Engineers in DevOps philosophy",
+        "You thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful."
+      ],
+      "qualifications": [
+        "Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain",
+        "Experience hosting 24x7 services in public cloud providers AWS/GCP(AWS is must) with automation and orchestration using tools such as Terraform, Cloudformation, or Ansible",
+        "Experience managing and deploying Kubernetes resources using Helm charts. Proficiency with gitlab (or similar tooling), or similar CI/CD tools",
+        "Working knowledge of Databases & SQL (Postgres preferred) and experience with cloud-based architecture building blocks like message queuing, in-memory caches, and load balancing",
+        "Bachelor’s degree in Computer Science and Engineering"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Staff DevOps Engineer to join our team. This is a hybrid role based in Bangalore, India 3 days a week, reporting to the Senior Engineering Manager in the Identity team department. As a Staff DevOps Engineer, you will focus on managing development and infrastructure demands, steering systems architecture, maintaining support and security, deploying systems, and supporting peer developers.\n\nWhat you’ll do (Role Expectations)\n\nProvision Zscaler services on public cloud (AWS, GCP) using Kubernetes, helm and terraform\n\nEnsure security compliance of service deployment\n\nWork with the team to control costs and optimize cloud utilization\n\nDesign and implement CI/CD pipelines\n\nEvangelize and instruct Software Engineers in DevOps philosophy\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful.\n\nYou act like an owner. Your passion for the mission fuels your bias for action. You operate with integrity because you genuinely care about the outcome. True ownership involves leveraging dynamic range: the ability to navigate seamlessly between high-level strategy and hands-on execution.\n\nYou are a problem-solver. You love running towards the challenges because you are laser-focused on finding the solution, knowing that solving the hard problems delivers the biggest impact.\n\nYou are a high-trust collaborator. You are ambitious for the team, not just yourself. You embrace our challenge culture by giving and receiving ongoing feedback—knowing that candor delivered with clarity and respect is the truest form of teamwork and the fastest way to earn trust.\n\nYou are a learner. You have a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose.\n\nWhat We’re Looking for (Minimum Qualifications)\n\nFoundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain\n\nExperience hosting 24x7 services in public cloud providers AWS/GCP(AWS is must) with automation and orchestration using tools such as Terraform, Cloudformation, or Ansible\n\nExperience managing and deploying Kubernetes resources using Helm charts. Proficiency with gitlab (or similar tooling), or similar CI/CD tools\n\nWorking knowledge of Databases & SQL (Postgres preferred) and experience with cloud-based architecture building blocks like message queuing, in-memory caches, and load balancing\n\nBachelor’s degree in Computer Science and Engineering\n\nWhat Will Make You Stand Out (Preferred Qualifications)\n\nExperience implementing AIOps, AI-driven predictive scaling, or automated anomaly detection to optimize cloud infrastructure performance and reliability\n\nFamiliarity with logging and monitoring technologies such as Prometheus, Grafana, Alert manager\n\nAdvanced experience running highly available cloud services, with a proven track record of optimizing Zscaler service deployments and cloud cost utilization\n\n#Hybrid #LISU1\n\nAt Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-08T06:41:40+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5270971007"
+    },
+    {
+      "id": "7ee7f02748acbf01",
+      "title": "IAM Analyst Lead",
+      "company": "Upstart",
+      "location": "Anywhere in the World",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Support day-to-day IAM operations, including identity lifecycle management, access provisioning, access changes, and deprovisioning.",
+        "Serve as a point of contact for IAM questions, requests, and issues, providing guidance and troubleshooting in partnership with application owners and technical teams.",
+        "Identify and address unmanaged identities and access processes operating outside established IAM controls, helping strengthen identity visibility and access governance.",
+        "Identify opportunities to simplify and automate manual processes, and develop and maintain integrations and automated workflows.",
+        "Maintain operational documentation and procedures, and partner with IAM engineers and other stakeholders to improve processes and reduce operational overhead.",
+        "Experience with access reviews, certifications, remediation, or IAM-related audit activities."
+      ],
+      "qualifications": [
+        "Support access reviews, certifications, remediation activities, and IAM-related audit requirements.",
+        "Explore AI-powered solutions that improve IAM operations, troubleshooting, knowledge management, and self-service.",
+        "3+ years of experience in identity and access management, security operations, or a related technical role.",
+        "Experience with IAM fundamentals and enterprise identity processes, including provisioning, access changes, and deprovisioning.",
+        "Experience supporting IAM operations, troubleshooting access issues, and working with technical teams or application owners to resolve problems."
+      ],
+      "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially…",
+      "description": "Headquarters: United States | Remote\n\nAbout Upstart\n\nAt Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.\n\nAs the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress.\n\nWe’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creativity and trust. And whether you choose to work primarily from home or collaborate in-person from one of our offices in Columbus, Austin, the Bay Area, or New York City, you’ll have the support to work in the way that works best for you.\n\nIf you’re energized by tackling meaningful problems, excited to innovate with purpose, and motivated by work that truly matters, we’d love to hear from you.\n\nThe Team:\n\nUpstart’s Identity and Access Management (IAM) team supports the processes and systems that manage access to applications and resources. The team partners with application owners and technical teams to support identity operations, strengthen access governance, and improve IAM processes.\n\nAs the IAM Analyst Lead at Upstart, you will combine hands-on IAM operations with technical problem-solving and automation. You’ll support day-to-day identity and access needs while helping turn manual processes into scalable, secure solutions and improving visibility into access across applications.\n\nHow you’ll make an impact\n\nSupport day-to-day IAM operations, including identity lifecycle management, access provisioning, access changes, and deprovisioning.\n\nServe as a point of contact for IAM questions, requests, and issues, providing guidance and troubleshooting in partnership with application owners and technical teams.\n\nSupport access reviews, certifications, remediation activities, and IAM-related audit requirements.\n\nIdentify and address unmanaged identities and access processes operating outside established IAM controls, helping strengthen identity visibility and access governance.\n\nIdentify opportunities to simplify and automate manual processes, and develop and maintain integrations and automated workflows.\n\nExplore AI-powered solutions that improve IAM operations, troubleshooting, knowledge management, and self-service.\n\nMaintain operational documentation and procedures, and partner with IAM engineers and other stakeholders to improve processes and reduce operational overhead.\n\nMinimum Qualifications\n\n3+ years of experience in identity and access management, security operations, or a related technical role.\n\nExperience with IAM fundamentals and enterprise identity processes, including provisioning, access changes, and deprovisioning.\n\nExperience supporting IAM operations, troubleshooting access issues, and working with technical teams or application owners to resolve problems.\n\nExperience with access reviews, certifications, remediation, or IAM-related audit activities.\n\nExperience developing andor maintaining integrations or automated workflows to improve operational processes.\n\nAbility to investigate operational issues, document processes, and identify opportunities for improvement.\n\nPreferred Qualifications\n\nExperience administering or configuring Okta to support workforce identity and application access.\n\nExperience customizing identity governance and administration (IGA) platforms or contributing to a homegrown IAM solution.\n\nExperience using AI coding tools, such as Claude or Codex, to build scripts, integrations, or secure and reliable automation that reduces manual IAM work.\n\nExperience identifying or remediating unmanaged identities, decentralized access processes, or applications outside established IAM controls.\n\nExperience…",
+      "salary": "",
+      "source": "We Work Remotely",
+      "publishedAt": "2026-12-08T06:03:32+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-iam-analyst-lead?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+    },
+    {
+      "id": "d9c2c483bc95b8bb",
+      "title": "Infrastructure Security Engineer - UK",
+      "company": "Nexgencloud",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Go",
+        "DFIR",
+        "Kubernetes",
+        "Terraform",
+        "AppSec",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the platform's security standards. You'll define them, explain the reasoning to the teams who own each control, and enforce them through automation and policy as code rather than manual review.",
+        "Work side by side with SRE, platform engineering, and network and datacentre teams on hardening, design reviews and incident response. At the end of each day you'll hand over cleanly to your peers in the other regions.",
+        "Build and run the security foundations. That means the PKI and CA hierarchy, automated certificate issuance and rotation, TLS and mTLS between systems, and a highly available secrets platform with HSM-backed key management.",
+        "Close the gaps an attacker would look for, such as long-lived static credentials, weak segmentation, and unhardened servers, hypervisors, firmware and BMCs.",
+        "Make security visible. You'll build metric-driven reporting on open vulnerabilities, criticality and exposure, and you'll build, tune and test detections against the threats that matter.",
+        "An understanding of how privilege escalation and container or VM escapes work, and of the controls that stop them."
+      ],
+      "qualifications": [
+        "Strong knowledge of TLS and PKI, including mTLS, CA design and diagnosing certificate failures.",
+        "Production experience automating certificate issuance and rotation, for example with cert-manager, Vault PKI, step-ca or ACME.",
+        "Production experience running secrets management with Vault, OpenBao or an equivalent, including high availability, unsealing and disaster recovery.",
+        "Deep knowledge of Linux internals, including namespaces, cgroups, capabilities, and SELinux or AppArmor.",
+        "Working knowledge of Kubernetes security (RBAC, admission control, network policy) and OpenStack security (Keystone policy, Neutron security groups)."
+      ],
+      "summary": "&nbsp; ABOUT NEXGEN CLOUD NexGen Cloud is a fast-growing GPU cloud and AI infrastructure business. We're the company behind Hyperstack — a self-serve, on-demand cloud platform built for high-performance AI, HPC, and compute-heavy workloads. Powered by 100% renewable energy and NVIDIA architecture, Hyperstack gives…",
+      "description": "&nbsp;\n\nABOUT NEXGEN CLOUD\n\nNexGen Cloud is a fast-growing GPU cloud and AI infrastructure business. We're the company behind Hyperstack — a self-serve, on-demand cloud platform built for high-performance AI, HPC, and compute-heavy workloads. Powered by 100% renewable energy and NVIDIA architecture, Hyperstack gives teams from AI startups to enterprise the compute they need, without the cost or complexity of legacy cloud.\n\nWe move fast, solve hard problems, and build things that matter. If you want ownership, real impact, and a front-row seat to one of the most consequential infrastructure shifts of the decade — this is the place.\n\nTHE ROLE: INFRASTRUCTURE SECURITY ENGINEER\n\nLondon, UK / Canada / Australia · Permanent\n\nHyperstack runs on large-scale OpenStack and Kubernetes deployments in datacentres and networks we own, so security covers everything from the control planes down to GPU servers, BMCs and the network fabric. As the platform scales, we're building a follow-the-sun infrastructure security team of three engineers, one each in the UK, Canada and Australia. Each engineer owns platform security during their region's working day.\n\nThis is an engineering role, not an audit one. You'll find weaknesses and then build and run the controls that fix them, working alongside our SRE and platform teams. During your hours you'll be the only security engineer on shift. That suits someone with sound independent judgement who would rather fix a problem than write a ticket about it.\n\nWHAT YOU'LL BE DOING\n\nRather than a checklist, here's what success in this role actually looks like:\n\nOwn the platform's security standards. You'll define them, explain the reasoning to the teams who own each control, and enforce them through automation and policy as code rather than manual review.\n\nWork side by side with SRE, platform engineering, and network and datacentre teams on hardening, design reviews and incident response. At the end of each day you'll hand over cleanly to your peers in the other regions.\n\nBuild and run the security foundations. That means the PKI and CA hierarchy, automated certificate issuance and rotation, TLS and mTLS between systems, and a highly available secrets platform with HSM-backed key management.\n\nClose the gaps an attacker would look for, such as long-lived static credentials, weak segmentation, and unhardened servers, hypervisors, firmware and BMCs.\n\nTake CVEs from advisory to confirmed fix. You'll judge real exposure in our environment rather than relying on the headline score, coordinate remediation with the owning teams, and lead the first hours of any incident in your region.\n\nMake security visible. You'll build metric-driven reporting on open vulnerabilities, criticality and exposure, and you'll build, tune and test detections against the threats that matter.\n\nDo hands-on research against our own hardware and platform in a dedicated, isolated lab. Areas include VM and container escape, GPU isolation and PCIe attack surface, and you'll turn your findings into hardening measures and detections.\n\nABOUT YOU\n\nWe care more about how you think and work than a perfect CV. You'll likely bring a combination of the following:\n\nEssential:\n\nStrong knowledge of TLS and PKI, including mTLS, CA design and diagnosing certificate failures.\n\nProduction experience automating certificate issuance and rotation, for example with cert-manager, Vault PKI, step-ca or ACME.\n\nProduction experience running secrets management with Vault, OpenBao or an equivalent, including high availability, unsealing and disaster recovery.\n\nDeep knowledge of Linux internals, including namespaces, cgroups, capabilities, and SELinux or AppArmor.\n\nAn understanding of how privilege escalation and container or VM escapes work, and of the controls that stop them.\n\nWorking knowledge of Kubernetes security (RBAC, admission control, network policy) and OpenStack security (Keystone policy, Neutron security groups).\n\nPython or Go to a standard good enough for production tooling, plus infrastructure as code with Terraform and Ansible.\n\nExperience supporting production infrastructure, including an on-call rota.\n\nThe judgement to assess a vulnerability from its advisory and patch, and to lead the first hours of an incident without supervision.\n\nClear written communication. Your handovers, standards and incident records should let others act without needing a follow-up call.\n\nNice to Have:\n\nExperience with HSMs and key management (PKCS#11, KMIP, root key…",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-08T03:55:22+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/infrastructure-security-engineer-uk-london-76395"
+    },
+    {
+      "id": "ae97b2c3066f7e74",
+      "title": "Infrastructure Security Engineer - Canada",
+      "company": "Nexgencloud",
+      "location": "Australia - Remote, Quebec, QC, Canada",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Go",
+        "DFIR",
+        "Kubernetes",
+        "Terraform",
+        "AppSec",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the platform's security standards. You'll define them, explain the reasoning to the teams who own each control, and enforce them through automation and policy as code rather than manual review.",
+        "Work side by side with SRE, platform engineering, and network and datacentre teams on hardening, design reviews and incident response. At the end of each day you'll hand over cleanly to your peers in the other regions.",
+        "Build and run the security foundations. That means the PKI and CA hierarchy, automated certificate issuance and rotation, TLS and mTLS between systems, and a highly available secrets platform with HSM-backed key management.",
+        "Close the gaps an attacker would look for, such as long-lived static credentials, weak segmentation, and unhardened servers, hypervisors, firmware and BMCs.",
+        "Make security visible. You'll build metric-driven reporting on open vulnerabilities, criticality and exposure, and you'll build, tune and test detections against the threats that matter.",
+        "An understanding of how privilege escalation and container or VM escapes work, and of the controls that stop them."
+      ],
+      "qualifications": [
+        "Strong knowledge of TLS and PKI, including mTLS, CA design and diagnosing certificate failures.",
+        "Production experience automating certificate issuance and rotation, for example with cert-manager, Vault PKI, step-ca or ACME.",
+        "Production experience running secrets management with Vault, OpenBao or an equivalent, including high availability, unsealing and disaster recovery.",
+        "Deep knowledge of Linux internals, including namespaces, cgroups, capabilities, and SELinux or AppArmor.",
+        "Working knowledge of Kubernetes security (RBAC, admission control, network policy) and OpenStack security (Keystone policy, Neutron security groups)."
+      ],
+      "summary": "&nbsp; ABOUT NEXGEN CLOUD NexGen Cloud is a fast-growing GPU cloud and AI infrastructure business. We're the company behind Hyperstack — a self-serve, on-demand cloud platform built for high-performance AI, HPC, and compute-heavy workloads. Powered by 100% renewable energy and NVIDIA architecture, Hyperstack gives…",
+      "description": "&nbsp;\n\nABOUT NEXGEN CLOUD\n\nNexGen Cloud is a fast-growing GPU cloud and AI infrastructure business. We're the company behind Hyperstack — a self-serve, on-demand cloud platform built for high-performance AI, HPC, and compute-heavy workloads. Powered by 100% renewable energy and NVIDIA architecture, Hyperstack gives teams from AI startups to enterprise the compute they need, without the cost or complexity of legacy cloud.\n\nWe move fast, solve hard problems, and build things that matter. If you want ownership, real impact, and a front-row seat to one of the most consequential infrastructure shifts of the decade — this is the place.\n\nTHE ROLE: INFRASTRUCTURE SECURITY ENGINEER\n\nLondon, UK / Canada / Australia · Permanent\n\nHyperstack runs on large-scale OpenStack and Kubernetes deployments in datacentres and networks we own, so security covers everything from the control planes down to GPU servers, BMCs and the network fabric. As the platform scales, we're building a follow-the-sun infrastructure security team of three engineers, one each in the UK, Canada and Australia. Each engineer owns platform security during their region's working day.\n\nThis is an engineering role, not an audit one. You'll find weaknesses and then build and run the controls that fix them, working alongside our SRE and platform teams. During your hours you'll be the only security engineer on shift. That suits someone with sound independent judgement who would rather fix a problem than write a ticket about it.\n\nWHAT YOU'LL BE DOING\n\nRather than a checklist, here's what success in this role actually looks like:\n\nOwn the platform's security standards. You'll define them, explain the reasoning to the teams who own each control, and enforce them through automation and policy as code rather than manual review.\n\nWork side by side with SRE, platform engineering, and network and datacentre teams on hardening, design reviews and incident response. At the end of each day you'll hand over cleanly to your peers in the other regions.\n\nBuild and run the security foundations. That means the PKI and CA hierarchy, automated certificate issuance and rotation, TLS and mTLS between systems, and a highly available secrets platform with HSM-backed key management.\n\nClose the gaps an attacker would look for, such as long-lived static credentials, weak segmentation, and unhardened servers, hypervisors, firmware and BMCs.\n\nTake CVEs from advisory to confirmed fix. You'll judge real exposure in our environment rather than relying on the headline score, coordinate remediation with the owning teams, and lead the first hours of any incident in your region.\n\nMake security visible. You'll build metric-driven reporting on open vulnerabilities, criticality and exposure, and you'll build, tune and test detections against the threats that matter.\n\nDo hands-on research against our own hardware and platform in a dedicated, isolated lab. Areas include VM and container escape, GPU isolation and PCIe attack surface, and you'll turn your findings into hardening measures and detections.\n\nABOUT YOU\n\nWe care more about how you think and work than a perfect CV. You'll likely bring a combination of the following:\n\nEssential:\n\nStrong knowledge of TLS and PKI, including mTLS, CA design and diagnosing certificate failures.\n\nProduction experience automating certificate issuance and rotation, for example with cert-manager, Vault PKI, step-ca or ACME.\n\nProduction experience running secrets management with Vault, OpenBao or an equivalent, including high availability, unsealing and disaster recovery.\n\nDeep knowledge of Linux internals, including namespaces, cgroups, capabilities, and SELinux or AppArmor.\n\nAn understanding of how privilege escalation and container or VM escapes work, and of the controls that stop them.\n\nWorking knowledge of Kubernetes security (RBAC, admission control, network policy) and OpenStack security (Keystone policy, Neutron security groups).\n\nPython or Go to a standard good enough for production tooling, plus infrastructure as code with Terraform and Ansible.\n\nExperience supporting production infrastructure, including an on-call rota.\n\nThe judgement to assess a vulnerability from its advisory and patch, and to lead the first hours of an incident without supervision.\n\nClear written communication. Your handovers, standards and incident records should let others act without needing a follow-up call.\n\nNice to Have:\n\nExperience with HSMs and key management (PKCS#11, KMIP, root key…",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-08T03:55:22+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/remote-infrastructure-security-engineer-canada-169219"
+    },
+    {
+      "id": "e6656034dc347387",
+      "title": "Infrastructure Security Engineer - Australia",
+      "company": "Nexgencloud",
+      "location": "Australia - Remote, Quebec, QC, Canada",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Go",
+        "DFIR",
+        "Kubernetes",
+        "Terraform",
+        "AppSec",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the platform's security standards. You'll define them, explain the reasoning to the teams who own each control, and enforce them through automation and policy as code rather than manual review.",
+        "Work side by side with SRE, platform engineering, and network and datacentre teams on hardening, design reviews and incident response. At the end of each day you'll hand over cleanly to your peers in the other regions.",
+        "Build and run the security foundations. That means the PKI and CA hierarchy, automated certificate issuance and rotation, TLS and mTLS between systems, and a highly available secrets platform with HSM-backed key management.",
+        "Close the gaps an attacker would look for, such as long-lived static credentials, weak segmentation, and unhardened servers, hypervisors, firmware and BMCs.",
+        "Make security visible. You'll build metric-driven reporting on open vulnerabilities, criticality and exposure, and you'll build, tune and test detections against the threats that matter.",
+        "An understanding of how privilege escalation and container or VM escapes work, and of the controls that stop them."
+      ],
+      "qualifications": [
+        "Strong knowledge of TLS and PKI, including mTLS, CA design and diagnosing certificate failures.",
+        "Production experience automating certificate issuance and rotation, for example with cert-manager, Vault PKI, step-ca or ACME.",
+        "Production experience running secrets management with Vault, OpenBao or an equivalent, including high availability, unsealing and disaster recovery.",
+        "Deep knowledge of Linux internals, including namespaces, cgroups, capabilities, and SELinux or AppArmor.",
+        "Working knowledge of Kubernetes security (RBAC, admission control, network policy) and OpenStack security (Keystone policy, Neutron security groups)."
+      ],
+      "summary": "&nbsp; ABOUT NEXGEN CLOUD NexGen Cloud is a fast-growing GPU cloud and AI infrastructure business. We're the company behind Hyperstack — a self-serve, on-demand cloud platform built for high-performance AI, HPC, and compute-heavy workloads. Powered by 100% renewable energy and NVIDIA architecture, Hyperstack gives…",
+      "description": "&nbsp;\n\nABOUT NEXGEN CLOUD\n\nNexGen Cloud is a fast-growing GPU cloud and AI infrastructure business. We're the company behind Hyperstack — a self-serve, on-demand cloud platform built for high-performance AI, HPC, and compute-heavy workloads. Powered by 100% renewable energy and NVIDIA architecture, Hyperstack gives teams from AI startups to enterprise the compute they need, without the cost or complexity of legacy cloud.\n\nWe move fast, solve hard problems, and build things that matter. If you want ownership, real impact, and a front-row seat to one of the most consequential infrastructure shifts of the decade — this is the place.\n\nTHE ROLE: INFRASTRUCTURE SECURITY ENGINEER\n\nLondon, UK / Canada / Australia · Permanent\n\nHyperstack runs on large-scale OpenStack and Kubernetes deployments in datacentres and networks we own, so security covers everything from the control planes down to GPU servers, BMCs and the network fabric. As the platform scales, we're building a follow-the-sun infrastructure security team of three engineers, one each in the UK, Canada and Australia. Each engineer owns platform security during their region's working day.\n\nThis is an engineering role, not an audit one. You'll find weaknesses and then build and run the controls that fix them, working alongside our SRE and platform teams. During your hours you'll be the only security engineer on shift. That suits someone with sound independent judgement who would rather fix a problem than write a ticket about it.\n\nWHAT YOU'LL BE DOING\n\nRather than a checklist, here's what success in this role actually looks like:\n\nOwn the platform's security standards. You'll define them, explain the reasoning to the teams who own each control, and enforce them through automation and policy as code rather than manual review.\n\nWork side by side with SRE, platform engineering, and network and datacentre teams on hardening, design reviews and incident response. At the end of each day you'll hand over cleanly to your peers in the other regions.\n\nBuild and run the security foundations. That means the PKI and CA hierarchy, automated certificate issuance and rotation, TLS and mTLS between systems, and a highly available secrets platform with HSM-backed key management.\n\nClose the gaps an attacker would look for, such as long-lived static credentials, weak segmentation, and unhardened servers, hypervisors, firmware and BMCs.\n\nTake CVEs from advisory to confirmed fix. You'll judge real exposure in our environment rather than relying on the headline score, coordinate remediation with the owning teams, and lead the first hours of any incident in your region.\n\nMake security visible. You'll build metric-driven reporting on open vulnerabilities, criticality and exposure, and you'll build, tune and test detections against the threats that matter.\n\nDo hands-on research against our own hardware and platform in a dedicated, isolated lab. Areas include VM and container escape, GPU isolation and PCIe attack surface, and you'll turn your findings into hardening measures and detections.\n\nABOUT YOU\n\nWe care more about how you think and work than a perfect CV. You'll likely bring a combination of the following:\n\nEssential:\n\nStrong knowledge of TLS and PKI, including mTLS, CA design and diagnosing certificate failures.\n\nProduction experience automating certificate issuance and rotation, for example with cert-manager, Vault PKI, step-ca or ACME.\n\nProduction experience running secrets management with Vault, OpenBao or an equivalent, including high availability, unsealing and disaster recovery.\n\nDeep knowledge of Linux internals, including namespaces, cgroups, capabilities, and SELinux or AppArmor.\n\nAn understanding of how privilege escalation and container or VM escapes work, and of the controls that stop them.\n\nWorking knowledge of Kubernetes security (RBAC, admission control, network policy) and OpenStack security (Keystone policy, Neutron security groups).\n\nPython or Go to a standard good enough for production tooling, plus infrastructure as code with Terraform and Ansible.\n\nExperience supporting production infrastructure, including an on-call rota.\n\nThe judgement to assess a vulnerability from its advisory and patch, and to lead the first hours of an incident without supervision.\n\nClear written communication. Your handovers, standards and incident records should let others act without needing a follow-up call.\n\nNice to Have:\n\nExperience with HSMs and key management (PKCS#11, KMIP, root key…",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-08T03:55:22+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/remote-infrastructure-security-engineer-australia-155871"
+    },
+    {
+      "id": "760a4a23dd2b6eb0",
+      "title": "嵌入式软件工程师（Boot&Security）_BCSC",
+      "company": "Bosch Group",
+      "location": "Wuxi, Jiangsu, CN",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [],
+      "qualifications": [],
+      "summary": "Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch. 架构与开发：负责 MCU 平台的 Bootloader…",
+      "description": "Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch.\n\n架构与开发：负责 MCU 平台的 Bootloader 软件架构设计、代码编写、调试与维护。\n\n启动与跳转：开发 MCU 上电启动流程（时钟、RAM、Flash 初始化等），实现 Bootloader 与 APP 之间的安全跳转。\n\n升级功能实现：负责基于 UART、CAN/CAN FD、Ethernet 等通信方式的在线升级（OTA）功能开发。\n\n存储与校验：负责 Flash 分区管理、擦写驱动编写、固件存储及安全性验证（CRC 校验、固件回滚、防掉电保护等）。\n\n信息安全与优化：负责安全启动（Secure Boot/固件加解密校验）及升级过程中的稳定性、可靠性优化。\n\n协作与闭环：配合硬件、测试、生产等团队完成产品量产烧录支持，定位并闭环解决量产与售后中的启动/升级问题。\n\n教育背景：电子、通信、自动化、计算机等相关专业，本科及以上学历，3 年以上嵌入式底层开发经验。\n\n编程与内核：精通 C 语言；熟悉 ARM Cortex-M 或 Infineon TC3xx/TC4xx 内核架构，理解中断、向量表及启动流程。\n\n存储与升级：熟悉 MCU Flash 存储架构，具备 Flash 擦写、分区管理经验，有独立开发固件升级系统的实战经历。\n\n通信与校验：熟悉 UART、CAN/CAN FD、SPI、Ethernet 等至少一种通信协议；熟悉 CRC32、AES、RSA 等常见校验与加解密算法。\n\n工具使用：熟练使用 Green Hill、IAR、TASKING 等编译环境，以及 J-Link、UDE、Lauterbach、示波器、CANoe 等调试工具。\n\n博世集团网上招聘数据处理同意声明\n\n个人信息及目的：你的如下个人信息将被处理并用于招聘：姓名、电子邮箱、电话号码、所在地区、经验和教育信息、简历等应聘者自主提交的附件信息、证件号、职位、部门、计划入职日期、劳动合同持续时间、工作地点、月薪、年薪、浮动奖金比例、餐贴、车贴。 博世将依据相关的数据保护法规，在全球范围内对您的数据进行保密。招聘流程中，您的个人信息只有在必须时才会被提供给博世以外的第三方机构(如代理机构)。博世精心挑选了第三方机构并与之签订了保密合同。博世采取了种种保密措施以保护您的数据，确保其不会遭受操纵、丢失、破坏、未经授权的访问或泄漏。我们的安全措施将随着新技术的应用而不断升级。您的本地浏览器和我们的人才招募系统之间的数据传输通过https加密。 特定职位申请：申请博世集团的职位就意味着您将自己的个人信息提供给博世集团旗下相应的法律实体（具体请见博世集团法人清单）。请注意，若有任何文件或资料变更，请在所有申请书里一并变更。人力资源部门的员工可能与您联系，询问您是否同意将您的求职申请转向博世集团内部另一合适职位。如果您申请了特定职位，那么只有在您同意的情况下，博世才会将您的求职申请转向另一职位。 您可以随时撤回求职申请，博世将根据相关法律删除您的个人信息。与您的申请相关的所有资料将被保留至24个月。您的权利：若您希望停止向博世提供您的个人信息，可联系我们或通过博世网上招聘数据隐私声明中的BKMS系统提出申请。您可以在SmartRecruiters平台查阅和修改您的简历。您对您的个人信息的处理享有知情权、决定权，您有权限制或者拒绝我们对您的个人信息进行处理。您还可以更正、补充您的个人信息。 跨境传输：为了实现前述目的，我们所收集的您的个人信息可能会在多个国家或地区间进行跨境转移，例如德国、新加坡。 德国：罗伯特-博世有限公司（德国格宁根市罗伯特博世广场1号（Robert-Bosch-Platz 1, Gerlingen-Schillerhohe, Germany，邮编：70839），用于集团统一招聘管理（博世中国与数据接收方均基于该目的开展数据出境活动； 英国：SmartRecruiters（英国伯克郡温莎亚瑟路圣斯蒂芬大厦 邮政区码: SL4 1RU），用于招聘、后期交流联系及分享职位/活动信息、潜在人才社区邀请。 您可通过上述联系方式依法向境外接收方行使您在个人信息处理活动中的权利。 存储您的个人信息：我们将仅在为实现目的必要的范围内以及法律法规要求的时间内保留您的个人信息。 雇佣：被雇佣后，您提供的数据将被从当前招聘系统转移至职位所属公司的人力资源管理系统。联系方式： 请通过访问博世中国官方主页：博世在中国＞加入博世＞工作机会，在网上招聘数据隐私声明中“9.联系方式” 博世集团法人清单： 请通过访问博世中国官方主页：博世在中国＞加入博世＞工作机会，在网上招聘数据隐私声明中获取现阶段使用网上招聘系统的博世集团法人（第五页）",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-08T03:27:47.280000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165901389--boot-security-bcsc"
+    },
+    {
+      "id": "c7b9aad4b6faafb8",
+      "title": "Senior Security Engineer",
+      "company": "Legend",
+      "location": "London, England",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "DFIR",
+        "AWS",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "You will also be working in the information security team with an organisational wide remit, to enable our engineers to work securely within our cloud (AWS) infrastructure and other business functions",
+        "You will be responsible for developing security procedures and standards, providing threat assessments, and implementing effective security controls.",
+        "Strong security architecture skills across AWS and Cloudflare.",
+        "Experience integrating security into the development lifecycle and CI/CD Pipeline."
+      ],
+      "qualifications": [
+        "Hands-on security, with application security experience , working in either a regulated or listed company.",
+        "Hands-on delivery: scripting, automation and enough DevOps knowledge to build the fix, not only report the gap.",
+        "Deep OWASP Top 10 knowledge, real incident response experience and the know-how to turn penetration test findings into fixes.",
+        "Experience in SOX, secure development lifecycle compliance and GDPR",
+        "Previous experience in offensive security"
+      ],
+      "summary": "About Legend At Legend, we're building next-level player experiences. With 20+ years of proven success we’re the world's leading Sports and Gaming marketing company. Our people are our edge. 600+ sharp, ambitious Legends across 22+ countries who move fast, learn quickly and win together. Here growth isn’t a perk…",
+      "description": "About Legend\n\nAt Legend, we're building next-level player experiences. With 20+ years of proven success we’re the world's leading Sports and Gaming marketing company.\n\nOur people are our edge. 600+ sharp, ambitious Legends across 22+ countries who move fast, learn quickly and win together. Here growth isn’t a perk, it’s the standard. You’ll stretch, level-up and carve out a career as bold as the products we build. We celebrate wins and create experiences that people talk about for years - for our players & for each other. If you’re ready to shape the future of player experience and enjoy the ride while you do it, this is where you’ll thrive.\n\nThe Role:\n\nLegend is hiring a Senior Security Engineer, we are looking for someone who loves to build, not just to find what’s wrong.\n\nYou’ll own the work from the first risk assessment to the solution that fixes the problem & the execution of that solution.\n\nThis isn't a pure execution role, we are looking for you to review & input in to our security strategy & road map.\n\nYou’ll join a small platform engineering team that looks after infrastructure, developer experience, observability and security across a portfolio of global brands.\n\nYour Impact:\n\nYou'll be responsible for monitoring, documenting and mitigating any detected security threats. You will also be responsible for developing and contributing to the security architecture, procedures and standards for use across the organisation.\n\nYou should be capable of resource allocation and management for the effective implementation of security controls to achieve business goals by delivering real and effective solutions in a cost-effective manner, thereby reducing risk.\n\nYou will also be working in the information security team with an organisational wide remit, to enable our engineers to work securely within our cloud (AWS) infrastructure and other business functions\n\nYou will be responsible for developing security procedures and standards, providing threat assessments, and implementing effective security controls.\n\nYou will be expected to promote security best practices across all sections of the organisation through collaboration, developing security awareness & training programs while also supporting engineers to stay ahead of the curve in terms of security, especially on the AWS platform.\n\nWhat You'll Bring:\n\nEssential :\n\nHands-on security, with application security experience , working in either a regulated or listed company.\n\nStrong security architecture skills across AWS and Cloudflare.\n\nHands-on delivery: scripting, automation and enough DevOps knowledge to build the fix, not only report the gap.\n\nDeep OWASP Top 10 knowledge, real incident response experience and the know-how to turn penetration test findings into fixes.\n\nExperience in SOX, secure development lifecycle compliance and GDPR\n\nDesirable :\n\nSEO knowledge\n\nWorking with Claude Code\n\nPrevious experience in offensive security\n\nExperience integrating security into the development lifecycle and CI/CD Pipeline.\n\nThe Interview Process:\n\nTalent Interview: 45 Mins: Competency based questions\n\n1st Interview: 60 mins: Hiring Manager + 1 Team Member: Competency based questions: Technical\n\n2nd Interview: 60 Mins: Live Technical Task: Team Member & CTO\n\n3rd Interview: 45 mins:  People Partner & Hiring Manager: Competency based questions: Culture & Values\n\nBy submitting your application, you agree that we will handle your personal data in line with our Candidate Privacy Policy for recruitment purposes. You can find details of our privacy policy here: http://l1.com/privacy-policy\n\nLegend is an Equal Opportunity Employer, but that’s just the start. We believe different perspectives help us grow and achieve more. That’s why we’re dedicated to hiring and developing the most talented and diverse team- which includes individuals with different backgrounds, abilities, identities and experiences. If you require any reasonable adjustments throughout your application process, please speak to your Talent Partner or contact the team ----- and we'll do all we can to support you.\n\nFind Jobs in United Kingdom on Arbeitnow",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-08T03:08:42+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/legend/senior-security-engineer-london-england-64818"
+    },
+    {
+      "id": "95b4b40af7f7208c",
+      "title": "AI Security Engineer – Azure & GCP (Relocation Provided)",
+      "company": "Wypoon",
+      "location": "Amsterdam",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "LLM / GenAI",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Terraform",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Translate AI security requirements into technical platform configurations across Azure and GCP",
+        "Build and maintain Terraform modules for secure AI infrastructure",
+        "Implement GitOps and CI/CD security gates using Azure DevOps and/or GitHub Actions",
+        "Configure and secure Kubernetes environments using AKS and GKE",
+        "Design VNet/VPC segmentation and private endpoints",
+        "Implement IAM, RBAC/ABAC, least-privilege access and workload identity"
+      ],
+      "qualifications": [
+        "We are looking for an experienced AI Security Engineer to help secure enterprise and scientific AI platforms operating across Azure and GCP.",
+        "5+ years of experience with software development and/or platform engineering",
+        "Hands-on cloud platform engineering experience, preferably within AI/ML environments",
+        "Strong hands-on experience with both Azure and GCP",
+        "Kubernetes experience with AKS and/or GKE"
+      ],
+      "summary": "We are looking for an experienced AI Security Engineer to help secure enterprise and scientific AI platforms operating across Azure and GCP. In this role, you will translate AI security controls into secure, production-ready platform configurations. This is a hands-on engineering position rather than a policy or…",
+      "description": "We are looking for an experienced AI Security Engineer to help secure enterprise and scientific AI platforms operating across Azure and GCP.\n\nIn this role, you will translate AI security controls into secure, production-ready platform configurations. This is a hands-on engineering position rather than a policy or advisory role. You will build infrastructure-as-code, security controls, CI/CD gates and continuous compliance mechanisms that ensure AI workloads meet security and governance requirements.\n\nYou will work across Kubernetes environments, cloud networking, identity and access management, API security and observability, collaborating closely with AI Engineers and Security specialists.\n\nWhy Join Us?\n\nAt Wypoon Technologies, you’ll work on dynamic projects for industry leaders such as Heineken, ING, ASML, Philips, and Shell , tackling exciting challenges and delivering tailored enterprise solutions.\n\nHere’s what makes us stand out:\n\n✔ Impactful Work : Shape the future of our clients’ digital landscapes.\n\n✔ Innovative Environment : Collaborate within a supportive team that values learning and growth.\n\n✔ State-of-the-art technology : Access the latest tools and platforms.\n\n✔ Global Opportunities : Are you dreaming of living and working in the Netherlands or Belgium?  We provide full support with visa processes, making your transition smooth and hassle-free!\n\n#LI-DNI\n\nKey Responsibilities\n\n• Translate AI security requirements into technical platform configurations across Azure and GCP\n\n• Build and maintain Terraform modules for secure AI infrastructure\n\n• Implement GitOps and CI/CD security gates using Azure DevOps and/or GitHub Actions\n\n• Configure and secure Kubernetes environments using AKS and GKE\n\n• Design VNet/VPC segmentation and private endpoints\n\n• Implement IAM, RBAC/ABAC, least-privilege access and workload identity\n\n• Develop policy-as-code and continuous compliance controls\n\n• Build secure API integration layers for AI platforms\n\n• Implement monitoring, anomaly detection and security observability\n\n• Support security and governance requirements including ISO 27001, GDPR and the EU AI Act\n\nRequirements\n\n• 5+ years of experience with software development and/or platform engineering\n\n• Hands-on cloud platform engineering experience, preferably within AI/ML environments\n\n• Strong hands-on experience with both Azure and GCP\n\n• Kubernetes experience with AKS and/or GKE\n\n• Expert-level Terraform and Infrastructure-as-Code experience\n\n• Experience with GitOps and CI/CD pipelines\n\n• Strong knowledge of IAM, RBAC/ABAC and workload identity\n\n• Experience with cloud networking, VNet/VPC segmentation and private endpoints\n\n• Experience with policy-as-code and continuous compliance\n\n• Strong security-first engineering mindset\n\nNice to have\n\n• Experience securing AI/ML or LLM platforms\n\n• LLM guardrails, prompt injection prevention or content filtering experience\n\n• MCP gateway or similar tool-level access control experience\n\n• Experience with OpenTelemetry, Prometheus, Loki, Tempo or Grafana\n\n• Knowledge of ISO 27001, EU AI Act and GDPR\n\n• Experience with GPU workloads or GPU-enabled Kubernetes environments\n\nTechnology Stack\n\nAzure | GCP | Kubernetes | AKS | GKE | Terraform | Azure DevOps | GitHub Actions | OpenTelemetry | Prometheus | Grafana | MCP\n\nJoin Wypoon Technologies , where your expertise will thrive, your ideas will be valued, and your career will reach new heights.\n\nFind Jobs in Netherlands on Arbeitnow",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2026-12-08T03:08:41+00:00",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-security-engineer-azure-gcp-relocation-provided-amsterdam-132029"
+    },
+    {
+      "id": "02616c645e69d8e7",
+      "title": "DevSecOps Engineer",
+      "company": "Oddball",
+      "location": "USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "Azure",
+        "Terraform",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build and maintain CI/CD pipelines for platform releases",
+        "Embed automated security scanning and policy enforcement into every release",
+        "Harden pipelines and manage deployment credentials and secrets safely",
+        "Apply Zero Trust principles and policy-as-code across the platform",
+        "Support continuous compliance and ATO evidence collection",
+        "Partner with cloud, data, and governance teams to keep releases secure and compliant"
+      ],
+      "qualifications": [
+        "DevSecOps experience building CI/CD pipelines in cloud environments, ideally Azure",
+        "Experience with automated code, dependency, container, and secrets scanning",
+        "Secrets management experience, such as Azure Key Vault",
+        "Infrastructure as code experience with Terraform or similar",
+        "Familiarity with FISMA , NIST 800-53 , and RMF is a plus"
+      ],
+      "summary": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people by bringing…",
+      "description": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people by bringing quality software to the federal space.\n\nThis position is contingent upon contract award.\n\nWe’re looking for a DevSecOps Engineer to join our VA team, building and securing the pipelines that deliver an enterprise data platform.\n\nWhat you'll be doing:\n\nBuild and maintain CI/CD pipelines for platform releases\n\nEmbed automated security scanning and policy enforcement into every release\n\nHarden pipelines and manage deployment credentials and secrets safely\n\nApply Zero Trust principles and policy-as-code across the platform\n\nSupport continuous compliance and ATO evidence collection\n\nPartner with cloud, data, and governance teams to keep releases secure and compliant\n\nWhat you’ll bring:\n\nDevSecOps experience building CI/CD pipelines in cloud environments, ideally Azure\n\nExperience with automated code, dependency, container, and secrets scanning\n\nSecrets management experience, such as Azure Key Vault\n\nInfrastructure as code experience with Terraform or similar\n\nFamiliarity with FISMA , NIST 800-53 , and RMF is a plus\n\nThrives in a remote, collaborative Agile environment and genuinely enjoys working across cloud and security teams\n\nCommunicates clearly and openly, whether writing up a control or working through a pipeline issue with engineers\n\nPerform other related duties as assigned\n\nRequirements:\n\nApplicants must be authorized to work in the United States. In alignment with federal contract requirements, certain roles may also require U.S. citizenship and the ability to obtain and maintain a federal background investigation and/or a security clearance.\n\nEducation:\n\nBachelor's Degree\n\nBenefits:\n\nFully remote\n\nTech & Education Stipend\n\nComprehensive Benefits Package\n\nCompany Match 401(k) plan\n\nFlexible PTO, Paid Holidays\n\nEqual Opportunity Employer/Protected Veterans/Individuals with Disabilities:\n\nOddball is an Equal Opportunity Employer and does not discriminate against applicants based on race, religion, color, disability, medical condition, legally protected genetic information, national origin, gender, sexual orientation, marital status, gender identity or expression, sex (including pregnancy, childbirth or related medical conditions), age, veteran status or other legally protected characteristics. Any applicant with a mental or physical disability who requires an accommodation during the application process should contact an Oddball HR representative to request such an accommodation by emailing hello@Oddball.io\n\nThe contractor will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by the employer, or (c) consistent with the contractor’s legal duty to furnish information. 41 CFR 60-1.35(c)\n\nAt Oddball, we may use AI-assisted tools as part of our recruitment process to help review applications, verify applicant information, and identify potentially fraudulent submissions. These tools support our recruiting team in maintaining a fair and secure hiring process. AI-generated findings are reviewed by our recruiting team and are not used as the sole basis for hiring decisions.\n\nCompensation:\n\nAt Oddball, it’s important each employee is compensated competitively and fairly. In alignment with state legal requirements. A range for the included position is listed below. Be advised, actual offer details are determined by job category, job location, and candidate skill level.\n\nUnited States Wage Range: $110,000 – $145,000",
+      "salary": "",
+      "source": "Jobicy",
+      "publishedAt": "2026-12-08T03:04:12+00:00",
+      "url": "https://jobicy.com/jobs/159463-devsecops-engineer"
+    },
+    {
+      "id": "4449b2b869f84706",
+      "title": "Senior Data Protection Engineer (Backup & Cyber Resilience)",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Windsor, Windsor and Maidenhead, United Kingdom",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Go",
+        "DFIR",
+        "AppSec",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Set the rules. Design and enforce global protection policies, including SLA tiers, retention, archiving, replication, immutability, encryption and access controls.",
+        "Turn requirements into protection. Convert business, regulatory, contractual and risk needs into clear protection tiers, RPO and RTO targets, and practical operating procedures.",
+        "Keep coverage complete. Bring new workloads into the service and keep protection accurate across on-premises, cloud, virtualised, database and application environments.",
+        "Keep operations healthy. Monitor backup, replication, archiving and restore activity. Fix failed jobs, capacity pressure, performance issues and policy exceptions before they become risks.",
+        "Prove that recovery works. Plan and run restore tests, disaster recovery exercises and readiness reviews, and keep the evidence that recovery targets and controls are met.",
+        "Strengthen cyber resilience. Work with security and incident response teams on ransomware readiness, anomaly investigations, clean-recovery planning and privileged-access controls."
+      ],
+      "qualifications": [
+        "Extensive hands-on production experience with Rubrik",
+        "A current Rubrik Certified System Administrator (RCSA) certification",
+        "Experience designing and rolling out data protection policies, standards and operating models across multiple regions",
+        "Strong troubleshooting skills, and familiarity with incident, change and problem management processes",
+        "Experience supporting production services in a 24x7 or on-call environment"
+      ],
+      "summary": "Senior Data Protection Engineer (Backup & Cyber Resilience) Location: Windsor, UK Introduction We’re hiring a S enior Data Protection Engineer to join a global hosting and managed services team . The team runs business-critical, highly regulated systems for organisations around the world, many of them in healthcare…",
+      "description": "Senior Data Protection Engineer (Backup & Cyber Resilience)\n\nLocation: Windsor, UK\n\nIntroduction\n\nWe’re hiring a S enior Data Protection Engineer to join a global hosting and managed services team . The team runs business-critical, highly regulated systems for organisations around the world, many of them in healthcare, where losing data or failing to recover it is not an option.\n\nThis is a senior role with real influence. You’ll own the enterprise backup and recovery platform across all regions. You’ll set the standards for how data is protected, retained and restored, and you’ll show, with evidence, that recovery targets are met. You’ll also help shape where data protection services go next, at a time when cyber resilience matters more than ever.\n\nResponsibilities & Tasks\n\nRun the platform globally. Lead the engineering, administration and continuous improvement of an enterprise Rubrik environment. This covers configuration, upgrades, capacity planning, health monitoring, security hardening and lifecycle management.\n\nSet the rules. Design and enforce global protection policies, including SLA tiers, retention, archiving, replication, immutability, encryption and access controls.\n\nTurn requirements into protection. Convert business, regulatory, contractual and risk needs into clear protection tiers, RPO and RTO targets, and practical operating procedures.\n\nKeep coverage complete. Bring new workloads into the service and keep protection accurate across on-premises, cloud, virtualised, database and application environments.\n\nKeep operations healthy. Monitor backup, replication, archiving and restore activity. Fix failed jobs, capacity pressure, performance issues and policy exceptions before they become risks.\n\nProve that recovery works. Plan and run restore tests, disaster recovery exercises and readiness reviews, and keep the evidence that recovery targets and controls are met.\n\nStrengthen cyber resilience. Work with security and incident response teams on ransomware readiness, anomaly investigations, clean-recovery planning and privileged-access controls.\n\nBuild strong governance. Write the runbooks, standards and procedures that define good practice, and help regions and technology teams adopt them consistently.\n\nLead when it counts. Take technical ownership during incidents and service disruptions, and drive root cause analysis and lasting corrective actions.\n\nAutomate. Use APIs, scripting and orchestration tools to automate routine operations, compliance checks, reporting and workflows.\n\nReport clearly. Give regular insight into protection coverage, recoverability, compliance, capacity, platform risk and operational performance.\n\nWork across teams. Partner closely with infrastructure, cloud, database, application, security, risk and business continuity colleagues, and take part in a shared on-call rota for critical production services.\n\nRequirements & Qualifications\n\nEssential:\n\nA solid track record of engineering and running enterprise-scale backup, recovery and data protection services\n\nExtensive hands-on production experience with Rubrik\n\nA current Rubrik Certified System Administrator (RCSA) certification\n\nExperience designing and rolling out data protection policies, standards and operating models across multiple regions\n\nA strong grasp of retention, immutability, encryption, access control, RPO and RTO, and recovery validation\n\nHands-on involvement in disaster recovery, cyber recovery or ransomware-resilience initiatives\n\nStrong troubleshooting skills, and familiarity with incident, change and problem management processes\n\nExperience supporting production services in a 24x7 or on-call environment\n\nBenefits & Culture\n\nGlobal reach and visible impact: Your work will directly protect critical services, including healthcare systems that clinicians and care providers rely on every day.\n\nReal ownership: You’ll have a strong voice in policy design, retention strategy, cyber resilience, automation and the long-term direction of the service.\n\nCollaborative environment: You’ll join experienced engineers and architects who value shared ownership, operational excellence and openly sharing knowledge.\n\nGrowth and development: You’ll keep developing your skills on an enterprise-grade platform, with support for certifications and continuous learning.\n\nCompetitive rewards: The package includes market-aligned pay and comprehensive benefits that reflect a senior technical role.\n\nIf you want to make data protection dependable…",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-08T00:31:38+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/swisspeak-partners-gmbh/senior-data-protection-engineer-backup-cyber-resilience-windsor-121721"
+    },
+    {
+      "id": "3a3bb3b53d813e14",
+      "title": "Senior IT & Cybersecurity Auditor",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Penetration Testing"
+      ],
+      "certifications": [
+        "CISSP",
+        "CISM",
+        "CISA"
+      ],
+      "responsibilities": [
+        "Plan, lead and deliver comprehensive IT audit engagements based on a risk-oriented approach, including the development of audit strategies and testing procedures.",
+        "Review and evaluate technology-related risk areas, including cybersecurity, IT governance, infrastructure, network security, access management, data protection, operational resilience and emerging technologies.",
+        "Apply your technical background to analyse complex IT architectures, identify potential weaknesses and assess the effectiveness of existing security measures and internal controls.",
+        "Review findings from penetration tests, vulnerability scans, security assessments and monitoring activities, translating technical observations into relevant risk insights.",
+        "Assess emerging technologies, particularly Artificial Intelligence and AI-driven solutions, and evaluate their implications for cybersecurity, governance and technology risk.",
+        "Present audit findings, recommendations and risk assessments to relevant stakeholders, including senior management and executive-level decision-makers."
+      ],
+      "qualifications": [
+        "Degree in Computer Science, Information Technology, Information Systems or a comparable discipline, alternatively equivalent professional experience.",
+        "At least 10 years of relevant professional experience in IT, Cybersecurity, Information Security, Technology Risk or a related technical field.",
+        "Strong practical knowledge of several core technology and security domains, such as Network Security, Identity and Access Management, Vulnerability Management, Security Operations or IT Resilience.",
+        "Experience working with technical security assessments, penetration testing results, vulnerability scanning solutions or comparable security tools.",
+        "Professional certifications such as CISA, CISM, CISSP or equivalent qualifications are considered an advantage."
+      ],
+      "summary": "We are currently looking for an experienced Senior IT & Cybersecurity Auditor to join an international financial services environment and contribute to strengthening its technology, cybersecurity and risk management landscape. In this role, you will combine your technical expertise with a strong understanding of…",
+      "description": "We are currently looking for an experienced Senior IT & Cybersecurity Auditor to join an international financial services environment and contribute to strengthening its technology, cybersecurity and risk management landscape.\n\nIn this role, you will combine your technical expertise with a strong understanding of governance, risk and controls. You will take ownership of complex audit engagements, challenge existing practices and provide independent insights that support informed decision-making at senior management level.\n\nThis is an excellent opportunity for a technically experienced professional who enjoys investigating complex IT environments, identifying potential vulnerabilities and making a meaningful impact on the organisation’s security and resilience.\n\nResponsibilities & Tasks\n\nPlan, lead and deliver comprehensive IT audit engagements based on a risk-oriented approach, including the development of audit strategies and testing procedures.\n\nReview and evaluate technology-related risk areas, including cybersecurity, IT governance, infrastructure, network security, access management, data protection, operational resilience and emerging technologies.\n\nApply your technical background to analyse complex IT architectures, identify potential weaknesses and assess the effectiveness of existing security measures and internal controls.\n\nReview findings from penetration tests, vulnerability scans, security assessments and monitoring activities, translating technical observations into relevant risk insights.\n\nAssess emerging technologies, particularly Artificial Intelligence and AI-driven solutions, and evaluate their implications for cybersecurity, governance and technology risk.\n\nPresent audit findings, recommendations and risk assessments to relevant stakeholders, including senior management and executive-level decision-makers.\n\nPrepare structured and impactful audit documentation, ensuring that identified issues are clearly communicated and actionable.\n\nTrack remediation activities and evaluate the effectiveness of implemented measures.\n\nWork closely with colleagues across IT, Cybersecurity, Risk Management, Governance and Business functions to promote continuous improvement and strengthen the overall control environment.\n\nRequirements & Qualifications\n\nDegree in Computer Science, Information Technology, Information Systems or a comparable discipline, alternatively equivalent professional experience.\n\nAt least 10 years of relevant professional experience in IT, Cybersecurity, Information Security, Technology Risk or a related technical field.\n\nStrong practical knowledge of several core technology and security domains, such as Network Security, Identity and Access Management, Vulnerability Management, Security Operations or IT Resilience.\n\nExperience working with technical security assessments, penetration testing results, vulnerability scanning solutions or comparable security tools.\n\nPrevious exposure to IT Audit, Internal Audit, External Audit, Technology Risk or another assurance-related function is highly desirable.\n\nProfessional certifications such as CISA, CISM, CISSP or equivalent qualifications are considered an advantage.\n\nInterest in Artificial Intelligence, machine learning and AI-driven technologies, particularly in relation to security, governance and risk management. Practical experience in AI governance or AI-based solutions is beneficial.\n\nStrong analytical capabilities, a structured approach to problem-solving and the ability to assess complex technical information independently.\n\nExcellent communication and stakeholder management skills, with the confidence to challenge established practices constructively and engage with senior decision-makers.\n\nHigh professional integrity, sound judgement and a strong sense of responsibility.\n\nFluent English is required. German and/or French language skills are an additional advantage.\n\nWillingness to undertake international business travel, approximately 20 days or more annually.\n\nBenefits & Culture\n\nWork in an international financial services environment where technology, security and risk management play a central role.\n\nTake on a highly visible position with direct exposure to senior stakeholders and strategic decision-making.\n\nEnjoy a broad and varied scope of responsibility across technology, cybersecurity and emerging risk areas.\n\nCollaborate with experienced professionals from IT, Business, Risk and Governance in a supportive and knowledge-driven…",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2026-12-08T00:31:37+00:00",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-it-cybersecurity-auditor-basel-434713"
+    }
+  ]
+}

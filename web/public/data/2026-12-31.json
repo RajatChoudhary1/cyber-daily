@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 8,
+    "criticalCount": 2,
+    "cveCount": 0,
+    "topCves": [],
+    "topTags": [
+      [
+        "ai-security",
+        3
+      ],
+      [
+        "vulnerability",
+        2
+      ],
+      [
+        "cisa-kev",
+        2
+      ],
+      [
+        "breach",
+        1
+      ],
+      [
+        "zero-day",
+        1
+      ],
+      [
+        "cloud",
+        1
+      ]
+    ],
+    "sources": [
+      "BleepingComputer",
+      "SecurityWeek",
+      "The Hacker News"
+    ],
+    "highlights": [
+      {
+        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "severity": "critical"
+      },
+      {
+        "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "severity": "critical"
+      },
+      {
+        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+        "severity": "high"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "561b229bfefdece7",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:51:31+00:00",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact…",
+      "cves": [],
+      "tags": [
+        "breach",
+        "ai-security"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "31ef4a9a04c132ab",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:48:35+00:00",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below -…",
+      "cves": [],
+      "tags": [
+        "zero-day",
+        "vulnerability",
+        "cloud",
+        "cisa-kev"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "1bbd46d3c8145f3f",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:34:19+00:00",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "24b8663e625e9733",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "source": "SecurityWeek",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:33:19+00:00",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+      "cves": [],
+      "tags": [
+        "ai-security"
+      ],
+      "severity": "info"
+    },
+    {
+      "id": "31df50fb06e6dfcd",
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:15:23+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "cves": [],
+      "tags": [
+        "vulnerability"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "153918d6176a89fe",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-31T02:17:50+00:00",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the…",
+      "cves": [],
+      "tags": [
+        "cisa-kev"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "04d40ad366e0b0af",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-31T01:18:44+00:00",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "2dc73d200a53e785",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-31T01:14:13+00:00",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31…",
+      "cves": [],
+      "tags": [
+        "ai-security"
+      ],
+      "severity": "info"
+    }
+  ]
+}

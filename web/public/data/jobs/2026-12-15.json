@@ -1,0 +1,976 @@
+{
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 20,
+    "remoteCount": 5,
+    "countsByTrack": {
+      "ai-security": 3,
+      "soc": 13,
+      "edr": 2,
+      "others": 2
+    },
+    "countsByRegion": {
+      "India": 5,
+      "Dubai / UAE": 0,
+      "Europe": 6,
+      "Outside / Global": 12
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        12
+      ],
+      [
+        "AI Security Engineer",
+        3
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        2
+      ],
+      [
+        "Cloud / DevSecOps Security Engineer",
+        1
+      ],
+      [
+        "Cybersecurity Engineer",
+        1
+      ],
+      [
+        "Detection & Threat Hunting Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        14
+      ],
+      [
+        "AWS",
+        8
+      ],
+      [
+        "Python",
+        8
+      ],
+      [
+        "IAM / Zero Trust",
+        7
+      ],
+      [
+        "SIEM",
+        6
+      ],
+      [
+        "DFIR",
+        5
+      ],
+      [
+        "MITRE ATT&CK",
+        5
+      ],
+      [
+        "LLM / GenAI",
+        4
+      ],
+      [
+        "AppSec",
+        3
+      ],
+      [
+        "Go",
+        3
+      ],
+      [
+        "GCP",
+        2
+      ],
+      [
+        "Linux / Kernel",
+        2
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Dragos",
+        4
+      ],
+      [
+        "Netskope",
+        3
+      ],
+      [
+        "Zscaler",
+        3
+      ],
+      [
+        "Bosch Group",
+        3
+      ],
+      [
+        "Anthropic",
+        2
+      ],
+      [
+        "OpenAI",
+        2
+      ],
+      [
+        "lemon.io",
+        1
+      ],
+      [
+        "VetsEZ",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic (Greenhouse)",
+      "Arbeitnow EU",
+      "Bosch Group (SmartRecruiters)",
+      "Dragos (Greenhouse)",
+      "Himalayas",
+      "Netskope (Greenhouse)",
+      "OpenAI (Ashby)",
+      "We Work Remotely",
+      "Zscaler (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "750f81e8e13e3528",
+      "title": "Applied AI Architect, Cyber",
+      "company": "Anthropic",
+      "location": "Tokyo, Japan",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "LLM / GenAI",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "You work across many accounts at once, so the playbooks, reference implementations, and evaluation approaches you build are reused across the field, not just for one customer.",
+        "You are the connection point between the field in Japan and Anthropic’s global Product, Research, and Engineering teams, turning what you see in customer security programs into product feedback.",
+        "You work alongside the systems integrators, ISVs, and managed security providers who play a central role in how Japanese enterprises adopt technology, enabling them where they own the engagement rather than competing with them.",
+        "Join account teams to understand a customer’s security program, identify where Claude can do meaningful security work, and turn that into a technical plan and business case",
+        "Serve as the security-domain technical advisor on strategic enterprise accounts in Japan, from discovery through deployment",
+        "Build and maintain reference implementations, harnesses, and evaluation approaches, and help customers adapt them to their own environments and controls"
+      ],
+      "qualifications": [
+        "5+ years in security roles, with hands-on depth in at least two of: application security and secure SDLC, offensive security and penetration testing, detection and response, or threat intelligence and vulnerability management",
+        "Experience in a technical customer-facing role (Solutions Architect, Sales Engineer, security consultant, TAM), or on a security team where you had to win investment from leadership",
+        "Experience with large Japanese enterprise customers and their complex, consensus-driven buying cycles, including working alongside the systems integrators, vendors, and partners already in the account",
+        "Comfort with Python, CI/CD, and cloud environments, plus hands-on experience using LLMs for security work such as code review, vulnerability discovery, triage, or investigation",
+        "Familiarity with Japanese security and regulatory frameworks, such as the FSA’s cybersecurity guidelines, FISC Security Guidelines, ISMAP, and the Act on the Protection of Personal Information (APPI)"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAnthropic’s Applied AI team helps the world’s largest organizations put Claude to work. As a Cybersecurity Specialist on Applied AI in Tokyo, you’ll bring deep security expertise to our most important customers across Japan, working as an overlay domain expert alongside our enterprise account teams.\n\nYou won’t own an account. You’ll be the security expert the account team pulls in to win and grow the most important security conversations: helping CISOs and security leaders at Japanese enterprises see where Claude can take on real security work, then guiding them from early pilots to durable, production workloads. You’ll cover a portfolio of accounts in Japan across regulated industries like financial services, insurance, and healthcare; strategic industries like semiconductors and manufacturing (IP protection, industrial control systems, export controls); and digital natives and public sector agencies, each with its own threat model.\n\nHow this team works\n\nYou partner with account executives, account architects, and generalist Applied AI engineers in Japan, who own the customer relationship and the broader technical engagement. You bring the security depth they don’t have time to build.\n\nYou work across many accounts at once, so the playbooks, reference implementations, and evaluation approaches you build are reused across the field, not just for one customer.\n\nYou are the connection point between the field in Japan and Anthropic’s global Product, Research, and Engineering teams, turning what you see in customer security programs into product feedback.\n\nYou work alongside the systems integrators, ISVs, and managed security providers who play a central role in how Japanese enterprises adopt technology, enabling them where they own the engagement rather than competing with them.\n\nResponsibilities\n\nJoin account teams to understand a customer’s security program, identify where Claude can do meaningful security work, and turn that into a technical plan and business case\n\nServe as the security-domain technical advisor on strategic enterprise accounts in Japan, from discovery through deployment\n\nMove customers from one-time code scanning to sustained security workloads: application security in the SDLC, continuous automated penetration testing, alert triage and investigation, and threat intelligence that answers “does this new vulnerability affect us, and where”\n\nBuild and maintain reference implementations, harnesses, and evaluation approaches, and help customers adapt them to their own environments and controls\n\nRun workshops and hands-on sessions in Japanese where customer security teams use Claude on their own code and workflows\n\nEquip partners in Japan to deliver Claude-powered security outcomes, with a clear line between what Anthropic delivers and what partners deliver\n\nSpeak credibly to every audience, from appsec engineers to CISOs and executives, including how to explain the value and risk of security work in business terms\n\nDefine and track adoption depth for each security workload across your accounts, and work with Product and Engineering on the telemetry to measure it\n\nWrite the playbooks and best practices the rest of the field can reuse, in Japanese and English, including how Claude complements the security tooling customers already own\n\nDevelop reference customers in Japan who can speak to the value they’re realizing\n\nStay current on frontier LLM capabilities and the new classes of vulnerabilities and attacks they surface\n\nTravel occasionally to customer sites, primarily within Japan, for workshops and technical deep dives\n\nYou may be a good fit if you have\n\n5+ years in security roles, with hands-on depth in at least two of: application security and secure SDLC, offensive security and penetration testing, detection and response, or threat intelligence and vulnerability management\n\nExperience in a technical customer-facing role (Solutions Architect, Sales Engineer, security consultant, TAM), or on a security team where you had to win investment from leadership\n\nExperience with large Japanese enterprise customers and their complex, consensus-driven buying…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-15T23:57:02+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008"
+    },
+    {
+      "id": "4e73b00299738473",
+      "title": "Research Program Manager, Research Security",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "AWS",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead access management programs that protect sensitive research data and give researchers reliable access to the resources their work requires.",
+        "Strengthen the security of research tools and development environments in collaboration with OpenAI’s Security team, including change management to minimize impact on research experiments and workloads.",
+        "Coordinate with Security on incident response that require research input. Communicate the impact on research and work with technical owners to carry findings from the response into engineering improvements.",
+        "Have shaped technical designs and led their implementation. You can assess competing approaches, reason about how a system might fail, and use evidence from testing or deployment to refine a decision.",
+        "Earn the trust of researchers and engineers, communicate risks and tradeoffs clearly, and exercise discretion with sensitive information."
+      ],
+      "qualifications": [
+        "Have five or more years of experience leading complex technical programs across teams.",
+        "Have experience safeguarding sensitive research or other intellectual property."
+      ],
+      "summary": "About the Team OpenAI’s Research Program Management team partners with researchers and engineers to advance the development of increasingly capable, safe, and beneficial AI systems. We work alongside teams developing our core models, helping turn ambitious research goals into coordinated execution across model…",
+      "description": "About the Team\n\nOpenAI’s Research Program Management team partners with researchers and engineers to advance the development of increasingly capable, safe, and beneficial AI systems. We work alongside teams developing our core models, helping turn ambitious research goals into coordinated execution across model training, alignment and safety, and research infrastructure.\n\nThe Research Security team protects OpenAI’s research intellectual property (IP). We help researchers share their work securely with other teams at OpenAI and with approved external partners, while preventing unauthorized disclosure or exfiltration. We do this in partnership with researchers, security and infrastructure teams across OpenAI.\n\nAbout the Role\n\nWe are seeking a Research Program Manager with hands-on engineering experience to lead security programs for our research environments. You will work with researchers and security engineers to determine where stronger protections are needed, evaluate technical tradeoffs, and lead changes from design through deployment. You’ll own monitoring those protections, responding to incidents, and adapting safeguards as the research changes.\n\nThis role is based in San Francisco. Our hybrid schedule includes three days a week in the office, and we offer relocation assistance to new employees.\n\nIn this role, you will:\n\nLead access management programs that protect sensitive research data and give researchers reliable access to the resources their work requires.\n\nStrengthen the security of research tools and development environments in collaboration with OpenAI’s Security team, including change management to minimize impact on research experiments and workloads.\n\nLead the rollout and adoption of secured internal tools across Research, translating researcher needs into product requirements. Partner with Product, Engineering, and Security to improve workflows, drive adoption, and ensure appropriate access controls.\n\nCoordinate with Security on incident response that require research input. Communicate the impact on research and work with technical owners to carry findings from the response into engineering improvements.\n\nSet priorities across Research and Security by weighing risk reduction, engineering effort, and the impact on research. Translate those priorities into milestones and verify that the changes teams ship deliver the intended protection.\n\nYou might thrive in this role if you:\n\nHave five or more years of experience leading complex technical programs across teams.\n\nHave shaped technical designs and led their implementation. You can assess competing approaches, reason about how a system might fail, and use evidence from testing or deployment to refine a decision.\n\nHave experience safeguarding sensitive research or other intellectual property.\n\nEarn the trust of researchers and engineers, communicate risks and tradeoffs clearly, and exercise discretion with sensitive information.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.\n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement .\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect…",
+      "salary": "$239K – $328K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-12-15T22:29:06.413000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/022e1807-d356-43ec-9a8e-5d569cd74ae7"
+    },
+    {
+      "id": "bc8949a21cf1401f",
+      "title": "Manager, Cyber - Applied AI Architect EMEA",
+      "company": "OpenAI",
+      "location": "London, UK",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "DFIR",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Hire, coach, and develop a team of Cyber Applied AI Architects, setting clear expectations for technical excellence, customer impact, and career growth.",
+        "Establish team priorities, allocate resources, and balance pre-sales engagements with post-sales implementation and adoption.",
+        "Lead technical discovery with security executives, practitioners, architects, and engineering teams.",
+        "Partner with Sales and Solutions Engineering on AI solution design, demonstrations, workshops, technical validation, and proofs of concept.",
+        "Guide your team in translating customer requirements into clear solution architectures, implementation plans, success criteria, and technical milestones.",
+        "Oversee solutions from pre-sales architecture and prototyping through production deployment and adoption."
+      ],
+      "qualifications": [
+        "Have experience hiring, managing, and developing customer-facing technical teams across solutions architecture, engineering, implementation, or professional services.",
+        "Bring experience spanning both pre-sales technical engagement and post-sales delivery, with ownership of customer outcomes.",
+        "Have hands-on cybersecurity expertise across areas such as AppSec, DevSecOps, cloud security, SOC, incident response, vulnerability management, identity, or security architecture.",
+        "Have experience applying AI models, APIs, or agentic patterns to practical workflows and guiding pilots into production."
+      ],
+      "summary": "The Cyber Applied AI Architect Manager leads a team of customer-facing architects who partner with customers throughout the full lifecycle—from technical discovery and architecture design through implementation, deployment, and adoption. As a hands-on people leader, you’ll hire, coach, and develop the team while…",
+      "description": "The Cyber Applied AI Architect Manager leads a team of customer-facing architects who partner with customers throughout the full lifecycle—from technical discovery and architecture design through implementation, deployment, and adoption. As a hands-on people leader, you’ll hire, coach, and develop the team while helping shape its technical approach and customer engagement model. You and your team will work closely with Sales and Solutions Engineering to understand customer security priorities and design AI-enabled solutions using OpenAI models, APIs, Codex, and agentic workflows.\n\nAfter a customer commits, your team will remain engaged to translate the proposed solution into a production-ready implementation. You’ll provide architectural guidance, support complex technical decisions and escalations, and ensure consistent delivery across customer engagements. The work spans security workflows such as secure code review, vulnerability management, threat detection, incident response, SOC operations, and GRC automation.\n\nIn this role, you will:\n\nHire, coach, and develop a team of Cyber Applied AI Architects, setting clear expectations for technical excellence, customer impact, and career growth.\n\nEstablish team priorities, allocate resources, and balance pre-sales engagements with post-sales implementation and adoption.\n\nLead technical discovery with security executives, practitioners, architects, and engineering teams.\n\nPartner with Sales and Solutions Engineering on AI solution design, demonstrations, workshops, technical validation, and proofs of concept.\n\nGuide your team in translating customer requirements into clear solution architectures, implementation plans, success criteria, and technical milestones.\n\nOversee solutions from pre-sales architecture and prototyping through production deployment and adoption.\n\nServe as a senior technical partner for strategic customers, coordinating stakeholders and internal Product, Engineering, Security, and GTM teams.\n\nRemain hands-on in designing, building, and troubleshooting complex integrations involving OpenAI models and APIs, Codex, agents, security tools, cloud platforms, and enterprise workflows.\n\nSet standards for architectural reviews, evaluation frameworks, governance controls, guardrails, monitoring, and human-review processes.\n\nIdentify technical risks, resolve escalations, and turn customer feedback into actionable product and engineering priorities.\n\nMeasure team performance, customer adoption, and business impact, ensuring AI-enabled solutions deliver meaningful security outcomes.\n\nBuild reusable reference architectures, playbooks, demonstrations, and best practices that help the team scale.\n\nYou might thrive in this role if you:\n\nHave experience hiring, managing, and developing customer-facing technical teams across solutions architecture, engineering, implementation, or professional services.\n\nBring experience spanning both pre-sales technical engagement and post-sales delivery, with ownership of customer outcomes.\n\nHave hands-on cybersecurity expertise across areas such as AppSec, DevSecOps, cloud security, SOC, incident response, vulnerability management, identity, or security architecture.\n\nCan coach architects, lead executive-level technical conversations, and remain comfortable designing, building, and troubleshooting solutions.\n\nHave experience applying AI models, APIs, or agentic patterns to practical workflows and guiding pilots into production.\n\nCan prioritize across customer engagements, manage technical escalations, and communicate architectural decisions and tradeoffs clearly.\n\nEnjoy building teams and operating models in ambiguous environments while taking ownership of measurable customer adoption and impact.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable…",
+      "salary": "",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-12-15T21:38:21.612000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/3387b210-e788-4d36-b284-be9fa26b3080"
+    },
+    {
+      "id": "3ffff40a3ecc3b62",
+      "title": "Infrastructure Security Engineer",
+      "company": "lemon.io",
+      "location": "Austria, Belgium, Bulgaria",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "LLM / GenAI",
+        "AWS",
+        "GCP",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Experience with automation and infrastructure-as-code for security.",
+        "You own complex infrastructure projects end-to-end: from scoping and design documentation to implementation, production launch, and ongoing reliability.",
+        "You can demonstrate the impact of your work on production systems, such as improved performance, scalability, reliability, or resource efficiency.",
+        "You communicate clearly in English, explain technical trade-offs, and collaborate effectively with engineers, product managers, and non-technical stakeholders.",
+        "You remain hands-on, write production code daily, and deliver well-tested solutions in incremental milestones.",
+        "You contribute through code reviews, design feedback, documentation, and mentoring."
+      ],
+      "qualifications": [
+        "5+ years of experience in security engineering.",
+        "3+ years of experience with Linux.",
+        "3+ years of experience with AWS or GCP.",
+        "Hands-on experience hardening infrastructure and securing production systems.",
+        "Experience with security scanning, vulnerability remediation, telemetry, and threat detection."
+      ],
+      "summary": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. We’re currently seeking an Infrastructure Security Engineer for our client — one…",
+      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.\n\nWe’re currently seeking an Infrastructure Security Engineer for our client — one of the fastest-growing AI infrastructure companies, building the platform powering the next generation of generative AI. Backed by leading investors, the company enables organizations to train, fine-tune, and deploy state-of-the-art AI models at scale through cutting-edge GPU infrastructure and distributed systems.\n\nEligible locations: the US, Canada, Mexico, the EU, the UK, Norway, Switzerland, Iceland, and Monaco.\n\nWho we’re looking for\n\nInfrastructure Security Engineer with:\n\n5+ years of experience in security engineering.\n\n3+ years of experience with Linux.\n\n3+ years of experience with AWS or GCP.\n\nHands-on experience hardening infrastructure and securing production systems.\n\nExperience with security scanning, vulnerability remediation, telemetry, and threat detection.\n\nExperience with automation and infrastructure-as-code for security.\n\nOther requirements:\n\nYou own complex infrastructure projects end-to-end: from scoping and design documentation to implementation, production launch, and ongoing reliability.\n\nYou can demonstrate the impact of your work on production systems, such as improved performance, scalability, reliability, or resource efficiency.\n\nYou communicate clearly in English, explain technical trade-offs, and collaborate effectively with engineers, product managers, and non-technical stakeholders.\n\nYou remain hands-on, write production code daily, and deliver well-tested solutions in incremental milestones.\n\nYou contribute through code reviews, design feedback, documentation, and mentoring.\n\nYou can provide 2–4 hours of overlap with Mountain Time.\n\nHow it works\n\nApply and complete your profile\n\nVerify your role\n\nOnce approved, we match you with a project.\n\nNOT YOUR TECH STACK?\n\nWe’re looking for experienced tech professionals in the following roles: Data Engineer, Data Annotator, Site Reliability Engineer, Full-Stack: React & Node Developer, Software Architect (Python or Go), Software Engineer for Infrastructure Agent Systems (Python, Go, or TypeScript), Software Engineer for AI Data Center Infrastructure, Network Operations Engineer, Storage Engineer, Back-end: Python & LLM Developer, Senior Product Director, Product Manager, BAS Integration Engineer, Observability Engineer, Full-Stack: Java & React Developer, Full-Stack: Python & React Developer, Web & Blockchain Developer, DevOps Engineer, AI Engineer, Full-Stack/Mobile: React & Node & React Native Developer, Full-Stack: React & .NET Developer, Front-end: Vue & Nuxt Developer, Full-Stack: Angular & .NET Developer, Full-Stack: Vue & .NET Developer, Blockchain: Solana Developer, Full-Stack: Python & Vue Developer, C++ Developer, Storage Infrastructure Engineer (Ceph Platform), Back-end: Node & TypeScript Developer, Back-end: Magento 2 / Adobe Commerce Developer, Full-Stack/Mobile: React Native & Node Developer, Full-Stack: PHP & Angular Developer, Blockchain: Solidity Developer, Full-Stack: Svelte Developer, Unreal Engine Engineer, UI/UX Designer, Full-Stack: React & Ruby Developer, Full-Stack: React & Golang Developer, Mobile: Android & iOS Developer, Full-Stack: Angular & Node Developer, Animator, Full-Stack: React & Python & Node Developer, Electron Developer, Project Manager, Platform Engineer, Embedded Software Engineer, Back-end: TypeScript Developer, Solutions Architect, MLOps Engineer, Back-end: Python & Node Developer, Back-end: Rust Developer, Back-end: Golang Developer, Shopify Developer, WordPress Developer, Machine Learning Engineer, Scala Developer, Full-Stack/Mobile: React Native & Ruby Developer, Full-Stack/Mobile: React Native & Python Developer, AI Automation Architect, Manual QA Engineer, and Data Architect. Reach out!\n\nWe do not provide visa assistance. Contract engagements do not include the employee benefits typically associated with direct employment.\n\nWe work with developers based in 75+ eligible countries across Europe, Latin America and the Caribbean, the U.S. and Canada, selected countries in Asia and the Middle East (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, the UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa…",
+      "salary": "",
+      "source": "Himalayas",
+      "publishedAt": "2026-12-15T20:57:35+00:00",
+      "url": "https://himalayas.app/companies/lemon-io/jobs/infrastructure-security-engineer?utm_source=api"
+    },
+    {
+      "id": "8212832de159f7d1",
+      "title": "DevSecOps Engineer, Configuration and Release Management SME (Remote Opportunity)",
+      "company": "VetsEZ",
+      "location": "USA Only",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Manage and implement GitHub Enterprise and Git Flow methodologies supporting more than 180 developers, including versioning, tagging, branching strategies, and Git scripting.",
+        "Develop and maintain centralized version control strategies using Git Flow and standard Git processes, enhancing branch automation for software releases.",
+        "Collaborate with project teams to establish build and release schedules, manage software packaging and builds, and synchronize code across all environments.",
+        "Execute deployments to Pre-Production and Production environments using Jenkins and provide first-line technical support to development teams.",
+        "Enhance CI/CD pipelines by incorporating automated testing in Jenkins, guiding development teams on scripting and configuration management best practices, and leading the adoption of automation and AI solutions.",
+        "Identify opportunities for process improvement and participate in configuration management Scrum meetings, HDM daily touchpoints, weekly Change Review Board (CRB) meetings, and scheduled deployments."
+      ],
+      "qualifications": [
+        "Bachelor’s degree in Information Technology, Computer Science, Engineering, or a related technical discipline from an accredited college or university recognized by the U.S. Department of Education, or an equivalent degree.",
+        "Minimum of 3 years of professional experience in DevSecOps, CI/CD tools, and software deployment automation.",
+        "Subject matter expertise in Jenkins deployments, GitHub, Git and Bash scripting, and manual software deployments using Secure Shell (SSH).",
+        "Strong software development background, including JavaScript development, familiarity with UNIX environments, and experience using Jenkins, GitHub, Jira, and AI tools across multiple platforms and environments.",
+        "Experience working in SAFe/Agile software development environments is preferred."
+      ],
+      "summary": "Headquarters: Atlanta, GA We are currently looking for a DevSecOps Engineer, Configuration and Release Management SME for a 100% remote position supporting a large federal government healthcare modernization project. This role will support the Department of Veterans Affairs (VA) Health Data Management (HDM) Program…",
+      "description": "Headquarters: Atlanta, GA\n\nWe are currently looking for a DevSecOps Engineer, Configuration and Release Management SME for a 100% remote position supporting a large federal government healthcare modernization project. This role will support the Department of Veterans Affairs (VA) Health Data Management (HDM) Program, overseeing configuration management, release engineering, and deployment automation using Jenkins and GitHub Enterprise. The selected candidate will provide technical guidance to development teams, enhance continuous integration and continuous deployment (CI/CD) pipelines, and lead the adoption of automation and artificial intelligence (AI) solutions.\n\nThis customer-facing role will work collaboratively with development and configuration management teams in an Agile environment supporting more than 180 developers. The position requires availability to support after-hours software deployments an average of one night per week.\n\nThe candidate must reside within the continental US.\n\nResponsibilities\n\nManage and implement GitHub Enterprise and Git Flow methodologies supporting more than 180 developers, including versioning, tagging, branching strategies, and Git scripting.\n\nDevelop and maintain centralized version control strategies using Git Flow and standard Git processes, enhancing branch automation for software releases.\n\nCollaborate with project teams to establish build and release schedules, manage software packaging and builds, and synchronize code across all environments.\n\nExecute deployments to Pre-Production and Production environments using Jenkins and provide first-line technical support to development teams.\n\nEnhance CI/CD pipelines by incorporating automated testing in Jenkins, guiding development teams on scripting and configuration management best practices, and leading the adoption of automation and AI solutions.\n\nIdentify opportunities for process improvement and participate in configuration management Scrum meetings, HDM daily touchpoints, weekly Change Review Board (CRB) meetings, and scheduled deployments.\n\nTake on additional tasks and responsibilities as needed to support team objectives and ensure the success of the project.\n\nRequirements\n\nBachelor’s degree in Information Technology, Computer Science, Engineering, or a related technical discipline from an accredited college or university recognized by the U.S. Department of Education, or an equivalent degree.\n\nDemonstrated exposure to modern AI tools and technologies, with the adaptability and willingness to learn, adopt, and apply AI solutions to improve daily workflows and productivity.\n\nMinimum of 3 years of professional experience in DevSecOps, CI/CD tools, and software deployment automation.\n\nSubject matter expertise in Jenkins deployments, GitHub, Git and Bash scripting, and manual software deployments using Secure Shell (SSH).\n\nStrong software development background, including JavaScript development, familiarity with UNIX environments, and experience using Jenkins, GitHub, Jira, and AI tools across multiple platforms and environments.\n\nStrong verbal, written, and interpersonal communication skills, including experience documenting and presenting technical findings, collaborating with cross-functional teams, and supporting clients in a detail-oriented, customer-facing environment.\n\nAdditional Qualifications\n\nExperience working in SAFe/Agile software development environments is preferred.\n\nFamiliarity with the Department of Veterans Affairs (VA) technical environment is a plus.\n\nExperience with InterSystems HealthShare, Health Connect, and the HealthShare Management Portal is a plus.\n\nSecurity Clearance Requirements\n\nU.S. Citizenship is required.\n\nAll selected candidates must successfully complete a background check.\n\nAbility to obtain and maintain a Government/Public Trust clearance, including required fingerprinting, when required for the position.\n\nBenefits\n\nMedical/Dental/Vision.\n\n401k with Employer Match.\n\nPTO + Federal Holidays.\n\nCorporate Laptop.\n\nTraining Opportunities.\n\nRemote Opportunity.\n\nVetsEZ is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.\n\nSorry, we are unable to offer sponsorship at this time.\n\nTo apply…",
+      "salary": "",
+      "source": "We Work Remotely",
+      "publishedAt": "2026-12-15T20:40:07+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+    },
+    {
+      "id": "8dc6099b8d666429",
+      "title": "Principal Engineer, DLP",
+      "company": "Netskope",
+      "location": "Bengaluru, Karnataka, India",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Developing software in C++, C, Golang, and Python.",
+        "Architecting, designing, and developing systems as part of the data security services offering.",
+        "Providing technical leadership for complex projects and driving solutions across multiple components.",
+        "Using ML models and advanced data structures and algorithms to solve challenging problems.",
+        "Using AI tools to assist with designing, building, testing, debugging, and troubleshooting software.",
+        "Delivering solutions that prevent loss of sensitive or confidential data through deep content inspection."
+      ],
+      "qualifications": [
+        "12+ years of industry experience building high-performance, scalable, and secure dataplane services.",
+        "Programming mastery of C++ with experience in Golang, Python, and C.",
+        "Strong understanding of computer architecture, including multithreading, CPU scheduling, and memory management.",
+        "Experience and knowledge of TCP, SSL/TLS, HTTP, SMTP, and REST services.",
+        "Passion and hands-on experience developing data security solutions."
+      ],
+      "summary": "Join the Future of Security at Netskope Netskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero…",
+      "description": "Join the Future of Security at Netskope\n\nNetskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs.\n\nAt Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers innovation, and success is both personal and organizational. We embrace differences in gender, ethnicity, beliefs, ability, and identity, creating an environment where every voice is heard and respected. We empower our employees to bring their authentic selves to work, grow their careers through continuous education and mentorship, and lead with transparency and curiosity. Join a team where you belong, where you are encouraged to be an entrepreneur, and where together, we continue to redefine the landscape of security.\n\nVisit Careers at Netskope to learn more. Follow us on&nbsp; LinkedIn and&nbsp; Instagram .\n\nAbout the role\n\nPlease note, this team is hiring across multiple levels and candidates are individually assessed and appropriately leveled based upon their skills and experience.\n\nThe Netskope Data Security team is focused on providing unrivaled visibility and real-time data protection. Our products ensure that customers' data is protected wherever it lives. Our engineers design and deliver the next generation of highly scalable, effective, and high-performance data loss prevention solutions. You will have the opportunity to build best-in-class data security solutions using technologies including advanced algorithms, ML-based models, and AI-assisted development, while working with a talented and experienced team of software engineers in a dynamic and collaborative environment.\n\nWhat's in it for you\n\nWe are looking for software engineers who are passionate about developing cutting-edge software in C++, Golang, and Python. As a Principal Engineer on the Netskope Data Security team, you will provide technical leadership and design and deliver highly effective, scalable, and high-performance software solutions for the next generation of content inspection and data protection.\n\nWhat you will be doing\n\nDeveloping software in C++, C, Golang, and Python.\n\nArchitecting, designing, and developing systems as part of the data security services offering.\n\nProviding technical leadership for complex projects and driving solutions across multiple components.\n\nUsing ML models and advanced data structures and algorithms to solve challenging problems.\n\nUsing AI tools to assist with designing, building, testing, debugging, and troubleshooting software.\n\nDelivering solutions that prevent loss of sensitive or confidential data through deep content inspection.\n\nDeveloping highly scalable and high-performance software solutions.\n\nMentoring engineers and helping drive engineering best practices across the team.\n\nRequired skills and experience\n\n12+ years of industry experience building high-performance, scalable, and secure dataplane services.\n\nProgramming mastery of C++ with experience in Golang, Python, and C.\n\nStrong understanding of computer architecture, including multithreading, CPU scheduling, and memory management.\n\nSolid understanding of algorithms and data structures used in real-time inline data processing.\n\nExperience and knowledge of TCP, SSL/TLS, HTTP, SMTP, and REST services.\n\nPassion and hands-on experience developing data security solutions.\n\nHands-on experience using AI-assisted engineering tools for designing, building, debugging, testing, and troubleshooting software.\n\nStrong analytical and troubleshooting skills using debuggers such as gdb and tools such as Valgrind.\n\nExperience with Docker and Kubernetes.\n\nExperience developing and deploying software to GCP, AWS, or Azure.\n\nExperience with CI/CD using tools such as Drone, Jenkins, or similar technologies.\n\nKnowledge of and solid experience with Linux, Windows, and/or macOS.\n\nStrong verbal and written communication skills.\n\nDemonstrated ability to provide technical leadership, mentor engineers, and drive complex technical initiatives.\n\nInnovative and out-of-the-box thinking to solve challenging problems.\n\nEducation\n\nBSCS or equivalent required, MSCS or equivalent strongly preferred.\n\n#LI-SK3\n\nNetskope is committed to implementing…",
+      "salary": "",
+      "source": "Netskope (Greenhouse)",
+      "publishedAt": "2026-12-15T20:05:16+00:00",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8222507"
+    },
+    {
+      "id": "da84c0b7857ea475",
+      "title": "Principal Product Manager, AI Security",
+      "company": "Netskope",
+      "location": "Bengaluru, Karnataka, India",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "LLM / GenAI",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "You will be responsible for driving the vision, strategy, execution and roadmap.",
+        "Translating customer business needs into product strategy and technology requirements as part of MRD and PRD",
+        "Developing, managing and communicating the product roadmap to both internal and external key stakeholders",
+        "Taking ownership of working with the broader team to ensure high-quality deliverables",
+        "Developing compelling sales tools and marketing content to support sales and field marketing teams.",
+        "Creating financial, market, and other analytical models to guide product pricing and go-to-market decisions"
+      ],
+      "qualifications": [
+        "Ensuring optimal user experiences for end users by working closely with UX/UI designer and development teams on workflows, look-and-feel",
+        "15+ years of experience in product management.",
+        "5+ years of specialized experience in endpoint security or related cybersecurity markets.",
+        "Proven track record of successfully delivering SaaS or cloud-native security products.",
+        "Hands-on experience working with AI/ML solutions, including collaborating with technical AI/ML engineering teams."
+      ],
+      "summary": "Join the Future of Security at Netskope Netskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero…",
+      "description": "Join the Future of Security at Netskope\n\nNetskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs.\n\nAt Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers innovation, and success is both personal and organizational. We embrace differences in gender, ethnicity, beliefs, ability, and identity, creating an environment where every voice is heard and respected. We empower our employees to bring their authentic selves to work, grow their careers through continuous education and mentorship, and lead with transparency and curiosity. Join a team where you belong, where you are encouraged to be an entrepreneur, and where together, we continue to redefine the landscape of security.\n\nVisit Careers at Netskope to learn more. Follow us on&nbsp; LinkedIn and&nbsp; Instagram .\n\nAbout the role\n\nPlease note, this team is hiring across all levels and candidates are individually assessed and appropriately leveled based upon their skills and experience.\n\nNetskope Product Managers use their passion for AI security to bridge customer business requirements with key market trends, and deliver world-class products to market. You will work closely with customers and prospects to present our solutions and understand their requirements, and you will partner with engineering, marketing and the field to define the product roadmap, launch the product and develop an effective GTM plan.&nbsp;\n\nWhat's in it for you\n\nWe are looking for a talented Principal Product Manager who is passionate about creating a seamless experience for the enterprises as they adopt Netskope Skylight AI Security Platform. In this role you will lead the strategy and development of AI Agent security for AI applications and agents running locally, detect risky or anomalous behavior (such as prompt injection, data leakage, and unsanctioned tool use), and enable security teams to respond in real time.&nbsp;\n\nYou’ll partner with engineering, research, and customer-facing teams to secure risky agent actions on end user devices and agent platforms with well-defined security requirements, and shape the roadmap as AI agents become a core part of how employees work. Ideal candidates bring 10+ years of product management experience (including endpoint security), a deep understanding of how AI models, agents, and tool-calling protocols such as MCP work, and a track record of influencing without authority and explaining technical risk to both practitioners and executives.\n\nAs the product owner, you will define strategy, drive execution and collaborate with engineering, research and go to market teams to bring AI agent security to enterprise environments and security workflows.\n\nWhat you will be doing\n\nYou will be responsible for driving the vision, strategy, execution and roadmap.\n\nTranslating customer business needs into product strategy and technology requirements as part of MRD and PRD\n\nDeveloping, managing and communicating the product roadmap to both internal and external key stakeholders\n\nTaking ownership of working with the broader team to ensure high-quality deliverables\n\nEnsuring optimal user experiences for end users by working closely with UX/UI designer and development teams on workflows, look-and-feel\n\nDeveloping compelling sales tools and marketing content to support sales and field marketing teams.\n\nCreating financial, market, and other analytical models to guide product pricing and go-to-market decisions\n\nMaintaining competitive matrix and competitive intelligence materials including hands-on product testing\n\nTraveling up to 25% (2x year to USA, customer meetings, trade shows)\n\nRequired skills and experience\n\n15+ years of experience in product management.\n\n5+ years of specialized experience in endpoint security or related cybersecurity markets.\n\nProven track record of successfully delivering SaaS or cloud-native security products.\n\nHands-on experience working with AI/ML solutions, including collaborating with technical AI/ML engineering teams.\n\nStrong leadership and interpersonal skills , with a demonstrated ability to lead and contribute to cross-functional teams.\n\nExceptional communication…",
+      "salary": "",
+      "source": "Netskope (Greenhouse)",
+      "publishedAt": "2026-12-15T20:05:16+00:00",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8260826"
+    },
+    {
+      "id": "99443b45174b5bed",
+      "title": "Staff / Sr. Staff, Endpoint Client Engineer (C++)",
+      "company": "Netskope",
+      "location": "Bengaluru, Karnataka, India",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the hot path. Everything the product does runs through your runtime. Correctness, latency, security, and resource footprint are yours.",
+        "Systems problems that are actually hard. Concurrency, cross-platform delivery (macOS, Windows, mobile), and building a secure, resilient agentic harness on real user devices.",
+        "Real scale to build against. Netskope’s customer footprint lets you deploy, validate, and harden your runtime against production usage fast.",
+        "Build and harden the C++ client runtime at the core of the product: lightweight, multi-threaded, cross-platform (macOS first, then Windows).",
+        "Architect the distributed systems that keep it fast and resilient at scale, engineering for fault tolerance so failures degrade gracefully rather than breaking a session.",
+        "Build a secure agentic harness for safe, high-performance execution."
+      ],
+      "qualifications": [
+        "10+ years of overall industry experience , with 6+ years shipping and sustaining production C++ (C++11 and later - 14/17/20) : multi-threaded, memory-conscious, cross-platform code.",
+        "Deep experience building and sustaining endpoint, client, or systems software .",
+        "Expertise with data structures, algorithms, and performance profiling."
+      ],
+      "summary": "Join the Future of Security at Netskope Netskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero…",
+      "description": "Join the Future of Security at Netskope\n\nNetskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs.\n\nAt Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers innovation, and success is both personal and organizational. We embrace differences in gender, ethnicity, beliefs, ability, and identity, creating an environment where every voice is heard and respected. We empower our employees to bring their authentic selves to work, grow their careers through continuous education and mentorship, and lead with transparency and curiosity. Join a team where you belong, where you are encouraged to be an entrepreneur, and where together, we continue to redefine the landscape of security.\n\nVisit Careers at Netskope to learn more. Follow us on&nbsp; LinkedIn and&nbsp; Instagram .\n\nAbout the role\n\nPlease note, this team is hiring across all levels and candidates are individually assessed and appropriately leveled based upon their skills and experience.\n\nAs a Senior Staff Endpoint Client Engineer, you own the high-performance C++ client at the heart of the product: lightweight, high-throughput, cross-platform, and never allowed to break a user’s session. You own that runtime and the distributed systems around it, engineering for performance, security, and resilience at scale on real user devices, and you set the technical bar for the endpoint codebase.\n\nWhat’s in it for you\n\nOwn the hot path. Everything the product does runs through your runtime. Correctness, latency, security, and resource footprint are yours.\n\nSystems problems that are actually hard. Concurrency, cross-platform delivery (macOS, Windows, mobile), and building a secure, resilient agentic harness on real user devices.\n\nReal scale to build against. Netskope’s customer footprint lets you deploy, validate, and harden your runtime against production usage fast.\n\nWhat you will be doing\n\nBuild and harden the C++ client runtime at the core of the product: lightweight, multi-threaded, cross-platform (macOS first, then Windows).\n\nArchitect the distributed systems that keep it fast and resilient at scale, engineering for fault tolerance so failures degrade gracefully rather than breaking a session.\n\nBuild a secure agentic harness for safe, high-performance execution.\n\nOwn reliability, observability, security, and performance of the runtime across real, varied hardware, and set patterns and standards for the endpoint codebase.\n\nPartner with ML engineers to embed the inference path and with backend engineers on configuration and telemetry.\n\nRequired skills and experience\n\n10+ years of overall industry experience , with 6+ years shipping and sustaining production C++ (C++11 and later - 14/17/20) : multi-threaded, memory-conscious, cross-platform code.\n\nSolid distributed systems fundamentals: routing, failover, backpressure, graceful degradation, and the failure modes that come with them.\n\nDeep experience building and sustaining endpoint, client, or systems software .\n\nExpertise with data structures, algorithms, and performance profiling.\n\nFluency with agentic coding systems and genuine curiosity about agent harnesses like Claude Code, Pi, and Codex , so you use them in your own workflow and want to build the harness, not just the app.\n\nStrong verbal and written communication; able to work openly and transparently with the team.\n\nEducation\n\nBS Computer Science or equivalent required; MS Computer Science or equivalent strongly preferred.\n\n#LI-JB3\n\n&nbsp;\n\nNetskope is committed to implementing equal employment opportunities for all employees and applicants for employment. Netskope does not discriminate in employment opportunities or practices based on religion, race, color, sex, marital or veteran statues, age, national origin, ancestry, physical or mental disability, medical condition, sexual orientation, gender identity/expression, genetic information, pregnancy (including childbirth, lactation and related medical conditions), or any other characteristic protected by the laws or regulations of any jurisdiction in which we operate.\n\nNetskope respects your privacy and is committed to protecting the…",
+      "salary": "",
+      "source": "Netskope (Greenhouse)",
+      "publishedAt": "2026-12-15T20:05:16+00:00",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8059161"
+    },
+    {
+      "id": "12e770779a8382ed",
+      "title": "Staff Detection Engineer",
+      "company": "Zscaler",
+      "location": "USA - Update Location",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Detection & Threat Hunting Engineer",
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "MITRE ATT&CK",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the technical strategy, backlog, and health of your detection coverage area end-to-end, serving as the single point of accountability for detection efficacy and coverage maturity",
+        "Architect and implement complex detectors personally, setting design patterns and high-watermark standards for the broader engineering team",
+        "Establish clear engineering standards for validation, tuning, and maintainability across all detection content through rigorous design and code reviews",
+        "Define and drive key operational metrics—including alert fidelity, false-positive/negative rates, ATT&CK coverage, and detector regressions—to measurably advance coverage quality",
+        "Lead detection quality reviews and translate signals from threat intelligence, proactive threat hunting, and SOC analysts into concrete roadmap enhancements and rapid root-cause remediation",
+        "You possess a deep adversarial mindset and intuition, effortlessly navigating frameworks like MITRE ATT&CK to translate emerging adversary behaviors into robust detection logic."
+      ],
+      "qualifications": [
+        "You are an experienced technical leader who thrives on end-to-end ownership and takes personal accountability for the quality, direction, and impact of your work.",
+        "Deep detection engineering experience across at least one core domain: Endpoint (MDR), Cloud/SaaS, Identity, Email, or SIEM, with proven technical ownership",
+        "Hands-on experience operating within a detection-as-code framework utilizing Git, CI/CD pipelines, automated testing, and controlled deployment workflows",
+        "Background in reverse engineering, binary analysis, or deep malware analysis relevant to your coverage domain",
+        "Previous red teaming, penetration testing, or offensive security experience"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nAs a Staff Detection Engineer within the Exposure Management & Security Operations organization, reporting directly to the Manager, Detection Engineering, you will own the technical direction, architectural integrity, and efficacy of our detection capabilities, you will lead a dedicated coverage area and serve as the single point of technical accountability for its backlog priorities, detection health, and long-term evolution. Detection Engineering at Zscaler bridges threat research and software engineering, building the high-throughput analytics that transform massive security telemetry into high-fidelity detections. In this role, you will set the engineering standard for detection content across the department and personally architect solutions for our most complex detection challenges.\n\nWhat you'll do\n\nOwn the technical strategy, backlog, and health of your detection coverage area end-to-end, serving as the single point of accountability for detection efficacy and coverage maturity\n\nArchitect and implement complex detectors personally, setting design patterns and high-watermark standards for the broader engineering team\n\nEstablish clear engineering standards for validation, tuning, and maintainability across all detection content through rigorous design and code reviews\n\nDefine and drive key operational metrics—including alert fidelity, false-positive/negative rates, ATT&CK coverage, and detector regressions—to measurably advance coverage quality\n\nLead detection quality reviews and translate signals from threat intelligence, proactive threat hunting, and SOC analysts into concrete roadmap enhancements and rapid root-cause remediation\n\nWho You Are\n\nYou are an experienced technical leader who thrives on end-to-end ownership and takes personal accountability for the quality, direction, and impact of your work.\n\nYou possess a deep adversarial mindset and intuition, effortlessly navigating frameworks like MITRE ATT&CK to translate emerging adversary behaviors into robust detection logic.\n\nYou treat detection as software, bringing an engineering rigor that values version control, automated testing, continuous integration, and clean code principles.\n\nYou are ruthlessly data-driven, relying on measurable indicators like detection fidelity and false-positive rates rather than assumptions to evaluate system health.\n\nYou are an empathetic collaborator and mentor who elevates team capabilities through thoughtful code reviews, clear architectural patterns, and candid communication.\n\nWhat We're Looking for\n\nDemonstrated curiosity and active exploration of AI tools, with a proven history of integrating new technologies to enhance daily workflows and augment problem-solving\n\nDeep detection engineering experience across at least one core domain: Endpoint (MDR), Cloud/SaaS, Identity, Email, or SIEM, with proven technical ownership\n\nTrack record of technical leadership and end-to-end ownership of complex security projects with minimal oversight\n\nIn-depth understanding of adversary tradecraft and offensive techniques, with demonstrated proficiency applying MITRE ATT&CK mapping to drive defensive coverage\n\nHands-on experience operating within a detection-as-code framework utilizing Git, CI/CD pipelines, automated testing, and controlled deployment workflows\n\nDemonstrated track record of establishing and optimizing empirical quality metrics to measure and drive detector…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-15T18:29:33+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5281290007"
+    },
+    {
+      "id": "e38c177745eb1dca",
+      "title": "Data Engineer – Cybersecurity & AI (F/M)",
+      "company": "Bosch Group",
+      "location": "Warszawa, Województwo mazowieckie, PL",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design, build, and continuously modernize scalable data architectures, database structures, and data processing solutions with a strong focus on reliability, efficiency, and maintainability;",
+        "Develop and optimize end-to-end data integration workflows, including ETL/ELT pipelines, database procedures, and automated data streams across diverse enterprise systems;",
+        "Build and maintain data analytics and enrichment capabilities that elevate data quality, enable cross-source aggregation, and power global cybersecurity processes and use cases;",
+        "Identify and implement practical AI opportunities across data analysis, data processing, and operational automation;",
+        "Integrate AI coding assistants and AI agents into everyday software engineering workflows across the SDLC—supporting development, refactoring, automated testing, and documentation;",
+        "Co-shape the evolution of our data engineering stack, storage technologies, and architectural standards, promoting reusable and scalable patterns across the team."
+      ],
+      "qualifications": [
+        "Proven professional experience in Data Engineering, combining strong hands-on development skills with the ability to design end-to-end data architectures, define data models, and make pragmatic technology choices;",
+        "Strong programming skills in Python paired with advanced SQL expertise—including stored procedures, query optimization, and practical experience with MS SQL;",
+        "Hands-on experience designing, building, and optimizing ETL/ELT workflows, automated data pipelines, and system integrations (including REST APIs) across complex datasets and multiple sources;",
+        "Solid working knowledge of diverse data storage ecosystems—spanning relational and non-relational (NoSQL) databases, data warehouses, and cloud data platforms;",
+        "Practical experience using AI coding assistants and/or AI agents in software development, along with a good understanding of AI use cases in data analytics and automation;"
+      ],
+      "summary": "Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch. Join our global Cybersecurity…",
+      "description": "Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch.\n\nJoin our global Cybersecurity organization and shape the data foundation behind security operations and intelligent automation across the Bosch Group. Combining end-to-end data architecture with hands-on pipeline engineering and modern AI tooling, you will turn complex multi-source data into reliable, actionable insights.\n\nTasks:\n\nDesign, build, and continuously modernize scalable data architectures, database structures, and data processing solutions with a strong focus on reliability, efficiency, and maintainability;\n\nDevelop and optimize end-to-end data integration workflows, including ETL/ELT pipelines, database procedures, and automated data streams across diverse enterprise systems;\n\nBuild and maintain data analytics and enrichment capabilities that elevate data quality, enable cross-source aggregation, and power global cybersecurity processes and use cases;\n\nIdentify and implement practical AI opportunities across data analysis, data processing, and operational automation;\n\nIntegrate AI coding assistants and AI agents into everyday software engineering workflows across the SDLC—supporting development, refactoring, automated testing, and documentation;\n\nCo-shape the evolution of our data engineering stack, storage technologies, and architectural standards, promoting reusable and scalable patterns across the team.\n\nProven professional experience in Data Engineering, combining strong hands-on development skills with the ability to design end-to-end data architectures, define data models, and make pragmatic technology choices;\n\nStrong programming skills in Python paired with advanced SQL expertise—including stored procedures, query optimization, and practical experience with MS SQL;\n\nHands-on experience designing, building, and optimizing ETL/ELT workflows, automated data pipelines, and system integrations (including REST APIs) across complex datasets and multiple sources;\n\nSolid working knowledge of diverse data storage ecosystems—spanning relational and non-relational (NoSQL) databases, data warehouses, and cloud data platforms;\n\nPractical experience using AI coding assistants and/or AI agents in software development, along with a good understanding of AI use cases in data analytics and automation;\n\nFoundational understanding of cybersecurity concepts and security-related data, backed by strong curiosity to deepen expertise in this domain;\n\nAnalytical, business- and process-oriented mindset—able to see the bigger picture, understand operational workflows, and take end-to-end ownership from concept to execution;\n\nFluent command of English (written and spoken).\n\nNice to have:\n\nPractical familiarity with modern data paradigms such as Medallion Architecture and Data Lakehouse, including evaluating their fit for specific business and security use cases;\n\nPrior experience working with security telemetry, log pipelines, or enterprise cybersecurity platforms.\n\nBenefits:\n\nWe would like to offer you a number of amenities for you and your loved ones.\n\nWork:\n\nContract of employment and a competitive salary (together with an annual bonus);\n\nFlexible working hours alongside a hybrid work model;\n\nReferral Bonus Program;\n\nCanteen in the office with co-financed lunches.\n\nGrow:\n\nComplex working environment, professional support, and the opportunity to share knowledge and best practices;\n\nOngoing development opportunities in a multinational environment;\n\nBroad access to professional trainings, conferences, and webinars;\n\nLanguage courses.\n\nLive:\n\nPrivate medical care and life insurance;\n\nMultiSport card and sports teams;\n\nA range of benefits for families (for instance, summer camps for kids);\n\nAdditional non-working day on December 31st;\n\nDiscounts on Bosch products.",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-15T15:03:49.846000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167239746-data-engineer-cybersecurity-ai-f-m-"
+    },
+    {
+      "id": "77c4224f1bb4dda2",
+      "title": "Staff Integration Engineer (Security Platform and Data Pipelines)",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "CrowdStrike",
+        "AppSec",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Compare vendor APIs and endpoints to pick the right source for each use case, and flag gaps and quirks back to the research team",
+        "Support customer onboarding and proofs of value: get the customer's tools connected, check that the data that lands is accurate and complete, and fix what isn't",
+        "Write clear root-cause notes and handoffs for researchers, engineering and customer-facing teams, and turn recurring issues into product fixes",
+        "You thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful.",
+        "You are a problem-solver. You love running towards the challenges because you are laser-focused on finding the solution, knowing that solving the hard problems delivers the biggest impact.",
+        "You are a learner. You have a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose."
+      ],
+      "qualifications": [
+        "Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain",
+        "Experience leveraging AI-assisted developer tools, automated profiling, or AI acceleration libraries to speed up mapping, testing or investigation",
+        "API-level experience with any of the vendors above",
+        "Application security knowledge: what SAST, SCA and container scanners find, and how their results tie to code, packages and images"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Staff Integration Engineer (Security Platform and Data Pipelines) to join our team. This is a hybrid role based in the Bangalore office, reporting to the Director, Software Development Engineering in the Technical Implementation and Integration department. You will be responsible for connecting and onboarding diverse cybersecurity data sources, mapping and normalizing security data to power exposure and threat management use cases, and customizing workflows to deliver measurable outcomes. This role requires technical depth, comfort with complex datasets, and the ability to communicate with both technical and non-technical stakeholders.\n\nWhat you’ll do (Role Expectations)\n\nBuild and update data mappings for exposure management sources from research specs. This covers vulnerability scanners (Qualys, Tenable, Microsoft Defender, CrowdStrike), cloud security (Wiz, Prisma Cloud, Orca), application security (Snyk, AI scanners), device management (Microsoft Intune) and CMDB (ServiceNow). Test every change against raw customer data before it ships\n\nInvestigate customer environments where data looks wrong or incomplete: missing fields, duplicate or stale vulnerabilities, one device showing up as several assets, or counts that don't match the vendor's console. Trace each one to its root cause in the raw data and ship the fix\n\nCompare vendor APIs and endpoints to pick the right source for each use case, and flag gaps and quirks back to the research team\n\nSupport customer onboarding and proofs of value: get the customer's tools connected, check that the data that lands is accurate and complete, and fix what isn't\n\nWrite clear root-cause notes and handoffs for researchers, engineering and customer-facing teams, and turn recurring issues into product fixes\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful.\n\nYou act like an owner. Your passion for the mission fuels your bias for action. You operate with integrity because you genuinely care about the outcome. True ownership involves leveraging dynamic range: the ability to navigate seamlessly between high-level strategy and hands-on execution.\n\nYou are a problem-solver. You love running towards the challenges because you are laser-focused on finding the solution, knowing that solving the hard problems delivers the biggest impact.\n\nYou are a high-trust collaborator. You are ambitious for the team, not just yourself. You embrace our challenge culture by giving and receiving ongoing feedback—knowing that candor delivered with clarity and respect is the truest form of teamwork and the fastest way to earn trust.\n\nYou are a learner. You have a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose.\n\nWhat We’re Looking for (Minimum Qualifications)\n\nFoundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain\n\n5 to 8 years experience in security engineering with hands-on experience integrating security tools into a data platform such as a SIEM, vulnerability management or exposure management…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-15T12:04:25+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267233007"
+    },
+    {
+      "id": "64b1ed4006fc380b",
+      "title": "JMP-AI Security Engineer（XC）",
+      "company": "Bosch Group",
+      "location": "Su Zhou Shi, Jiang Su Sheng, CN",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "1. Master's degree or higher in Computer Science, Artificial Intelligence, Vehicle Engineering, Information Management, or related field",
+        "2. Demonstrated experience in software security, embedded security, or security software development",
+        "3. Strong programming proficiency in C/C++; solid working knowledge of Python and Bash scripting languages"
+      ],
+      "qualifications": [],
+      "summary": "We are seeking an AI Security Engineer to design, develop, and implement comprehensive security solutions for AI systems and applications. This role focuses on identifying and mitigating security risks specific to artificial intelligence environments, including AI models, AI agents, and related applications. Key…",
+      "description": "We are seeking an AI Security Engineer to design, develop, and implement comprehensive security solutions for AI systems and applications. This role focuses on identifying and mitigating security risks specific to artificial intelligence environments, including AI models, AI agents, and related applications.\n\nKey Responsibilities:\n\n1. AI Security Requirements Analysis and Solution Design: Analyze security requirements and potential threats in AI systems and applications. Collaborate with cross-functional teams to develop and design comprehensive security protection strategies and solutions.\n\n2. AI Security Mechanism Development and Integration: Design, develop, and integrate AI security protection mechanisms. Identify and address security risks in AI models, AI agents, and related applications to ensure system security and reliability.\n\n3. AI Security Testing and Verification: Conduct comprehensive security testing and risk assessments of AI systems. Identify and analyze potential security threats including prompt injection attacks, adversarial attacks, data poisoning, and model tampering. Validate the effectiveness of implemented security countermeasures.\n\n4. Security Software Development and Quality Assurance: Implement security mechanisms according to design specifications. Execute functional verification, unit testing, bug fixes, quality assurance checks (QAC), and compiler warning resolution in compliance with quality standards and coding guidelines.\n\n1. AI 安全需求分析与方案设计：分析 AI 系统及 AI 应用的安全需求和潜在威胁，与相关团队讨论并制定安全防护方案。\n\n2. AI 安全机制开发与集成：设计、开发和集成 AI 安全防护机制，识别并应对 AI 模型、AI Agent 及相关应用中的安全风险，保障系统的安全性与可靠性。\n\n3. AI 安全测试与验证：开展 AI 系统安全测试与风险评估，识别和分析提示词注入（Prompt Injection）、对抗性攻击、数据投毒及模型篡改等潜在安全威胁，并验证相应防护措施的有效性。\n\n4. 安全软件开发与质量保障：根据设计方案实现安全机制，按照质量要求和编码规范执行功能验证、单元测试、Bug 修复、质量保证检查（QAC）和编译器警告修复。\n\nRequired Qualifications:\n\n1. Master's degree or higher in Computer Science, Artificial Intelligence, Vehicle Engineering, Information Management, or related field\n\n2. Demonstrated experience in software security, embedded security, or security software development\n\n3. Strong programming proficiency in C/C++; solid working knowledge of Python and Bash scripting languages\n\n1. 计算机/人工智能/车辆工程/信息管理硕士以上学历\n\n2. 有一定软件安全、嵌入式安全或安全软件开发经验\n\n3. 编程能力： 精通 C/C++，熟悉 Python、Bash 等脚本语言。具有基于 Python 开发 AI 安全测试工具、自动化测试脚本或安全分析工具的经验者优先。",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-15T11:14:43.322000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167160895-jmp-ai-security-engineer-xc-"
+    },
+    {
+      "id": "43fbf878ce649c47",
+      "title": "Server Hardware Security Engineer (f/m)",
+      "company": "Bosch Group",
+      "location": "Łódź, województwo łódzkie, PL",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Personality and Work Style: you distinguish yourself through strong communication skills, team spirit, and discretion.",
+        "Languages: Excellent English skills, written and verbal.",
+        "Competitive salary + annual bonus",
+        "Hybrid work with flexible working hours",
+        "Copyright costs for IT employees",
+        "Ongoing development opportunities in a multinational environment"
+      ],
+      "qualifications": [
+        "Education: A bachelor's or master's degree in Computer Science, Information Technology, Systems Engineering, or related technical field is required.",
+        "Complex environment of working, professional support and possibility to share knowledge and best practices"
+      ],
+      "summary": "At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we enjoy our work, we inspire each other, we provide equal growth opportunities for all team members, all roles are represented in all…",
+      "description": "At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we enjoy our work, we inspire each other, we provide equal growth opportunities for all team members, all roles are represented in all countries. We grow together!\n\nTasks:\n\nDesign, implement and continuously maintain the server hardware security concept, defining security requirements, architectural principles, technical safeguards, and operational procedures to ensure consisstent protection of the enterprise server infrastrcuture.\n\nContinuously monitor emerging server hardware and firmware vulnerabilities, security advisories, and evolving threats, assess their potential impact on enterprise infrastrucutre and business-cirtical systems, prioritize and coordinate security patching and remediation activities with internal stakeholders and hardware vendors.\n\nManaging and maintaining physical x86 server infrastructure. This includes performing regular health checks and preventive maintenance, diagnosing and resolving hardware-related issues, managing firmware updates and patch management, and coordinating with vendors for hardware support and replacement strategies.\n\nOptimization of the Enterprise firmware management strategy, implementation of standardized BIOS configurations across multiple server generations, optimization of hardware performance through detailed configuration of system components (including power management, CPU settings, memory parameters, and storage controllers), while maintaining security compliance.\n\nProfile:\n\nEducation: A bachelor's or master's degree in Computer Science, Information Technology, Systems Engineering, or related technical field is required.\n\nPersonality and Work Style: you distinguish yourself through strong communication skills, team spirit, and discretion.\n\nPersonality and working practices: you are characterized by strong communication skills, teamwork skills, and discretion; loyalty, empathy, and a professional and confident demeanor are among your strengths, as are intercultural competence.\n\nLanguages: Excellent English skills, written and verbal.\n\nWork #LikeABosch:\n\nEmployment Contract\n\nCompetitive salary + annual bonus\n\nHybrid work with flexible working hours\n\nReferral Bonus Program\n\nCopyright costs for IT employees\n\nGrow #LikeABosch:\n\nComplex environment of working, professional support and possibility to share knowledge and best practices\n\nOngoing development opportunities in a multinational environment\n\nBroad access to professional trainings (incl. language courses), conferences and webinars\n\nLive #LikeABosch:\n\nPrivate medical care and life insurance\n\nCafeteria System with multiple benefits (incl. MultiSport, shopping vouchers, cinema tickets, etc.)\n\nPrepaid Lunch Card\n\nNumber of benefits for families (for instance summer camps for kids)\n\nNon-working day on the 31st of December",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-15T08:45:58.421000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167104896-server-hardware-security-engineer-f-m-"
+    },
+    {
+      "id": "7ef158f7a02032b0",
+      "title": "Sr. Staff Software Development Engineer (C/C++/Linux/Networking)",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Architect, build, and evolve core policy engine components that evaluate identity- and context-aware policies and orchestrate distribution to global enforcement points",
+        "Design and implement high-performance datapath enforcement in C/C++ on Linux, optimizing for latency, throughput, and resource efficiency",
+        "Develop scalable, resilient policy and configuration distribution mechanisms and protocols to millions of endpoints and broker instances",
+        "Advance Zero Trust segmentation and authorization primitives across control and data planes, incorporating identity, posture, device, and network context",
+        "Instrument, profile, and optimize critical execution paths across CPU, memory, cache, syscalls, and I/O using tools such as perf/eBPF and rigorous benchmarking",
+        "An owner at heart with a strong bias for action, operating with integrity and navigating seamlessly between high-level architectural strategy and hands-on execution."
+      ],
+      "qualifications": [
+        "Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain",
+        "7+ years of software development experience with deep systems expertise in modern C/C++, Linux (user space, POSIX, concurrency, memory management), and performance engineering",
+        "Proven experience designing, building, and operating distributed systems with an emphasis on availability, consistency, partition tolerance, replication, and rollout strategies",
+        "Demonstrated ability to engineer low-latency, high-throughput services and datapaths, along with proficiency in Linux profiling and performance optimization",
+        "Practical AI/ML expertise applied to production engineering and policy systems, including telemetry analysis, anomaly detection, incident triage, and leveraging modern AI workflows for operational efficiency"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Senior Staff Software Development Engineer to join our team. This is a Hybrid (Bangalore) role, reporting to the Manager, Software Development Engineering in the Engineering department.\n\nIn this role, you will lead design and development across ZPA Segmentation, Policy Engine, Micro Tenant, and Datapath, owning critical components of the Central Authority and datapath enforcement with a strong emphasis on C/C++, Linux systems, networking, and high-performance execution. You will drive architecture, mentor engineers, and collaborate across control and data plane teams to deliver reliable, low-latency, and secure access decisions at global scale.\n\nWhat you’ll do (Role Expectations)\n\nArchitect, build, and evolve core policy engine components that evaluate identity- and context-aware policies and orchestrate distribution to global enforcement points\n\nDesign and implement high-performance datapath enforcement in C/C++ on Linux, optimizing for latency, throughput, and resource efficiency\n\nDevelop scalable, resilient policy and configuration distribution mechanisms and protocols to millions of endpoints and broker instances\n\nAdvance Zero Trust segmentation and authorization primitives across control and data planes, incorporating identity, posture, device, and network context\n\nInstrument, profile, and optimize critical execution paths across CPU, memory, cache, syscalls, and I/O using tools such as perf/eBPF and rigorous benchmarking\n\nWho You Are (Success Profile)\n\nAn owner at heart with a strong bias for action, operating with integrity and navigating seamlessly between high-level architectural strategy and hands-on execution.\n\nA high-trust collaborator ambitious for team success, actively giving and receiving candid feedback with clarity and respect to foster continuous improvement.\n\nA customer-obsessed problem solver who builds deep empathy for internal and external stakeholders, anchoring technical decisions in solving critical real-world challenges.\n\nAn innovation-driven technologist energized by complex challenges, driven by curiosity to pioneer faster, more secure, and scalable solutions.\n\nA principled technical leader who acts with uncompromising integrity, holding themselves and others accountable while building trust through transparent action.\n\nWhat We’re Looking for (Minimum Qualifications)\n\nFoundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain\n\n7+ years of software development experience with deep systems expertise in modern C/C++, Linux (user space, POSIX, concurrency, memory management), and performance engineering\n\nSolid networking fundamentals covering TCP/UDP, TLS/mTLS, DNS, socket I/O, connection management, and L4–L7 policy concepts\n\nProven experience designing, building, and operating distributed systems with an emphasis on availability, consistency, partition tolerance, replication, and rollout strategies\n\nProficiency in Python for automation, including test harnesses, CI/CD orchestration, benchmarking, release and operations tooling, and data analysis\n\nDemonstrated ability to engineer low-latency, high-throughput services and datapaths, along with proficiency in Linux profiling and performance optimization\n\nWhat Will Make You Stand Out (Preferred Qualifications)\n\nProven ability to leverage AI technologies and…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-15T07:13:47+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324364007"
+    },
+    {
+      "id": "036ba6f3f69ec4da",
+      "title": "Associate OT Security Analyst (US)",
+      "company": "Dragos",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Entry / Junior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "SIEM",
+        "MITRE ATT&CK",
+        "DFIR",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Triage detection alerts and investigate suspicious OT network activity independently, escalating findings to senior analysts and threat hunters with clear context and documentation.",
+        "Identify misconfigurations, anomalies, and potential threats in customer OT networks, with moderate guidance from senior analysts.",
+        "Partner with threat hunters, incident responders, and engineers to tune detection logic, improve alert quality, and refine team workflows.",
+        "Support OT Watch Complete service functions within customers' Dragos Platform deployments, including asset classification and vulnerability management.",
+        "Contribute to incident summaries, customer reports, and documentation of security observations.",
+        "Solid understanding of core networking concepts, including TCP/IP, firewalls, DNS, and packet analysis."
+      ],
+      "qualifications": [
+        "Build your expertise in ICS/OT protocols, adversary behaviors, and industrial threat intelligence.",
+        "3+ years of experience in security operations, network monitoring, or a related technical role.",
+        "Experience with security monitoring tools or platforms, such as IDS/IPS, SIEM, or network traffic analyzers.",
+        "Familiarity with OT protocols (e.g., Modbus, DNP3, EtherNet/IP) and ICS environments.",
+        "Knowledge of adversary tactics and frameworks relevant to OT, such as MITRE ATT&CK for ICS."
+      ],
+      "summary": "About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those…",
+      "description": "About the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately  at risk.  We are the global leader in  xOT  cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand  what is  at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place.\n\nAbout the Role :\n\nAs an OT Security Analyst on the OT Watch Complete team, you will independently triage detection alerts and investigate suspicious activity in customer operational technology (OT) environments. You will join a frontline monitoring and triage unit, working alongside experienced industrial defenders to investigate anomalous network behavior, validate detection triggers, and support threat hunters and incident responders with high-risk escalations. You will also help operate and maintain the Dragos Platform on behalf of customers, supporting vulnerability management, detection tuning, and OT asset classification. This is a great opportunity for cybersecurity professionals passionate about industrial security to deepen hands-on experience in active OT security operations and build a strong foundation for a career in the field.\n\nResponsibilities :\n\nTriage detection alerts and investigate suspicious OT network activity independently, escalating findings to senior analysts and threat hunters with clear context and documentation.\n\nIdentify misconfigurations, anomalies, and potential threats in customer OT networks, with moderate guidance from senior analysts.\n\nPartner with threat hunters, incident responders, and engineers to tune detection logic, improve alert quality, and refine team workflows.\n\nSupport OT Watch Complete service functions within customers' Dragos Platform deployments, including asset classification and vulnerability management.\n\nContribute to incident summaries, customer reports, and documentation of security observations.\n\nBuild your expertise in ICS/OT protocols, adversary behaviors, and industrial threat intelligence.\n\nQualifications\n\n3+ years of experience in security operations, network monitoring, or a related technical role.\n\nSolid understanding of core networking concepts, including TCP/IP, firewalls, DNS, and packet analysis.\n\nProven ability to triage and investigate alerts with limited supervision and escalate with clear context.\n\nStrong written and verbal communication skills and close attention to detail.\n\nEnthusiasm for ICS/OT cybersecurity and defending critical infrastructure, with a drive to keep learning.\n\nAbility to work independently in a remote environment while coordinating across distributed teams.\n\nFlexibility to work a 4x10 shift schedule that includes one weekend day (Sunday–Wednesday or Wednesday–Saturday).\n\nPreferred Qualifications\n\nExperience with security monitoring tools or platforms, such as IDS/IPS, SIEM, or network traffic analyzers.\n\nFamiliarity with OT protocols (e.g., Modbus, DNP3, EtherNet/IP) and ICS environments.\n\nKnowledge of adversary tactics and frameworks relevant to OT, such as MITRE ATT&CK for ICS.\n\nHands-on experience in threat hunting or digital forensics.\n\nExperience with packet capture (PCAP) analysis or basic scripting (e.g., Python, Bash).\n\nCompensation :\n\nSalary: $68,000\n\nCompetitive Equity Package\n\nComprehensive Benefits Plan\n\n#LI-JF1 #LI-REMOTE\n\nDragos is an Equal Opportunity Employer and considers applicants for employment without regard to race, color, religion, sex, orientation, national origin, age, disability, genetics, or any other basis forbidden under federal, state, or local laws. All new hires must pass a background check as a condition of employment.",
+      "salary": "",
+      "source": "Dragos (Greenhouse)",
+      "publishedAt": "2026-12-15T05:33:27+00:00",
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5502454008"
+    },
+    {
+      "id": "85503a5b463fefe6",
+      "title": "Manager, Threat Intelligence Enablement",
+      "company": "Dragos",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "MITRE ATT&CK",
+        "AWS",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead, mentor and develop the Americas team, building analytical rigor and customer focus across dedicated and shared Concierge engagements.",
+        "Serve as the Americas escalation point and oversee Concierge and Intel RFI delivery, keeping quality, timeliness and contractual commitments on track.",
+        "Guide research into emerging ICS/OT threats and sector trends, such as energy, utilities and manufacturing. Contribute to blogs, whitepapers and webinars.",
+        "Work with Adversary Hunting, Threat Intel Analysis, and Product and Engineering on clear hand-offs and customer feedback, including how Dragos EmberAI can support intelligence workflows.",
+        "Define and refine KPIs for delivery, customer satisfaction and quality, and support team hiring, onboarding and performance management using the JQR/JQS frameworks.",
+        "Proven ability to manage customer relationships and escalations while balancing commitments across dedicated and shared engagements."
+      ],
+      "qualifications": [
+        "Build team expertise in Dragos xOT Threat Intelligence so analysts can guide customers on portal, API and integration questions.",
+        "Partner with Customer Experience and account teams on customer health, onboarding, renewals and churn risk, and support evolving offerings like Concierge Lite.",
+        "5-7 years of cyber threat intelligence experience with significant customer-facing delivery, plus at least 2 years leading, mentoring or guiding analysts.",
+        "Strong knowledge of adversary TTPs and frameworks, including MITRE ATT&CK for ICS, the Diamond Model and the ICS Cyber Kill Chain.",
+        "Familiarity with how customers consume intelligence, including threat intelligence platforms, APIs, SIEM integrations and reporting portals."
+      ],
+      "summary": "About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those…",
+      "description": "About the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately  at risk.  We are the global leader in  xOT  cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand  what is  at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place.\n\nAbout the Role :\n\nAs the Manager of Threat Intelligence Enablement, you will lead the Concierge intelligence analysts who deliver threat intelligence as a service to Dragos customers across North America. Your team produces tailored intelligence and helps customers get full value from Dragos xOT Threat Intelligence in the Dragos One experience. As the in-region leader and escalation point during North American business hours, you will blend people management with customer-facing leadership and hands-on intelligence work, coaching analysts one day and briefing a customer executive the next. Working with Customer Experience, Sales, Adversary Hunting Operations, Threat Intel Analysis, and Product and Engineering, you will turn customer insight into stronger intelligence. This is a great opportunity for a threat intelligence leader who wants to shape how industrial defenders put intelligence to work.\n\nResponsibilities :\n\nLead, mentor and develop the Americas team, building analytical rigor and customer focus across dedicated and shared Concierge engagements.\n\nServe as the Americas escalation point and oversee Concierge and Intel RFI delivery, keeping quality, timeliness and contractual commitments on track.\n\nBuild team expertise in Dragos xOT Threat Intelligence so analysts can guide customers on portal, API and integration questions.\n\nGuide research into emerging ICS/OT threats and sector trends, such as energy, utilities and manufacturing. Contribute to blogs, whitepapers and webinars.\n\nPartner with Customer Experience and account teams on customer health, onboarding, renewals and churn risk, and support evolving offerings like Concierge Lite.\n\nWork with Adversary Hunting, Threat Intel Analysis, and Product and Engineering on clear hand-offs and customer feedback, including how Dragos EmberAI can support intelligence workflows.\n\nDefine and refine KPIs for delivery, customer satisfaction and quality, and support team hiring, onboarding and performance management using the JQR/JQS frameworks.\n\nQualifications :\n\n5-7 years of cyber threat intelligence experience with significant customer-facing delivery, plus at least 2 years leading, mentoring or guiding analysts.\n\nProven ability to manage customer relationships and escalations while balancing commitments across dedicated and shared engagements.\n\nStrong knowledge of adversary TTPs and frameworks, including MITRE ATT&CK for ICS, the Diamond Model and the ICS Cyber Kill Chain.\n\nFamiliarity with how customers consume intelligence, including threat intelligence platforms, APIs, SIEM integrations and reporting portals.\n\nExcellent written and verbal communication, including briefing customer executives and translating technical findings into business risk.\n\nExperience with industrial control systems security and threat intelligence across critical infrastructure sectors.\n\nCompensation :\n\nSalary: $175,000\n\nCompetitive Equity Package\n\nComprehensive Benefits Plan\n\n#LI-JF1 #LI-REMOTE\n\nDragos is an Equal Opportunity Employer and considers applicants for employment without regard to race, color, religion, sex, orientation, national origin, age, disability, genetics, or any other basis forbidden under federal, state, or local laws. All new hires must pass a background check as a condition of employment.",
+      "salary": "",
+      "source": "Dragos (Greenhouse)",
+      "publishedAt": "2026-12-15T05:31:42+00:00",
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5502421008"
+    },
+    {
+      "id": "60fe49cae515356e",
+      "title": "Associate OT Security Analyst (AUS)",
+      "company": "Dragos",
+      "location": "Australia",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Entry / Junior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "SIEM",
+        "MITRE ATT&CK",
+        "DFIR",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Triage detection alerts and investigate suspicious OT network activity independently, escalating findings to senior analysts and threat hunters with clear context and documentation.",
+        "Identify misconfigurations, anomalies, and potential threats in customer OT networks, with moderate guidance from senior analysts.",
+        "Partner with threat hunters, incident responders, and engineers to tune detection logic, improve alert quality, and refine team workflows.",
+        "Support OT Watch Complete service functions within customers' Dragos Platform deployments, including asset classification and vulnerability management.",
+        "Contribute to incident summaries, customer reports, and documentation of security observations.",
+        "Solid understanding of core networking concepts, including TCP/IP, firewalls, DNS, and packet analysis."
+      ],
+      "qualifications": [
+        "Build your expertise in ICS/OT protocols, adversary behaviors, and industrial threat intelligence.",
+        "3+ years of experience in security operations, network monitoring, or a related technical role.",
+        "Experience with security monitoring tools or platforms, such as IDS/IPS, SIEM, or network traffic analyzers.",
+        "Familiarity with OT protocols (e.g., Modbus, DNP3, EtherNet/IP) and ICS environments.",
+        "Knowledge of adversary tactics and frameworks relevant to OT, such as MITRE ATT&CK for ICS."
+      ],
+      "summary": "About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those…",
+      "description": "About the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately  at risk.  We are the global leader in  xOT  cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand  what is  at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place.\n\nAbout the Role :\n\nAs an OT Security Analyst on the OT Watch Complete team, you will independently triage detection alerts and investigate suspicious activity in customer operational technology (OT) environments. You will join a frontline monitoring and triage unit, working alongside experienced industrial defenders to investigate anomalous network behavior, validate detection triggers, and support threat hunters and incident responders with high-risk escalations. You will also help operate and maintain the Dragos Platform on behalf of customers, supporting vulnerability management, detection tuning, and OT asset classification. This is a great opportunity for cybersecurity professionals passionate about industrial security to deepen hands-on experience in active OT security operations and build a strong foundation for a career in the field.\n\nResponsibilities :\n\nTriage detection alerts and investigate suspicious OT network activity independently, escalating findings to senior analysts and threat hunters with clear context and documentation.\n\nIdentify misconfigurations, anomalies, and potential threats in customer OT networks, with moderate guidance from senior analysts.\n\nPartner with threat hunters, incident responders, and engineers to tune detection logic, improve alert quality, and refine team workflows.\n\nSupport OT Watch Complete service functions within customers' Dragos Platform deployments, including asset classification and vulnerability management.\n\nContribute to incident summaries, customer reports, and documentation of security observations.\n\nBuild your expertise in ICS/OT protocols, adversary behaviors, and industrial threat intelligence.\n\nQualifications\n\n3+ years of experience in security operations, network monitoring, or a related technical role.\n\nSolid understanding of core networking concepts, including TCP/IP, firewalls, DNS, and packet analysis.\n\nProven ability to triage and investigate alerts with limited supervision and escalate with clear context.\n\nStrong written and verbal communication skills and close attention to detail.\n\nEnthusiasm for ICS/OT cybersecurity and defending critical infrastructure, with a drive to keep learning.\n\nAbility to work independently in a remote environment while coordinating across distributed teams.\n\nFlexibility to work a 4x10 shift schedule that includes one weekend day (Sunday–Wednesday or Wednesday–Saturday).\n\nPreferred Qualifications\n\nExperience with security monitoring tools or platforms, such as IDS/IPS, SIEM, or network traffic analyzers.\n\nFamiliarity with OT protocols (e.g., Modbus, DNP3, EtherNet/IP) and ICS environments.\n\nKnowledge of adversary tactics and frameworks relevant to OT, such as MITRE ATT&CK for ICS.\n\nHands-on experience in threat hunting or digital forensics.\n\nExperience with packet capture (PCAP) analysis or basic scripting (e.g., Python, Bash).\n\nCompensation :\n\nSalary: 90,000 AUD\n\nCompetitive Equity Package\n\nComprehensive Benefits Plan\n\n#LI-JF1 #LI-REMOTE\n\nDragos is an Equal Opportunity Employer and considers applicants for employment without regard to race, color, religion, sex, orientation, national origin, age, disability, genetics, or any other basis forbidden under federal, state, or local laws. All new hires must pass a background check as a condition of employment.",
+      "salary": "",
+      "source": "Dragos (Greenhouse)",
+      "publishedAt": "2026-12-15T05:29:12+00:00",
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5502482008"
+    },
+    {
+      "id": "ba52488b6fe10cf4",
+      "title": "Associate OT Security Analyst (UK)",
+      "company": "Dragos",
+      "location": "United Kingdom",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Entry / Junior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "SIEM",
+        "MITRE ATT&CK",
+        "DFIR",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Triage detection alerts and investigate suspicious OT network activity independently, escalating findings to senior analysts and threat hunters with clear context and documentation.",
+        "Identify misconfigurations, anomalies, and potential threats in customer OT networks, with moderate guidance from senior analysts.",
+        "Partner with threat hunters, incident responders, and engineers to tune detection logic, improve alert quality, and refine team workflows.",
+        "Support OT Watch Complete service functions within customers' Dragos Platform deployments, including asset classification and vulnerability management.",
+        "Contribute to incident summaries, customer reports, and documentation of security observations.",
+        "Solid understanding of core networking concepts, including TCP/IP, firewalls, DNS, and packet analysis."
+      ],
+      "qualifications": [
+        "Build your expertise in ICS/OT protocols, adversary behaviors, and industrial threat intelligence.",
+        "3+ years of experience in security operations, network monitoring, or a related technical role.",
+        "Experience with security monitoring tools or platforms, such as IDS/IPS, SIEM, or network traffic analyzers.",
+        "Familiarity with OT protocols (e.g., Modbus, DNP3, EtherNet/IP) and ICS environments.",
+        "Knowledge of adversary tactics and frameworks relevant to OT, such as MITRE ATT&CK for ICS."
+      ],
+      "summary": "About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those…",
+      "description": "About the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately  at risk.  We are the global leader in  xOT  cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand  what is  at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place.\n\nAbout the Role :\n\nAs an OT Security Analyst on the OT Watch Complete team, you will independently triage detection alerts and investigate suspicious activity in customer operational technology (OT) environments. You will join a frontline monitoring and triage unit, working alongside experienced industrial defenders to investigate anomalous network behavior, validate detection triggers, and support threat hunters and incident responders with high-risk escalations. You will also help operate and maintain the Dragos Platform on behalf of customers, supporting vulnerability management, detection tuning, and OT asset classification. This is a great opportunity for cybersecurity professionals passionate about industrial security to deepen hands-on experience in active OT security operations and build a strong foundation for a career in the field.\n\nResponsibilities :\n\nTriage detection alerts and investigate suspicious OT network activity independently, escalating findings to senior analysts and threat hunters with clear context and documentation.\n\nIdentify misconfigurations, anomalies, and potential threats in customer OT networks, with moderate guidance from senior analysts.\n\nPartner with threat hunters, incident responders, and engineers to tune detection logic, improve alert quality, and refine team workflows.\n\nSupport OT Watch Complete service functions within customers' Dragos Platform deployments, including asset classification and vulnerability management.\n\nContribute to incident summaries, customer reports, and documentation of security observations.\n\nBuild your expertise in ICS/OT protocols, adversary behaviors, and industrial threat intelligence.\n\nQualifications\n\n3+ years of experience in security operations, network monitoring, or a related technical role.\n\nSolid understanding of core networking concepts, including TCP/IP, firewalls, DNS, and packet analysis.\n\nProven ability to triage and investigate alerts with limited supervision and escalate with clear context.\n\nStrong written and verbal communication skills and close attention to detail.\n\nEnthusiasm for ICS/OT cybersecurity and defending critical infrastructure, with a drive to keep learning.\n\nAbility to work independently in a remote environment while coordinating across distributed teams.\n\nFlexibility to work a 4x10 shift schedule that includes one weekend day (Sunday–Wednesday or Wednesday–Saturday).\n\nPreferred Qualifications\n\nExperience with security monitoring tools or platforms, such as IDS/IPS, SIEM, or network traffic analyzers.\n\nFamiliarity with OT protocols (e.g., Modbus, DNP3, EtherNet/IP) and ICS environments.\n\nKnowledge of adversary tactics and frameworks relevant to OT, such as MITRE ATT&CK for ICS.\n\nHands-on experience in threat hunting or digital forensics.\n\nExperience with packet capture (PCAP) analysis or basic scripting (e.g., Python, Bash).\n\nCompensation :\n\nSalary: £45,000\n\nCompetitive Equity Package\n\nComprehensive Benefits Plan\n\n#LI-JF1 #LI-REMOTE\n\nDragos is an Equal Opportunity Employer and considers applicants for employment without regard to race, color, religion, sex, orientation, national origin, age, disability, genetics, or any other basis forbidden under federal, state, or local laws. All new hires must pass a background check as a condition of employment.",
+      "salary": "",
+      "source": "Dragos (Greenhouse)",
+      "publishedAt": "2026-12-15T05:27:19+00:00",
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5496107008"
+    },
+    {
+      "id": "d58171f663e0fa20",
+      "title": "🌐 Security & Legal Specialist - Customer Care",
+      "company": "Alan",
+      "location": "Anywhere in France",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Manage interactions with external stakeholders (CNIL, Insurance Ombudsman, Signal Conso) with precision and within regulatory deadlines",
+        "Design and continuously improve workflows, escalation paths, macros, and help center content so Care agents can handle legal and security cases autonomously at L1 and L2",
+        "Identify simplification and automation opportunities across legal and security operations, then collaborate with Care Ops and Product crews to deploy them, rather than solving each case manually",
+        "Ensure regulatory training completion across the team 3/ Globalization (20%)",
+        "Translate processes, frameworks, and training materials built for France into resources that Care and Legal/Compliance teams in other countries can adopt",
+        "Coordinate actively with counterparts in other countries to share learnings, align on best practices, and anticipate regulatory divergences"
+      ],
+      "qualifications": [
+        "Build and maintain training materials (case studies, Q&As, simulations), so Care Experts develop real judgment, not just process familiarity",
+        "Have at least 1-2 years of experience in one of the following: GDPR / privacy operations, legal complaints handling in a regulated sector, or compliance ops in fintech, insurtech, or health"
+      ],
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with…",
+      "description": "Health can’t wait .\n\nNot for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n\nAlan exists to end the wait.\n\nHealth is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n\nSo we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n\nWe are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n\nPrevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n\n🚀 The Challenge\n\nAlan is a leading European health insurer with over 1 million members across 4 countries (France, Belgium, Spain, Canada). At its core, Alan is a tech company that believes exceptional member experience is a competitive advantage: fast, empathetic, and reliable service at scale. As of Q1 2026, 40% of conversations are handled automatically.\n\nAt the intersection of Care, Legal, Security, and Data Protection sits a set of topics that are as operationally complex as they are strategically critical: data breaches, GDPR rights requests, security incidents, legal complaints, regulatory reporting.\n\nWe are looking for a Care Legal & Security Specialist to own these topics end-to-end: handling complex cases in close collaboration with Alan's Legal and DPO teams, building the processes and training that allow our ~300 Care agents to manage them with confidence, and identifying where AI and automation can reduce manual load. As Alan accelerates across four countries, what you build in France gets replicated in Spain, Belgium, and Canada: your work doesn't stay local.\n\nThis is not a pure legal role, and it is not a pure ops role. You handle regulatory cases, improve the processes that prevent them from recurring, and scale what works across countries. You will be embedded within our Operational Excellence team, working in close collaboration with Care Ops and the Corporate Unit.\n\n👨‍🚀 Missions\n\n1/ Operational run (60%)\n\nHandle complex security incidents, GDPR cases, and legal complaints escalated from Care agents, including CNIL notifications (drafted in close collaboration with Legal and DPO, within the 72-hour regulatory deadline), account takeover situations, Level 2 and Level 3 complaints, and incoming legal mail\n\nManage interactions with external stakeholders (CNIL, Insurance Ombudsman, Signal Conso) with precision and within regulatory deadlines\n\nOwn KPI monitoring and reporting for legal and security matters; organize yearly complaints reporting for Alan's Board; identify trends and escalate systemic issues to Product teams early\n\n2/ Scalability: process, tools, and training (20%)\n\nDesign and continuously improve workflows, escalation paths, macros, and help center content so Care agents can handle legal and security cases autonomously at L1 and L2\n\nIdentify simplification and automation opportunities across legal and security operations, then collaborate with Care Ops and Product crews to deploy them, rather than solving each case manually\n\nBuild and maintain training materials (case studies, Q&As, simulations), so Care Experts develop real judgment, not just process familiarity\n\nEnsure regulatory training completion across the team\n\n3/ Globalization (20%)\n\nTranslate processes, frameworks, and training materials built for France into resources that Care and Legal/Compliance teams in other countries can adopt\n\nCoordinate actively with counterparts in other countries to share learnings, align on best practices, and anticipate regulatory divergences\n\nBuild shared resources so that when a new country goes live, the Care Legal & Security function isn't starting from scratch\n\nTo deliver on those missions, you will:\n\nSupport Care Experts participating in the Legal & Security taskforce: build their judgment on complex and ambiguous cases, be the primary escalation reference for Care agents facing…",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2026-12-15T00:40:11+00:00",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-legal-specialist-customer-care-anywhere-in-france-331372"
+    },
+    {
+      "id": "60c966c008b83603",
+      "title": "Strategic Operations Manager",
+      "company": "Anthropic",
+      "location": "San Francisco, CA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Business operations: Run the operating rhythm for Resilience Operations: planning, goals, business reviews, decision tracking, and follow-through across teams.",
+        "Budget and finance: Own the Resilience Operations budget process, including build, forecast, variance, and purchase order tracking, and lead our work with Finance.",
+        "Risk-based planning: Use the risk and maturity data produced by Strategic Insights to plan headcount, contract workforce, and investment, and tie those plans to site growth.",
+        "Vendors and contracts: Run major sourcing with Procurement, Legal, and program owners, compare in-house and contract options, and hold vendors to cost and performance.",
+        "Systems and data: Connect the systems and data we run on, retire duplicate trackers, and use Claude and automation to free up time for harder work.",
+        "Growth: Give regional and new-site leaders repeatable plans for funding, staffing, contracts, and licensing as we open offices and enter new countries."
+      ],
+      "qualifications": [
+        "Have 10+ years in business operations, strategy, chief of staff, consulting, or program leadership, including work that supported security, facilities, real estate, or another operational function.",
+        "Experience with physical security systems, building systems, or facilities technology across multiple sites.",
+        "Experience planning or funding capital programs, or working with design and construction teams on new space.",
+        "Experience leading change around an enterprise system, such as ERP, maintenance, or asset management.",
+        "Experience with contract workforce planning or large service contracts."
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the Role\n\nAnthropic seeks a Strategic Operations Manager to build and run the business side of Resilience Operations. Our programs span security operations, security technology, design and construction, access, new sites, enterprise risk, and EHS, delivered by a small employee team and a large contract workforce. You will make sure that what we plan, spend, hire, and promise all fit together.\n\nYou will turn risk, growth, and cost into plans the leadership team can act on, and you will be our primary partner to Finance. Much of what we invest in is systems and buildings, so you need to be comfortable in that world. You will not own security technology or design, engineering, and construction. You will partner closely with the leaders who do, understand their work well enough to ask good questions, and help them plan and fund it.\n\nIt is a fit for an operator who sees the whole picture, can work as easily with an engineer as with a finance lead, and gets what is stuck moving.\n\nResponsibilities\n\nBusiness operations: Run the operating rhythm for Resilience Operations: planning, goals, business reviews, decision tracking, and follow-through across teams.\n\nBudget and finance: Own the Resilience Operations budget process, including build, forecast, variance, and purchase order tracking, and lead our work with Finance.\n\nRisk-based planning: Use the risk and maturity data produced by Strategic Insights to plan headcount, contract workforce, and investment, and tie those plans to site growth.\n\nTechnology and capital planning: Partner with Security Technology and with Design, Engineering, and Construction to build business cases, sequence multi-year programs, and track cost and schedule. Those leaders own design, standards, and delivery.\n\nVendors and contracts: Run major sourcing with Procurement, Legal, and program owners, compare in-house and contract options, and hold vendors to cost and performance.\n\nSystems and data: Connect the systems and data we run on, retire duplicate trackers, and use Claude and automation to free up time for harder work.\n\nGrowth: Give regional and new-site leaders repeatable plans for funding, staffing, contracts, and licensing as we open offices and enter new countries.\n\nPriority projects: Drive the organization's most critical projects to completion by surfacing what is blocking them and resolving it across teams.\n\nExecutive materials: Prepare clear, accurate briefings and business cases for GSIS and company leadership.\n\nPartnership: Connect Resilience Operations with GSIS operations, Finance, Procurement, People, Legal, IT, and Real Estate, and lead the change when we adopt new systems or ways of working.\n\nTeam: Set direction for the employees and contract staff who support business operations as the function grows.\n\nYou may be a good fit if you\n\nHave 10+ years in business operations, strategy, chief of staff, consulting, or program leadership, including work that supported security, facilities, real estate, or another operational function.\n\nHave built an operations function from the ground up, or helped one mature through rapid growth, with results you can describe.\n\nHave owned budgeting and forecasting for a multi-million-dollar organization with significant vendor spend, and can build the model behind it.\n\nHave worked closely with technology, engineering, or construction teams, and can follow a system design, project schedule, or capital estimate well enough to ask good questions. You do not need to be an engineer.\n\nHave made the case for a large investment and won executive approval for it.\n\nMove work forward across teams that do not report to you, and follow through.\n\nWrite concise, accurate executive documents.\n\nAre low-ego, and discreet with sensitive personnel, financial, and security information.\n\nStrong candidates may have\n\nExperience with physical security systems, building systems, or facilities technology across multiple sites.\n\nExperience planning or funding capital programs, or working with design and construction teams on new space.\n\nExperience leading change around an enterprise system, such as ERP, maintenance, or asset…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-15T00:35:43+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510744008"
+    }
+  ]
+}

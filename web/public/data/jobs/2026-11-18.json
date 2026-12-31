@@ -1,0 +1,678 @@
+{
+  "date": "2026-11-18",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 14,
+    "remoteCount": 2,
+    "countsByTrack": {
+      "ai-security": 3,
+      "soc": 5,
+      "edr": 0,
+      "others": 6
+    },
+    "countsByRegion": {
+      "India": 1,
+      "Dubai / UAE": 1,
+      "Europe": 1,
+      "Outside / Global": 11
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        4
+      ],
+      [
+        "Cybersecurity Engineer",
+        4
+      ],
+      [
+        "AI Security Engineer",
+        3
+      ],
+      [
+        "IAM / Zero Trust Engineer",
+        1
+      ],
+      [
+        "GRC / Security Compliance",
+        1
+      ],
+      [
+        "Incident Response / DFIR Specialist",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        11
+      ],
+      [
+        "IAM / Zero Trust",
+        7
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        4
+      ],
+      [
+        "LLM / GenAI",
+        4
+      ],
+      [
+        "AI Red Teaming",
+        4
+      ],
+      [
+        "AppSec",
+        3
+      ],
+      [
+        "AWS",
+        2
+      ],
+      [
+        "Azure",
+        2
+      ],
+      [
+        "GCP",
+        2
+      ],
+      [
+        "Linux / Kernel",
+        2
+      ],
+      [
+        "EDR/XDR",
+        1
+      ],
+      [
+        "Python",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Zscaler",
+        5
+      ],
+      [
+        "Dragos",
+        2
+      ],
+      [
+        "OpenAI",
+        2
+      ],
+      [
+        "Okta",
+        1
+      ],
+      [
+        "Palantir",
+        1
+      ],
+      [
+        "Huntress",
+        1
+      ],
+      [
+        "Crypto.com",
+        1
+      ],
+      [
+        "Delivery Hero",
+        1
+      ]
+    ],
+    "sources": [
+      "Crypto.com (Lever)",
+      "Delivery Hero (Talabat) (SmartRecruiters)",
+      "Dragos (Greenhouse)",
+      "Huntress Careers (Greenhouse)",
+      "Okta Careers (Greenhouse)",
+      "OpenAI (Ashby)",
+      "Palantir (Lever)",
+      "Zscaler Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "48d6cc22cc822cd6",
+      "title": "Manager, Product Security Engineering",
+      "company": "Dragos",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "EDR/XDR",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AppSec",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Manage, mentor, and grow the product security engineering team, including the Principal Product Security Engineer and Staff Product Security Engineer, covering hiring, career development, and performance management",
+        "Give the Principal Product Security Engineer room to own technical strategy and PSIRT leadership, while you translate that strategy into an executable roadmap and hold the team accountable to it",
+        "Foster a strong technical community by developing close relationships amongst Engineering Managers",
+        "5+ years of direct cybersecurity or product security experience",
+        "1-2+ years of experience managing or leading a team of security engineers, or demonstrated team-lead/player-coach experience",
+        "Direct, hands-on experience obtaining or maintaining compliance certifications (SOC 2 Type II, ISO 27001, FedRAMP, or similar) and/or DISA STIG hardening and authorization processes"
+      ],
+      "qualifications": [
+        "Personally own and drive certification and accreditation initiatives, including DISA STIG hardening and authorization packages, SOC 2, ISO 27001, and other frameworks required by customers or regulators",
+        "Prioritize and track the team's vulnerability hunting and patching work — including 0-days found in Dragos products, not just dependency CVEs — to keep it aligned with certification deadlines and customer commitments",
+        "Coordinate with Compliance, Legal, and Sales Engineering to respond to customer security questionnaires, audits, and certification renewals",
+        "Track and report on the team's certification posture, audit readiness, and vulnerability remediation SLAs to Engineering leadership",
+        "Establish and maintain evidence collection processes so certifications and accreditations can be renewed and audited efficiently"
+      ],
+      "summary": "About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those…",
+      "description": "About the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately &nbsp;at risk.&nbsp; We are the global leader in&nbsp; xOT &nbsp;cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand&nbsp; what is &nbsp;at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place. &nbsp;\n\nAbout the Role :\n\nWe are seeking a Manager, Product Security Engineering to lead our product security team, which includes the Principal Product Security Engineer, Staff Product Security Engineer, and other product security engineers, while remaining hands-on as a practicing security engineer yourself. This is a working-manager role: roughly half your time will be spent leading, mentoring, and growing your team, and half will be spent as an individual contributor driving certification, accreditation, and hardening efforts such as DISA STIGs, SOC 2, ISO 27001, and other compliance programs our customers and prospects depend on. Your ICs will carry the bulk of day-to-day vulnerability hunting and patching in Dragos products — including finding novel (0-day) issues, not just outdated dependencies — so you can focus on certifications, delivery, and team growth. You'll give the Principal Product Security Engineer latitude to drive technical strategy and PSIRT leadership, while you own people management, career growth, delivery, and cross-functional coordination with Compliance, Legal, and Sales Engineering for the team as a whole.\n\nResponsibilities : &nbsp;\n\nManage, mentor, and grow the product security engineering team, including the Principal Product Security Engineer and Staff Product Security Engineer, covering hiring, career development, and performance management\n\nPersonally own and drive certification and accreditation initiatives, including DISA STIG hardening and authorization packages, SOC 2, ISO 27001, and other frameworks required by customers or regulators\n\nGive the Principal Product Security Engineer room to own technical strategy and PSIRT leadership, while you translate that strategy into an executable roadmap and hold the team accountable to it\n\nRemain hands-on: contribute directly to vulnerability remediation, SAST/DAST tooling, security assessments, or PSIRT response alongside the team, while trusting your ICs to own the majority of day-to-day vulnerability hunting and patching\n\nPrioritize and track the team's vulnerability hunting and patching work — including 0-days found in Dragos products, not just dependency CVEs — to keep it aligned with certification deadlines and customer commitments\n\nCoordinate with Compliance, Legal, and Sales Engineering to respond to customer security questionnaires, audits, and certification renewals\n\nTrack and report on the team's certification posture, audit readiness, and vulnerability remediation SLAs to Engineering leadership\n\nEstablish and maintain evidence collection processes so certifications and accreditations can be renewed and audited efficiently\n\nFoster a strong technical community by developing close relationships amongst Engineering Managers\n\nQualifications : &nbsp;\n\n5+ years of direct cybersecurity or product security experience\n\n1-2+ years of experience managing or leading a team of security engineers, or demonstrated team-lead/player-coach experience\n\nDirect, hands-on experience obtaining or maintaining compliance certifications (SOC 2 Type II, ISO 27001, FedRAMP, or similar) and/or DISA STIG hardening and authorization processes\n\nComfortable operating as a working manager, splitting time between people leadership and individual technical contribution\n\nExperience with SAST/DAST implementation and integrating security tooling into CI/CD pipelines\n\nExperience with security in cloud (AWS/Azure/GCP), on-premise, and virtualized environments\n\nExcellent communication and cross-functional collaboration skills; comfortable representing product security to Compliance, Legal…",
+      "salary": "",
+      "source": "Dragos (Greenhouse)",
+      "publishedAt": "2026-11-18T20:06:24+00:00",
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5368582008"
+    },
+    {
+      "id": "2c4544fea223dee1",
+      "title": "Staff Software Engineer - Privileged Access Management (PAM)",
+      "company": "Okta",
+      "location": "Toronto, ON, Canada",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Leverage cutting-edge AI pair-programmers and LLMs (such as Copilot and Claude) to accelerate the development of secure, enterprise-grade Privileged Access Management (PAM) products.",
+        "Work with engineering teams to design, develop and deliver cloud-based privileged access management solutions.",
+        "Design, build, and maintain end-to-end features using modern JavaScript and cloud-native backend technologies.",
+        "Lead technical design for key initiatives, driving quality, scalability, and maintainability.",
+        "Build reusable and performant UI components for a best-in-class no-code builder experience."
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nOkta is the identity standard. The Okta Identity Cloud is an independent and neutral platform that securely connects the right people to the right technologies at the right time. We help organizations do two things - secure and manage their extended enterprise, and transform their customers' experiences. With over 14,000 customers, 7000+ app integrations, and well over 200 million registered users, we are only getting started.\n\nThe Okta Privileged Access Management (PAM) is an identity-centric approach to a common and critical privileged access use case. Our elegant Zero Trust architecture is purpose-built for the modern cloud and helps customers solve challenging security and operations pain points at scale.\n\nWe're looking for a staff-level fullstack engineer to join a team of highly skilled and talented team players who're proud of what they own and deliver. Our elite team is fast, creative, and flexible; with a weekly release cycle and individual ownership, we expect great things from our engineers and reward them with stimulating new projects, new technologies, and the chance to have significant equity in a company that is changing the cloud computing landscape forever.\n\nYou Will\n\nLeverage cutting-edge AI pair-programmers and LLMs (such as Copilot and Claude) to accelerate the development of secure, enterprise-grade Privileged Access Management (PAM) products.\n\nWork with engineering teams to design, develop and deliver cloud-based privileged access management solutions.\n\nDesign, build, and maintain end-to-end features using modern JavaScript and cloud-native backend technologies.\n\nLead technical design for key initiatives, driving quality, scalability, and maintainability.\n\nBuild reusable and performant UI components for a best-in-class no-code builder experience.\n\nDrive evaluation, development, and rollout of new features and common…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-11-18T18:33:22+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8396146?gh_jid=8396146",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "f12b3c2b9fddb0ce",
+      "title": "Software Engineer, Agent Identity",
+      "company": "OpenAI",
+      "location": "San Francisco, Mountain View",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design and build foundational agent identity primitives, including agent authentication, delegated authorization, and credential lifecycle management.",
+        "Develop secure mechanisms that enable agents to act on behalf of users and organizations across internal and external systems.",
+        "Architect authentication and authorization flows for connectors, third-party applications, and cloud-based agent execution environments.",
+        "Build and evolve Sign in with ChatGPT, enabling secure identity federation and interoperability across the broader application ecosystem.",
+        "Design highly scalable, reliable, and secure distributed systems that support credential issuance, rotation, revocation, and access enforcement.",
+        "Partner closely with engineering, product, security, and external platform teams to solve emerging identity challenges and help shape industry standards."
+      ],
+      "qualifications": [
+        "Have experience designing, building, and operating large-scale distributed systems or business-critical backend infrastructure.",
+        "Have deep technical experience in identity and access management, workload identity, identity providers, authentication, authorization, or credential lifecycle management.",
+        "Alternatively, have experience building cloud-based AI agents, agent execution environments, browser-based automation, or connector infrastructure, with firsthand exposure to identity and authentication challenges.",
+        "Have familiarity with identity and authorization protocols such as OAuth 2.0, OpenID Connect, or related emerging standards."
+      ],
+      "summary": "About the Team The Agent Identity team builds the foundational identity infrastructure that enables AI agents to securely act on behalf of users and organizations. We develop the systems that allow agents to establish their identity, demonstrate whose authority they are operating under, and securely access resources…",
+      "description": "About the Team\n\nThe Agent Identity team builds the foundational identity infrastructure that enables AI agents to securely act on behalf of users and organizations. We develop the systems that allow agents to establish their identity, demonstrate whose authority they are operating under, and securely access resources across applications and environments.\n\nOur team owns agent identity and delegation, authentication and authorization, credential lifecycle management, revocation, and integrations with external platforms. We also build Sign in with ChatGPT, enabling OpenAI to serve as an identity provider across a growing ecosystem of applications.\n\nAs AI agents become increasingly autonomous, our work is foundational to how users, organizations, and developers establish trust in agentic systems.\n\nAbout the Role\n\nWe are looking for experienced software engineers to design and build the identity infrastructure powering the next generation of AI agents across OpenAI’s products, including ChatGPT and Codex.\n\nYou will tackle complex, largely unsolved engineering challenges at the intersection of identity, security, distributed systems, and agent infrastructure. You’ll help define how agents authenticate across environments, how users securely delegate authority to agents, and how agents interact with external applications and services.\n\nThis is an opportunity to shape foundational technical primitives at OpenAI while helping influence how the broader industry approaches identity in an increasingly agent-driven world.\n\nIn this role, you will:\n\nDesign and build foundational agent identity primitives, including agent authentication, delegated authorization, and credential lifecycle management.\n\nDevelop secure mechanisms that enable agents to act on behalf of users and organizations across internal and external systems.\n\nArchitect authentication and authorization flows for connectors, third-party applications, and cloud-based agent execution environments.\n\nBuild and evolve Sign in with ChatGPT, enabling secure identity federation and interoperability across the broader application ecosystem.\n\nDesign highly scalable, reliable, and secure distributed systems that support credential issuance, rotation, revocation, and access enforcement.\n\nPartner closely with engineering, product, security, and external platform teams to solve emerging identity challenges and help shape industry standards.\n\nDrive technical direction and own complex initiatives from initial architecture through production deployment.\n\nYou might thrive in this role if you:\n\nHave experience designing, building, and operating large-scale distributed systems or business-critical backend infrastructure.\n\nHave deep technical experience in identity and access management, workload identity, identity providers, authentication, authorization, or credential lifecycle management.\n\nAlternatively, have experience building cloud-based AI agents, agent execution environments, browser-based automation, or connector infrastructure, with firsthand exposure to identity and authentication challenges.\n\nHave familiarity with identity and authorization protocols such as OAuth 2.0, OpenID Connect, or related emerging standards.\n\nBring a security-first mindset and proactively consider trust boundaries, failure modes, and potential abuse when designing systems.\n\nThrive in ambiguous problem spaces where established technical patterns may not yet exist, and enjoy defining solutions from first principles.\n\nHave a track record of driving complex technical initiatives, influencing architectural decisions, and collaborating effectively across engineering teams.\n\nAre excited about defining how identity, trust, and delegated authority will work in a world where AI agents increasingly act on our behalf.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability…",
+      "salary": "$350K – $405K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-18T18:27:36.342000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/a9a5a979-06a5-49af-95f3-7c537e3105c0"
+    },
+    {
+      "id": "4908c1e662f80468",
+      "title": "Technical Product Manager, GRC Systems",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "GRC / Security Compliance",
+      "roleGuide": "Manages security risk programs, SOC 2 / ISO 27001 / NIST audits, vendor security reviews, and regulatory governance.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the product vision and technical direction for an agreed portfolio of GRC systems, discovering user needs and deciding what to build and sequence first.",
+        "Design and build scalable data models, integrations, and workflows that connect requirements, systems, people, controls, actions, and evidence.",
+        "Establish data quality, ownership, history, and freshness practices so changes and missing information produce accurate, useful behavior.",
+        "Build approved security requirements into usable workflows, automate appropriate checks and actions, and verify that controls operate as intended with the teams that own them.",
+        "Develop evidence capabilities for auditors, regulators, and customers, including understandable views and structured outputs with appropriate access, scope, and disclosure boundaries.",
+        "Carry work through testing, release, adoption, monitoring, and maintenance; improve the system when scale or new requirements expose weaknesses."
+      ],
+      "qualifications": [
+        "Create clear employee experiences that reduce duplicate requests and make the secure path easy to complete.",
+        "Understand security controls and assurance well enough to connect a requirement to implementation, operating evidence, and an appropriately scoped claim; deepen domain knowledge with experts where needed."
+      ],
+      "summary": "About the Team OpenAI's Governance, Risk, and Compliance team works within Security to connect obligations and customer commitments to effective controls and reliable evidence. We partner across the organization to make security easier to put into practice and easier to understand. About the Role We are hiring a…",
+      "description": "About the Team\n\nOpenAI's Governance, Risk, and Compliance team works within Security to connect obligations and customer commitments to effective controls and reliable evidence. We partner across the organization to make security easier to put into practice and easier to understand.\n\nAbout the Role\n\nWe are hiring a Technical Product Manager to own the vision and build the systems behind GRC and Security. You will discover what users need, decide what to build and sequence first, and personally implement data models, integrations, and working workflows. You will carry those products through testing, adoption, and operation.\n\nMuch of this work is a data problem: understanding what exists, how it changes, which information can be trusted, and what should happen next. You will apply product design and solution architecture to make security controls part of everyday work and produce reliable evidence through their operation. That evidence should support organizational excellence, audits, customers, and regulatory needs and help our audience understand and use the security information relevant to them.\n\nYou should be comfortable moving between implementation detail and consequential decisions. You may spend one part of the day debugging a data flow and another explaining the architecture, evidence, and tradeoffs to leadership or an external audience. You will begin as a hands-on individual contributor, setting direction and helping colleagues build effectively.\n\nIn this role, you will:\n\nOwn the product vision and technical direction for an agreed portfolio of GRC systems, discovering user needs and deciding what to build and sequence first.\n\nDesign and build scalable data models, integrations, and workflows that connect requirements, systems, people, controls, actions, and evidence.\n\nEstablish data quality, ownership, history, and freshness practices so changes and missing information produce accurate, useful behavior.\n\nBuild approved security requirements into usable workflows, automate appropriate checks and actions, and verify that controls operate as intended with the teams that own them.\n\nCreate clear employee experiences that reduce duplicate requests and make the secure path easy to complete.\n\nDevelop evidence capabilities for auditors, regulators, and customers, including understandable views and structured outputs with appropriate access, scope, and disclosure boundaries.\n\nCarry work through testing, release, adoption, monitoring, and maintenance; improve the system when scale or new requirements expose weaknesses.\n\nExplain architecture, security outcomes, evidence, and tradeoffs to technical teams and senior or external audiences; create reusable patterns that help others deliver independently.\n\nYou might thrive in this role if you:\n\nHave personally designed, built, and scaled products or operational systems and can explain the decisions, failures, and outcomes you owned.\n\nCan still build and troubleshoot data models, queries, integrations, or workflows, even if your current role is not software engineering.\n\nUnderstand how data identity, relationships, quality, history, and access affect the correctness of a system and its outputs.\n\nCan turn an ambiguous need into a product direction, buildable requirements, a practical first release, and evidence that people benefit from it.\n\nUnderstand security controls and assurance well enough to connect a requirement to implementation, operating evidence, and an appropriately scoped claim; deepen domain knowledge with experts where needed.\n\nCommunicate complex systems and risk clearly to engineers, executives, and external audiences, preserving the facts and limitations.\n\nTake responsibility through operation, learn from feedback, and help others own and extend your work.\n\nRelevant backgrounds include engineering, data architecture, technical product ownership, internal systems, and security or compliance engineering. Prior engineering experience is valuable; a current engineering title, specific degree, certification, management history, or experience with our tools is not required.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our…",
+      "salary": "$401K – $445K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-11-18T17:12:19.954000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/2893060b-3795-4780-b538-48bb7d52254b"
+    },
+    {
+      "id": "f9025592626e1ed4",
+      "title": "Staff Software Engineer - Vulnerability Analysis",
+      "company": "Dragos",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Terraform",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design, build, and maintain CI/CD pipelines for content review, validation, and deployment, including vulnerability analysis, asset catalogs, and report generation.",
+        "Develop and improve analyst workflows and tooling to streamline the vulnerability analysis and publication process.",
+        "Own technical strategy for the content delivery pipeline, including architecture decisions, design documentation, and design review.",
+        "Partner with vulnerability analysts to understand pain points and automate repetitive tasks in the content creation lifecycle.",
+        "Implement automated testing frameworks including unit, integration, and end-to-end tests for vulnerability content validation.",
+        "Design and enforce data validation, schema enforcement, and content quality assurance automation to ensure accuracy and consistency of vulnerability findings."
+      ],
+      "qualifications": [
+        "8+ years in a production software development environment, with 4+ years of experience with Python development.",
+        "3+ years of experience designing and maintaining CI/CD pipelines using tools such as Jenkins, GitLab CI, GitHub Actions, or similar.",
+        "Strong experience with containerization technologies (Docker, Kubernetes) and infrastructure-as-code (Terraform, Ansible, or similar).",
+        "Experience with cloud platforms (AWS, Azure, or GCP) and cloud-native services.",
+        "Demonstrated ability to architect, design, and build developer tooling and workflow automation that improves team productivity."
+      ],
+      "summary": "About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those…",
+      "description": "About the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately &nbsp;at risk.&nbsp; We are the global leader in&nbsp; xOT &nbsp;cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand&nbsp; what is &nbsp;at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place. &nbsp;\n\nAbout the Role : &nbsp;\n\nDragos is seeking a highly skilled Staff Software Engineer to join our Vulnerability Analysis content team. The ideal candidate will play a pivotal role in accelerating the delivery of vulnerability findings to our customers through robust automation and tooling. Collaborating closely with our team of vulnerability analysts, this person will be responsible for designing, building, and maintaining the CI/CD pipeline that powers our analysis review and deployment workflows. This critical function supports the rapid and accurate dissemination of vulnerability intelligence to protect operational technology (OT) environments.\n\nResponsibilities : &nbsp;\n\nDesign, build, and maintain CI/CD pipelines for content review, validation, and deployment, including vulnerability analysis, asset catalogs, and report generation.\n\nDevelop and improve analyst workflows and tooling to streamline the vulnerability analysis and publication process.\n\nOwn technical strategy for the content delivery pipeline, including architecture decisions, design documentation, and design review.\n\nPartner with vulnerability analysts to understand pain points and automate repetitive tasks in the content creation lifecycle.\n\nImplement automated testing frameworks including unit, integration, and end-to-end tests for vulnerability content validation.\n\nDesign and enforce data validation, schema enforcement, and content quality assurance automation to ensure accuracy and consistency of vulnerability findings.\n\nLead cross-team initiatives to integrate vulnerability content delivery into broader Dragos systems.\n\nMentor junior engineers and provide technical leadership on DevOps and automation initiatives.\n\nEvaluate and adopt new technologies and tools to continuously improve deployment velocity and content quality.\n\nQualifications : &nbsp;\n\n8+ years in a production software development environment, with 4+ years of experience with Python development.\n\n3+ years of experience designing and maintaining CI/CD pipelines using tools such as Jenkins, GitLab CI, GitHub Actions, or similar.\n\nStrong experience with containerization technologies (Docker, Kubernetes) and infrastructure-as-code (Terraform, Ansible, or similar).\n\nExperience with cloud platforms (AWS, Azure, or GCP) and cloud-native services.\n\nDemonstrated ability to architect, design, and build developer tooling and workflow automation that improves team productivity.\n\nProficiency with git workflows, branching strategies, and code review processes at scale.\n\nSolid understanding of Linux systems administration and command-line tooling.\n\nStrong communication skills with the ability to translate technical concepts for non-technical stakeholders.\n\nPreferred Qualifications:\n\nHands-on experience with Rust.\n\nExperience with observability tools (Prometheus, Grafana, ELK stack, or similar).\n\nBackground in vulnerability management, threat intelligence, or security operations.\n\nCompensation : &nbsp;\n\nSalary: $192,000\n\nCompetitive Equity Package &nbsp;\n\nComprehensive Benefits Plan &nbsp;\n\n&nbsp;\n\n#LI-JF1 #LI-REMOTE&nbsp; &nbsp;\n\n&nbsp;\n\n&nbsp;\n\nDragos is an Equal Opportunity Employer and considers applicants for employment without regard to race, color, religion, sex, orientation, national origin, age, disability, genetics, or any other basis forbidden under federal, state, or local laws. All new hires must pass a background check as a condition of employment.",
+      "salary": "",
+      "source": "Dragos (Greenhouse)",
+      "publishedAt": "2026-11-18T16:30:50+00:00",
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5468644008"
+    },
+    {
+      "id": "7c4b39b2be33f53e",
+      "title": "Information Systems Security Engineer",
+      "company": "Palantir",
+      "location": "Palo Alto, CA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Bridge engineering and compliance collaboration, delivering a holistic perspective to address both technical and regulatory requirements.",
+        "Scale our infrastructure by creatively implementing automated solutions.",
+        "Collaborate with your fellow ISSMs, Engineers, FSOs, and broader business stakeholders to provide consistent solutions to all of our facilities.",
+        "Ability to interpret regulatory language (e.g. NIST 800-53, CNSSI 1253) into actionable technical requirements for developers and system engineers.",
+        "Translate and synthesize complex concepts and architectures into clear body of evidence artifacts, including System Security Plans (SSP) and architecture diagrams.",
+        "Proficiency in interpreting and communicating government policy to a diverse audience."
+      ],
+      "qualifications": [
+        "Provide outstanding customer service, policy expertise, and high-quality documentation.",
+        "Technical background with experience in engineering or system administration.",
+        "Meticulous attention to detail and demonstrated ability to operate creatively within rigid government processes.",
+        "Experience with information security fundamentals and core technologies (e.g., authentication, encryption, networking, vulnerability scanning, audit logs).",
+        "Proven experience with cybersecurity in a US Government context."
+      ],
+      "summary": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role Our team…",
+      "description": "A World-Changing Company\n\nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\nThe Role\n\nOur team members are subject matter experts in both cybersecurity and US Government policy. We’re excited about generating creative solutions to ambiguous security requirements. Our mission is deploying software in support of our customers' most critical needs as quickly as possible, while upholding the government's trust. We achieve this with a strong IT technical foundation to scale and automate security management technical administration of our USG facilities, close consultation with stakeholders, and direct ownership of the Authorization to Operate (ATO) process.\n\nYou will support a variety of projects which draw from your wide spectrum of technical experience. You are resourceful, collaborative, and take initiative to improve our processes over time. Most importantly, you are passionate about taking on new challenges and finding innovative ways to support critical missions.\n\nCore Responsibilities\n\nBridge engineering and compliance collaboration, delivering a holistic perspective to address both technical and regulatory requirements.\n\nScale our infrastructure by creatively implementing automated solutions.\n\nCollaborate with your fellow ISSMs, Engineers, FSOs, and broader business stakeholders to provide consistent solutions to all of our facilities.\n\nApply STIGs/SRGs to operating systems and applications, ensuring compliance with DoD standards. Interface with auditors, appropriately articulating our security and compliance posture for our on premise facilities and cloud infrastructure\n\nProvide outstanding customer service, policy expertise, and high-quality documentation.\n\nAbility to interpret regulatory language (e.g. NIST 800-53, CNSSI 1253) into actionable technical requirements for developers and system engineers.\n\nTranslate and synthesize complex concepts and architectures into clear body of evidence artifacts, including System Security Plans (SSP) and architecture diagrams.\n\nConnect technical operations, executive leadership, and government partners—transforming mission objectives into robust security architecture while equipping C-Suite leaders with strategic insights on technical and compliance risks.\n\nWhat We Value\n\nProficiency in interpreting and communicating government policy to a diverse audience.\n\nTechnical background with experience in engineering or system administration.\n\nEffective communication with a customer service oriented mentality.\n\nAbility to multitask under pressure, using time management and organizational skills.\n\nMeticulous attention to detail and demonstrated ability to operate creatively within rigid government processes.\n\nExperience with information security fundamentals and core technologies (e.g., authentication, encryption, networking, vulnerability scanning, audit logs).\n\nWhat We Require\n\nActive U.S. DoD Secret or Top Secret clearance and willingness to upgrade and maintain a higher level of access.\n\nProven experience with cybersecurity in a US Government context.\n\nWillingness and interest to travel as needed to customer sites. Ability to travel 25% preferred, but requirements vary by location.\n\nSalary\n\nThe estimated salary range for this position is estimated to be $100,000 - $174,000/year. Total compensation for this position may also include Restricted Stock units, sign-on bonus and other potential future incentives. Further note that total compensation for this position will be determined by each individual’s relevant qualifications, work experience, skills, and other factors. This estimate excludes the value of any potential sign-on bonus; the value of any benefits offered; and the potential future value of any long-term incentives.\n\nOur benefits aim to promote health and wellbeing across all areas of Palantirians’ lives. We work to continuously improve our offerings and listen to our community as we design and update them. The list below details our available benefits and some of the perks that can be enjoyed as an employee of Palantir Technologies.\n\nBenefits\n\n•  Employees (and their eligible dependents) can enroll in medical, dental, and vision insurance as well as voluntary life insurance\n\n•  Employees are automatically covered by Palantir’s basic life, AD&D…",
+      "salary": "",
+      "source": "Palantir (Lever)",
+      "publishedAt": "2026-11-18T15:26:15.871000+00:00",
+      "url": "https://jobs.lever.co/palantir/e8bfc01c-620c-4b6a-b3f8-cd275228db06"
+    },
+    {
+      "id": "c1f73721a18803f9",
+      "title": "Principal Security Operations Analyst",
+      "company": "Huntress",
+      "location": "Ireland",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [],
+      "responsibilities": [
+        "Function as the lead liaison between the SOC and other Product and Research teams, influencing Product capabilities and ensuring they can be optimally operationalized",
+        "Advocate for analyst and operational needs to SOC Leadership, ensuring SOC process and technology allow Huntress to deliver exceptional partner outcomes",
+        "Aid in efforts to build and assure the quality of agentic workflows and investigations",
+        "Own and complete investigative objectives associated with multi-host intrusions without assistance",
+        "Triage, investigate, and respond to alerts coming in from the Huntress platform"
+      ],
+      "summary": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA…",
+      "description": "What We Do:\n\nCybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact.\n\nFounded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection.\n\nHuntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other.\n\nReports to: Manager, Security Operations Center\n\nLocation: Remote Ireland\n\nCompensation Range: €108,000 to €140,000 base plus bonus and equity\n\nWhat You’ll Do:\n\nHuntress is looking for a Principal Security Operations Center Analyst based in the EMEA region to join our quickly growing team. In this role, you will triage, investigate, respond to, and remediate intrusions daily. You’ll be surrounded by passionate individuals who are mission-driven to help protect companies worldwide from cyber-attacks. This person will also mentor junior team members, allowing them to grow individually and as a team.\n\nThe Huntress Security Operations Center is an elite team that wakes up daily to combat threat actors. You will have daily opportunities to progress your analysis skills while being at the forefront of what’s happening in the wild. With the chance to work on various incidents alongside a skilled team, you’ll have the opportunity to accelerate your career and skills, too.\n\nResponsibilities:\n\nFunction as the lead liaison between the SOC and other Product and Research teams, influencing Product capabilities and ensuring they can be optimally operationalized\n\nAdvocate for analyst and operational needs to SOC Leadership, ensuring SOC process and technology allow Huntress…",
+      "salary": "",
+      "source": "Huntress Careers (Greenhouse)",
+      "publishedAt": "2026-11-18T14:33:57+00:00",
+      "url": "https://job-boards.greenhouse.io/huntress/jobs/8206921003",
+      "regions": [
+        "Europe"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "79f76142c6273e65",
+      "title": "Operational Excellence & Incident Response Manager, Predictions",
+      "company": "Crypto.com",
+      "location": "California",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Incident Response / DFIR Specialist",
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "skills": [
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "A platform failure usually hits many partners at once, not one. You run that room.",
+        "You report to the SVP of Product. You do not have a team on day one. Within 6 to 12 months, a person who is good at this builds the rotation and owns the partner relationships that come with it.",
+        "You have run an incident across company lines. Part of the fix belonged to a partner, vendor, or counterparty you did not control, and you kept both sides moving. Several of them were affected at once.",
+        "You make the call with incomplete information. You can show a time you chose the 20-minute action, the 3-hour action, and the Monday action, and you can say what you would do differently.",
+        "You are technical enough to triage. You can read logs and dashboards, query with basic SQL, and send an API error to the right team the first time. You do not need to write production code.",
+        "You write under pressure. You have a status update, a partner notice, or an incident report that is accurate, calm, and useful to someone who was not in the room."
+      ],
+      "qualifications": [
+        "Exchange, clearinghouse, or FCM experience: production operations, market operations, a control desk, or client technical support at a CFTC- or SEC-regulated venue or broker."
+      ],
+      "summary": "About us Crypto.com is building the regulated home for prediction markets and derivatives in the United States. Through Crypto.com Derivatives North America and OG.com we operate a CFTC-designated contract market and a registered clearinghouse. OG.com Prediction Markets lists event contracts on sports, politics…",
+      "description": "About us\n\nCrypto.com is building the regulated home for prediction markets and derivatives in the United States. Through Crypto.com Derivatives North America and OG.com we operate a CFTC-designated contract market and a registered clearinghouse. OG.com Prediction Markets lists event contracts on sports, politics, economics, culture, and crypto, including single-event contracts and combos.\n\nThe problem you'll solve\n\nIt's Saturday night in the US. A partner broker messages: their customers' orders are stuck, and their support queue is filling up. You do not yet know if it is our gateway, their routing, the market data feed, or the settlement logic. People who can fix it are in the US, in Asia, or asleep. Today, whoever sees the message first owns it. That is the gap.\n\nYou are the single owner of every production incident that touches OG.com Prediction Markets, the exchange, the clearinghouse, or our partner brokers, from the first alert to the final review. You do not write the fix. You decide who does, within minutes. You keep every affected partner current. You make the risk call on what happens in the next 20 minutes, the next 3 hours, and on Monday morning. Root cause is identified in the first 30 minutes. An issue does not sit open for four hours.\n\nA platform failure usually hits many partners at once, not one. You run that room.\n\nYou report to the SVP of Product. You do not have a team on day one. Within 6 to 12 months, a person who is good at this builds the rotation and owns the partner relationships that come with it.\n\nWhat you decide: severity, who gets paged, the live timeline, every partner update while the incident is open, and the recommendation to pause, halt, cancel, or keep trading. The on-call approver approves a pause or halt. Exchange Operations owns the listing and the settlement call. Engineering owns the code.\n\nWhat you'll actually do:\n\nOwn the incident. You are first on the scene for your shift and the escalation point when it matters most, which is the weekend. You classify severity, open the bridge, and pull in Engineering, Exchange Operations, Technical Support, Clearing, and Compliance. One timeline. One owner. If a page goes unanswered, you escalate.\n\nRun the partner side. You are the named contact for partner brokers and FCMs while the incident is live. You get their engineers on the same bridge, split what is confirmed from what is still unknown, and update them on a fixed cadence. Partners should never learn about our incident from their own customers.\n\nMake the market call. You judge whether trading is still fair and orderly and recommend pause, halt, cancel, or continue. An exchange that is up while a front end is down, so some participants cannot cancel resting orders, is still an incident. Error-trade, settlement-correction, and emergency-action decisions follow the rulebook and are written down as they happen.\n\nKeep the regulatory clock. You know which incidents need prompt notice to the CFTC and you get Compliance the facts while the incident is still live. You track the rulebook timers: 30-minute notice on a busted trade, the 24-hour settlement-error window, and the 24-hour filing deadline for emergency rules.\n\nInvestigate the incidents that are not outages. A listing that does not match the real event. A disputed result. A combo with a voided leg. A sports or event feed that is late, missing, or contradicts another source. You assemble the rules, the official outcome, and the evidence so Exchange Operations can call it correctly and on time.\n\nClose it and hand it over. The record stays current, including who approved each decision. Monday teams pick up open items from your handoff without calling you. You run a blameless review, write the root cause, and track every action, ours and the partner's, until it is closed. Partners get a written report their compliance teams can reuse.\n\nGet ahead of the peaks. Before the Super Bowl, March Madness, election night, and NFL Sunday, you run readiness reviews and joint drills with partner FCMs. You own the runbooks, the severity matrix, the escalation trees, and the fixes you send back to Engineering.\n\nRequirements:\n\nYou have been the incident commander. You have led major production incidents end to end, as incident commander, incident manager on call, or the person a command center calls when something is on fire, in trading, clearing, brokerage, payments, or another always-on business. You can walk us through one minute by minute: what…",
+      "salary": "",
+      "source": "Crypto.com (Lever)",
+      "publishedAt": "2026-11-18T12:25:27.760000+00:00",
+      "url": "https://jobs.lever.co/crypto/2f728145-d821-4e28-9359-22f59632f049"
+    },
+    {
+      "id": "2c45120f3694d5ce",
+      "title": "AI Engineer",
+      "company": "Zscaler",
+      "location": "Zagreb, HRV",
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Own the technical vision, architecture, and end-to-end development of red teaming tools and products, making the core engineering decisions and driving them through to production",
+        "Lead the design, planning, and hands-on execution of red team exercises and evaluations against AI Assets, detecting risks, adversarial intent, and broader misuse vectors",
+        "Continuously track advances in AI security, adversarial ML, and responsible/ethical AI to strengthen methodologies and guardrails",
+        "You thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful.",
+        "You are a problem-solver. You love running towards the challenges because you are laser-focused on finding the solution, knowing that solving the hard problems delivers the biggest impact."
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for an AI Engineer to join our team. This is a Hybrid (Zagreb or Split office based) role, reporting to Dominik Jurincic in the Red Teaming department. In this role, you will support the AI Red Team by creating, researching, operating, and extending the AI-based evaluations of AI Assets (MCP servers, Skills, LLMs, AI Apps, etc.) that power our AI security offerings. You’ll be the engineering force behind our continuous AI security testing workflows, ensuring our evaluations detect the latest security risks across a rapidly expanding ecosystem of LLMs and agentic tools while taking a leading role in building the products that define how AI systems are secured.\n\nWhat you’ll do (Role Expectations)\n\nCreate, research, operate and extend our LLM, MCP server, Skill, and AI App benchmarking and security evaluation pipelines by continuously researching and discovering new risks, and implementing the logic that detects them\n\nOwn the technical vision, architecture, and end-to-end development of red teaming tools and products, making the core engineering decisions and driving them through to production\n\nLead the design, planning, and hands-on execution of red team exercises and evaluations against AI Assets, detecting risks, adversarial intent, and broader misuse vectors\n\nContinuously improve the team’s…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-18T11:12:40+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5297273007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+    },
+    {
+      "id": "4b66dc31a600a491",
+      "title": "Senior Software Engineer - AI Security",
+      "company": "Zscaler",
+      "location": "Zagreb, HRV",
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Design, build, and operate the backend microservices of our AI Security Platform, from initial concept to production deployment, researching and discovering new risks, and implementing the logic that detects them",
+        "Shape the system architecture with the team, including service boundaries, APIs, data models, and messaging between services",
+        "Build the services that run red team tests against AI Agents and LLM applications at scale, and the pipelines that store, analyze, and report the results",
+        "Dive deep into our system to investigate, debug, and resolve challenging application and infrastructure issues in production and development environments",
+        "Mentor other engineers, review code, and raise the team's standards for testing, reliability, and observability"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Senior Software Engineer - AI Security to join our team. This is a Hybrid (Zagreb or Split office based, any) role, reporting to Luka Simac in the AI Red Teaming department. You will design, build, and run the backend services of our AI Security Platform as we grow in the AI cybersecurity market. You’ll be the engineering force behind our continuous AI security testing workflows, ensuring our evaluations detect the latest security risks across a rapidly expanding ecosystem of LLMs and agentic tools, taking a leading role in building the products that define how AI systems are secured.\n\nWhat you’ll do (Role Expectations)\n\nDesign, build, and operate the backend microservices of our AI Security Platform, from initial concept to production deployment, researching and discovering new risks, and implementing the logic that detects them\n\nShape the system architecture with the team, including service boundaries, APIs, data models, and messaging between services\n\nBuild the services that run red team tests against AI Agents and LLM applications at scale, and the pipelines that store, analyze, and report the results\n\nDive deep into our system to investigate, debug, and resolve challenging application and infrastructure issues in production and development environments\n\nMentor other engineers…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-18T10:55:29+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5297271007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+    },
+    {
+      "id": "b5d37c6db8b0bcae",
+      "title": "AI Tech Lead - AI Detection and Response",
+      "company": "Zscaler",
+      "location": "Zagreb, HRV",
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "skills": [
+        "Rust/C++",
+        "MITRE ATT&CK",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "AppSec",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Own how AIDR scores AI risk across conversations, agents and AI assets (models, MCP servers, skills, AI apps), building on frameworks like OWASP Top 10 for LLMs and MITRE ATLAS and on findings from our Red Team",
+        "Build conversation-turn analysis that scores the risk of LLM and agent sessions, catching multi-turn attacks such as jailbreaks, prompt injection and data leakage",
+        "Build agent risk and posture analysis that combines what each agent can access (tools, MCP servers, data) with how it behaves, showing security teams which agents are riskiest and why",
+        "You thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful.",
+        "You are a problem-solver. You love running towards the challenges because you are laser-focused on finding the solution, knowing that solving the hard problems delivers the biggest impact."
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for an AI/ML Tech Lead - AI Detection and Response to join our team. This is a Hybrid (Zagreb or Split office based) role. As AI Tech Lead, you will lead the AI risk analysis behind AI Detection and Response (AIDR), the product security operations teams use to catch attacks, misuse and risky behavior in LLM conversations and AI agents running in production. You will define how AIDR measures risk across conversations, agents and the AI assets an organization relies on, and you will build the models that do the measuring: multi-turn conversation analysis, anomaly detection, agent risk and posture scoring, and ML and embedding models trained on high volumes of real traffic. This is a hands-on role. Expect to spend most of your week running experiments, training and evaluating models and writing production code, and to lead as an individual contributor through the methods you set and the engineers you mentor.\n\nWhat you’ll do (Role Expectations)\n\nOwn how AIDR scores AI risk across conversations, agents and AI assets (models, MCP servers, skills, AI apps), building on frameworks like OWASP Top 10 for LLMs and MITRE ATLAS and on findings from our Red Team\n\nBuild conversation-turn analysis that scores the risk of LLM and agent sessions, catching multi-turn attacks such as jailbreaks, prompt…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-18T10:51:09+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5297277007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+    },
+    {
+      "id": "63bf924ce307d1e8",
+      "title": "Staff Software Development Engineer (Backend Dev - C/C++)",
+      "company": "Zscaler",
+      "location": "Mohali, IND",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "responsibilities": [
+        "Develop and maintain software components using the C programming language",
+        "Implement and optimize data structures for efficient problem-solving",
+        "Work on Linux/FreeBSD-based systems, including basic configuration and scripting",
+        "Collaborate with senior engineers to understand, debug, and resolve system and application-level issues",
+        "Debug code using tools like GDB to identify and resolve issues in a timely manner"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole &nbsp;\n\nWe are looking for a Staff Software Development Engineer to join our team. This is a Hybrid role, reporting to the Director, Software Engineering in the Engineering department. In this position, you will serve as a core software development engineer, driving key engineering initiatives and taking ownership of designing, building, and maintaining high-performance system components.\n\nWhat you’ll do (Role Expectations)\n\nDevelop and maintain software components using the C programming language\n\nImplement and optimize data structures for efficient problem-solving\n\nWork on Linux/FreeBSD-based systems, including basic configuration and scripting\n\nCollaborate with senior engineers to understand, debug, and resolve system and application-level issues\n\nDebug code using tools like GDB to identify and resolve issues in a timely manner\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity and feel comfortable building the path forward, viewing dynamic environments as an opportunity to construct something meaningful.\n\nYou act like an owner with a strong bias for action and integrity, seamlessly navigating between high-level strategy and hands-on execution.\n\nYou are an energized problem-solver who actively seeks out complex challenges, knowing that tackling tough problems yields the highest impact.\n\nYou are a…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-18T08:44:33+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5295956007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "403003f901f39553",
+      "title": "Senior Security Engineer I",
+      "company": "Delivery Hero",
+      "location": "Riyadh, SA",
+      "regions": [
+        "Dubai / UAE"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "AI Red Teaming",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [
+        "OSCP"
+      ],
+      "responsibilities": [
+        "Ensure implementation of defined secure coding standards",
+        "Conduct manual code and architecture reviews",
+        "Embed security tools and controls into CI/CD pipelines",
+        "Partner with engineers to identify, prioritize, and remediate vulnerabilities",
+        "Perform white-box and black-box VAPT for web, mobile, and cloud/on-prem environments",
+        "Execute advanced red teaming exercises"
+      ],
+      "qualifications": [
+        "5–8 years of relevant experience in application, cloud, or security engineering roles",
+        "Bachelor’s degree in Information Security , Computer Science, or a related field",
+        "Certifications in OSCP, OSCE, CDP is a plus"
+      ],
+      "summary": "Hungerstation is part of the Delivery Hero Group, the world’s pioneering local delivery platform, our mission is to deliver an amazing experience—fast, easy, and to your door. We operate in around 65 countries worldwide. Headquartered in Berlin, Germany. Delivery Hero has been listed on the Frankfurt Stock Exchange…",
+      "description": "Hungerstation is part of the Delivery Hero Group, the world’s pioneering local delivery platform, our mission is to deliver an amazing experience—fast, easy, and to your door. We operate in around 65 countries worldwide. Headquartered in Berlin, Germany. Delivery Hero has been listed on the Frankfurt Stock Exchange since 2017 and is part of the MDAX stock market index.\n\nWe’re looking for an experienced Senior Security Engineer I to help strengthen our security posture across applications, cloud infrastructure, and CI/CD pipelines. You’ll work closely with engineering teams to proactively identify risks, embed security by design, and drive resilience at scale. This role will be responsible in helping improve the information security of HungerStation users, partners, and employees.\n\nKey Responsibilities\n\nApplication Security & DevSecOps (DSOMM)\n\nEnsure implementation of defined secure coding standards\n\nConduct manual code and architecture reviews\n\nEmbed security tools and controls into CI/CD pipelines\n\nPartner with engineers to identify, prioritize, and remediate vulnerabilities\n\nPenetration Testing & Red Teaming\n\nPerform white-box and black-box VAPT for web, mobile, and cloud/on-prem environments\n\nExecute advanced red teaming exercises\n\nProduce detailed security assessment reports and track mitigation actions to closure\n\nCloud Security\n\nImplement and maintain relevant cloud security tools\n\nStrengthen cloud infrastructure against internal and external threats\n\nEnhance security monitoring and detection across cloud environments\n\nGovernance, Risk & Resilience\n\nFollow established security policies, processes, and controls\n\nContribute to continuous improvement of security practices and frameworks\n\nPromote a high-performance culture aligned with company values\n\n5–8 years of relevant experience in application, cloud, or security engineering roles\n\nBachelor’s degree in Information Security , Computer Science, or a related field\n\nMaster’s degree is a plus\n\nCertifications in OSCP, OSCE, CDP is a plus\n\nWe offer:\n\nWe offer visa and relocation support globally and inside KSA to our employees.\n\nExchange ideas and meet 2000+ colleagues from different teams within Delivery Hero in our active guilds and through our global tech and product community.\n\nDevelop your skills with your personal educational budget for conferences and external training.\n\nAccess our e-learning platform LinkedIn and participate in our various in-house training programs\n\nAnd much more…",
+      "salary": "",
+      "source": "Delivery Hero (Talabat) (SmartRecruiters)",
+      "publishedAt": "2026-11-18T06:57:21.862000+00:00",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000162229146-senior-security-engineer-i"
+    },
+    {
+      "id": "f6fc8c5406985bab",
+      "title": "Staff Software Development Engineer (Backend Dev - C/Linux)",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2",
+        "Linux / Kernel"
+      ],
+      "responsibilities": [
+        "Develop and maintain software components using the C programming language",
+        "Implement and optimize data structures for efficient problem-solving",
+        "Work on Linux/FreeBSD-based systems, including basic configuration and scripting",
+        "Collaborate with senior engineers to understand, debug, and resolve system and application-level issues",
+        "Debug code using tools like GDB to identify and resolve issues in a timely manner"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\n&nbsp;\n\n&nbsp;\n\nRole\n\nWe are looking for a Staff Software Development Engineer to join our team. This is a Hybrid (Bangalore) role, reporting to the Director, Software Development Engineering in the Engineering department.&nbsp;\n\nIn this role, you will be part of our security engineering team developing Zscaler's cloud platform, which processes over 160 billion transactions a day with near-zero latency to secure millions of users across 185 countries. All transactions are logged, and Zscaler's web-based interface provides real-time analytics and policy management capabilities for administrators anytime, anywhere.\n\nWhat you’ll do (Role Expectations)\n\nDevelop and maintain software components using the C programming language\n\nImplement and optimize data structures for efficient problem-solving\n\nWork on Linux/FreeBSD-based systems, including basic configuration and scripting\n\nCollaborate with senior engineers to understand, debug, and resolve system and application-level issues\n\nDebug code using tools like GDB to identify and resolve issues in a timely manner\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity and feel comfortable building the path forward, viewing dynamic environments as an opportunity to construct something meaningful.\n\nYou act like an owner with a strong bias for action and integrity…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-18T05:45:25+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5287171007",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    }
+  ]
+}

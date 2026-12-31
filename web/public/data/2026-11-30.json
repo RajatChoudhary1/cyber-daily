@@ -1,0 +1,254 @@
+{
+  "date": "2026-11-30",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 12,
+    "criticalCount": 2,
+    "cveCount": 2,
+    "topCves": [
+      "CVE-2026-125160",
+      "CVE-2026-61500"
+    ],
+    "topTags": [
+      [
+        "malware",
+        5
+      ],
+      [
+        "vulnerability",
+        4
+      ],
+      [
+        "cloud",
+        3
+      ],
+      [
+        "breach",
+        2
+      ],
+      [
+        "patch",
+        2
+      ],
+      [
+        "cisa-kev",
+        2
+      ],
+      [
+        "zero-day",
+        2
+      ],
+      [
+        "ai-security",
+        1
+      ]
+    ],
+    "sources": [
+      "CISA KEV",
+      "Dark Reading",
+      "The Hacker News"
+    ],
+    "highlights": [
+      {
+        "title": "CVE-2026-125160: TYPO3 TYPO3 CMS — TYPO3 CMS Information Disclosure Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS) — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+        "severity": "critical"
+      },
+      {
+        "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+        "source": "Dark Reading",
+        "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+        "severity": "high"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "96dc8034a15da97c",
+      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-30T23:02:20+00:00",
+      "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+      "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "9d7c7064bff8b6a7",
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-30T22:09:52+00:00",
+      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+      "cves": [],
+      "tags": [
+        "malware"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "9192aadbca7232c8",
+      "title": "The CISO's Evolving Role: From Risk to Resilience",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-30T20:48:18+00:00",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "8f83da2c206e7c6b",
+      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-30T19:36:32+00:00",
+      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "2bb5f95ead30c4ca",
+      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-30T19:15:23+00:00",
+      "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "cloud"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "98a346af275e20e1",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-11-30T17:53:41+00:00",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The…",
+      "cves": [],
+      "tags": [
+        "malware",
+        "ai-security"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "b6dcf4536bc0a74f",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-11-30T16:38:52+00:00",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay…",
+      "cves": [],
+      "tags": [
+        "malware"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "d786a04e5e925c3e",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-11-30T16:02:56+00:00",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored…",
+      "cves": [],
+      "tags": [
+        "breach",
+        "cloud"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "274bd3228eade250",
+      "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-30T15:48:50+00:00",
+      "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+      "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+      "cves": [],
+      "tags": [
+        "malware",
+        "supply-chain"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "6a1c258515690270",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-11-30T15:16:38+00:00",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals…",
+      "cves": [],
+      "tags": [
+        "breach",
+        "malware",
+        "patch"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "fa9ab1845a209129",
+      "title": "CVE-2026-125160: TYPO3 TYPO3 CMS — TYPO3 CMS Information Disclosure Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-30T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations. Action: Apply mitigations in accordance with vendor instructions…",
+      "cves": [
+        "CVE-2026-125160"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "5d1024189df0fe6c",
+      "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS) — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-11-30T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature. Action: Apply…",
+      "cves": [
+        "CVE-2026-61500"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability"
+      ],
+      "severity": "critical"
+    }
+  ]
+}

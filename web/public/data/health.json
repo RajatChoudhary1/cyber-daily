@@ -1,0 +1,86 @@
+{
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "mode": "live",
+  "feeds": [
+    {
+      "name": "BleepingComputer",
+      "category": "news",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "status": "ok",
+      "count": 15,
+      "error": null
+    },
+    {
+      "name": "CISA KEV",
+      "category": "advisory",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "status": "ok",
+      "count": 63,
+      "error": null
+    },
+    {
+      "name": "Dark Reading",
+      "category": "news",
+      "url": "https://www.darkreading.com/rss.xml",
+      "status": "ok",
+      "count": 50,
+      "error": null
+    },
+    {
+      "name": "Google Project Zero",
+      "category": "research",
+      "url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+      "status": "ok",
+      "count": 10,
+      "error": null
+    },
+    {
+      "name": "Krebs on Security",
+      "category": "investigations",
+      "url": "https://krebsonsecurity.com/feed/",
+      "status": "ok",
+      "count": 10,
+      "error": null
+    },
+    {
+      "name": "SANS ISC Diary",
+      "category": "research",
+      "url": "https://isc.sans.edu/rssfeed_full.xml",
+      "status": "ok",
+      "count": 10,
+      "error": null
+    },
+    {
+      "name": "Schneier on Security",
+      "category": "research",
+      "url": "https://www.schneier.com/feed/atom/",
+      "status": "error",
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "SecurityWeek",
+      "category": "news",
+      "url": "https://www.securityweek.com/feed/",
+      "status": "ok",
+      "count": 10,
+      "error": null
+    },
+    {
+      "name": "The Hacker News",
+      "category": "news",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "status": "ok",
+      "count": 50,
+      "error": null
+    },
+    {
+      "name": "The Record",
+      "category": "news",
+      "url": "https://therecord.media/feed",
+      "status": "ok",
+      "count": 5,
+      "error": null
+    }
+  ]
+}

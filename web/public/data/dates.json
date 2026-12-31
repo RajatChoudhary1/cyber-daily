@@ -1,0 +1,266 @@
+[
+  {
+    "date": "2027-02-09",
+    "count": 1,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-12-31",
+    "count": 8,
+    "criticalCount": 2,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-12-30",
+    "count": 35,
+    "criticalCount": 10,
+    "cveCount": 11
+  },
+  {
+    "date": "2026-12-29",
+    "count": 34,
+    "criticalCount": 5,
+    "cveCount": 6
+  },
+  {
+    "date": "2026-12-28",
+    "count": 15,
+    "criticalCount": 3,
+    "cveCount": 3
+  },
+  {
+    "date": "2026-12-27",
+    "count": 1,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-12-26",
+    "count": 2,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-12-25",
+    "count": 10,
+    "criticalCount": 0,
+    "cveCount": 1
+  },
+  {
+    "date": "2026-12-24",
+    "count": 4,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-12-23",
+    "count": 10,
+    "criticalCount": 4,
+    "cveCount": 4
+  },
+  {
+    "date": "2026-12-22",
+    "count": 7,
+    "criticalCount": 2,
+    "cveCount": 2
+  },
+  {
+    "date": "2026-12-21",
+    "count": 10,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-12-18",
+    "count": 46,
+    "criticalCount": 12,
+    "cveCount": 18
+  },
+  {
+    "date": "2026-12-17",
+    "count": 37,
+    "criticalCount": 4,
+    "cveCount": 4
+  },
+  {
+    "date": "2026-12-16",
+    "count": 43,
+    "criticalCount": 24,
+    "cveCount": 25
+  },
+  {
+    "date": "2026-12-15",
+    "count": 17,
+    "criticalCount": 2,
+    "cveCount": 4
+  },
+  {
+    "date": "2026-12-14",
+    "count": 41,
+    "criticalCount": 0,
+    "cveCount": 2
+  },
+  {
+    "date": "2026-12-13",
+    "count": 3,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-12-12",
+    "count": 8,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-12-11",
+    "count": 45,
+    "criticalCount": 4,
+    "cveCount": 5
+  },
+  {
+    "date": "2026-12-10",
+    "count": 25,
+    "criticalCount": 5,
+    "cveCount": 7
+  },
+  {
+    "date": "2026-12-09",
+    "count": 27,
+    "criticalCount": 6,
+    "cveCount": 7
+  },
+  {
+    "date": "2026-12-08",
+    "count": 17,
+    "criticalCount": 2,
+    "cveCount": 2
+  },
+  {
+    "date": "2026-12-07",
+    "count": 40,
+    "criticalCount": 6,
+    "cveCount": 4
+  },
+  {
+    "date": "2026-12-06",
+    "count": 6,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-12-05",
+    "count": 12,
+    "criticalCount": 1,
+    "cveCount": 1
+  },
+  {
+    "date": "2026-12-04",
+    "count": 42,
+    "criticalCount": 4,
+    "cveCount": 5
+  },
+  {
+    "date": "2026-12-03",
+    "count": 24,
+    "criticalCount": 1,
+    "cveCount": 4
+  },
+  {
+    "date": "2026-12-02",
+    "count": 14,
+    "criticalCount": 0,
+    "cveCount": 2
+  },
+  {
+    "date": "2026-12-01",
+    "count": 18,
+    "criticalCount": 1,
+    "cveCount": 3
+  },
+  {
+    "date": "2026-11-30",
+    "count": 12,
+    "criticalCount": 2,
+    "cveCount": 2
+  },
+  {
+    "date": "2026-11-27",
+    "count": 4,
+    "criticalCount": 3,
+    "cveCount": 6
+  },
+  {
+    "date": "2026-11-26",
+    "count": 1,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-11-25",
+    "count": 15,
+    "criticalCount": 10,
+    "cveCount": 10
+  },
+  {
+    "date": "2026-11-24",
+    "count": 8,
+    "criticalCount": 3,
+    "cveCount": 3
+  },
+  {
+    "date": "2026-11-23",
+    "count": 8,
+    "criticalCount": 2,
+    "cveCount": 2
+  },
+  {
+    "date": "2026-11-21",
+    "count": 2,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-11-20",
+    "count": 9,
+    "criticalCount": 4,
+    "cveCount": 5
+  },
+  {
+    "date": "2026-11-19",
+    "count": 2,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-11-18",
+    "count": 5,
+    "criticalCount": 4,
+    "cveCount": 4
+  },
+  {
+    "date": "2026-11-17",
+    "count": 1,
+    "criticalCount": 1,
+    "cveCount": 1
+  },
+  {
+    "date": "2026-11-13",
+    "count": 1,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-11-11",
+    "count": 1,
+    "criticalCount": 0,
+    "cveCount": 0
+  },
+  {
+    "date": "2026-11-10",
+    "count": 1,
+    "criticalCount": 0,
+    "cveCount": 0
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-27",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 1,
+    "remoteCount": 0,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 1,
+      "edr": 0,
+      "others": 0
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 1
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        1
+      ],
+      [
+        "SIEM",
+        1
+      ],
+      [
+        "SOAR",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Dragos",
+        1
+      ]
+    ],
+    "sources": [
+      "Dragos (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "66f68b61566866a8",
+      "title": "Principal Consultant - ICS/OT Cybersecurity",
+      "company": "Dragos",
+      "location": "Singapore",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "SOAR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Serve as the principal subject matter expert and trusted advisor for strategic consulting clients, providing authoritative guidance while building long‑term executive relationships.",
+        "Deliver high‑quality findings, risk narratives, and strategic recommendations at the conclusion of each engagement, including executive briefings and facilitation of technical and leadership discussions.",
+        "Review and guide Scope of Work (SOW) development, Rules of Engagement (ROE), and engagement governance to ensure alignment with customer objectives and organizational standards.",
+        "Translate insights from customer engagements, emerging threats, and industry trends into research initiatives that influence Dragos technology, detection content, services methodology, and training materials.",
+        "Drive innovation and continuous improvement by refining consulting workflows, methodologies, and delivery models to improve effectiveness, scalability, and customer impact.",
+        "Represent Dragos as a senior thought leader through community outreach, including webinars, whitepapers, conference presentations, and strategic industry forums."
+      ],
+      "qualifications": [
+        "10+ years of progressive cybersecurity experience, including leading and architecting OT/ICS security initiatives and delivering complex professional services or consulting engagements.",
+        "Deep expertise in ICS/OT cybersecurity, including industrial architectures, threat landscapes, vulnerabilities, and applicable frameworks and standards.",
+        "Extensive, hands‑on experience operating in industrial environments (e.g., asset owner, operator, or integrator), with the ability to advise at both technical and enterprise strategy levels.",
+        "Advanced knowledge of OT systems and technologies, including PLCs, HMIs, RTUs, industrial instrumentation, and OT networking protocols (e.g., Modbus, DNP3).",
+        "Strong leadership presence with experience influencing cross‑functional, geographically distributed teams and senior stakeholders."
+      ],
+      "summary": "About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those…",
+      "description": "About the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately &nbsp;at risk.&nbsp; We are the global leader in&nbsp; xOT &nbsp;cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand&nbsp; what is &nbsp;at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place. &nbsp;\n\nAbout the Role : &nbsp;\n\nOur APAC Professional Services team is seeking a Principal Consultant who will lead high‑impact cybersecurity engagements, helping industrial organizations secure, mature, and scale their OT security programs. Your focus will be on directing enterprise‑level architecture reviews, threat assessments, tabletop exercises, and advanced advisory services across critical infrastructure sectors including government, electric, oil and gas, water treatment, and manufacturing. You will translate deep technical and operational expertise into strategic, executive‑level guidance for engineering, operations, and business leadership. Your impact will shape long‑term customer security strategies and drive innovation through research and product influence. The team will look to you for mentorship and industry representation through thought leadership and community engagement worldwide.\n\nResponsibilities : &nbsp;\n\nLead and oversee complex ICS/OT cybersecurity Professional Services engagements, including enterprise architecture reviews, advanced threat assessments, compromise investigations, and executive‑level tabletop exercises across multiple critical infrastructure verticals.\n\nServe as the principal subject matter expert and trusted advisor for strategic consulting clients, providing authoritative guidance while building long‑term executive relationships.\n\nDeliver high‑quality findings, risk narratives, and strategic recommendations at the conclusion of each engagement, including executive briefings and facilitation of technical and leadership discussions.\n\nReview and guide Scope of Work (SOW) development, Rules of Engagement (ROE), and engagement governance to ensure alignment with customer objectives and organizational standards.\n\nTranslate insights from customer engagements, emerging threats, and industry trends into research initiatives that influence Dragos technology, detection content, services methodology, and training materials.\n\nDrive innovation and continuous improvement by refining consulting workflows, methodologies, and delivery models to improve effectiveness, scalability, and customer impact.\n\nRepresent Dragos as a senior thought leader through community outreach, including webinars, whitepapers, conference presentations, and strategic industry forums.\n\nProvide technical leadership and mentorship to teammates, serving as a role model and escalation point within the Professional Services organization.\n\nPartner with internal stakeholders to identify opportunities for service expansion, strategic engagements, and long‑term customer success.\n\nQualifications : &nbsp;\n\nSingapore Citizenship is required.\n\n10+ years of progressive cybersecurity experience, including leading and architecting OT/ICS security initiatives and delivering complex professional services or consulting engagements.\n\nDeep expertise in ICS/OT cybersecurity, including industrial architectures, threat landscapes, vulnerabilities, and applicable frameworks and standards.\n\nExtensive, hands‑on experience operating in industrial environments (e.g., asset owner, operator, or integrator), with the ability to advise at both technical and enterprise strategy levels.\n\nAdvanced knowledge of OT systems and technologies, including PLCs, HMIs, RTUs, industrial instrumentation, and OT networking protocols (e.g., Modbus, DNP3).\n\nDemonstrated mastery of security analysis, detection engineering concepts, and ecosystem integrations (e.g., SIEM/SOAR, MDR, endpoint and network visibility platforms).\n\nProven ability to synthesize complex technical, threat, and…",
+      "salary": "",
+      "source": "Dragos (Greenhouse)",
+      "publishedAt": "2026-10-27T14:49:40+00:00",
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5391737008"
+    }
+  ]
+}

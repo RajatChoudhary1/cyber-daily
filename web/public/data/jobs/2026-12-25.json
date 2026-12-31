@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 6,
+    "remoteCount": 5,
+    "countsByTrack": {
+      "ai-security": 2,
+      "soc": 3,
+      "edr": 0,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 1,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 6
+    },
+    "topRoles": [
+      [
+        "AI Security Engineer",
+        2
+      ],
+      [
+        "Detection & Threat Hunting Engineer",
+        1
+      ],
+      [
+        "Application / Product Security Engineer",
+        1
+      ],
+      [
+        "SOC Analyst",
+        1
+      ],
+      [
+        "Incident Response / DFIR Specialist",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        5
+      ],
+      [
+        "AppSec",
+        3
+      ],
+      [
+        "Python",
+        2
+      ],
+      [
+        "CrowdStrike",
+        2
+      ],
+      [
+        "SIEM",
+        1
+      ],
+      [
+        "Splunk",
+        1
+      ],
+      [
+        "EDR/XDR",
+        1
+      ],
+      [
+        "KQL",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "AI Red Teaming",
+        1
+      ],
+      [
+        "Penetration Testing",
+        1
+      ],
+      [
+        "MITRE ATT&CK",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "CrowdStrike",
+        2
+      ],
+      [
+        "Netflix",
+        1
+      ],
+      [
+        "Bybit",
+        1
+      ],
+      [
+        "Vertex Inc.",
+        1
+      ],
+      [
+        "NVIDIA",
+        1
+      ]
+    ],
+    "sources": [
+      "Bybit (Greenhouse)",
+      "Himalayas",
+      "RemoteOK",
+      "We Work Remotely"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "39452bab60f24d34",
+      "title": "CrowdStrike Next-Gen SIEM Associate Consultant (Remote)",
+      "company": "CrowdStrike",
+      "location": "USA Only",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Entry / Junior",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "Detection & Threat Hunting Engineer",
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "SIEM",
+        "Splunk",
+        "EDR/XDR",
+        "CrowdStrike",
+        "KQL",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Serve as the primary technical advisor for assigned strategic customer accounts",
+        "Develop and maintain trusted advisor relationships with customer security teams and leadership",
+        "Understand customer security operations workflows, use cases, and business objectives",
+        "Mentor customer teams on SIEM best practices and threat hunting techniques",
+        "Guide customers through Next-Gen SIEM deployment, configuration, and integration",
+        "Optimize data ingestion strategies and log source configurations"
+      ],
+      "qualifications": [
+        "Contribute to internal knowledge base and best practices documentation",
+        "2+ years of experience in security operations, SIEM administration, or security engineering",
+        "Familiarity with at least one major SIEM platform (Next-Gen SIEM, LogScale, Splunk, QRadar, Sentinel, Chronicle, etc.)",
+        "Experience with detection engineering and correlation rule development",
+        "Knowledge of common log sources (Windows, Linux, network devices, cloud platforms)"
+      ],
+      "summary": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We…",
+      "description": "Headquarters: USA - Remote\n\nAs a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you.\n\nAbout the Role:\n\nThe Next-Gen SIEM Associate Resident Consultant is an embedded technical advisor who partners closely with strategic customers to maximize the value of their CrowdStrike Next-Gen SIEM investment. This role combines technical expertise with strategic consulting to drive successful Next-Gen SIEM adoption, optimization, and ongoing operational excellence. The associate resident consultant is responsible for the planning, deployment, implementation, and operational support of the customer’s Next-Gen SIEM environment.\n\nWhat You’ll Do:\n\nCustomer Partnership & Strategy\n\nServe as the primary technical advisor for assigned strategic customer accounts\n\nDevelop and maintain trusted advisor relationships with customer security teams and leadership\n\nUnderstand customer security operations workflows, use cases, and business objectives\n\nMentor customer teams on SIEM best practices and threat hunting techniques\n\nTechnical Implementation & Optimization\n\nGuide customers through Next-Gen SIEM deployment, configuration, and integration\n\nOptimize data ingestion strategies and log source configurations\n\nDesign and implement custom detection rules, correlation searches, and use cases\n\nDevelop dashboards, reports, and visualizations tailored to customer requirements\n\nAssist with migration of detection content from legacy SIEM platforms (Splunk, QRadar, etc.)\n\nPerform health checks and platform optimization reviews\n\nTroubleshoot complex technical issues and coordinate with engineering teams as needed\n\nTrack and report on key performance indicators and success metrics\n\nIdentify opportunities for automation and workflow improvements\n\nContribute to internal knowledge base and best practices documentation\n\nWhat You’ll Need:\n\nTechnical Skills\n\n2+ years of experience in security operations, SIEM administration, or security engineering\n\nFamiliarity with at least one major SIEM platform (Next-Gen SIEM, LogScale, Splunk, QRadar, Sentinel, Chronicle, etc.)\n\nUnderstanding of query languages (SQL, SPL, KQL, CQL, or similar)\n\nExperience with detection engineering and correlation rule development\n\nKnowledge of common log sources (Windows, Linux, network devices, cloud platforms)\n\nFamiliarity with scripting/automation (Python, PowerShell, Bash)\n\nUnderstanding of cloud security (AWS, Azure, GCP, OCI)\n\nFamiliarity with endpoint detection and response (EDR) concepts\n\nProven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes.\n\nSoft Skills\n\nExceptional communication skills with ability to explain technical concepts to varied audiences\n\nStrong presentation and training delivery capabilities\n\nSelf-motivated with excellent time management and prioritization skills\n\nCustomer-focused mindset with commitment to driving customer success\n\nAbility to work independently in a remote/embedded environment\n\nStrong problem-solving and analytical thinking abilities\n\nBonus Points:\n\nExperience with CrowdStrike Falcon platform and Next-Gen SIEM\n\nCrowdStrike certification (CCFA, CCFH, or similar)\n\nPrevious consulting or customer-facing technical role experience\n\nIndustry…",
+      "salary": "",
+      "source": "We Work Remotely",
+      "publishedAt": "2026-12-25T11:00:22+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+    },
+    {
+      "id": "0ef5632d33e5dc5a",
+      "title": "Security Engineer 6, Application Security Enablement Engineering",
+      "company": "Netflix",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Application / Product Security Engineer",
+      "roleGuide": "Partners with software teams on threat modeling, secure code review, SAST/DAST automation, and fixing vulnerabilities before production.",
+      "skills": [
+        "AI Red Teaming",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "A pragmatic approach to risk. You weigh impact, likelihood, and cost of the fix, and make calls that let the business move fast.",
+        "Adaptability in ambiguous environments: You can navigate unfamiliar organizations or problem spaces, learn quickly, and deliver results.",
+        "Effective communication across diverse audiences and levels: You can brief a director on risk in plain terms and then pair with an engineer on the fix.",
+        "Prior embedded or forward-deployed work with product or platform teams, or experience building scalable security tooling and guardrails used by engineering teams."
+      ],
+      "qualifications": [
+        "8+ years of industry experience in the security domain with breadth across various security domains - infrastructure security, offensive security, PSIRT with depth in application security",
+        "Deep application security expertise, including threat modeling, secure architecture, tooling and assessment",
+        "Strong software engineering foundations: You have experience writing code, are able to read unfamiliar code quickly, and build tools and controls that last.",
+        "Agent Security expertise: You understand how AI agents work and where they can fail, and you use agentic tools in your own work.",
+        "Hands-on experience red teaming agentic systems"
+      ],
+      "summary": "Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time. The Team Application Security…",
+      "description": "Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, anywhere, and can change their plans at any time.\n\nThe Team\n\nApplication Security (Enablement Engineering) is a team of application security engineers who work closely with engineering teams to design, build, and ship security with partners across Netflix . We help the business move fast while managing risk, giving clear, opinionated guidance and secure-by-default offerings so teams can make pragmatic risk decisions. We work closely with security platform teams to build guardrails that scale with Netflix services and ways of working and to turn what we learn from our partners into new security capabilities. We also collaborate closely with infrastructure and cloud security teams to deliver meaningful end-to-end solutions that drive impact.\n\nThe Role\n\nWe are hiring an Application Security Engineer to identify and drive implementation and adoption of high-leverage security controls in partnership with Netflix engineering teams and service owners. You will work closely with Netflix service owners to understand their vision and roadmap and then propose and co-build security guardrails into the team and their services from the start. Your focus will be on systemic, scalable improvements that help engineering teams identify and manage risk while leaning into high velocity ways of working.\n\nThe ideal Application Security engineer for this role has foundational understanding of how software is built, strong security domain competencies combined with adversarial expertise, and experience effectively partnering with engineering teams to drive security outcomes that reduce risk. You likely have past experience embedding in a business or engineering organization and solving complex security problems at scale while enabling the business to move quickly. This is a hands-on role where you will partner with engineers to build the controls, integrations, and guardrails, not just review and advise.\n\nDesired Background:\n\n8+ years of industry experience in the security domain with breadth across various security domains - infrastructure security, offensive security, PSIRT with depth in application security\n\nDeep application security expertise, including threat modeling, secure architecture, tooling and assessment\n\nStrong software engineering foundations: You have experience writing code, are able to read unfamiliar code quickly, and build tools and controls that last.\n\nAgent Security expertise: You understand how AI agents work and where they can fail, and you use agentic tools in your own work.\n\nA pragmatic approach to risk. You weigh impact, likelihood, and cost of the fix, and make calls that let the business move fast.\n\nAdaptability in ambiguous environments: You can navigate unfamiliar organizations or problem spaces, learn quickly, and deliver results.\n\nEffective communication across diverse audiences and levels: You can brief a director on risk in plain terms and then pair with an engineer on the fix.\n\nNice to have\n\nHands-on experience red teaming agentic systems\n\nPrior embedded or forward-deployed work with product or platform teams, or experience building scalable security tooling and guardrails used by engineering teams.\n\nGenerally, our compensation structure consists solely of an annual salary; we do not have bonuses. You choose each year how much of your compensation you want in salary versus stock options. To determine your personal top of market compensation, we rely on market indicators and consider your specific job family, background, skills, and experience to determine your compensation in the market range. The range for this role is $530,000.00 - $920,000.00. This compensation range will vary based on location.At Netflix , we believe inclusion unlocks our ability to innovate and be creative. We strive to provide an inclusive, meaningful interview experience for all candidates. To request an accommodation or adjustment for a disability or any other reason during the hiring process, please contact your recruiting partner.We are an equal opportunity employer and celebrate diversity, recognizing that it builds stronger teams. We approach diversity and inclusion seriously and thoughtfully. We do not discriminate on the basis of race, religion, color, ancestry, national origin, caste, sex…",
+      "salary": "USD 530,000–920,000",
+      "source": "Himalayas",
+      "publishedAt": "2026-12-25T10:46:56+00:00",
+      "url": "https://himalayas.app/companies/netflix/jobs/security-engineer-6-application-security-enablement-engineering?utm_source=api"
+    },
+    {
+      "id": "6428ed958130c842",
+      "title": "Principal DevSecOps Engineer",
+      "company": "Bybit",
+      "location": "Kuala Lumpur, Malaysia",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build secure software development platforms.",
+        "Integrate security gates into CI/CD pipelines.",
+        "Ensure software supply chain integrity.",
+        "Develop automated security scanning capabilities.",
+        "Balance security requirements with development efficiency.",
+        "Design and implement automated security gates within existing development workflow management tools—including branching policies, code reviews, and end-to-end release workflows—to ensure secure application deployment."
+      ],
+      "qualifications": [
+        "Familiarity with dependency ecosystems such as Maven, npm, PyPI, and Go Modules, including dependency resolution, version pinning, dependency confusion, and package poisoning risks.",
+        "Familiarity with GitLab, Jenkins, or other CI/CD platforms, including branch protection, code reviews, pipeline templates, build runner isolation, credential management, and release approval mechanisms."
+      ],
+      "summary": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading…",
+      "description": "About Us\n\nEstablished in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.\n\n&nbsp;\n\nOur core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.\n\n&nbsp;\n\nToday, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.\n\nAbout Us\n\nEstablished in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.\n\n&nbsp;\n\nOur core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.\n\n&nbsp;\n\nToday, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.\n\nThe Role\n\nBuild secure software development platforms.\n\nIntegrate security gates into CI/CD pipelines.\n\nEnsure software supply chain integrity.\n\nDevelop automated security scanning capabilities.\n\nBalance security requirements with development efficiency.\n\nResponsibilities\n\nDesign, develop, and continuously enhance platforms for secure software development and software supply chain security, embedding security capabilities into code commits, CI builds, artifact management, approvals, and production releases.\n\nDesign and implement automated security gates within existing development workflow management tools—including branching policies, code reviews, and end-to-end release workflows—to ensure secure application deployment.\n\nBuild trusted build and release capabilities, including dependency integrity verification, artifact hash reporting and deployment-time verification, artifact immutability, provenance tracking, signature verification, and cross-environment consistency.\n\nCollaborate with security, architecture, and application development teams to translate security policies into scalable platform capabilities with low false-positive rates, phased rollout support, and policy exception mechanisms.\n\nRequirements\n\nA bachelor’s degree or above, preferably in Computer Science, Software Engineering, Information Security, or a related field; at least 5 years of experience in backend development, security engineering, or DevSecOps platform development.\n\nStrong programming skills in Java or Go, with a deep understanding of multithreading and concurrent programming models.\n\nA deep understanding of software supply chain security, including key attack surfaces and mitigation strategies across code repositories, dependency sources, build environments, artifact repositories, and deployment workflows.\n\nAn understanding of the principles behind Static Application Security Testing (SAST), Software Composition Analysis (SCA), secret scanning, and malicious code detection, with hands-on experience implementing security scanning platforms or CI/CD security gates.\n\nFamiliarity with dependency…",
+      "salary": "",
+      "source": "Bybit (Greenhouse)",
+      "publishedAt": "2026-12-25T10:18:27+00:00",
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948720101"
+    },
+    {
+      "id": "72eac6422f1762a5",
+      "title": "AI Security Engineer Information Security",
+      "company": "Vertex Inc.",
+      "location": "India",
+      "regions": [
+        "India",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "MITRE ATT&CK",
+        "LLM / GenAI",
+        "AppSec",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Assess security risks associated with third-party AI services, foundation models, machine-learning libraries, and the broader AI technology supply chain in partnership with governance and risk teams.",
+        "Experience with adversarial machine learning research, including model extraction, data poisoning, or membership inference attacks.",
+        "Experience evaluating, deploying, or integrating open-source or commercial AI security tooling and evaluation frameworks.",
+        "Experience developing security reference implementations, reusable security patterns, or developer-facing guardrails for AI-enabled systems.",
+        "Bachelor's degree in Computer Science, Information Security, Engineering, or a related discipline; equivalent combination of education, training, and relevant professional experience accepted in lieu of a formal degree."
+      ],
+      "qualifications": [
+        "Partner with Product Security and Information Security teams in the investigation, containment, and review of AI-related security events; provide technical expertise during triage, root-cause analysis, and remediation.",
+        "Proficiency in Python; demonstrated experience developing security automation, evaluation scripts, adversarial test cases, or security tooling.",
+        "Working knowledge of modern AI development technologies, including model APIs, AI application frameworks, retrieval systems, vector databases, and cloud environments.",
+        "Familiarity with AI security frameworks and industry guidance, including the OWASP Top 10 for Large Language Model Applications, MITRE ATLAS, and the NIST AI Risk Management Framework.",
+        "Hands-on experience with AI agentic systems, multi-agent frameworks, tool-augmented AI workflows, vector databases, retrieval-augmented generation architectures, or ML model serving infrastructure."
+      ],
+      "summary": "Job Description: The AI Security Engineer is a hands-on technical individual contributor responsible for securing the AI systems, models, and services that power Vertex products. This role partners with Product Engineering, Platform, Architecture, AI Governance, and Information Security teams to identify, assess, and…",
+      "description": "Job Description:\n\nThe AI Security Engineer is a hands-on technical individual contributor responsible for securing the AI systems, models, and services that power Vertex products. This role partners with Product Engineering, Platform, Architecture, AI Governance, and Information Security teams to identify, assess, and reduce security risks associated with large language models, retrieval-augmented generation, AI agents, and the broader AI technology supply chain. The AI Security Engineer develops practical security controls, threat models, adversarial testing capabilities, automation, and engineering guidance that enable Vertex teams to build and deploy AI-enabled capabilities securely. This role combines security engineering, offensive testing, and secure design to translate a rapidly evolving AI threat landscape into measurable, practical controls.\n\nPerform threat modeling and security reviews for AI-enabled products and features, including large language model applications, retrieval-augmented generation systems, inference pipelines, and agentic workflows; identify AI-specific attack surfaces and partner with engineering teams to drive issues through remediation.\n\nDesign and execute adversarial security testing against AI-enabled systems, including prompt injection, jailbreaks, model extraction, data poisoning, and agent or tool abuse; build automated evaluation harnesses, reusable adversarial test cases, and guardrail scanning capabilities; integrate AI security testing and controls into development and release pipelines.\n\nDefine and implement secure design patterns for prompts, retrieval, tool use, output handling, model access, and AI service deployment; establish trust boundaries, input and output validation, authorization controls, and least-privilege access for AI-enabled workflows.\n\nAssess security risks associated with third-party AI services, foundation models, machine-learning libraries, and the broader AI technology supply chain in partnership with governance and risk teams.\n\nPartner with Product Security and Information Security teams in the investigation, containment, and review of AI-related security events; provide technical expertise during triage, root-cause analysis, and remediation.\n\nDevelop practical secure-development guidance for teams building AI-enabled capabilities; coach engineers through architecture reviews, threat modeling, and knowledge-sharing; monitor developments in AI security research and recognized frameworks (OWASP LLM, MITRE ATLAS, and NIST AI RMF) and translate emerging risks into prioritized technical controls.\n\nRequired Qualifications\n\n4+ years of experience in security engineering, application security, or product security, including direct hands-on experience assessing large language model applications and identifying AI-specific risks such as prompt injection, insecure output handling, sensitive data exposure, and excessive agency.\n\nProficiency in Python; demonstrated experience developing security automation, evaluation scripts, adversarial test cases, or security tooling.\n\nWorking knowledge of modern AI development technologies, including model APIs, AI application frameworks, retrieval systems, vector databases, and cloud environments.\n\nFamiliarity with AI security frameworks and industry guidance, including the OWASP Top 10 for Large Language Model Applications, MITRE ATLAS, and the NIST AI Risk Management Framework.\n\nStrong analytical and troubleshooting skills with the ability to translate security findings into actionable engineering solutions; effective communication and collaboration skills across product, engineering, architecture, governance, and security teams.\n\nPreferred Qualifications\n\nHands-on experience with AI agentic systems, multi-agent frameworks, tool-augmented AI workflows, vector databases, retrieval-augmented generation architectures, or ML model serving infrastructure.\n\nExperience with adversarial machine learning research, including model extraction, data poisoning, or membership inference attacks.\n\nExperience evaluating, deploying, or integrating open-source or commercial AI security tooling and evaluation frameworks.\n\nExperience developing security reference implementations, reusable security patterns, or developer-facing guardrails for AI-enabled systems.\n\nBachelor's degree in Computer Science, Information Security, Engineering, or a related discipline; equivalent combination of education, training, and relevant professional experience…",
+      "salary": "",
+      "source": "Himalayas",
+      "publishedAt": "2026-12-25T03:13:24+00:00",
+      "url": "https://himalayas.app/companies/vertex-inc/jobs/ai-security-engineer-information-security?utm_source=api"
+    },
+    {
+      "id": "6400cf7d03b6b88c",
+      "title": "Subcontractor Manager - Incident Response Services (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Incident Response / DFIR Specialist",
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "skills": [
+        "Rust/C++",
+        "CrowdStrike",
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead partner evaluation and onboarding of Incident Response subcontracting partners",
+        "Collaborate with regional leaders to prioritize subcontractor onboarding and management",
+        "Develop and drive enablement processes for CrowdStrike subcontracting partners",
+        "Manage legal and IT onboarding requirements for CrowdStrike services subcontracting partners",
+        "Oversee project management standards and delivery methodology for services delivery subcontractors",
+        "Monitor subcontractor performance, capacity, and financial metrics"
+      ],
+      "qualifications": [
+        "5+ years of experience in professional services, delivery management, partner management, or similar role",
+        "Bachelor's degree in Business, Computer Science, or related field",
+        "Proven track record in partner enablement and program management",
+        "Experience working with Incident Response firms or on an incident response team",
+        "Experience tracking customer satisfaction and other success metrics of engagement delivery"
+      ],
+      "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large…",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you.\n\nAbout the Role:\n\nWe are seeking an experienced partner subcontracting manager to join CrowdStrike's Professional Services organization. This role will be responsible for managing our Professional Services subcontractor relationships, enabling service delivery capabilities, and ensuring successful execution of subcontracted Professional Services.\n\nWhat Youâll Do:\n\nLead partner evaluation and onboarding of Incident Response subcontracting partners\n\nCollaborate with regional leaders to prioritize subcontractor onboarding and management\n\nDevelop and drive enablement processes for CrowdStrike subcontracting partners\n\nManage legal and IT onboarding requirements for CrowdStrike services subcontracting partners\n\nOversee project management standards and delivery methodology for services delivery subcontractors\n\nMonitor subcontractor performance, capacity, and financial metrics\n\nDevelop new subcontracted services offerings in collaboration with services leadership\n\nDevelop and maintain documentation, including user guides, runbooks, and process workflows to support internal and external stakeholders\n\nManage the partner services catalog\n\nProvide best-in-class delivery support & guidance to our trusted partners\n\nProvide cross-functional support for selecting and staffing subcontracted engagements\n\nOptimize subcontractor operations using AI tools\n\nWhat Youâll Need:\n\n5+ years of experience in professional services, delivery management, partner management, or similar role\n\nBachelor's degree in Business, Computer Science, or related field\n\nProven track record in partner enablement and program management\n\nExperience working with Incident Response firms or on an incident response team\n\nExperience tracking customer satisfaction and other success metrics of engagement delivery\n\nStrong understanding of cybersecurity services and delivery methodologies\n\nExperience in contract management and vendor relations\n\nExcellence in project and program management\n\nStrong business acumen and financial analysis capabilities\n\nOutstanding communication and relationship management skills\n\nAbility to develop and maintain complex partner relationships\n\nExperience with contract negotiation and vendor management\n\nStrong problem-solving and analytical skills\n\nProven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes.\n\n#LI-DL1\n\n#LI-Remote\n\nÂ\n\nBenefits of Working at CrowdStrike:\n\nMarket leader in compensation and equity awards\n\nComprehensive physical and mental wellness programsÂ\n\nCompetitive vacation and holidays for recharge Â\n\nPaid parental and adoption leaves\n\nProfessional development opportunities for all employees regardless of level or role\n\nEmployee Networks, geographic neighborhood groups, and volunteer opportunities to build connections\n\nVibrant office culture with world class amenities\n\nGreat Place to Work Certifiedâ¢ across the globe\n\nCrowdStrike is proud to be an equal opportunity employer. We are committed to fostering a culture of belonging where everyone is valued for who they are and empowered to succeed. We support veterans and individuals with disabilities through…",
+      "salary": "",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-25T02:00:23+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525"
+    },
+    {
+      "id": "17d11eb8d1a5b2e5",
+      "title": "Director, AI Cybersecurity Policy and Strategy",
+      "company": "NVIDIA",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [
+        "soc"
+      ],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Collaborate with industry and government policy teams to develop cybersecurity recommendations and approaches that keep pace with rapidly advancing frontier AI capabilities.",
+        "Collaborate with NVIDIA ’s government affairs, legal, security, and product management teams to bring EPG’s product, customer, and partner perspectives into coordinated NVIDIA policy positions and external engagement.",
+        "Contribute to the development of NVIDIA ’s cybersecurity product strategy, working across our partner ecosystem to strengthen the security of AI agents and models and promote AI-based defenses against attackers using AI.",
+        "Analyze developments in cybersecurity policy, regulation, and standards, explaining their implications for enterprise customers, cybersecurity partners, and NVIDIA products and deployments.",
+        "Produce analyses, strategy briefs, position papers, public blog posts, and customer briefings that connect technical detail with cybersecurity outcomes and explain tradeoffs and uncertainty.",
+        "Participate in relevant industry forums, working groups, and standards bodies, collaborating with colleagues focused on cybersecurity to develop practical contributions and put emerging insights into practice."
+      ],
+      "qualifications": [
+        "15+ years of proven ability along with a MS Degree or equivalent experience in this field",
+        "8+ years of management experience in this overall field",
+        "Proven cybersecurity domain knowledge, with substantive depth in an area such as threat intelligence, security operations, AI safety and security, or product and infrastructure security.",
+        "Technical fluency to discuss threat models, architectures, controls, and security tradeoffs with engineers and practitioners, and to recognize when additional expertise is needed.",
+        "Experience analyzing cybersecurity policy, regulation, or standards and translating that analysis into actionable product, business, or operational recommendations."
+      ],
+      "summary": "NVIDIA is looking for a cybersecurity policy and strategy professional to join our Enterprise Products Group (EPG). As AI and accelerated computing reshape cybersecurity, enterprises and security providers are navigating new capabilities, threats, and policy expectations. In this role, you will connect those…",
+      "description": "NVIDIA is looking for a cybersecurity policy and strategy professional to join our Enterprise Products Group (EPG). As AI and accelerated computing reshape cybersecurity, enterprises and security providers are navigating new capabilities, threats, and policy expectations. In this role, you will connect those developments with the needs of our customers, governments, cybersecurity partners, and product development teams.\n\nWorking closely with product management, engineering, applied research, security operations, and government affairs, you will translate cybersecurity policy and domain insight into actionable recommendations for NVIDIA ’s enterprise products, projects, and ecosystem. You will build trusted relationships with security practitioners across industry and government and apply domain expertise to strengthen AI security and advance the use of AI for cybersecurity.\n\nWhat you’ll be doing:\n\nCollaborate with industry and government policy teams to develop cybersecurity recommendations and approaches that keep pace with rapidly advancing frontier AI capabilities.\n\nCollaborate with NVIDIA ’s government affairs, legal, security, and product management teams to bring EPG’s product, customer, and partner perspectives into coordinated NVIDIA policy positions and external engagement.\n\nContribute to the development of NVIDIA ’s cybersecurity product strategy, working across our partner ecosystem to strengthen the security of AI agents and models and promote AI-based defenses against attackers using AI.\n\nAnalyze developments in cybersecurity policy, regulation, and standards, explaining their implications for enterprise customers, cybersecurity partners, and NVIDIA products and deployments.\n\nAssess how cybersecurity obligations and responsibilities are allocated across NVIDIA , cloud providers, integrators, and enterprise customers, identifying where customer requirements could become NVIDIA product capabilities, assurance commitments, or contractual obligations.\n\nProduce analyses, strategy briefs, position papers, public blog posts, and customer briefings that connect technical detail with cybersecurity outcomes and explain tradeoffs and uncertainty.\n\nParticipate in relevant industry forums, working groups, and standards bodies, collaborating with colleagues focused on cybersecurity to develop practical contributions and put emerging insights into practice.\n\nWhat we need to see:\n\n15+ years of proven ability along with a MS Degree or equivalent experience in this field\n\n8+ years of management experience in this overall field\n\nProven cybersecurity domain knowledge, with substantive depth in an area such as threat intelligence, security operations, AI safety and security, or product and infrastructure security.\n\nTechnical fluency to discuss threat models, architectures, controls, and security tradeoffs with engineers and practitioners, and to recognize when additional expertise is needed.\n\nExperience analyzing cybersecurity policy, regulation, or standards and translating that analysis into actionable product, business, or operational recommendations.\n\nAbility to connect customer and partner needs with technology strategy, including assessing how policy requirements affect product adoption and enterprise deployment.\n\nA record of building trusted relationships and delivering work across product, engineering, security, legal, policy, or commercial teams, including through influence without direct authority.\n\nWays to stand out from the crowd:\n\nExperience working with cybersecurity vendors, enterprise security teams, or technology ecosystems on policy and strategy questions with concrete product or deployment implications.\n\nFamiliarity with AI-enabled cyber defense, AI system security, or the security implications of accelerated computing and modern enterprise infrastructure.\n\nContributions to cybersecurity standards, industry working groups, or technical policy initiatives that resulted in practical guidance or implementation.\n\nExperience working with senior officials and staff at government agencies, legislative bodies, and regulators.\n\nWith highly competitive salaries and a comprehensive benefits package, NVIDIA is widely considered to be one of the technology world's most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us, and, due to outstanding growth, our special engineering teams are growing fast. If you're a creative and autonomous professional with a…",
+      "salary": "USD 270,000–598,000",
+      "source": "Himalayas",
+      "publishedAt": "2026-12-25T01:27:46+00:00",
+      "url": "https://himalayas.app/companies/nvidia/jobs/director-ai-cybersecurity-policy-and-strategy?utm_source=api"
+    }
+  ]
+}

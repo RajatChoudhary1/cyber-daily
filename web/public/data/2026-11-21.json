@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-21",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 2,
+    "criticalCount": 0,
+    "cveCount": 0,
+    "topCves": [],
+    "topTags": [
+      [
+        "ransomware",
+        1
+      ]
+    ],
+    "sources": [
+      "Dark Reading",
+      "Krebs on Security"
+    ],
+    "highlights": [
+      {
+        "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+        "source": "Krebs on Security",
+        "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud",
+        "severity": "high"
+      },
+      {
+        "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
+        "source": "Dark Reading",
+        "url": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
+        "severity": "info"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "b9f3799614e1976e",
+      "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-21T01:31:23+00:00",
+      "url": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
+      "summary": "Identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors' approaches vary, so CISOs face a choice.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "10886014bf917685",
+      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+      "source": "Krebs on Security",
+      "category": "investigations",
+      "publishedAt": "2026-11-21T00:36:39+00:00",
+      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud",
+      "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for…",
+      "cves": [],
+      "tags": [
+        "ransomware"
+      ],
+      "severity": "high"
+    }
+  ]
+}

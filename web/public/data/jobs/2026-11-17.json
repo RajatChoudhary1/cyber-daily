@@ -1,0 +1,353 @@
+{
+  "date": "2026-11-17",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 7,
+    "remoteCount": 0,
+    "countsByTrack": {
+      "ai-security": 2,
+      "soc": 0,
+      "edr": 0,
+      "others": 5
+    },
+    "countsByRegion": {
+      "India": 3,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 4
+    },
+    "topRoles": [
+      [
+        "Cybersecurity Engineer",
+        3
+      ],
+      [
+        "AI Security Engineer",
+        2
+      ],
+      [
+        "Cloud / DevSecOps Security Engineer",
+        1
+      ],
+      [
+        "Threat Intelligence Analyst",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        4
+      ],
+      [
+        "IAM / Zero Trust",
+        4
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        2
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "Go",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "Azure",
+        1
+      ],
+      [
+        "MITRE ATT&CK",
+        1
+      ],
+      [
+        "Penetration Testing",
+        1
+      ],
+      [
+        "Linux / Kernel",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Okta",
+        2
+      ],
+      [
+        "Bosch Group",
+        2
+      ],
+      [
+        "Zscaler",
+        2
+      ],
+      [
+        "Cloudflare",
+        1
+      ]
+    ],
+    "sources": [
+      "Bosch Group (SmartRecruiters)",
+      "Cloudflare Careers (Greenhouse)",
+      "Okta Careers (Greenhouse)",
+      "Zscaler Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "06872cbdf12cccba",
+      "title": "Senior Data Engineer, Cloudforce One",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "workMode": "Hybrid",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "skills": [],
+      "responsibilities": [
+        "Design, build, and operate scalable batch data pipelines on Kubernetes-hosted Airflow and Spark clusters that extract, enrich, and publish threat and abuse signals from Cloudflare’s network and platform telemetry.",
+        "Build and evolve our data stores in Apache Iceberg (R2) and the curated data marts that serve Threat Events, Trust & Safety initiatives, and Threat Intelligence investigations.",
+        "Model datasets deliberately — choosing grain, partitioning, and schema evolution strategies that keep data correct, queryable, and cost-efficient.",
+        "Write and optimize SQL against large-scale analytical data in ClickHouse, balancing completeness, performance, and cost.",
+        "Make pipelines safe to retry, resume, and backfill, so downstream consumers receive exactly the data we intend to publish."
+      ],
+      "summary": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and…",
+      "description": "About Us\n\nAt Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n\nAt Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n\nAvailable Locations:  London, UK\n\nAbout the role\n\nCloudforce One is Cloudflare’s threat operations and research team, responsible for identifying and disrupting cyber threats ranging from sophisticated cyber criminal activity to nation-state sponsored advanced persistent threats (APTs). Members of Cloudforce One are at the helm of leveraging an incredibly vast and varied set of data points that only one of the world’s largest global networks can provide. The team is able to analyze these unique data points, at massive scale and efficiency, synthesizing findings into actionable threat intelligence to better protect our customers.\n\nYou will join the data science team within Cloudforce One. We power much of the insight and intelligence delivered in Cloudflare’s Threat Events product, which customers can use to better protect themselves — for…",
+      "salary": "",
+      "source": "Cloudflare Careers (Greenhouse)",
+      "publishedAt": "2026-11-17T21:48:13+00:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility."
+    },
+    {
+      "id": "7e8a0de89dba64fc",
+      "title": "Senior Software Engineer, Identity Threat Protection",
+      "company": "Okta",
+      "location": "Toronto, ON, Canada",
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Threat Intelligence Analyst",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Design and Build: Design, develop, deliver, and support cloud-native security features and services, owning your work from design through production.",
+        "Collaborate: Communicate clearly and work closely with engineering, product management, design, support, and documentation teams.",
+        "Maintain Quality: Follow high programming standards through code reviews and thorough unit and functional tests.",
+        "Mentor: Support and mentor junior engineers through code reviews and pairing.",
+        "Ensure Customer Success: Participate in rotations to expedite unblocking customers and ensure their success."
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nThe Identity Threat Protection Team\n\nIdentity Threat Protection (ITP), powered by cutting-edge Okta AI, shatters the mold of traditional login security. We deliver real-time, surgical defense against the most sophisticated and rapidly evolving threats. By deeply integrating with existing security infrastructure, ITP relentlessly analyzes user behavior and system data to proactively hunt down and neutralize risks before they impact our customers.\n\nJoin an elite team of full-stack engineers, visionary data scientists, and pioneering ML engineers. We are not just redefining cloud authentication—we are engineering the next-gen security platform that continuously evaluates global threats and constructs a comprehensive, dynamic risk . ITP stands as the uncompromising guardian of trust and security, placing decisive risk prioritization at the core of every authentication and authorization decision.\n\nIdentity Threat Protection with Okta AI\n\nThe Senior Software Engineer Opportunity\n\nOkta is seeking a Senior Software Engineer to be a key contributor on the ITP engineering team. This is your chance to work on meaningful and complex security challenges facing enterprises today. We seek a candidate with experience designing, building, and shipping reliable, secure software, and the ability to own a feature end to end, from data models through backend services to the UI.\n\nYou will be a valued engineer on a team that cares about well-designed solutions and high quality. Our philosophy is rooted in automated testing, thorough code reviews, and the design of systems that scale reliably. As a Senior Engineer, you will deliver high-quality work with increasing independence, contribute to design discussions, and help raise the bar through code reviews and mentoring of more junior engineers.\n\nOur environment is fast-paced, collaborative, and autonomous, utilizing…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-11-17T18:10:03+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8395735?gh_jid=8395735",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance."
+    },
+    {
+      "id": "afe35385ba030e08",
+      "title": "Security Officer",
+      "company": "Bosch Group",
+      "location": "Roseville, CA, US",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Conduct routine foot and mobile patrols to identify unauthorized access, suspicious activity, safety hazards, and security vulnerabilities.",
+        "Inspect buildings, entrances, exits, parking areas, and restricted locations.",
+        "Maintain a visible security presence and report unsafe conditions or security deficiencies.",
+        "Monitor and operate CCTV cameras, access control, intrusion detection, fire alarms, and life safety systems.",
+        "Respond to alarms and system notifications in accordance with established procedures.",
+        "Identify and report equipment malfunctions and system deficiencies."
+      ],
+      "qualifications": [
+        "Preferably one year of security experience, preferably in a manufacturing or industrial environment."
+      ],
+      "summary": "The Bosch Group operates in most countries in the world. With over 400,000 associates, a career at Bosch offers a chance to grow an exceptional career in an environment that values diversity, initiative, and a drive for results. If you are interested in working on the cutting-edge of technology, working at Bosch is…",
+      "description": "The Bosch Group operates in most countries in the world. With over 400,000 associates, a career at Bosch offers a chance to grow an exceptional career in an environment that values diversity, initiative, and a drive for results.\n\nIf you are interested in working on the cutting-edge of technology, working at Bosch is the place for you! Bosch is expanding its semiconductor business with silicon carbide chips in the U.S. and plans to invest some $1.9 billion in the Roseville site in California in the coming years. The first SiC semiconductors will be produced here on 200-millimeter wafers as of 2026.\n\nWe are committed to quality at Bosch. Our environment celebrates diversity and promotes career progression. We seek highly-skilled, creative, results-oriented people who can look at technology from a new perspective and provide surprising insight. We are looking for candidates who want to shape and drive innovation at Bosch.\n\nThe Security Officer is responsible for maintaining a safe, secure, and controlled environment throughout the Bosch Roseville facility while ensuring the protection of personnel, property, and company assets. Key responsibilities include proactive security patrols, access control enforcement, surveillance monitoring, emergency response, incident management, and operational support. Officers are expected to demonstrate professional and situational awareness while upholding established security polices, enforcing safety protocols, and maintaining a consistent and professional security presence.\n\nResponsibilities\n\n1. Security Patrols and Site Protection\n\nConduct routine foot and mobile patrols to identify unauthorized access, suspicious activity, safety hazards, and security vulnerabilities.\n\nInspect buildings, entrances, exits, parking areas, and restricted locations.\n\nMaintain a visible security presence and report unsafe conditions or security deficiencies.\n\n2. Security Systems Monitoring\n\nMonitor and operate CCTV cameras, access control, intrusion detection, fire alarms, and life safety systems.\n\nRespond to alarms and system notifications in accordance with established procedures.\n\nIdentify and report equipment malfunctions and system deficiencies.\n\n3. Incident and Emergency Response\n\nRespond to security incidents, medical emergencies, fires, and other emergency situations.\n\nCoordinate emergency responses with the Emergency Response Team (ERT), management, and emergency services.\n\nContact 911 when necessary and assist with evacuations and personnel accountability.\n\n4. Access Control and Identification\n\nEnforce site access policies and verify identification and authorization for employees, contractors, vendors, and visitors.\n\nCreate and issue identification badges in accordance with established procedures.\n\nVerify required documentation, approvals, and safety training before granting access.\n\n5. Reporting and Investigations\n\nMaintain accurate Daily Activity Reports (DAR), incident reports, and security records.\n\nAssist with investigations by gathering information, reviewing surveillance footage, and documenting findings.\n\nMaintain confidentiality and proper handling of sensitive information.\n\n6. Administrative Support and Communication\n\nCommunicate effectively with Security personnel, supervisors, and department management.\n\nProvide administrative support and assist with additional Security Department assignments as directed.\n\n7. Policy Compliance and Professional Development\n\nFollow all Bosch security policies, SOPs, post orders, and site safety requirements.\n\nParticipate in required security training, safety drills, and emergency exercises.\n\nDemonstrate professionalism, accountability, situational awareness, and sound judgment.\n\nProfessional Expectations\n\nSecurity Officers must maintain a professional appearance, demonstrate accountability, remain attentive to assigned duties, and provide courteous service to employees, contractors, and visitors. All officers are expected to follow established procedures and contribute to maintaining a safe and secure working environment.\n\nHigh school diploma or equivalent.\n\nPreferably one year of security experience, preferably in a manufacturing or industrial environment.\n\nValid California Class C driver's license.\n\nAbility to obtain and maintain a California BSIS Guard Card.\n\nEffective verbal and written communication skills.\n\nBasic computer skills and ability to operate security systems.\n\nAbility to exercise sound judgment and respond appropriately to routine…",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-11-17T17:42:04.841000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162140578-security-officer"
+    },
+    {
+      "id": "5978a75a0a1eab17",
+      "title": "Staff Software Development Engineer- AI Security (Go/Rust/Python)",
+      "company": "Zscaler",
+      "location": "Santa Clara, California, USA",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Define technical direction and architecture for major areas of the product",
+        "Lead high-impact initiatives that span multiple teams and system boundaries",
+        "Turn ambiguous product and security challenges into clear, executable engineering strategies",
+        "Establish standards for secure, reliable, scalable, and maintainable systems",
+        "Identify systemic risks, architectural gaps, and investments needed for long-term growth"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\n&nbsp;\n\n&nbsp;\n\nRole &nbsp;\n\nWe are looking for a Staff Software Engineer - AI Security to join our team. This is a Hybrid role based in Santa Clara, CA, reporting to the Director, Software Engineering&nbsp; in the Engineering department. We are building security products that enable organizations to adopt AI applications and agents safely and at scale. As a Staff Software Engineer, you will take ownership of complex engineering challenges, build secure and scalable systems, and raise the technical bar through hands-on execution and collaboration.\n\nWhat you’ll do (Role Expectations)\n\nDefine technical direction and architecture for major areas of the product\n\nLead high-impact initiatives that span multiple teams and system boundaries\n\nTurn ambiguous product and security challenges into clear, executable engineering strategies\n\nEstablish standards for secure, reliable, scalable, and maintainable systems\n\nIdentify systemic risks, architectural gaps, and investments needed for long-term growth\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity. You build the path as you walk it, viewing ambiguity not as a hindrance but as raw material to create impactful solutions.\n\nYou act like an owner. Your passion for the mission fuels your bias for action, seamlessly navigating between high-level strategy and hands-on…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-17T17:10:10+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5219189007",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+    },
+    {
+      "id": "a0f1e2dc08c57e7b",
+      "title": "Engineering Manager",
+      "company": "Okta",
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Lead and grow a healthy, inclusive, collaborative team rooted in the opportunities they create for customers.",
+        "Ensure each team member deepens their skills through coaching, training, and mentoring.",
+        "Work with product and design to build the roadmap for Social Federations & Connections. This involves talking to engineers, other teams, and various stakeholders within Auth0.",
+        "Review your team’s work to meet high-performance standards.",
+        "As required, work on relevant stories, tasks, and bugs from your team’s backlog."
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nJob Description\n\nAuth0 is an easy-to-implement, adaptable authentication and authorization platform. Basically, we make everyone’s login box awesome. If you are a problem solver who wants to make the login experience even better, then look no further - Auth0 B2C is where you want to be. Our mission is to provide a simple, secure, standards-compliant, and delightful authentication experience for both end users and developers. We work with NodeJS, React, Postgres/MongoDB databases, and our services run on both AWS and Azure. Our technology radar continues to try, adopt, and revisit various technologies and is a proponent of using the right tools for the job.\n\nYou will:\n\nLead and grow a healthy, inclusive, collaborative team rooted in the opportunities they create for customers.\n\nEnsure each team member deepens their skills through coaching, training, and mentoring.\n\nWork with product and design to build the roadmap for Social Federations & Connections. This involves talking to engineers, other teams, and various stakeholders within Auth0.\n\nReview your team’s work to meet high-performance standards.\n\nAs required, work on relevant stories, tasks, and bugs from your team’s backlog.\n\nTie every piece of work back to the mission of making the internet safer and the business value of making it easier for companies to solve Auth.\n\nHave the opportunity to gain a great understanding and context about how Auth0 works and learn more about security protocols and how to build reliable, highly available systems.\n\nYou are a good fit if you:\n\n8 - 12 years of experience with 3 years in Engineering Management\n\nHave experience leading a Backend/ Fullstack ( NodeJS, React) development team\n\nExperience providing focus to teams to enable them to achieve their goals.\n\nHands-on who can help a team evaluate trade-offs during various SDLC phases.\n\nEnjoy working in an…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-11-17T13:26:36+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8395428?gh_jid=8395428",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "ea474c211d0a3013",
+      "title": "OT Security Consultant and Cybersecurity Solution Architect",
+      "company": "Bosch Group",
+      "location": "bengaluru, IN",
+      "regions": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "MITRE ATT&CK",
+        "Penetration Testing",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "OT Network Mapping: Create visual OT network architecture diagrams, segment by segment, showing OT device local networks, OT system switches and OT device IP addresses. Identify segmentation gaps and undocumented connections.",
+        "Methodology, Reporting and Stakeholder Management: Define assessment methodology, tools, validation process and report review process.",
+        "Lead solution design and technical responses for RFPs, RFIs and proactive proposals across OT/ICS security, product security, AI security and penetration testing (PTEST).",
+        "Conduct discovery workshops with client CISOs, security and engineering teams to capture requirements, pain points and compliance drivers.",
+        "Architect end-to-end solutions covering assessments, managed services, secure product development and subscription-based commercial models; define scope, effort, staffing and delivery approach.",
+        "Deliver client presentations, demos and proof-of-concepts; anchor technical due-diligence and clarification rounds."
+      ],
+      "qualifications": [
+        "Demonstrated experience performing OT risk assessments (asset criticality, threat and vulnerability analysis, risk scoring and prioritized remediation).",
+        "Hands-on experience with OT discovery and security monitoring tools (for example Claroty, Nozomi Networks, Dragos, Tenable OT or Microsoft Defender for IoT), and with Wireshark and OT-safe use of…"
+      ],
+      "summary": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch…",
+      "description": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.\n\nRoles & Responsibilities :\n\n•          OT Asset Discovery and Validation: Discover OT assets, connected devices and communication protocols across all in-scope plants, including unmanaged assets. Apply a safe mix of passive and active discovery and data collection methods and validate every finding with plant personnel.\n\n•          Asset Classification and Data Acquisition: Classify every discovered asset in the client's data acquisition template by asset type, function, criticality (Critical, High, Medium, Low), owner (business owner, technical owner, support team, OEM) and location (plant, shop, line, zone, station). Capture technical details such as OEM, model, controller, firmware/software versions, IP, switch and VLAN details, protocols, end-of-life status and internet connectivity.\n\n•          OT Network Mapping: Create visual OT network architecture diagrams, segment by segment, showing OT device local networks, OT system switches and OT device IP addresses. Identify segmentation gaps and undocumented connections.\n\n•          OT Risk Assessment and IEC 62443 Alignment: Define and apply the OT risk scoring methodology and provide a written rationale for every asset's criticality rating. Assess findings against IEC 62443, including zones and conduits and security levels, and produce a risk register with prioritized, production-safe recommendations.\n\n•          Methodology, Reporting and Stakeholder Management: Define assessment methodology, tools, validation process and report review process.\n\n•      Lead solution design and technical responses for RFPs, RFIs and proactive proposals across OT/ICS security, product security, AI security and penetration testing (PTEST).\n\n•      Conduct discovery workshops with client CISOs, security and engineering teams to capture requirements, pain points and compliance drivers.\n\n•      Architect end-to-end solutions covering assessments, managed services, secure product development and subscription-based commercial models; define scope, effort, staffing and delivery approach.\n\n•      Deliver client presentations, demos and proof-of-concepts; anchor technical due-diligence and clarification rounds.\n\n•      Map solutions to regulatory and standards frameworks such as IEC 62443, CERT-In, NCSC CAF, EU CRA, EU AI Act, FDA / EU MDR and IEC 81001-5-1.\n\n•      Collaborate with delivery partner and product teams (including AI security and OT IDS partners) to build reusable offerings, accelerators and reference architectures.\n\n•      Support pricing and commercial construct decisions with effort estimates, risk assessment and assumptions.\n\n•      Contribute to GTM collateral, thought leadership and analyst / partner engagements.\n\n·  As Solution Architect you are supposed to work with Cybersecurity Presales Team on RFP , RFI , Proactive Cybersecurity Opp to solution it. Work with SMEs to capture Technical inputs and stich it for overall Solution story line in the proposal.\n\n·  You will partner with sales, presales and business development to understand client Cybersecurity challenges, shape winning solutions, and translate BGSW’s cybersecurity portfolio into compelling proposals for clients across India, UK, EU, Nordics, Middle East and North America.\n\n•       BTech in computer science, Electronics & Instrumentation, Cyber Security, Engineering, or a related field.\n\n•       Demonstrated experience performing OT risk assessments (asset criticality, threat and vulnerability analysis, risk scoring and prioritized remediation).\n\n•       Strong working knowledge of IEC 62443, coupled with the ability to translate a compliance requirement directly into a technical control such as a firewall rule or network segmentation design. Familiarity with NERC CIP, NIST SP 800-82 and MITRE ATT&CK for ICS is a plus.\n\n•       Hands-on experience with OT discovery and security monitoring tools (for example Claroty, Nozomi Networks, Dragos, Tenable OT or Microsoft Defender for IoT), and with Wireshark and OT-safe use of…",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-11-17T12:06:22.094000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162062348-ot-security-consultant-and-cybersecurity-solution-architect"
+    },
+    {
+      "id": "e0f55f330e8234da",
+      "title": "Sr. Staff Software Development Engineer (Backend Dev - C/Linux)",
+      "company": "Zscaler",
+      "location": "Bangalore, IND",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "responsibilities": [
+        "Own the technical direction and architectural roadmap for line-rate pattern matching, regular expression evaluators, custom dictionary compilers, exact data match (EDM), and indexed document matching (IDM)",
+        "Serve as the technical escalation authority for critical production issues—leading hands-on post-mortem core dump analysis, deep system profiling, and leak detection",
+        "You act like an owner with a bias for action, navigating seamlessly between high-level architectural strategy and hands-on execution.",
+        "You are a high-trust collaborator who embraces open feedback, communicates with candor and respect, and champions the collective success of the engineering team.",
+        "You are customer-obsessed, anchoring technical and design decisions in solving real-world challenges for both internal stakeholders and external users."
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\n&nbsp;\n\nRole\n\nWe are looking for a Senior Staff Software Development Engineer to join our team. This is a Hybrid role, reporting to the Senior Manager, Software Development Engineering in the Data Protection department.&nbsp;\n\nIn this position, you will serve as a premier technical leader, defining architectural direction, designing high-performance systems-level subsystems, and driving the engineering execution of our next-generation inspection capabilities.\n\nWhat you’ll do (Role Expectations)\n\nArchitect and implement high-performance DLP engines, dictionary compilers, and distributed incident processing pipelines, setting the benchmark for clean, highly optimized systems-level C code running in production proxy runtimes\n\nOwn the technical direction and architectural roadmap for line-rate pattern matching, regular expression evaluators, custom dictionary compilers, exact data match (EDM), and indexed document matching (IDM)\n\nHelp develop next-generation Data Loss Prevention (DLP) solutions utilizing Machine Learning (ML) models, collaborating with data science teams to successfully deploy and integrate models in high-throughput data paths while balancing inspection capabilities against strict network latency and resource constraints\n\nEstablish and enforce exacting architectural standards for multi-threaded C…",
+      "salary": "",
+      "source": "Zscaler Careers (Greenhouse)",
+      "publishedAt": "2026-11-17T09:31:05+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5287177007",
+      "regions": [
+        "India"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    }
+  ]
+}

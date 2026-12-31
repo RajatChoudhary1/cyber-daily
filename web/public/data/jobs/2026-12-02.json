@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-02",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 13,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 2,
+      "soc": 4,
+      "edr": 1,
+      "others": 6
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 2,
+      "Outside / Global": 11
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        4
+      ],
+      [
+        "Cybersecurity Engineer",
+        3
+      ],
+      [
+        "AI Security Engineer",
+        2
+      ],
+      [
+        "Vulnerability / Security Researcher",
+        2
+      ],
+      [
+        "Threat Intelligence Analyst",
+        1
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        4
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        4
+      ],
+      [
+        "DFIR",
+        3
+      ],
+      [
+        "AWS",
+        3
+      ],
+      [
+        "Azure",
+        3
+      ],
+      [
+        "Penetration Testing",
+        3
+      ],
+      [
+        "Kubernetes",
+        2
+      ],
+      [
+        "IAM / Zero Trust",
+        2
+      ],
+      [
+        "LLM / GenAI",
+        2
+      ],
+      [
+        "Python",
+        2
+      ],
+      [
+        "EDR/XDR",
+        2
+      ],
+      [
+        "AppSec",
+        2
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Cloudflare",
+        2
+      ],
+      [
+        "Bosch Group",
+        2
+      ],
+      [
+        "Zscaler",
+        1
+      ],
+      [
+        "Datadog",
+        1
+      ],
+      [
+        "Anthropic",
+        1
+      ],
+      [
+        "OpenAI",
+        1
+      ],
+      [
+        "Dragos",
+        1
+      ],
+      [
+        "Elastic",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic (Greenhouse)",
+      "Bosch Group (SmartRecruiters)",
+      "Cloudflare Careers (Greenhouse)",
+      "Crypto.com (Lever)",
+      "Datadog (Greenhouse)",
+      "Dragos (Greenhouse)",
+      "Elastic Careers (Greenhouse)",
+      "Huntress Careers (Greenhouse)",
+      "Okta Careers (Greenhouse)",
+      "OpenAI (Ashby)",
+      "Zscaler (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "47b682a78a3ab22e",
+      "title": "Principal Software Development Engineer",
+      "company": "Zscaler",
+      "location": "USA - Update Location",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "Kubernetes",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Define and execute the technical roadmap for core control plane services, ensuring tight alignment with business and engineering objectives",
+        "Architect, develop, and own scalable components of large-scale distributed systems with high availability and resilience",
+        "Leverage AI-powered tools and modern engineering practices to accelerate development velocity and solve complex systems challenges",
+        "Champion end-to-end observability (metrics, logs, traces, SLIs/SLOs) and partner with SRE, Support, and Customer Success to minimize incidents and maximize product quality",
+        "You thrive in ambiguity, comfortably building the path forward in a dynamic environment and viewing uncertainty as the raw material to construct meaningful systems.",
+        "You act like an owner, bringing a deep passion for the mission, a strong bias for action, and the ability to navigate seamlessly between high-level architectural strategy and hands-on execution."
+      ],
+      "qualifications": [
+        "You are a systems thinker and problem-solver, bringing deep expertise in distributed architecture and network engineering with a proven ability to evaluate trade-offs and execute under tight timelines.",
+        "15+ years of software engineering experience with deep hands-on programming proficiency in C and Go",
+        "Expertise in core networking protocols and services including DNS, HTTP, TCP/IP, and SSL/TLS",
+        "Deep understanding of Kubernetes and container infrastructure, paired with proven experience designing high-throughput, low-latency, and horizontally scalable distributed systems",
+        "Hands-on familiarity with modern observability platforms (e.g., Prometheus, Grafana) and debugging complex, large-scale distributed environments"
+      ],
+      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Principal Software Development Engineer (C and Go) to join our Zero Trust Exchange Engineering team.This is a hybrid role (minimum 3 days a week in Santa Clara, CA office), &nbsp; reporting directly to the Senior Director of Engineering-Zero Trust Exchange. In this role, you will drive the architectural vision and technical direction for multiple mission-critical control plane services underpinning the Zscaler Internet Access (ZIA) platform, shaping next-generation cloud security at global scale.\n\nWhat you'll do (Role Expectations)\n\nDefine and execute the technical roadmap for core control plane services, ensuring tight alignment with business and engineering objectives\n\nArchitect, develop, and own scalable components of large-scale distributed systems with high availability and resilience\n\nLeverage AI-powered tools and modern engineering practices to accelerate development velocity and solve complex systems challenges\n\nChampion end-to-end observability (metrics, logs, traces, SLIs/SLOs) and partner with SRE, Support, and Customer Success to minimize incidents and maximize product quality\n\nWho You Are (Success Profile)\n\nYou thrive in ambiguity, comfortably building the path forward in a dynamic environment and viewing uncertainty as the raw material to construct meaningful systems.\n\nYou act like an owner, bringing a deep passion for the mission, a strong bias for action, and the ability to navigate seamlessly between high-level architectural strategy and hands-on execution.\n\nYou are a systems thinker and problem-solver, bringing deep expertise in distributed architecture and network engineering with a proven ability to evaluate trade-offs and execute under tight timelines.\n\nYou think at scale, designing resilient solutions and robust processes built to last and support a fast-growing, mission-critical global organization.\n\nYou are customer-obsessed, developing deep empathy for enterprise customer needs and anchoring your technical and architectural decisions in solving real-world challenges.\n\nWhat We're Looking for (Minimum Qualifications)\n\nFoundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain, including experience with agentic AI systems and orchestration workflows\n\n15+ years of software engineering experience with deep hands-on programming proficiency in C and Go\n\nExpertise in core networking protocols and services including DNS, HTTP, TCP/IP, and SSL/TLS\n\nDeep understanding of Kubernetes and container infrastructure, paired with proven experience designing high-throughput, low-latency, and horizontally scalable distributed systems\n\nHands-on familiarity with modern observability platforms (e.g., Prometheus, Grafana) and debugging complex, large-scale distributed environments\n\nWhat Will Make You Stand Out (Preferred Qualifications)\n\nProven ability to leverage AI technologies and workflows to drive measurable operational efficiency, including applying AI-native methodologies to the SDLC (e.g., RAG, vector stores, model evaluation, and cost/performance trade-offs)\n\nHands-on experience with design patterns and frameworks for building distributed control planes, state management, fault tolerance, and RBAC\n\nExperience with high-performance serialization and RPC frameworks such as gRPC and Protocol Buffers\n\n#LI-RV1&nbsp…",
+      "salary": "",
+      "source": "Zscaler (Greenhouse)",
+      "publishedAt": "2026-12-02T23:18:05+00:00",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298023007"
+    },
+    {
+      "id": "1501903dc5e4b1b9",
+      "title": "Group Product Manager - Code Security",
+      "company": "Datadog",
+      "location": "New York, New York, USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Run and grow multiple Code Security products to meet revenue and business targets with the goal of building a multi-hundred million dollar annual business.",
+        "Lead and own product strategy and roadmap for accountable security products, fully aligned to revenue and business goals and with compelling differentiation and customer value.",
+        "Ensure predictable roadmap execution across direct and partner teams to achieve product and business outcomes required to meet the revenue and business goals.",
+        "Analyze and develop pricing and packaging strategies to maximize revenue through attaching deep understanding of market dynamics and other strategic leverage points.",
+        "Drive GTM strategy with GTM partner teams to achieve revenue and business goals",
+        "Fulfill the role as the product-leader representative across accountable product lines with analyst, press and customer communities"
+      ],
+      "qualifications": [
+        "An experienced leader in Product Management with demonstrated business growth and customer adoption success in the CNAPP , data and AI security markets.",
+        "A seasoned team leader with experience directly managing product management teams and mentoring talent into sustained high performers.",
+        "Highly customer-centric and a convincing champion of the needs of the customer to deliver a compelling, high value and high quality customer experience across all phases of the customer lifecycle",
+        "Demonstrated technical knowledge to be able to discuss technical concepts with customers and engineering counterparts"
+      ],
+      "summary": "About Datadog: We're on a mission to build the best platform in the world to defend the enterprise from code-to-cloud-to-runtime. Used by thousands of companies globally, Datadog security products uniquely leverage Datadog’s unified security and observability platform so Security, DevOps and SRE can collaborate…",
+      "description": "About Datadog:\n\nWe're on a mission to build the best platform in the world to defend the enterprise from code-to-cloud-to-runtime. Used by thousands of companies globally, Datadog security products uniquely leverage Datadog’s unified security and observability platform so Security, DevOps and SRE can collaborate rapidly and seamlessly to deliver better detection, prioritization and remediation. Our product and engineering culture values pragmatism, honesty, and simplicity to solve hard problems the right way.\n\nAt Datadog, we place value in our office culture - the relationships and collaboration it builds, and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.\n\nThe Opportunity:\n\nIn this competitive market, the Group Product Manager for Code Security will play a mission-critical role in providing product and strategy leadership to grow Datadog’s market share through differentiation, innovation and compelling customer value.\n\nThis leader will lead a talented and growing team of product managers and work with world class engineers to build and grow multiple Code Security products that play an essential role for our customers’ code security programs, and growing Datadog into a security industry leader.\n\nYou Will:&nbsp;\n\nRun and grow multiple Code Security products to meet revenue and business targets with the goal of building a multi-hundred million dollar annual business.\n\nLead and own product strategy and roadmap for accountable security products, fully aligned to revenue and business goals and with compelling differentiation and customer value.\n\nEnsure predictable roadmap execution across direct and partner teams to achieve product and business outcomes required to meet the revenue and business goals.\n\nAnalyze and develop pricing and packaging strategies to maximize revenue through attaching deep understanding of market dynamics and other strategic leverage points.\n\nDrive GTM strategy with GTM partner teams to achieve revenue and business goals\n\nFulfill the role as the product-leader representative across accountable product lines with analyst, press and customer communities\n\nManage and grow individual contributor (IC) Product Managers, ensuring they are motivated, delivering high quality work and finding high fulfillment.\n\nModel and contribute to a culture of learning and collaboration across product management and the broader organization\n\nRaise the bar of PM leadership through leadership in strategy development, roadmap planning and execution, GTM and overall product-leader responsibilities.\n\nYou Are:\n\nAn experienced leader in Product Management with demonstrated business growth and customer adoption success in the CNAPP , data and AI security markets.\n\nA seasoned team leader with experience directly managing product management teams and mentoring talent into sustained high performers.&nbsp;\n\nPassionate about GTM and have demonstrated success in developing GTM programs and achieving GTM targets with counterparts in sales, sales engineering, channels, marketing and customer success.&nbsp;\n\nExcellent at cross-functional alignment and ensuring all partner organizations are fully aligned and committed to delivering what is needed to achieve roadmap and business goals.\n\nHighly skilled in pricing and packaging strategies to maximize revenue potential and strategic advantage.\n\nHighly customer-centric and a convincing champion of the needs of the customer to deliver a compelling, high value and high quality customer experience across all phases of the customer lifecycle\n\nDemonstrated technical knowledge to be able to discuss technical concepts with customers and engineering counterparts\n\nA compelling presenter with excellent verbal and written communication skills with a proven track record of presenting and defending your ideas to executive, technical and non-technical audiences, as well as external audiences including industry analysts.\n\nHighly data-driven with an advanced analytical aptitude that can draw critical insights through synthesizing market, competitive, usage, pipeline and other data sources.\n\nDatadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply.\n\nWhy You Should Apply:&nbsp;\n\nGenerous and competitive global and US benefits\n\nNew hire stock…",
+      "salary": "",
+      "source": "Datadog (Greenhouse)",
+      "publishedAt": "2026-12-02T21:50:41+00:00",
+      "url": "https://careers.datadoghq.com/detail/8314006/?gh_jid=8314006"
+    },
+    {
+      "id": "be30e0efe334c2f9",
+      "title": "Senior Director, Security Engineering (PSIRT)",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "workMode": "Hybrid",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "DFIR"
+      ],
+      "responsibilities": [
+        "Set the PSIRT strategic roadmap, own execution against it, and lead the program across all Cloudflare product lines, including its operating model, escalation protocols, and incident response playbooks.",
+        "Act as senior incident lead on critical and high-profile product vulnerabilities, including zero-days and industry-wide issues, and make decisive calls under pressure.",
+        "Own the full vulnerability-handling lifecycle: triage, severity assessment, remediation coordination, coordinated disclosure, CVE assignment, and security advisory publication.",
+        "Run coordinated disclosure with researchers and industry partners, own Cloudflare's CVE Numbering Authority (CNA) processes, and manage the bug bounty program.",
+        "Track and report KPIs to security and executive leadership, and lead post-incident reviews that feed lessons back into the Secure Development Lifecycle."
+      ],
+      "summary": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and…",
+      "description": "About Us\n\nAt Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n\nAt Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n\nAvailable Locations: Austin, TX; San Francisco, CA; New York City\n\nAbout the role\n\nCloudflare's PSIRT owns the company's response when a vulnerability in our products or platform is reported, discovered, or actively exploited. As Senior Director, Security Engineering (PSIRT), you will set the strategic direction for this program, lead a team of security engineers and analysts, and build the automation that lets Cloudflare respond faster than attackers can move.\n\nThis role spans product security incident response, SDLC governance, and software supply chain integrity. You will be accountable for the full vulnerability-handling lifecycle from intake through coordinated disclosure, for cross-functional alignment across engineering, product, legal, and cloud infrastructure, and for the technical depth to understand how Cloudflare's products are…",
+      "salary": "",
+      "source": "Cloudflare Careers (Greenhouse)",
+      "publishedAt": "2026-12-02T20:54:29+00:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8386814?gh_jid=8386814",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "21c45a2b32574c8f",
+      "title": "EHS Lead, Hardware Research Labs",
+      "company": "Anthropic",
+      "location": "San Francisco, CA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Vulnerability / Security Researcher",
+      "roleGuide": "Discovers zero-day or complex software flaws, analyzes patch diffs, and publishes advisories or detection guidance.",
+      "skills": [
+        "Go"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Have held EHS design and readiness responsibility for lab or shop build-outs, and can define requirements, review designs, and verify systems at commissioning",
+        "Have written lab safety standards or requirements that researchers and contractors worked under, and can build a program from the ground up and run it autonomously",
+        "Are comfortable being the technical safety expert in the room — scoping the safety requirements for new and unfamiliar equipment and experiments, making clear calls, and pushing back when something isn't safe",
+        "Have selected and managed specialized EHS vendors and consultants",
+        "Are able to motivate and persuade researchers, engineers, and cross-functional partners to engage with safety programs, not just comply with them",
+        "Write clear, useful SOPs, checklists, playbooks, and program documents, and can create engaging training and presentations"
+      ],
+      "qualifications": [
+        "Have 10–12+ years of EHS experience, with significant time owning safety in research, R&D, automation, hardware prototyping, advanced manufacturing, or comparable technical environments",
+        "Bring deep, hands-on expertise in machine and equipment safety, electrical safety and lockout/tagout, and hazardous materials management, with working knowledge of chemical safety",
+        "Have hands-on experience with software tools for incident reporting, risk assessment, chemical and equipment inventory, learning management, and related functions",
+        "A Bachelor's or advanced degree in occupational health and safety, industrial hygiene, engineering, or a related scientific or technical field",
+        "Certifications such as CSP, CIH, CHMM, CMSE (Certified Machinery Safety Expert), or comparable recognized credentials"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAnthropic is hiring an EHS Lead: Hardware Research Labs to own Environment, Health and Safety for our hardware research laboratory environments. As our research increasingly depends on specialized physical spaces — automation and engineering labs, prototyping and maker spaces, machine shops, and other technical lab settings as they come online — we need the person who will set the standards these labs run on, hold the design and readiness gates for the spaces we build, and keep the research moving safely as the footprint grows.\n\nThis is a senior, technical, program-ownership role. You'll be the resident expert on lab and equipment safety at Anthropic: setting the standards, assessing the risks that are specific to research equipment and experiments that don't come with a manual, and translating a fast-evolving research agenda into safety programs that protect our people without slowing the research. The lab footprint, used by a growing, blended employee and contractor population, is expanding quickly. The lab EHS standards you build here are intended to become the Anthropic-wide reference.\n\nYou'll own this program end to end from day one, with the decision rights to match: EHS sign-off at lab design and readiness gates, ownership of the hardware lab safety standards, and the vendor budget and shared contracting authority for the specialist support you'll rely on. As the footprint grows you may build and lead a team. You won't be doing this alone: you'll partner closely with the Global Head of EHS, work day to day with our researchers and engineers, the research program team, Facilities, Real Estate, Workplace, Security, and Legal, and have peers on the broader Global Safety and Intelligence Services team to collaborate with.\n\nKey responsibilities\n\nYou'll build, own, and continuously improve the EHS programs for our hardware research labs. That means the full technical core of lab and equipment safety — machine safety, electrical safety and control of hazardous energy, lithium-ion battery handling, additive manufacturing and machine-shop operations, lasers, compressed gases, hot work, and hazardous materials and waste management, including the chemical work that supports this research — designed for the specific hazards of research work rather than adapted from a generic office program. As new types of labs come online, you'll scope what safe operation requires and put the right program in place before the work starts.\n\nYou'll own the risk assessment approach for lab spaces and carry it through — conducting job hazard analyses and equipment risk assessments for hardware prototypes, CNC and shop equipment, 3D printers, test rigs, and new experimental setups, then following through on the controls those assessments call for and the authorization, checklists, and training that keep them in place. You'll investigate lab incidents, near misses, and exposures, get to root cause, and close the loop with corrective actions that stick. You'll own the regulatory picture for these environments — federal OSHA and Cal/OSHA Title 8 requirements for machine guarding, hazardous energy, electrical, hazard communication, and hazardous materials, along with the fire code, CUPA, and environmental requirements that come with them — and the recordkeeping and reporting that go with it.\n\nYou'll hold the EHS design and readiness gates for the lab spaces we build and occupy: defining EHS requirements at basis of design, reviewing design development, verifying safety systems at commissioning, and signing off before first operation. You'll lead the EHS workstream on lab design, construction, and commissioning, including the environmental assessment and remediation work involved in preparing sites for lab use, and you'll partner with Facilities, Real Estate, and project teams to make sure what gets built matches how it needs to operate. Where contractors and vendors work in or on our lab spaces, you'll make sure they meet our safety standards.\n\nYou'll be the technical safety partner researchers and engineers actually want in the room — reviewing new experiments, equipment, and lab fit-outs…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-02T20:08:04+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497865008"
+    },
+    {
+      "id": "ab47728b62b47c37",
+      "title": "Corporate Security Program Manager, Office Technology & Design and Construction",
+      "company": "OpenAI",
+      "location": "San Francisco, New York City, Seattle",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Threat Intelligence Analyst",
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance.",
+      "skills": [
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the program-management and reporting framework for Corporate Security’s Office Technology and Design & Construction workflows across the global office portfolio.",
+        "Establish standardized trackers, workflows, operating cadences, and dashboards covering budgets, purchasing, design reviews, construction milestones, commissioning, open issues, and project closeout.",
+        "Build and maintain a reliable view of project, maintenance, and vendor status using approved tools.",
+        "Define data standards, ownership, update expectations, and quality controls so reporting remains timely, accurate, and decision-useful.",
+        "Coordinate preventive maintenance, service requests, vendor dispatch, escalation, and issue follow-through across deployed office security systems.",
+        "Manage the administrative lifecycle for purchases, warranty claims, repairs, replacement equipment, shipping, inventory, and related logistics."
+      ],
+      "qualifications": [
+        "10+ years of program management, technical operations, construction program support, facilities technology, or a related field.",
+        "Experience supporting physical security technology, office technology, construction, or other building systems.",
+        "Experience with access control, video management, intrusion detection, intercom, visitor-management, or monitoring platforms.",
+        "Experience building reporting systems, operational workflows, dashboards, and governance mechanisms that teams consistently use.",
+        "Experience coordinating maintenance programs, service operations, purchasing, vendor performance, or equipment logistics."
+      ],
+      "summary": "About the Team Corporate Security protects OpenAI’s people, workplaces, operations, technology, and physical assets. The Office Technology and Design & Construction teams design, deploy, and maintain the physical security systems that support OpenAI’s growing global office portfolio. About the Role We are seeking an…",
+      "description": "About the Team\n\nCorporate Security protects OpenAI’s people, workplaces, operations, technology, and physical assets. The Office Technology and Design & Construction teams design, deploy, and maintain the physical security systems that support OpenAI’s growing global office portfolio.\n\nAbout the Role\n\nWe are seeking an experienced program manager to build and operate the program management infrastructure supporting Corporate Security Office Technology and Corporate Security Design & Construction.\n\nYou will help Office Technology and Design & Construction scale project reporting, service support, and vendor management across our global office portfolio. You will own the workflows, trackers, and dashboards that give teams one reliable view of budgets, purchasing, design milestones, construction progress, maintenance needs, and vendor performance. Your efforts will help leadership prioritize work, understand risks, and make informed spending decisions while freeing technical specialists to focus on project delivery and system reliability.\n\nYou will coordinate preventive maintenance, service requests, vendor dispatch, purchasing, warranty claims, and equipment logistics, tracking issues through resolution and escalating decisions to the appropriate owners. You will work closely with project managers, engineers, integrators, Procurement, Finance, Network Engineering, and regional teams to keep information accurate and accessible, clarify who owns what, and close gaps in handoffs and follow-through.\n\nThis role is suited to someone who can bring structure to fast-moving, ambiguous work and stay close enough to day-to-day operations to build processes that teams can and do use.\n\nIn this role, you will:\n\nOwn the program-management and reporting framework for Corporate Security’s Office Technology and Design & Construction workflows across the global office portfolio.\n\nEstablish standardized trackers, workflows, operating cadences, and dashboards covering budgets, purchasing, design reviews, construction milestones, commissioning, open issues, and project closeout.\n\nBuild and maintain a reliable view of project, maintenance, and vendor status using approved tools.\n\nDefine data standards, ownership, update expectations, and quality controls so reporting remains timely, accurate, and decision-useful.\n\nCoordinate preventive maintenance, service requests, vendor dispatch, escalation, and issue follow-through across deployed office security systems.\n\nManage the administrative lifecycle for purchases, warranty claims, repairs, replacement equipment, shipping, inventory, and related logistics.\n\nTrack vendor responsiveness, service levels, recurring failures, unresolved items, and corrective actions; identify trends and recommend improvements.\n\nPartner with Procurement and Finance to maintain visibility into purchase status, commitments, forecasts, invoices, and material budget variances.\n\nIdentify stalled work, unclear ownership, competing priorities, and delivery risks, then drive resolution or escalate with clear options and tradeoffs.\n\nDevelop measurable program indicators for project health, maintenance performance, service resolution, vendor performance, and data quality.\n\nContinuously improve workflows through automation, standardization, and thoughtful use of approved AI tools.\n\nProvide team leads a reliable view of overdue milestones, committed spend, and recurring vendor issues, with a named owner and next action for each material exception.\n\nProduce concise reporting that enables team leads to prioritize work, allocate resources, and make informed spending decisions.\n\nYou might thrive in this role if you have:\n\n10+ years of program management, technical operations, construction program support, facilities technology, or a related field.\n\nExperience supporting physical security technology, office technology, construction, or other building systems.\n\nExperience with access control, video management, intrusion detection, intercom, visitor-management, or monitoring platforms.\n\nDemonstrated ownership of complex, cross-functional programs spanning multiple projects, sites, vendors, or regions.\n\nExperience building reporting systems, operational workflows, dashboards, and governance mechanisms that teams consistently use.\n\nStrong judgment and the ability to independently resolve ambiguous execution issues while recognizing appropriate decision and escalation boundaries.\n\nExperience coordinating maintenance programs, service…",
+      "salary": "$216K – $240K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-12-02T20:06:49.225000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d"
+    },
+    {
+      "id": "dc1edd036596a18b",
+      "title": "Threat Operations Senior Manager",
+      "company": "Dragos",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "SIEM",
+        "EDR/XDR",
+        "MITRE ATT&CK",
+        "DFIR",
+        "AWS",
+        "Azure"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead, coach, and grow a team of detection engineers and analysts.",
+        "Own detection engineering end to end: hypothesis, content development, testing, tuning, and retirement. Treat detections as code with the review and version control that implies.",
+        "Stand up and run a structured hunt program with repeatable methodology, documented outcomes, and a clear path from hunt finding to durable detection.",
+        "Extend coverage across both the corporate environment and the production platform: cloud workloads, customer-facing infrastructure, identity, and the CI/CD path into production.",
+        "Own incident response for the function, from triage through containment and eradication to the postmortem that actually changes something.",
+        "Partner with Dragos Intelligence team to translate adversary tradecraft into coverage, and measure that coverage honestly against frameworks like MITRE ATT&CK."
+      ],
+      "qualifications": [
+        "7+ years in security operations, detection engineering, threat hunting, or incident response, including 2+ years leading a team.",
+        "Real cloud detection experience (AWS/Azure/GCP), including identity, workload, and control-plane telemetry.",
+        "Experience defending critical infrastructure, OT, or ICS environments, preferred.",
+        "Experience securing a multi-tenant SaaS platform or customer-facing production environment, preferred."
+      ],
+      "summary": "About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those…",
+      "description": "About the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately  at risk.  We are the global leader in  xOT  cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand  what is  at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place.\n\nAbout the Role :\n\nWe are seeking an experienced Threat Operations Senior Manager (Security Operations) to join our internal Information Security team. This role leads the team that detects and responds to threats across the Dragos ecosystem. You will be hands-on with the team devising detection strategies, hunting across our environments, and coordinating incident response activities. You will bring a strong combination of threat intelligence and detection engineering experience with a bias toward building capabilities.\n\nResponsibilities :\n\nLead, coach, and grow a team of detection engineers and analysts.\n\nOwn detection engineering end to end: hypothesis, content development, testing, tuning, and retirement. Treat detections as code with the review and version control that implies.\n\nStand up and run a structured hunt program with repeatable methodology, documented outcomes, and a clear path from hunt finding to durable detection.\n\nExtend coverage across both the corporate environment and the production platform: cloud workloads, customer-facing infrastructure, identity, and the CI/CD path into production.\n\nOwn incident response for the function, from triage through containment and eradication to the postmortem that actually changes something.\n\nPartner with Dragos Intelligence team to translate adversary tradecraft into coverage, and measure that coverage honestly against frameworks like MITRE ATT&CK.\n\nPartner with Platform Engineering and Product Security to improve telemetry, instrumentation, and detectability of the product itself.\n\nDefine and report the metrics that matter and be candid about the gaps.\n\nMature the operational foundation: runbooks, on-call, escalation paths, tabletop exercises, and detection-as-code tooling.\n\nQualifications :\n\n7+ years in security operations, detection engineering, threat hunting, or incident response, including 2+ years leading a team.\n\nBuilt or substantially rebuilt a detection and hunt program, not just operated one someone else designed.\n\nDeep hands-on skill with modern SIEM/data platforms, EDR, and detection-as-code workflows. You can write and review the content yourself.\n\nStrong command of adversary tradecraft and the ability to work from intelligence to coverage.\n\nReal cloud detection experience (AWS/Azure/GCP), including identity, workload, and control-plane telemetry.\n\nScripting and automation ability (Python or equivalent) applied to detection, enrichment, and response.\n\nLed incidents under pressure and communicated clearly to executives while doing it.\n\nA track record of developing engineers and analysts into stronger ones.\n\nExperience defending critical infrastructure, OT, or ICS environments, preferred.\n\nExperience securing a multi-tenant SaaS platform or customer-facing production environment, preferred.\n\nDetection work in environments with regulatory obligations (FedRAMP, NERC CIP, SOC 2) preferred.\n\nCompensation :\n\nSalary:  $195,000\n\nCompetitive Equity Package\n\nComprehensive Benefits Plan\n\n#LI-MM1 #LI-REMOTE\n\nDragos is an Equal Opportunity Employer and considers applicants for employment without regard to race, color, religion, sex, orientation, national origin, age, disability, genetics, or any other basis forbidden under federal, state, or local laws. All new hires must pass a background check as a condition of employment.",
+      "salary": "",
+      "source": "Dragos (Greenhouse)",
+      "publishedAt": "2026-12-02T19:18:40+00:00",
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5481751008"
+    },
+    {
+      "id": "5def8687df1eb14c",
+      "title": "Senior Manager, Vulnerability Management",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "workMode": "Hybrid",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Vulnerability / Security Researcher",
+      "skills": [
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "responsibilities": [
+        "Lead a team of security engineers and analysts, track KPIs, and report program effectiveness to leadership.",
+        "Operate and mature the vulnerability management program across infrastructure, networks, containers, cloud, and endpoints, and manage scanning tool selection and integration into CI/CD pipelines.",
+        "Own and mature the application security program across the full SDLC, with enough depth in how code is built and shipped to give developers specific, actionable remediation guidance rather than generic security advice.",
+        "Define and enforce secure coding standards, conduct security architecture reviews of new features and codebases, and perform threat modeling with development teams.",
+        "Oversee SAST, DAST, SCA, and secrets detection tooling integrated into the development pipeline, and continuously improve coverage and signal quality to reduce developer friction."
+      ],
+      "summary": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and…",
+      "description": "About Us\n\nAt Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.\n\nAt Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.\n\nAvailable Locations:  Austin, TX\n\nAbout the role\n\nWe are looking for a Senior Manager of Vulnerability Management to operate and mature our security program. This role owns the day-to-day execution of vulnerability management and application security across our entire technology stack, drives cross-functional remediation, and builds AI-powered automation that scales the team's impact.\n\nWhat You'll Do\n\nVulnerability Management\n\nLead a team of security engineers and analysts, track KPIs, and report program effectiveness to leadership.\n\nOperate and mature the vulnerability management program across infrastructure, networks, containers, cloud, and endpoints, and manage scanning tool selection and integration into CI/CD pipelines.\n\nPrioritize and track findings from scans, penetration tests, and bug bounties, drive timely remediation across…",
+      "salary": "",
+      "source": "Cloudflare Careers (Greenhouse)",
+      "publishedAt": "2026-12-02T18:19:00+00:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8434655?gh_jid=8434655",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Discovers zero-day or complex software flaws, analyzes patch diffs, and publishes advisories or detection guidance."
+    },
+    {
+      "id": "abb8e7e29d45b9af",
+      "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
+      "company": "Elastic",
+      "location": "Israel",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "skills": [],
+      "responsibilities": [
+        "Developing the foundational security models for intricate features.",
+        "Optimizing security performance at scale in distributed systems environments.",
+        "Applying cryptographic solutions to address genuine customer use cases.",
+        "Ensuring robust data isolation within shared infrastructure supporting disparate customers.",
+        "Monitoring and applying the latest advancements and best practices in security. This includes authentication, identity management, cryptography, and data access management."
+      ],
+      "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the…",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nWe are seeking a Principal Software Developer to join the Elasticsearch Security team. In this role, you will lead the architecture and design of Elasticsearch's main features. These features include authentication, authorization, and tenant isolation.\n\nYou will work with engineering and product leaders at Elastic. Your goal is to provide high-performance security at all levels. This includes ensuring that our distributed data store has top-quality security at scale.\n\nWhat You Will Be Doing\n\nOwning core security initiatives from architecture to production, focusing on the delivery of new critical features. Leading the technical design, plan, and execution for major security components inside the Elasticsearch core engine.\n\nDeveloping the foundational security models for intricate features.\n\nOptimizing security performance at scale in distributed systems environments.\n\nApplying cryptographic solutions to address genuine customer use cases.\n\nEnsuring robust data isolation within shared infrastructure supporting disparate customers.\n\nMonitoring and applying the latest advancements and best practices in security. This includes authentication, identity management, cryptography, and data access management.\n\nCollaborating with peers across the company to embed security into new customer features from the outset.\n\nDrive vulnerability management efforts by collaborating closely with the InfoSec team to proactively identify, assess, and remediate security risks.\n\nLeverage AI-driven tools to automate vulnerability triage, prioritization, and preliminary investigation, streamlining security workflows and reducing manual intervention.\n\nMentoring and coaching other engineers, fostering a culture of technical excellence and…",
+      "salary": "",
+      "source": "Elastic Careers (Greenhouse)",
+      "publishedAt": "2026-12-02T18:00:28+00:00",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8438486&gh_jid=8438486",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+    },
+    {
+      "id": "82f0611be1623413",
+      "title": "Staff Technical Program Manager, Security",
+      "company": "Okta",
+      "location": "San Francisco, CA, United States",
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Partner with the PSIRT Director to set PSIRT's operating model, multi-year roadmap, priorities and success metrics",
+        "Drive every incident from intake to closure: triage, severity decisions, remediation owners, hotfix timelines, CVE and advisory publication, and post-incident review",
+        "Lead the charge on Critical and high-profile vulnerabilities from initial alert through resolution—maintaining a clear timeline, decision log, and named owners during fast-moving, high-pressure events",
+        "Align Engineering (Okta and Auth0), Cyber Defense, Identity Defense, Legal, Federal, Customer Trust and Security Communications, and hold teams to remediation SLAs",
+        "Own the PSIRT tracker, dashboards and KPIs (time to acknowledge, time to resolve, SLA attainment, advisory timeliness) and deliver executive updates in proportion to risk"
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nSecurity Transformation Office | Full-Time | US West Coast (Bellevue, WA / San Francisco, CA)\n\nSecure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nGet to Know Okta\n\nOkta is The World's Identity Company. We free everyone to safely use any technology, anywhere, on any device or app. Our Workforce and Customer Identity Clouds enable secure yet flexible access, authentication, and automation that transforms how people move through the digital world, putting Identity at the heart of business security and growth.\n\nAt Okta, we celebrate a variety of perspectives and experiences. We are not looking for someone who checks every single box, we're looking for lifelong learners and people who can make us better with their unique experiences.\n\nThe Security Transformation Office\n\nThe Security Transformation Office (STO) sets the standard for Security program management and is the first line of defense for Security needs across every Okta organization. We take programs from early strategy through governance and execution and into the business rhythm, represent Security in Okta's strategic priorities, and drive the maturity of our internal Security operations. The Staff TPM in this role is dedicated to our Product Security Incident Response Team (PSIRT). Within Product Security, PSIRT owns Okta's response when a security vulnerability in our products is reported, exploited, or puts customers at…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-12-02T16:46:44+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8431497?gh_jid=8431497",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "4debfe270a80ae59",
+      "title": "Senior Manager, Governance, Risk & Compliance",
+      "company": "Huntress",
+      "location": "United States of America",
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "Rust/C++",
+        "ISO 27001 / SOC 2"
+      ],
+      "responsibilities": [
+        "Lead and grow the GRC team: hire, hold regular 1:1s, keep a development plan for each analyst, and coach them toward their next level.",
+        "Set the GRC strategy, roadmap, and budget, and report the metrics leadership reviews each month, such as audit status, open risks, and questionnaire turnaround.",
+        "Own the SOC 2 Type II program and lead Huntress's first ISO 27001 certification, from scoping and control design through the auditor's final report.",
+        "Run customer security assurance with Sales: security questionnaires, RFPs, the public trust center, and security calls with partners and prospects.",
+        "Track deals lost or stalled over compliance gaps, and use that data to decide which certifications come next and to make the case for headcount and tooling."
+      ],
+      "summary": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA…",
+      "description": "What We Do:\n\nCybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact.\n\nFounded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection.\n\nHuntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other.\n\nReports to: CISO\n\nLocation: Remote US\n\nCompensation Range: $194,000 to $215,000 base plus bonus and equity\n\nWhat You’ll Do:\n\nAs the Senior GRC Manager on our Enterprise Security & Technology team, you'll build and lead the function that proves Huntress is as secure as we say we are. Our partners and prospects trust us with access to their environments, and before they sign, they want evidence: our SOC 2 report, the trust center, security questionnaires, contract terms, and calls where a prospect's security team asks hard questions. In this role, compliance work shows up directly in whether deals close.\n\nYou'll lead a small team of GRC analysts across US and European time zones and own the function's strategy, roadmap, budget, and hiring. Huntress keeps entering new regions, adding frameworks like ISO 27001, and shipping AI features with their own contract obligations, so the requirements change often. Much of the job is spotting what we'll need next, making the case for it with data, and building it before Sales or a customer has to ask. You'll work with Sales, Legal, Engineering, senior leaders, and control owners who have day jobs of their own, and the program you build should make the secure path the easy one for them.\n\nResponsibilities:\n\nLead and grow the…",
+      "salary": "",
+      "source": "Huntress Careers (Greenhouse)",
+      "publishedAt": "2026-12-02T16:45:59+00:00",
+      "url": "https://job-boards.greenhouse.io/huntress/jobs/8219501003",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "ee2c1620583d4f42",
+      "title": "Cybersecurity Manager (f/m)",
+      "company": "Bosch Group",
+      "location": "Warszawa, Województwo mazowieckie, PL",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Penetration Testing",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "CISSP",
+        "CISA"
+      ],
+      "responsibilities": [
+        "Creation and maintenance of the product specific cybersecurity concept and documentation;",
+        "Creation and maintenance of Threat Analysis and Risk Assessments (TARA);",
+        "Coordination of mandatory Penetration Tests.",
+        "Communicating cybersecurity requirements and concepts to project teams, ensuring instructions are clearly understood and correctly implemented;",
+        "Development of technical solutions according to business requirements;",
+        "Identifying technical risks according to relevant regulations and business factors. Consultating on mitigation strategies on a risk basis;"
+      ],
+      "qualifications": [
+        "Promoting Culture : foster an innovative mindset in cybersecurity community by encouraging people to explore emerging technologies, share knowledge, and challenge existing methods in favor of more robust solutions.",
+        "Bachelor’s Degree / formal education in Information Systems or related field in Computer Science and / or Cybersecurity (M.Sc. preferred);",
+        "5+ years experience within the area of cybersecurity engineering;",
+        "2 years experience with threat modelling, risk analysis, IT software development, or IT infrastructure;",
+        "Cloud development/configuration experience (eg. Azure, AWS, …);"
+      ],
+      "summary": "At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people's lives. Our promise to our associates is rock-solid: we grow together, we enjoy our work, and we inspire each other. Join in and feel the difference. Main responsibilities: Fulfilling…",
+      "description": "At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people's lives. Our promise to our associates is rock-solid: we grow together, we enjoy our work, and we inspire each other. Join in and feel the difference.\n\nMain responsibilities:\n\nFulfilling Cybersecurity Manager role in projects:\n\nSupporting and strategic guidance to the IT Product Owner in the implementation of cybersecurity requirements, handling of cybersecurity incidents and events and related vulnerability management;\n\nCreation and maintenance of the product specific cybersecurity concept and documentation;\n\nCreation and maintenance of Threat Analysis and Risk Assessments (TARA);\n\nCoordination of mandatory Penetration Tests.\n\nConsulting (guidance and strategic recommendations, assessing cybersecurity frameworks, identifying vulnerabilities, and designing tailored cybersecurity solutions), enabling a successful and legally compliant IT Product lifecycle;\n\nCommunicating cybersecurity requirements and concepts to project teams, ensuring instructions are clearly understood and correctly implemented;\n\nDevelopment of technical solutions according to business requirements;\n\nIdentifying technical risks according to relevant regulations and business factors. Consultating on mitigation strategies on a risk basis;\n\nConducting cybersecurity audits of products based on internal and external cybersecurity standards and frameworks.\n\nInnovation:\n\nGenerating Ideas: identifying gaps in current cybersecurity processes and proposing new, more efficient methods and tools to enhance protection within their scope of responsibility;\n\nImplementing Solutions : instrumental in piloting and implementing these new solutions, testing modern cybersecurity techniques and procedures on active projects to validate their effectiveness;\n\nDriving Improvement: responsible for continuously improving IT Product cybersecurity practices, by adapting and introducing innovative, agile cybersecurity methodologies to their teams and projects. Driving \"security-by-design\" principles. Proactively participating in working groups on technological advances with the goal of minimizing regulatory efforts and leveraging effectiveness as well as efficiency;\n\nPromoting Culture : foster an innovative mindset in cybersecurity community by encouraging people to explore emerging technologies, share knowledge, and challenge existing methods in favor of more robust solutions.\n\nEducational Background:\n\nBachelor’s Degree / formal education in Information Systems or related field in Computer Science and / or Cybersecurity (M.Sc. preferred);\n\nExcellent proficiency in English is required.\n\nProfessional Competence:\n\nSenior understanding of customer and market requirements, industry trends, methodologies, standards, and processes pertinent to Cybersecurity;\n\n5+ years experience within the area of cybersecurity engineering;\n\n2 years experience with threat modelling, risk analysis, IT software development, or IT infrastructure;\n\nCloud development/configuration experience (eg. Azure, AWS, …);\n\n2+ years experience in IT Project Management (agile project experience is a plus);\n\nPreferred cybersecurity architect / IT system architect working experience;\n\nFamiliar with international cybersecurity compliance rules or laws (e.g. NIST, GDPR, NIS-2, EU AI Act);\n\nCertificates in industry standards (eg. CISSP, CISA, DPO, ISO, SAFe, ISFC) highly beneficial.\n\nInterpersonal and Entrepreneurial Competence:\n\nProven soft skills including high resilience, self-reflection, empathy, exceptional communication, and conflict management abilities;\n\nGrowth Mindset: Emphasizes a proactive approach to development and embracing challenges;\n\nAnalytical, resilient and reliable team player;\n\nExperience in working with global teams (onsite/offshore model).\n\nBosch’s culture of innovation and digital transformation offers you a fantastic platform to grow your skills and enhance your network. We are dedicated to building a warm, open, transparent, and inclusive work environment for all.\n\nWork LikeABosch:\n\nEmployment Contract\n\nCompetitive salary + annual bonus\n\nHybrid work with flexible working hours\n\nReferral Bonus Program\n\nCopyright costs for IT employees\n\nGrow LikeABosch:\n\nComplex environment of working, professional support and possibility to share knowledge and best practices\n\nOngoing development opportunities in a multinational environment\n\nBroad access to professional trainings (incl…",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-02T12:44:21.147000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164787179-cybersecurity-manager-f-m-"
+    },
+    {
+      "id": "9993c95406a6a96e",
+      "title": "AI Cybersecurity Manager (f/m)",
+      "company": "Bosch Group",
+      "location": "Warszawa, Województwo mazowieckie, PL",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "EDR/XDR",
+        "LLM / GenAI",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Creation and maintenance of the product specific cybersecurity concept and documentation;",
+        "Creation and maintenance of Threat Analysis and Risk Assessments (TARA);",
+        "Coordination of mandatory Penetration Tests;",
+        "Communicating cybersecurity requirements and concepts to project teams, ensuring instructions are clearly understood and correctly implemented;",
+        "Development of technical solutions according to business requirements;",
+        "Risk management: Identification of technical risks according to relevant regulations and business factors. Consultation on mitigation strategies on a risk basis;"
+      ],
+      "qualifications": [
+        "Promoting Culture : foster an innovative mindset in cybersecurity community by encouraging people to explore emerging technologies, share knowledge, and challenge existing methods in favor of more robust solutions.",
+        "Bachelor’s or Master’s degree (preferred) in Computer Science, Cybersecurity, Data Science, or equivalent practical experience;",
+        "7+ years in Cybersecurity / Information Security, with 3+ years directly focused on AI/ML Cybersecurity or emerging technology risk;",
+        "MLSecOps / DevSecOps: Experience embedding automated cybersecurity scans, secret management, software supply chain cybersecurity (SLSA, SBOM for models and datasets), and container/Kubernetes cybersecurity into CI/CD/CT pipelines;",
+        "ML/AI Lifecycle Understanding: Working knowledge of the end-to-end ML lifecycle (data collection, preprocessing, training, validation, quantization, model serving, and continuous monitoring);"
+      ],
+      "summary": "At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people's lives. Our promise to our associates is rock-solid: we grow together, we enjoy our work, and we inspire each other. Join in and feel the difference. Main responsibilities: Fulfilling…",
+      "description": "At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people's lives. Our promise to our associates is rock-solid: we grow together, we enjoy our work, and we inspire each other. Join in and feel the difference.\n\nMain responsibilities:\n\nFulfilling Cybersecurity Manager role in projects. Securing artificial intelligence systems, machine learning pipelines, and generative AI platforms. Supporting product development/deployment activities with cybersecurity risk analysis and state-of-the-art solution recommendations;\n\nSupporting and strategic guidance to the IT Product Owner in the implementation of cybersecurity requirements, handling of cybersecurity incidents and events and related vulnerability management;\n\nCreation and maintenance of the product specific cybersecurity concept and documentation;\n\nCreation and maintenance of Threat Analysis and Risk Assessments (TARA);\n\nCoordination of mandatory Penetration Tests;\n\nConsulting (guidance and strategic recommendations, assessing cybersecurity frameworks, identifying vulnerabilities, and designing tailored cybersecurity solutions), enabling a successful and legally compliant IT Product lifecycle;\n\nCommunicating cybersecurity requirements and concepts to project teams, ensuring instructions are clearly understood and correctly implemented;\n\nDevelopment of technical solutions according to business requirements;\n\nRisk management: Identification of technical risks according to relevant regulations and business factors. Consultation on mitigation strategies on a risk basis;\n\nConducting cybersecurity audits of products based on internal and external cybersecurity standards and frameworks.\n\nInnovation\n\nGenerating Ideas: identifying gaps in current cybersecurity processes and proposing new, more efficient methods and tools to enhance protection within their scope of responsibility;\n\nImplementing Solutions : instrumental in piloting and implementing these new solutions, testing modern cybersecurity techniques and procedures on active projects to validate their effectiveness;\n\nDriving Improvement: responsible for continuously improving IT Product cybersecurity practices, by adapting and introducing innovative, agile cybersecurity methodologies to their teams and projects. Driving \"security-by-design\" principles. Proactively participating in working groups on technological advances with the goal of minimizing regulatory efforts and leveraging effectiveness as well as efficiency;\n\nPromoting Culture : foster an innovative mindset in cybersecurity community by encouraging people to explore emerging technologies, share knowledge, and challenge existing methods in favor of more robust solutions.\n\nEducational Background:\n\nBachelor’s or Master’s degree (preferred) in Computer Science, Cybersecurity, Data Science, or equivalent practical experience;\n\nExcellent proficiency in English is required.\n\nProfessional Competence:\n\n7+ years in Cybersecurity / Information Security, with 3+ years directly focused on AI/ML Cybersecurity or emerging technology risk;\n\nAbility to design defense-in-depth architectures for AI systems, secure retrieval-augmented generation (RAG) pipelines, agentic workflows, vector databases, and API integrations;\n\nPractical expertise mitigating vulnerabilities specific to Large Language Models (LLMs) and foundation models, including prompt injection, jailbreaking, data poisoning, model evasion, and insecure output handling (OWASP Top 10 for LLMs);\n\nexperience with threat modelling, risk analysis, IT software development, or IT infrastructure. Proficiency in adapting traditional threat modeling methodologies (STRIDE, PASTA) to AI architectures, ML pipelines, and data training flows;\n\nMLSecOps / DevSecOps: Experience embedding automated cybersecurity scans, secret management, software supply chain cybersecurity (SLSA, SBOM for models and datasets), and container/Kubernetes cybersecurity into CI/CD/CT pipelines;\n\nML/AI Lifecycle Understanding: Working knowledge of the end-to-end ML lifecycle (data collection, preprocessing, training, validation, quantization, model serving, and continuous monitoring);\n\nTechnical Fluency: Ability to review architecture diagrams, scripts, and configurations involving frameworks and platforms such as PyTorch, Hugging Face, LangChain, LlamaIndex, and major cloud AI services (AWS Bedrock/SageMaker, Azure OpenAI, Google Cloud Vertex AI);\n\nCross-Disciplinary Translation: Ability to…",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-02T12:43:10.515000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164786929-ai-cybersecurity-manager-f-m-"
+    },
+    {
+      "id": "91ef1bcf71c8e446",
+      "title": "Security IT Support Engineer",
+      "company": "Crypto.com",
+      "location": "Seoul",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "Security+"
+      ],
+      "responsibilities": [
+        "IT support: Be the first line of support for the organisation. Resolve issues, hit SLAs, and keep things moving.",
+        "Endpoint management: Own the full lifecycle of our devices — laptops, desktops, mobiles, and virtual desktops. Deployment, configuration, troubleshooting, all of it.",
+        "Patch management: Keep endpoints, workstations, cloud servers, and VDI environments up to date. Track what needs patching, get it done, and report on it.",
+        "Vulnerability management: Run regular vulnerability scans across our environment. Understand what the results mean, prioritise by risk, and drive remediation to closure.",
+        "Access & identity: Manage user accounts and access rights. Enforce least privilege. Make provisioning and deprovisioning slick and secure.",
+        "Asset management: Know what we have, where it is, and who has it. Keep the inventory accurate."
+      ],
+      "qualifications": [
+        "2+ years in an IT support or IT operations role",
+        "Basic level of networking experience (e.g., understanding TCP/IP, DNS, DHCP, VLANs, VPNs, and troubleshooting basic Wi-Fi or connectivity issues)",
+        "Experience with identity and access management, MDM, and endpoint security tools",
+        "IT or security certifications (CompTIA Security+, ITIL, PMP, Scrum)",
+        "Experience with physical office IT setup — networking gear, workstations, cabling"
+      ],
+      "summary": "At Crypto.com , our dedication to user security is led by our highly experienced Security Team. Comprising an international roster of seasoned cybersecurity experts, our team leads the company's Security, Privacy, and Security Compliance endeavors. The team includes holders of international patents for technologies…",
+      "description": "At Crypto.com , our dedication to user security is led by our highly experienced Security Team. Comprising an international roster of seasoned cybersecurity experts, our team leads the company's Security, Privacy, and Security Compliance endeavors.\n\nThe team includes holders of international patents for technologies integrated in our security architecture. Under the stewardship of a distinguished CISO recognized by the Forbes Technology Council and among the Global Top 100 CISOs, our team has consistently championed industry standards, acquiring certifications like ISO27001, ISO27701, ISO22301, PCI:DSS 3.2.1 (Level 1), NIST Tier 4, and SOC 2 Type II, in addition to the MPI License from Singapore MAS. Our Chief Information Security Officer reports directly to the CEO, underscoring the prioritization of security in our organization's hierarchy.\n\nOur Security Team not only places great emphasis on credentials and expertise but also deeply values hands-on experience, rapid cognition, and dynamic learning. The challenges in the world of crypto are ever-evolving, and as such, our team prides itself on quick adaptability and robust teamwork, ensuring that we stay ahead of potential threats and always safeguard our user base.\n\nWe're looking for someone who knows IT support inside out and takes security seriously. You'll keep the environment running day to day — endpoints, access, patching, support — while also owning vulnerability management across our devices, servers, and virtual desktops.\n\nAI is part of how we work now. That means you'll also help us make sure the AI tools our teams are adopting are being used safely. You don't need to be a researcher. You just need to understand the risks and be willing to engage with them.\n\nResponsibilities\n\nIT support: Be the first line of support for the organisation. Resolve issues, hit SLAs, and keep things moving.\n\nEndpoint management: Own the full lifecycle of our devices — laptops, desktops, mobiles, and virtual desktops. Deployment, configuration, troubleshooting, all of it.\n\nPatch management: Keep endpoints, workstations, cloud servers, and VDI environments up to date. Track what needs patching, get it done, and report on it.\n\nVulnerability management: Run regular vulnerability scans across our environment. Understand what the results mean, prioritise by risk, and drive remediation to closure.\n\nAccess & identity: Manage user accounts and access rights. Enforce least privilege. Make provisioning and deprovisioning slick and secure.\n\nAsset management: Know what we have, where it is, and who has it. Keep the inventory accurate.\n\nOnboarding & offboarding: Set people up properly when they join and make sure access is cleanly revoked when they leave.\n\nRequirements\n\n2+ years in an IT support or IT operations role\n\nBasic level of networking experience (e.g., understanding TCP/IP, DNS, DHCP, VLANs, VPNs, and troubleshooting basic Wi-Fi or connectivity issues)\n\nExperience with identity and access management, MDM, and endpoint security tools\n\nSome exposure to patch management — even if it’s mostly been laptops, that’s fine. We care that you understand the concept and are willing to grow into the broader scope.\n\nYou’ve come across vulnerability scanning before and have a basic idea of what the results mean.\n\nYou understand what AI tools are doing when people use them at work, and you can think about the security angle.\n\nSkilled at translating complex technical concepts into clear, accessible language for non-technical stakeholders.\n\nHighly self-directed professional who anticipates needs and ensures project momentum without requiring external follow-up.\n\nNice-to-Haves\n\nIT or security certifications (CompTIA Security+, ITIL, PMP, Scrum)\n\nExperience with physical office IT setup — networking gear, workstations, cabling\n\nBasic scripting ability (Python, Bash, PowerShell) to automate the repetitive stuff\n\nWorked in a fast-paced or high-security environment before\n\nWhat We Offer\n\nA role where security and IT are genuinely treated as the same thing — not separate teams with separate priorities. You'll work directly with a senior team that's been doing this at scale for years, and you'll have real ownership from day one.\n\nThe AI side of this role is still being shaped. If you're someone who wants to help define how that works rather than follow someone else's playbook, this is a good place to be.\n\n#LI-CY2\n\nLife @  Crypto.com\n\nEmpowered to think big. Try new opportunities while working with a…",
+      "salary": "",
+      "source": "Crypto.com (Lever)",
+      "publishedAt": "2026-12-02T01:52:10.907000+00:00",
+      "url": "https://jobs.lever.co/crypto/da43da6a-87ba-453a-8b36-74962bfc37db"
+    }
+  ]
+}

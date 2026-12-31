@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-11",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 1,
+    "criticalCount": 0,
+    "cveCount": 0,
+    "topCves": [],
+    "topTags": [
+      [
+        "ransomware",
+        1
+      ]
+    ],
+    "sources": [
+      "Krebs on Security"
+    ],
+    "highlights": [
+      {
+        "title": "Who Runs the Ransomware Group Qilin?",
+        "source": "Krebs on Security",
+        "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin",
+        "severity": "high"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "d329703bdbf516bf",
+      "title": "Who Runs the Ransomware Group Qilin?",
+      "source": "Krebs on Security",
+      "category": "investigations",
+      "publishedAt": "2026-11-11T18:06:01+00:00",
+      "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin",
+      "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living…",
+      "cves": [],
+      "tags": [
+        "ransomware"
+      ],
+      "severity": "high"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 2,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 1,
+      "soc": 0,
+      "edr": 1,
+      "others": 0
+    },
+    "countsByRegion": {
+      "India": 1,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 2
+    },
+    "topRoles": [
+      [
+        "AI Security Engineer",
+        1
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        2
+      ],
+      [
+        "Go",
+        1
+      ],
+      [
+        "AI Red Teaming",
+        1
+      ],
+      [
+        "Linux / Kernel",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Genpact",
+        1
+      ],
+      [
+        "Anthropic",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic (Greenhouse)",
+      "Himalayas"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "a0bea73949a7b01f",
+      "title": "Sr. Architect, Cybersecurity 3",
+      "company": "Genpact",
+      "location": "India",
+      "regions": [
+        "India",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Clients increasingly buy integrated cybersecurity programs and consolidate providers rather than buying point services domain by domain.",
+        "Large RFPs span identity, cloud, data, application, network and AI security, and need a single accountable technical lead and a consistent commercial model.",
+        "Credible delivery models, WBS and LOE estimates are decisive in competitive bids and in protecting margin after handoff.",
+        "Lead client discovery across the full security landscape, and translate business risk, regulatory obligations and current-state findings into an integrated target-state architecture and phased roadmap.",
+        "Design end-to-end cybersecurity solutions that combine domain offerings, ensuring the domain designs fit together and avoid gaps, overlaps and conflicting assumptions.",
+        "Build technical and commercial estimates, including delivery models, WBS and LOE, staffing profiles, assumptions, risks and pricing inputs, for advisory, implementation and managed services."
+      ],
+      "qualifications": [
+        "Work with technology alliance partners on joint solutions, co-selling and certifications.",
+        "Relevant years of experience in cybersecurity consulting, solution architecture or security delivery, including client-facing pre-sales or consulting roles at a systems integrator, consultancy or MSSP.",
+        "Breadth across multiple cybersecurity domains, such as identity, threat and vulnerability, cloud, data, application and network security, with deep hands-on expertise in at least one.",
+        "Proven experience leading multi-domain pursuits and responses to large RFIs and RFPs, including coordinating contributions from several SMEs.",
+        "Experience preparing delivery handoffs and working with delivery leaders so solutions are delivered as sold."
+      ],
+      "summary": "Sr. Architect, Cybersecurity Ready to turn bold ideas into real-world impact? At Genpact , we don’t just adapt to change, we lead it. AI and digital innovation are transforming the way businesses work, and we’re at the forefront of it. Genpact ’s AI Gigafactory, our industry-first accelerator, exemplifies how we…",
+      "description": "Sr. Architect, Cybersecurity\n\nReady to turn bold ideas into real-world impact?\n\nAt Genpact , we don’t just adapt to change, we lead it. AI and digital innovation are transforming the way businesses work, and we’re at the forefront of it. Genpact ’s AI Gigafactory, our industry-first accelerator, exemplifies how we scale advanced technology solutions to help global enterprises work smarter, grow faster, and transform at scale. Whether tackling complex challenges through large-scale models or agentic AI, our breakthrough solutions tackle companies’ most complex challenges.\n\nIf you thrive in a fast-moving, innovation-driven environment, love building and deploying cutting-edge AI solutions, and want to push the boundaries of what’s possible, this is your moment.\n\nGenpact (NYSE: G) is an agentic and advanced technology solutions company. We leverage process intelligence and artificial intelligence to deliver measurable outcomes. With a strong partner ecosystem and decades of client trust, we provide innovative solutions that transform how businesses run. Powered by a team with an active learning mindset and client centricity at its core, we deliver lasting value for the world’s leading enterprises.\n\nGet to know us at genpact.com and on LinkedIn, YouTube, X, and Facebook.\n\nJob Description\n\nSecurity Solution Architect (Pre-sales) – Cybersecurity Solutions Architect\n\nRole summary\n\nLead pre-sales across all cybersecurity domains on pursuits that span more than one practice. Run each pursuit end to end: client discovery, solution architecture, RFP/RFI response, technical and commercial estimation, delivery model, work breakdown structure (WBS), level of effort (LOE) and delivery handoff. Orchestrate the domain Security Solution Architects and subject matter experts (SMEs) across identity, threat and vulnerability, cloud, data, application, network, product and AI security, according to the needs of each pursuit. Work with Cybersecurity sales directors and practice and delivery leaders so the combined solution is coherent, priced correctly and deliverable as sold.\n\nWhy this role matters now\n\nClients increasingly buy integrated cybersecurity programs and consolidate providers rather than buying point services domain by domain.\n\nLarge RFPs span identity, cloud, data, application, network and AI security, and need a single accountable technical lead and a consistent commercial model.\n\nCredible delivery models, WBS and LOE estimates are decisive in competitive bids and in protecting margin after handoff.\n\nWhat you will do: integrated solutioning\n\nLead client discovery across the full security landscape, and translate business risk, regulatory obligations and current-state findings into an integrated target-state architecture and phased roadmap.\n\nDesign end-to-end cybersecurity solutions that combine domain offerings, ensuring the domain designs fit together and avoid gaps, overlaps and conflicting assumptions.\n\nBuild technical and commercial estimates, including delivery models, WBS and LOE, staffing profiles, assumptions, risks and pricing inputs, for advisory, implementation and managed services.\n\nDefine delivery models for multi-domain engagements (onshore, offshore, hybrid and managed services), including governance, service levels and transition approach.\n\nPrepare and run the delivery handoff, briefing delivery leaders on design, scope, assumptions and commitments so the solution is delivered as sold.\n\nWhat you will do: pre-sales leadership\n\nPartner with Cybersecurity sales directors and Genpact client partners from qualification through close, acting as technical lead on multi-domain pursuits.\n\nOrchestrate domain SMEs and Security Solution Architects based on pursuit requirements: assign scope, set the solution approach, review their contributions and consolidate them into one response.\n\nOwn the technical solution and response for RFIs and RFPs, including solution narrative, architecture diagrams, compliance matrices, assumptions, risks, estimates, pricing inputs and statements of work (SOWs).\n\nPresent and defend solutions in orals, executive briefings, demonstrations and proofs of concept.\n\nValidate deliverability with practice and delivery leaders so scope, staffing and commercial assumptions hold at handoff.\n\nBuild reusable assets with the practice: response libraries, reference architectures, estimation models, WBS and LOE templates and case studies.\n\nWork with technology alliance partners on joint solutions…",
+      "salary": "",
+      "source": "Himalayas",
+      "publishedAt": "2026-12-19T12:38:54+00:00",
+      "url": "https://himalayas.app/companies/genpact/jobs/sr-architect-cybersecurity-3?utm_source=api"
+    },
+    {
+      "id": "02c2976a3ef4dd99",
+      "title": "Staff+ Hypervisor Engineer, Security Labs",
+      "company": "Anthropic",
+      "location": "San Francisco, CA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "AI Red Teaming",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design and build core parts of the hypervisor, like CPU and memory virtualization, scheduling, IPC, and interfaces for Linux guests",
+        "Bring up new x86 and Arm platforms, from first boot to real workloads",
+        "Write drivers and secure passthrough for network, storage, and accelerator hardware",
+        "Get large ML workloads running at native speed",
+        "Build measured boot and attestation on hardware roots of trust",
+        "Keep the trusted computing base small, and check our security claims with formal verification and red teaming"
+      ],
+      "qualifications": [],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the Team\n\nFrontier AI is on track to be among the most consequential and sought-after technology in the world. The capability curve is steep, the adversaries who want these systems are extremely well-resourced, and the security bar this will eventually require is well beyond where the industry operates today. Incremental hardening alone is not going to close that gap, so we need breakthroughs and a group of people to go find them.\n\nSecurity Labs runs a portfolio of high-risk, high-expected-value security projects to do that. This team is intentionally scrappy and ambitious. We take on work that seems impractical until someone optimistic and stubborn enough gives it an honest try.\n\nAbout the Role\n\nOne of those ambitious projects is a capability-based microhypervisor for protecting frontier model weights and other important assets. It's designed to prove what's running on a machine and constrain what it can do, while trusting as little code as possible. We keep the kernel tiny, run drivers and services as deprivileged programs, and extensively leverage formal methods on the critical parts.\n\nYou'd set technical direction for major parts of this system and own them from design through production. What we need most is low-level systems expertise; hypervisor experience is preferred but not required. Claude writes much of our code, so we want someone who can decide what to build, direct Claude to build it, and notice when the result is wrong or too complicated. You'd be responsible for understanding what ships and why it's secure.\n\nSome of the work is unglamorous like chasing firmware quirks or figuring out why someone's job got slower under the hypervisor and deploying targeted fixes. If you want a well-defined scope, or you want to write every line by hand, this probably isn't the right fit.\n\nKey responsibilities\n\nDesign and build core parts of the hypervisor, like CPU and memory virtualization, scheduling, IPC, and interfaces for Linux guests\n\nBring up new x86 and Arm platforms, from first boot to real workloads\n\nWrite drivers and secure passthrough for network, storage, and accelerator hardware\n\nGet large ML workloads running at native speed\n\nBuild measured boot and attestation on hardware roots of trust\n\nKeep the trusted computing base small, and check our security claims with formal verification and red teaming\n\nReview low-level designs and changes from both people and Claude\n\nMake the hypervisor easy for research and infrastructure teams to adopt, and debug it with them in production\n\nMinimum qualifications\n\nCare deeply about making AI go well and want to work on the security problems that determine whether it does\n\nHave designed and shipped major parts of a low-level system (e.g. an OS kernel, drivers, firmware, or a hypervisor)\n\nAre a strong systems programmer in Rust, C, or C++\n\nUnderstand x86 or Arm at the level of page tables, privilege modes, interrupts, memory ordering, and DMA\n\nCan reason from a threat model about what needs to be trusted and what doesn't\n\nAre autonomous and low ego, and can turn a vague problem into a design and ship it\n\nPreferred qualifications\n\nWorked on hypervisor or VMM internals (e.g. KVM, Xen, Hyper-V, Firecracker), especially paravirtualization\n\nContributed to microkernels or capability-based systems (e.g. seL4, Genode, Fuchsia)\n\nWritten bare-metal Rust\n\nBrought up new hardware or tuned high-performance I/O (e.g. PCIe, IOMMUs, RDMA, GPUs)\n\nWorked with TPMs, measured boot, or confidential computing\n\nFormally verified systems code (e.g. with Verus, Lean, or Rocq)\n\nFound or fixed VM escapes, kernel vulnerabilities, or side channels\n\nUsed AI agents heavily for systems work\n\nBuilt things under your own direction, like a company or an open-source project other people depend on\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n\n$405,000 — $485,000 USD\n\nLogistics\n\nMinimum education: Bachelor’s degree or an equivalent…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-19T01:09:20+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008"
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 7,
+    "remoteCount": 3,
+    "countsByTrack": {
+      "ai-security": 2,
+      "soc": 3,
+      "edr": 1,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 5,
+      "Outside / Global": 3
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        2
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        1
+      ],
+      [
+        "Cybersecurity Engineer",
+        1
+      ],
+      [
+        "Incident Response / DFIR Specialist",
+        1
+      ],
+      [
+        "AI Security Engineer",
+        1
+      ],
+      [
+        "AI Red Teamer / Safety Researcher",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Go",
+        4
+      ],
+      [
+        "Rust/C++",
+        4
+      ],
+      [
+        "DFIR",
+        4
+      ],
+      [
+        "LLM / GenAI",
+        4
+      ],
+      [
+        "Python",
+        3
+      ],
+      [
+        "Terraform",
+        3
+      ],
+      [
+        "SIEM",
+        2
+      ],
+      [
+        "MITRE ATT&CK",
+        2
+      ],
+      [
+        "Malware Analysis",
+        2
+      ],
+      [
+        "AWS",
+        2
+      ],
+      [
+        "AppSec",
+        2
+      ],
+      [
+        "EDR/XDR",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Getground",
+        1
+      ],
+      [
+        "Yoummday",
+        1
+      ],
+      [
+        "Anchorage Digital",
+        1
+      ],
+      [
+        "airbnb",
+        1
+      ],
+      [
+        "Airtm",
+        1
+      ],
+      [
+        "GitLab",
+        1
+      ],
+      [
+        "Pivotal",
+        1
+      ]
+    ],
+    "sources": [
+      "Arbeitnow EU",
+      "Arbeitnow UK",
+      "Jobicy"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "487b98b8a41b2e92",
+      "title": "Security Engineer",
+      "company": "Getground",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [
+        "soc"
+      ],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "SIEM",
+        "EDR/XDR",
+        "MITRE ATT&CK",
+        "DFIR",
+        "Malware Analysis",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Automate response. Build playbooks that contain common threats as soon as an alert fires. Lead incident response when things go wrong, and make sure we learn from it.",
+        "Work across the business. Partner with our site reliability engineer and product engineers on secure infrastructure and design, and with Compliance on our obligations. Assess vendors and run training people actually remember.",
+        "A habit of staying current. You follow how attackers are using AI and other new techniques. You turn what you learn into concrete defences, not headlines.",
+        "Cloud security depth. You understand cloud infrastructure, identity and networking well enough to harden them, ideally on GCP.",
+        "An automation-first mindset. You’d rather automate a control or a response than do it by hand, and you use AI tools to multiply your output.",
+        "Judgement about risk. You can separate a real threat from a theoretical one, prioritise accordingly and explain the trade-off to people who aren’t specialists."
+      ],
+      "qualifications": [
+        "Hands-on detection and response experience. You’ve run a SIEM, built detection rules and owned alerting in production. You know what a bad log looks like.",
+        "Endpoint and identity experience. You’ve run EDR, anti-malware and identity tooling across a company’s devices and SaaS estate.",
+        "Experience in fintech, financial services or another FCA-regulated environment.",
+        "Experience implementing controls for security certifications such as ISO 27001.",
+        "Experience with SOAR tooling and infrastructure as code, such as Terraform."
+      ],
+      "summary": "Who we are At GetGround, our mission is to make property investment safer, faster and more accessible for everyone. We’ve built an all-in-one property investment platform that supports investors from opportunity analysis and company formation through to financing, accounting and portfolio management. By bringing…",
+      "description": "Who we are\n\nAt GetGround, our mission is to make property investment safer, faster and more accessible for everyone.\n\nWe’ve built an all-in-one property investment platform that supports investors from opportunity analysis and company formation through to financing, accounting and portfolio management. By bringing software, data and specialist services into one experience, we make property investing simpler, clearer and more cost-effective.\n\nMore than 30,000 investors across 70 countries trust us with their identity documents, company records, bank details and the financial picture of their portfolios. Several of our products are regulated by the FCA, and we’re now serving institutional clients and expanding into new markets.\n\nOur security needs to grow faster than we do. We’re looking for someone to own it.\n\nThe opportunity\n\nYou’ll be GetGround’s first dedicated security engineer. This is a hands-on role with broad ownership. You’ll decide how we prevent, detect and respond to threats across our cloud, devices, identity and SaaS estate, and then build it.\n\nThe scope goes beyond configuring tools. You’ll run our SIEM and own our alerts, keep us ahead of a threat landscape that AI is changing fast, and make sure leadership knows where we stand and what we need.\n\nYou’ll work closely with our site reliability engineer, product engineers, our Compliance team and our Data Protection Officer. Over time, you’ll be able to shape how security works across GetGround, including the standards, processes and future hires we need.\n\nWhat you’ll do\n\nOwn our security posture. You’ll be the person accountable for security at GetGround. Assess where we are today and define a roadmap that balances security with what the business needs. Be pragmatic: understand our stage, what risk we can accept for now and what has to be fixed today. Keep leadership informed about our risks, what you need and how we’ll address them.\n\nStay ahead of threats. The threat landscape is moving faster than ever, and AI is driving much of that change. AI-generated phishing, deepfake social engineering, prompt injection and data leaking through AI tools are all part of it. Track what’s emerging, judge what matters to a regulated fintech and act before it reaches us.\n\nRun our SIEM and own our alerts. Make sure logs from GCP, identity, endpoints, SaaS tools and our own platform reach the SIEM and stay there. Write detection rules, map coverage against MITRE ATT&CK, tune out the noise and make sure nothing important goes unnoticed.\n\nAutomate response. Build playbooks that contain common threats as soon as an alert fires. Lead incident response when things go wrong, and make sure we learn from it.\n\nProtect the data we hold. Know where sensitive data lives, who can access it and when it moves. Secure every channel it passes through: devices through endpoint detection and response (EDR) and anti-malware monitoring and protection, email and cloud storage through data loss prevention, and our platform and tools through access controls. Make the secure path the easy path for everyone at GetGround.\n\nWork across the business. Partner with our site reliability engineer and product engineers on secure infrastructure and design, and with Compliance on our obligations. Assess vendors and run training people actually remember.\n\nSet our policies and back them with working controls. Build and keep updating our security policies, best practices and information security management system (ISMS). Implement and automate the technical controls behind our security certifications and frameworks, such as ISO 27001, so that passing an audit reflects how we really operate.\n\nWhat you bring\n\nHands-on detection and response experience. You’ve run a SIEM, built detection rules and owned alerting in production. You know what a bad log looks like.\n\nA habit of staying current. You follow how attackers are using AI and other new techniques. You turn what you learn into concrete defences, not headlines.\n\nCloud security depth. You understand cloud infrastructure, identity and networking well enough to harden them, ideally on GCP.\n\nEndpoint and identity experience. You’ve run EDR, anti-malware and identity tooling across a company’s devices and SaaS estate.\n\nAn automation-first mindset. You’d rather automate a control or a response than do it by hand, and you use AI tools to multiply your output.\n\nJudgement about risk. You can separate a real threat from a theoretical one, prioritise accordingly and…",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-31T06:40:19+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/getground/security-engineer-london-478057"
+    },
+    {
+      "id": "b4b5aa054f1029d3",
+      "title": "(Senior) Cloud Security Engineer – Azure (m/w/d)",
+      "company": "Yoummday",
+      "location": "Munich",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr",
+        "ai-security"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "SIEM",
+        "MS Sentinel",
+        "DFIR",
+        "LLM / GenAI",
+        "Azure",
+        "Terraform"
+      ],
+      "certifications": [
+        "CISSP",
+        "Security+",
+        "CCSP",
+        "AZ-500"
+      ],
+      "responsibilities": [
+        "Hands-On Mindset: You do not just design security controls -you implement and operate them in practice. When you identify a problem, you do not wait for a ticket; you take ownership and develop a solution.",
+        "Your workplace: A modern, dog-friendly office in Munich or Berlin and a flexible hybrid working model. Plus up to 2 weeks of workation per year within the EU, subject to legal and tax requirements.",
+        "Your opportunity: Ownership of our Azure security architecture and guardrails with the trust and freedom to improve how things work. Your expertise directly shapes decisions in a profitable company."
+      ],
+      "qualifications": [
+        "Infrastructure & Automation: You can confidently read, write, and further develop security-related Terraform code. Experience with Python, Django, PowerShell, or AI-assisted development is a plus.",
+        "Identity & Detection: You have practical experience with Entra ID, RBAC, and PIM, as well as solid knowledge of network security, SIEM, and detection engineering.",
+        "Offensive Security & Vulnerability Management: Ideally, you have experience with traditional or AI-assisted penetration testing and with tools such as Tenable or Microsoft Defender Vulnerability Management.",
+        "Collaboration & Communication: You share knowledge and responsibility and work closely with the team on areas of joint ownership. You communicate confidently and professionally in English. German is a plus, but not a requirement.",
+        "Our culture: Experienced colleagues, short decision paths and a culture that rewards initiative over hierarchy."
+      ],
+      "summary": "Your Mission Do you want to do more than just write security concepts - and put your decisions into practice directly? Do you see cloud security not as a compliance checklist, but as the combination of threat modeling, Infrastructure as Code, and genuine hands-on engineering? Then we are looking for you to join our…",
+      "description": "Your Mission\n\nDo you want to do more than just write security concepts - and put your decisions into practice directly? Do you see cloud security not as a compliance checklist, but as the combination of threat modeling, Infrastructure as Code, and genuine hands-on engineering? Then we are looking for you to join our CISO team as a (Senior) Cloud Security Engineer – Azure (m/w/d) in a hybrid working model in Munich or Berlin .\n\nYou will join a three-person team where responsibility is genuinely shared: no ticket queues and no “that’s not my area.” We plan together, cover for one another, and usually implement and operate the security controls we design ourselves. This means you will see the impact of your work immediately - not at some point in the distant future.\n\nYour Responsibilities\n\nSecurity Architecture & Cloud Guardrails: You will take technical ownership of the security architecture and controls across our Azure environment - from Defender for Cloud and Microsoft Sentinel to Log Analytics. You will build and maintain the corresponding guardrails directly in Terraform.\n\nDetection Engineering: You will develop and continuously improve our detections in close collaboration with our Security Analyst, who is responsible for day-to-day SIEM monitoring and triage. You will work as a well-coordinated team rather than in separate silos.\n\nVulnerability Management: You will further develop our vulnerability management and monitoring across a hybrid environment. This includes our growing cloud landscape as well as the existing on-premises stack for as long as the migration is ongoing.\n\nSecurity Beyond the Cloud: You will contribute your expertise beyond cloud security, including identity, endpoint security, application security, incident response, and AI. Using your security engineering skills, you will, for example, develop tooling for AI-assisted penetration testing within our team and translate it into practical, scalable processes.\n\nAI-Assisted Engineering: You will use tools such as Claude Code to build and maintain internal security tools and automations. At the same time, you will help us identify AI-specific risks early—from the secure use of AI coding assistants to prompt injection.\n\nYour Skillset\n\nAzure Security & Certifications: You have at least five years of experience in security engineering and several years of hands-on experience implementing Azure security. You hold an AZ-500 certification or have equivalent practical expertise. SC-100, CISSP, CCSP, or Security+ certifications are a plus.\n\nInfrastructure & Automation: You can confidently read, write, and further develop security-related Terraform code. Experience with Python, Django, PowerShell, or AI-assisted development is a plus.\n\nIdentity & Detection: You have practical experience with Entra ID, RBAC, and PIM, as well as solid knowledge of network security, SIEM, and detection engineering.\n\nOffensive Security & Vulnerability Management: Ideally, you have experience with traditional or AI-assisted penetration testing and with tools such as Tenable or Microsoft Defender Vulnerability Management.\n\nHands-On Mindset: You do not just design security controls -you implement and operate them in practice. When you identify a problem, you do not wait for a ticket; you take ownership and develop a solution.\n\nCollaboration & Communication: You share knowledge and responsibility and work closely with the team on areas of joint ownership. You communicate confidently and professionally in English. German is a plus, but not a requirement.\n\nExperience with an ongoing cloud migration and AI/LLM security is welcome, but not essential. What matters to us is what you can genuinely do - substance beats buzzword bingo.\n\nWhat we offer\n\nYour benefits: 30 vacation days, a monthly lunch allowance (€69), a Givve card topped up monthly (€50) or a subsidized Wellpass membership, Corporate Benefits discounts, JobRad leasing, company pension and VL contributions, and regular team and company events.\n\nYour workplace: A modern, dog-friendly office in Munich or Berlin and a flexible hybrid working model. Plus up to 2 weeks of workation per year within the EU, subject to legal and tax requirements.\n\nOur culture: Experienced colleagues, short decision paths and a culture that rewards initiative over hierarchy.\n\nYour opportunity: Ownership of our Azure security architecture and guardrails with the trust and freedom to improve how things work. Your expertise directly shapes decisions in…",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2026-12-31T06:40:16+00:00",
+      "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-cloud-security-engineer-azure-munich-44437"
+    },
+    {
+      "id": "5d023e6bdc772064",
+      "title": "Member of Technical Staff, Security Engineering - Cryptography",
+      "company": "Anchorage Digital",
+      "location": "USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Develop and implement high-quality, secure code for cryptographic controls and guardrails throughout our infrastructure and products.",
+        "Review code throughout the technology stack and help engineering teams build secure controls into their services.",
+        "Foster an efficient testing culture while reducing technical debt and unnecessary processes.",
+        "Build robust, resilient components that are easily integrated by other teams to ensure asset and data security.",
+        "Develop and maintain threat models for cryptosystem guarantees, both internal and external. Monitor technical debt and proactively identify areas for improvement.",
+        "Lead or substantially contribute to medium and large Security Team initiatives with minimal oversight. Coordinate team members across engineering boundaries and drive projects from inception to completion."
+      ],
+      "qualifications": [
+        "Share knowledge broadly across the team while preventing single points of failure.",
+        "Have experience with the configuration and use of HSMs for secure key generation, storage, and management, and understand their role in protecting sensitive cryptographic operations.",
+        "Prioritize security, end-user experience, and business value over “cool tech.”"
+      ],
+      "summary": "At Anchorage Digital , we are building the world’s most advanced digital asset platform for institutions to participate in crypto. Anchorage Digital is a crypto platform that enables institutions to participate in digital assets through custody, staking, trading, governance, settlement, and the industry's leading…",
+      "description": "At Anchorage Digital , we are building the world’s most advanced digital asset platform for institutions to participate in crypto.\n\nAnchorage Digital is a crypto platform that enables institutions to participate in digital assets through custody, staking, trading, governance, settlement, and the industry's leading security infrastructure. Home to Anchorage Digital Bank N.A., the first federally chartered crypto bank in the U.S., Anchorage Digital also serves institutions through Anchorage Digital Singapore, Porto by Anchorage Digital, and other offerings.\n\nThe company is funded by leading institutions including Andreessen Horowitz, GIC, Goldman Sachs, KKR, and Visa, with its Series D valuation over $3 billion. Founded in 2017 in San Francisco, California, Anchorage Digital has offices in New York, New York; Porto, Portugal; Singapore; and Sioux Falls, South Dakota. Learn more at anchorage.com, on X @Anchorage, and on LinkedIn.\n\nWith the evolving landscape of digital threats and an increasing volume of sophisticated attacks by malicious actors, we have a security policy mandating all new hires complete an in-person onboarding process - no exceptions . Security is our foundation and we prioritize physical identity verification and secure IT setup. While our security and IT logistics require physical presence to protect our infrastructure from sophisticated global threats, this move is equally about our Village culture. We believe that a laptop can be shipped, but our culture cannot.\n\nWe are looking for a hands-on, detail-oriented security engineer to join our team. This is a builder role. You will architect, implement, and maintain core infrastructure that underpins the security of Anchorage’s infrastructure and products. The ideal candidate is proficient in applied cryptography and is able to: think critically about threat models and attack vectors, collaborate closely with the rest of the engineering team to effectively communicate these threats and possible production-ready solutions, architect solutions, and carry out implementation and testing end-to-end. As part of this role, you may also interface with clients, partners, and external vendors with respect to security matters.\n\nWe have created the Factors of Growth & Impact to help Villagers better measure impact and articulate coaching, feedback, and the rich and rewarding learning that happens while exploring, developing, and mastering the capabilities and contributions within and outside of the Security Engineer role:\n\nTechnical Skills:\n\nDevelop and implement high-quality, secure code for cryptographic controls and guardrails throughout our infrastructure and products.\n\nReview code throughout the technology stack and help engineering teams build secure controls into their services.\n\nFoster an efficient testing culture while reducing technical debt and unnecessary processes.\n\nComplexity and Impact of Work:\n\nBuild robust, resilient components that are easily integrated by other teams to ensure asset and data security.\n\nDevelop and maintain threat models for cryptosystem guarantees, both internal and external. Monitor technical debt and proactively identify areas for improvement.\n\nLead or substantially contribute to medium and large Security Team initiatives with minimal oversight. Coordinate team members across engineering boundaries and drive projects from inception to completion.\n\nBreak complex projects into manageable tasks with accurate time and scope estimates. Present options clearly, analyze tradeoffs thoroughly, and provide well-reasoned priority recommendations.\n\nDeliver work that aligns with departmental objectives, subject to review upon completion. Take ownership of tactical business targets that affect team performance.\n\nOrganizational Knowledge:\n\nUnderstand and help implement the company's strategy by participating in planning and defining the Security Team's strategic goals in alignment with Anchorage Digital's overall objectives.\n\nStay alert to emerging company objectives and industry trends that could affect organizational success.\n\nConsider security holistically across the entire product ecosystem while fostering a security-first company culture.\n\nBalance speed of delivery with careful planning and precision.\n\nCommunication and Influence:\n\nShare knowledge broadly across the team while preventing single points of failure.\n\nMentor and guide engineers throughout the Engineering team. Help them understand security's impact on Anchorage Digital's…",
+      "salary": "",
+      "source": "Jobicy",
+      "publishedAt": "2026-12-31T05:50:43+00:00",
+      "url": "https://jobicy.com/jobs/173731-member-of-technical-staff-security-engineering-cryptography"
+    },
+    {
+      "id": "2b967bde0151b6ee",
+      "title": "Senior Security Engineer, Threat Detection & Incident Response",
+      "company": "airbnb",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Incident Response / DFIR Specialist",
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "skills": [
+        "Python",
+        "MITRE ATT&CK",
+        "DFIR",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "You will be a key member of our growing Threat Detection & Response (TDR) team.",
+        "You will get an opportunity to define and execute on novel approaches to detecting, containing and mitigating threats and incidents.",
+        "Use your coding, data analytics and investigation skills to hunt, detect and respond to threats.",
+        "Build automation and detection models to support identification of anomalous activity and response activities to mitigate threats at scale.",
+        "Hunt for threats in our corporate and production environments to proactively identify anomalous activity.",
+        "Work side by side with our engineering teams to build advanced detection solutions to help keep systems and information safe, and partner closely with partner teams to carry out complex investigations."
+      ],
+      "qualifications": [
+        "Perform investigations of security incidents using your knowledge of digital forensics and data analytics.",
+        "Familiarity with Elasticsearch is preferred.",
+        "Knowledge and familiarity of the Cyber Kill Chain Framework and MITRE ATT&CK Framework and how these apply to the threat landscape.",
+        "Experience automating security detection and response.",
+        "Experience in AWS services (EC2, S3, Lambda, RDS) preferred"
+      ],
+      "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to…",
+      "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join:\n\nThe Threat Detection and Response team (TDR) at Airbnb is focused on automating security detection, responding to security incidents, and working with partner teams to build capabilities that support the incident lifecycle. This is the front-line team that detects, investigates, and responds to internal & external security threats and malicious activity.\n\nThis is a key role to help define and execute our vision for threat detection and incident response capabilities and process while mentoring other team members. As a senior engineer on the team, you will have direct impact building, optimizing, and growing securing capabilities as you help deliver world-class threat detection and incident response.\n\nThe Difference You Will Make:\n\nYou will be a key member of our growing Threat Detection & Response (TDR) team.\n\nYou will get an opportunity to define and execute on novel approaches to detecting, containing and mitigating threats and incidents.\n\nYou will partner with cross-functional partners across the company to improve the overall security of Airbnb driven by learnings and root cause analysis of investigations and incidents resulting in removal of entire classes of problems.\n\nA Typical Day:\n\nPerform investigations of security incidents using your knowledge of digital forensics and data analytics.\n\nUse your coding, data analytics and investigation skills to hunt, detect and respond to threats.\n\nBuild automation and detection models to support identification of anomalous activity and response activities to mitigate threats at scale.\n\nHunt for threats in our corporate and production environments to proactively identify anomalous activity.\n\nWork side by side with our engineering teams to build advanced detection solutions to help keep systems and information safe, and partner closely with partner teams to carry out complex investigations.\n\nIdentify gaps in our infrastructure, and work with business partners to gain visibility through logging and detection.\n\nCollaborate well with cross-functional partner teams, such as Legal, Privacy, and Engineering for efficient, large-scale response.\n\nYour Expertise:\n\n5+ years of hands-on in-depth knowledge and technical experience in security operations including investigations, incident response, incident management, digital forensics, threat intelligence, threat hunting, and/or detection engineering.\n\nProficiency in Python or other scripting language. We also use SQL and Pandas frequently.\n\nFamiliarity with Elasticsearch is preferred.\n\nSelf-motivated and creative problem-solver able to work independently with minimal guidance.\n\nAbility to lead people in complex, ambiguous situations through influence and not authority.\n\nAbility to work calmly and collaboratively in critical high-stress situations with expediency.\n\nOutstanding organizational, prioritization, and multitasking skills.\n\nKnowledge and familiarity of the Cyber Kill Chain Framework and MITRE ATT&CK Framework and how these apply to the threat landscape.\n\nExperience automating security detection and response.\n\nExperience in AWS services (EC2, S3, Lambda, RDS) preferred\n\nWe are not focused on specific tools but we often use Python, AWS, SQL, and more.\n\nOur Commitment To Inclusion & Belonging:\n\nAirbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.\n\nWe strive to also provide a disability inclusive application and interview process. If you are a candidate with a disability and require reasonable accommodation in order to submit an application, please contact us at: . Please include your full name, the role you’re applying for and the accommodation necessary to assist you with the recruiting process.\n\nWe ask that you only reach out to us if you are a candidate whose disability prevents you from being able to complete our online application.\n\nHow We'll Take Care of You:\n\nOur job titles may span more than one career…",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-31T03:55:16+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/airbnb/senior-security-engineer-threat-detection-incident-response-london-156119"
+    },
+    {
+      "id": "3fedfcc32bea89f2",
+      "title": "Senior Security Engineer",
+      "company": "Airtm",
+      "location": "LATAM",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "ai-security",
+      "secondaryTracks": [
+        "soc"
+      ],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Go",
+        "DFIR",
+        "LLM / GenAI",
+        "AWS",
+        "Kubernetes",
+        "Terraform",
+        "AppSec",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Security Strategy & Roadmap : Define and own a risk-based security strategy for a financial platform; prioritize investment by real threat and business impact, and report on posture to executive leadership and the board",
+        "Application Security : Embed security into the SDLC with threat modeling, secure design reviews, SAST/DAST/dependency scanning, and secure coding standards that engineers actually adopt",
+        "Cloud & Infrastructure Security : Partner with Infrastructure to harden AWS, Kubernetes, networking, and CI/CD pipelines; own IAM and least-privilege access, secrets management, and security in Terraform and GitOps workflows",
+        "Detection & Monitoring : Build the detection and alerting capability that finds malicious activity early, across application, infrastructure, and access logs, and tune it to keep signal high",
+        "Crypto & Key Security : Own the security model for key management, wallet and custody operations, and the blockchain integrations our payment rails depend on",
+        "Fraud & Account Security Collaboration : Work with Product and Risk teams on account takeover, abuse, and transaction-level controls"
+      ],
+      "qualifications": [
+        "8+ years of experience in information or application security, including 3+ years leading security teams or functions",
+        "Demonstrated experience leading incident response for real, high-stakes incidents, including coordination with external forensics and counsel",
+        "Strong knowledge of AWS security and Kubernetes security (IAM, network segmentation, RBAC, secrets management, container and image security)",
+        "Hands-on experience with application security in a microservices environment: threat modeling, secure code review, and dependency and supply-chain risk",
+        "Experience building detection and monitoring capabilities (SIEM, log analysis, alerting; Datadog or similar)"
+      ],
+      "summary": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in emerging markets, accessing the dollar…",
+      "description": "About us:\n\nAirtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive.\n\nThe problem is clear: in emerging markets, accessing the dollar economy is difficult. Cross-border payments are slow, expensive, and often lose value to inflation. This limits the potential of millions of talented individuals.\n\nAirtm’s solution is a swift and comprehensive financial platform that facilitates low-value cross-border payments and local cash-outs. As pioneers in stablecoin-payment infrastructure, Airtm has built the most advanced cross-border payment system available on the market.\n\nAs a company married to the world of online work, Airtm will go beyond payments to build the necessary infrastructure the online-work economy needs to thrive. We are fostering an entirely new economy, giving individuals, communities, and countries the tools to take control of their financial destinies.\n\nAbout the Role\n\nWe're looking for a Senior Security Engineer to build and lead security at Airtm, reporting to the VP of Engineering. You'll own the security posture of the systems that move people's money across borders, from application code and cloud infrastructure to identity, vendors, and incident response. You'll set the strategy, build the team and the practices around it, and stay hands-on enough to make the hard technical calls yourself.\n\nOur stack is TypeScript/Node.js microservices on Kubernetes (AWS), with React front ends, organized into autonomous product teams. Security here works as an enabler embedded in how teams ship, not a gate at the end. AI-assisted development is core to how we build, so you'll be expected to use AI tooling fluently for security work, and to define how we adopt AI agents and LLM-powered systems safely.\n\nKey Responsibilities\n\nSecurity Strategy & Roadmap : Define and own a risk-based security strategy for a financial platform; prioritize investment by real threat and business impact, and report on posture to executive leadership and the board\n\nIncident Response : Own detection, response, and recovery for security incidents; maintain runbooks, lead incidents and post-incident reviews, coordinate with forensics, legal, and communications, and turn every incident into lasting improvements\n\nApplication Security : Embed security into the SDLC with threat modeling, secure design reviews, SAST/DAST/dependency scanning, and secure coding standards that engineers actually adopt\n\nCloud & Infrastructure Security : Partner with Infrastructure to harden AWS, Kubernetes, networking, and CI/CD pipelines; own IAM and least-privilege access, secrets management, and security in Terraform and GitOps workflows\n\nDetection & Monitoring : Build the detection and alerting capability that finds malicious activity early, across application, infrastructure, and access logs, and tune it to keep signal high\n\nCrypto & Key Security : Own the security model for key management, wallet and custody operations, and the blockchain integrations our payment rails depend on\n\nFraud & Account Security Collaboration : Work with Product and Risk teams on account takeover, abuse, and transaction-level controls\n\nAI Security : Define guardrails for AI coding tools and for AI agents and LLM pipelines we build or deploy, including agent permissions, prompt injection, data exposure, and tool-access boundaries\n\nCompliance & Assurance : Own our security compliance program (SOC 2 and related frameworks), audits, and customer and partner security questionnaires, aiming to make compliance a byproduct of good engineering rather than a separate burden\n\nVendor & Third-Party Risk : Run vendor risk assessments and security due diligence for partners, investors, and acquirers\n\nVulnerability & Patch Management : Establish clear SLAs by severity and keep remediation moving across teams without becoming a bottleneck\n\nTeam Building & Mentorship : Hire, grow, and lead security engineers; build a security champions network inside product teams; raise the security bar across all of engineering\n\nOn-Call & Escalation : Participate in and help shape the security escalation path for production incidents\n\nRequired Qualifications\n\n8+ years of experience in information or application security, including 3+ years leading security teams or functions\n\nDemonstrated experience leading incident response for real…",
+      "salary": "",
+      "source": "Jobicy",
+      "publishedAt": "2026-12-31T02:56:28+00:00",
+      "url": "https://jobicy.com/jobs/173685-senior-security-engineer-3"
+    },
+    {
+      "id": "74fbe028c7b9bd63",
+      "title": "Senior Threat Research Engineer, Security Factory: Threat Research",
+      "company": "GitLab",
+      "location": "Israel, Poland, UK",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "Malware Analysis",
+        "LLM / GenAI",
+        "GCP",
+        "Terraform",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead your own research projects, from the first idea to the published result.",
+        "Research new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems.",
+        "Find and responsibly disclose vulnerabilities in open source projects and developer tools.",
+        "Analyze supply chain incidents and events.",
+        "Build AI-powered workflows and agents that automate research, analysis, and detection.",
+        "Build and maintain the cloud-based systems behind our detection and advisory work."
+      ],
+      "qualifications": [
+        "Experience deploying and running production services on a public cloud.",
+        "Helpful but not required: Google Cloud Platform (GCP) experience, infrastructure as code with Terraform or OpenTofu, databases or data pipelines at scale, and reverse engineering."
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs a senior researcher in GitLab's Threat Research group, you'll turn emerging security threats into protection for GitLab customers. You'll lead your own research projects, taking ideas from the first question to a working proof of concept, deploying it, and analyzing the results. You'll also keep the detection systems you build running in production.\n\nArtificial intelligence (AI) is central to how we work. We build agentic workflows for research, analysis, and detection, and use AI tools every day to move faster. This is a full-stack research role: you'll combine an adversarial mindset with the software engineering skills to build and operate the systems behind your work.\n\nWhat you’ll do\n\nLead your own research projects, from the first idea to the published result.\n\nResearch new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems.\n\nFind and responsibly disclose vulnerabilities in open source projects and developer tools.\n\nAnalyze supply chain incidents and events.\n\nBuild AI-powered workflows and agents that automate research, analysis, and detection.\n\nBuild and maintain the cloud-based systems behind our detection and advisory work.\n\nImprove the quality and coverage of our vulnerability and malware advisories.\n\nWrite up your findings as blog posts and present them at conferences.\n\nWhat you’ll bring\n\nHands-on security experience in research, malware analysis, penetration testing, or security tooling, with published findings such as Common Vulnerabilities and Exposures (CVE) records, responsible disclosures, blog posts, or talks.\n\nExperience researching AI agents, large language model (LLM) applications, or Model Context Protocol (MCP) servers, and using AI in real work through LLM application programming interfaces (APIs) or agent frameworks such as LangChain, LangGraph, or agent software development kits (SDKs).\n\nThe ability to build systems and assess how to break them, with strong Go or Python skills and practices including testing, code review, continuous integration and continuous delivery (CI/CD), and maintainable code.\n\nExperience deploying and running production services on a public cloud.\n\nAn understanding of package ecosystems and supply chain attacks, informed by current security and AI industry trends.\n\nThe ability to map attack vectors, explain trade-offs, and use data to move experiments forward while balancing quality, speed, and customer outcomes.\n\nClear writing that explains findings to both engineers and a general audience.\n\nHelpful but not required: Google Cloud Platform (GCP) experience, infrastructure as code with Terraform or OpenTofu, databases or data pipelines at scale, and reverse engineering.\n\nYou don't need deep knowledge of compilers or static application security testing (SAST) engines. A high-level understanding is enough.\n\nYou don't have to match every listed requirement exactly to be considered. If you're excited about this role, we encourage you to apply.\n\nAbout the team\n\nThe Threat Research group at GitLab researches security threats as they emerge and turns what we…",
+      "salary": "",
+      "source": "Jobicy",
+      "publishedAt": "2026-12-31T00:55:57+00:00",
+      "url": "https://jobicy.com/jobs/173662-senior-threat-research-engineer-security-factory-threat-research-2"
+    },
+    {
+      "id": "14c7d110b6ad3548",
+      "title": "Research Manager, AI Safety",
+      "company": "Pivotal",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Go",
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Salary: £86,750–£121,500 per year. We may be able to pay more for exceptional candidates.",
+        "Location: London, at our office at LISA",
+        "Hours: 0.5 to 1 full-time equivalent",
+        "Focus: From technical AI safety to AI governance possible",
+        "Visa: We can sponsor a Skilled Worker visa, but approval isn't guaranteed.",
+        "Run weekly 1:1 check-ins with each fellow; resolve bottlenecks quickly and adjust plans based on results."
+      ],
+      "qualifications": [
+        "Collaborate with the rest of the Pivotal team on infrastructure, and the overall fellowship experience.",
+        "Research experience in AI safety, machine learning or AI governance, enough to judge whether a project is on track and to give useful feedback."
+      ],
+      "summary": "You support a group of fellows through the AI Safety Fellowship, so that each one does strong work and leaves with a clear next step. Salary: £86,750–£121,500 per year. We may be able to pay more for exceptional candidates. Location: London, at our office at LISA Hours: 0.5 to 1 full-time equivalent Focus: From…",
+      "description": "You support a group of fellows through the AI Safety Fellowship, so that each one does strong work and leaves with a clear next step.\n\nSalary: £86,750–£121,500 per year. We may be able to pay more for exceptional candidates.\n\nLocation: London, at our office at LISA\n\nHours: 0.5 to 1 full-time equivalent\n\nFocus: From technical AI safety to AI governance possible\n\nVisa: We can sponsor a Skilled Worker visa, but approval isn't guaranteed.\n\nWhy work at Pivotal\n\nPivotal finds people who can work on the biggest risks from advanced AI and gets them working on them. Since 2024, 135 fellows have taken part in our fellowships, and alumni now work at METR, Apollo Research, UK AISI and GovAI. We have grown from 2 staff in 2024 to 10 today, and we plan to reach at least 16 in 2027. Read more about us at pivotal-research.org, and about what it is like to work here .\n\nWhat you will own\n\nYou'll be the Research Manager for about 6 research fellows, supporting each project from scoping through to publication. You'll collaborate closely with our whole research management team.\n\nYou'll engage deeply with your fellows' work: reading drafts, questioning experimental designs, suggesting framings, and helping projects stay ambitious but tractable. You’ll also hold the thread that keeps projects moving and fellows well supported.\n\nThe research support includes:\n\nRun weekly 1:1 check-ins with each fellow; resolve bottlenecks quickly and adjust plans based on results.\n\nGive clear, actionable feedback on drafts, figures, methodology, and experimental design.\n\nWork with fellows and their mentors to scope projects that are both tractable and high-impact.\n\nCoordinate mentors effectively: identify gaps in mentorship coverage and fill them yourself or through targeted introductions.\n\nHelp fellows with career planning, grant applications, and post-fellowship transitions.\n\nCollaborate with the rest of the Pivotal team on infrastructure, and the overall fellowship experience.\n\nResearch management at Pivotal\n\nAs an individual researcher, you might advance one or two projects. In this role, you'll have a hand in about 6 projects simultaneously (and about 18 projects every year). Your leverage comes from making each fellow meaningfully more effective than they would be on their own.\n\nThe AI safety field still has a limited talent pipeline, and many of the people who will shape it over the next few years are early in their careers, still developing their research taste, and often short on high-quality guidance. This role sits at that bottleneck. You’ll help the next generation of researchers produce stronger work, find the right collaborators, and move into positions where they can have outsized impact.\n\nIf you get energy from seeing other people's work click into place, this role may let you shape the field more than you could as a single researcher.\n\nWho does well in this role\n\nWe don’t expect candidates to arrive as fully formed research managers. We do expect strong potential, good judgment, and real motivation to grow quickly in the role. The traits & backgrounds below are signals we think may matter.\n\nResearch experience in AI safety, machine learning or AI governance, enough to judge whether a project is on track and to give useful feedback.\n\nGood research taste: you can tell which projects matter and which are likely to stall.\n\nStrong project management across many projects at once.\n\nAbility to keep momentum across multiple projects simultaneously — balancing attention to detail with the ability to context-switch.\n\nCare for people: fellows trust you and tell you early when things go wrong.\n\nClear, direct communication, in writing and in person.\n\nA network in the AI safety field is a plus, because it helps with mentors and with fellows' careers.\n\nWe don’t expect anyone to be strong in all of this. If the role excites you, please apply, even if you match only part of what we describe here.\n\nHow we hire\n\nWe review applications as they come in, so applying early helps. The process has these stages:\n\nWritten application. A short form and your CV. It takes about 30 minutes.\n\nAutomated video interview. About 10 minutes. You record short answers to a few questions, at a time that suits you.\n\nWork task. About 2 hours, based on real work in this role. We pay you for this time. You may use AI tools, as you would in the job. Tell us which ones you used and how.\n\nPersonal interview. About 45 minutes. We discuss your work task and how you would approach the…",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-31T00:40:15+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/pivotal/research-manager-ai-safety-london-211025"
+    }
+  ]
+}

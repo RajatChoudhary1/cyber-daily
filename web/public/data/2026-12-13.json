@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 3,
+    "criticalCount": 0,
+    "cveCount": 0,
+    "topCves": [],
+    "topTags": [
+      [
+        "cloud",
+        2
+      ],
+      [
+        "apt",
+        2
+      ],
+      [
+        "phishing",
+        1
+      ]
+    ],
+    "sources": [
+      "BleepingComputer",
+      "SANS ISC Diary",
+      "The Hacker News"
+    ],
+    "highlights": [
+      {
+        "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+        "source": "SANS ISC Diary",
+        "url": "https://isc.sans.edu/diary/rss/33618",
+        "severity": "medium"
+      },
+      {
+        "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+        "severity": "medium"
+      },
+      {
+        "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2",
+        "severity": "info"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "04a7fa8c539cb096",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:26:13+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "cves": [],
+      "tags": [
+        "cloud"
+      ],
+      "severity": "info"
+    },
+    {
+      "id": "748a32a65f82eb73",
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-13T15:02:32+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33618",
+      "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+      "cves": [],
+      "tags": [
+        "apt"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "69e168621df9b11b",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2026-12-13T06:14:43+00:00",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters…",
+      "cves": [],
+      "tags": [
+        "apt",
+        "cloud",
+        "phishing"
+      ],
+      "severity": "medium"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-10",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 1,
+    "criticalCount": 0,
+    "cveCount": 0,
+    "topCves": [],
+    "topTags": [
+      [
+        "zero-day",
+        1
+      ],
+      [
+        "vulnerability",
+        1
+      ],
+      [
+        "cloud",
+        1
+      ],
+      [
+        "patch",
+        1
+      ]
+    ],
+    "sources": [
+      "Krebs on Security"
+    ],
+    "highlights": [
+      {
+        "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+        "source": "Krebs on Security",
+        "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities",
+        "severity": "medium"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "56e8f28d1062a8e8",
+      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+      "source": "Krebs on Security",
+      "category": "investigations",
+      "publishedAt": "2026-11-10T21:55:03+00:00",
+      "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities",
+      "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including…",
+      "cves": [],
+      "tags": [
+        "zero-day",
+        "vulnerability",
+        "cloud",
+        "patch"
+      ],
+      "severity": "medium"
+    }
+  ]
+}

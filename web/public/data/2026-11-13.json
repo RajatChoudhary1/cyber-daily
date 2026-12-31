@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-13",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 1,
+    "criticalCount": 0,
+    "cveCount": 0,
+    "topCves": [],
+    "topTags": [
+      [
+        "vulnerability",
+        1
+      ],
+      [
+        "patch",
+        1
+      ]
+    ],
+    "sources": [
+      "Google Project Zero"
+    ],
+    "highlights": [
+      {
+        "title": "Policy and Disclosure: 2026 Edition",
+        "source": "Google Project Zero",
+        "url": "https://projectzero.google/2026/11/disclosure-policy.html",
+        "severity": "medium"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "bd2f75c9c0c3d17f",
+      "title": "Policy and Disclosure: 2026 Edition",
+      "source": "Google Project Zero",
+      "category": "research",
+      "publishedAt": "2026-11-13T08:00:00+00:00",
+      "url": "https://projectzero.google/2026/11/disclosure-policy.html",
+      "summary": "Since 2021, Project Zero has followed a “90 + 30” vulnerability disclosure policy, allowing vendors up to 90 days to remediate a vulnerability plus an extra 30 days “soak time” for patch rollout. Our goal was to encourage faster patching and give vendors time to deliver patches to users. The advent of AI-assisted vulnerability discovery and exploitation…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "medium"
+    }
+  ]
+}

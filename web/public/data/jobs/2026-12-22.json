@@ -1,0 +1,759 @@
+{
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 15,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 8,
+      "soc": 4,
+      "edr": 1,
+      "others": 2
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 5,
+      "Outside / Global": 10
+    },
+    "topRoles": [
+      [
+        "AI Security Engineer",
+        5
+      ],
+      [
+        "SOC Analyst",
+        4
+      ],
+      [
+        "AI Red Teamer / Safety Researcher",
+        3
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        1
+      ],
+      [
+        "Application / Product Security Engineer",
+        1
+      ],
+      [
+        "IAM / Zero Trust Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        10
+      ],
+      [
+        "LLM / GenAI",
+        6
+      ],
+      [
+        "Python",
+        5
+      ],
+      [
+        "Malware Analysis",
+        4
+      ],
+      [
+        "IAM / Zero Trust",
+        4
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        3
+      ],
+      [
+        "MITRE ATT&CK",
+        3
+      ],
+      [
+        "Go",
+        3
+      ],
+      [
+        "Linux / Kernel",
+        3
+      ],
+      [
+        "DFIR",
+        2
+      ],
+      [
+        "AppSec",
+        2
+      ],
+      [
+        "Sigma/YARA",
+        2
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Anthropic",
+        6
+      ],
+      [
+        "Recorded Future",
+        5
+      ],
+      [
+        "Bosch Group",
+        2
+      ],
+      [
+        "Harris",
+        1
+      ],
+      [
+        "OpenAI",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic (Greenhouse)",
+      "Bosch Group (SmartRecruiters)",
+      "Himalayas",
+      "OpenAI (Ashby)",
+      "Recorded Future (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "d381b01070676b05",
+      "title": "Safeguards Enforcement Analyst, Cryptography",
+      "company": "Anthropic",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Review flagged content and accounts to make accurate, well-documented enforcement decisions in line with our usage policies, and handle appeals of those decisions",
+        "Detect and mitigate potential misuse of AI systems to break or weaken the cryptography that protects data, communications, and accounts",
+        "Triage and escalate novel, ambiguous, or high-severity cases to appropriate stakeholders",
+        "Provide detailed feedback on policy gaps surfaced through real enforcement scenarios, and help write clear enforcement guidelines for cryptography",
+        "Partner with Engineering and Data Science teams by surfacing detection model errors and quality signals from review to improve precision and recall",
+        "Maintain high accuracy and consistency standards across review queues"
+      ],
+      "qualifications": [
+        "Working knowledge of applied cryptography or cryptanalysis, including how cryptographic systems fail in practice, gained through work, study, or independent research",
+        "Experience performing content review, abuse investigations, policy enforcement, or security analysis",
+        "Experience identifying emerging risks and communicating findings to a diverse set of stakeholders",
+        "Experience working with generative AI products, including writing effective prompts for content review and enforcement",
+        "Background in mathematics, security research, or signals or cryptologic work in government or industry"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAs an Enforcement Analyst, you will be responsible for reviewing content and executing enforcement actions across our products and services, with a focus on detecting and mitigating attempts to misuse Anthropic's AI systems to break or weaken cryptography. Your initial focus will center on reviewing activity related to attacks on encryption, digital signatures, and the protocols and software that rely on them; however, this position may later expand to include broader areas of enforcement.\n\nSafety is core to our mission, and you'll help uphold policy enforcement so that our users can safely interact with and build on top of our products in a harmless, helpful, and honest way.\n\nImportant context for this role: In this position you may be exposed to and engage with explicit content spanning a range of topics, including those of a violent, technical, or psychologically disturbing nature. This role may require responding to escalations during weekends and holidays.\n\nKey responsibilities\n\nReview flagged content and accounts to make accurate, well-documented enforcement decisions in line with our usage policies, and handle appeals of those decisions\n\nDetect and mitigate potential misuse of AI systems to break or weaken the cryptography that protects data, communications, and accounts\n\nTriage and escalate novel, ambiguous, or high-severity cases to appropriate stakeholders\n\nProvide detailed feedback on policy gaps surfaced through real enforcement scenarios, and help write clear enforcement guidelines for cryptography\n\nPartner with Engineering and Data Science teams by surfacing detection model errors and quality signals from review to improve precision and recall\n\nMaintain high accuracy and consistency standards across review queues\n\nKeep up to date with emerging AI policy enforcement best practices, threat actor tactics, and developments in cryptography and cryptanalysis, using these to inform enforcement decisions\n\nMinimum qualifications\n\nWorking knowledge of applied cryptography or cryptanalysis, including how cryptographic systems fail in practice, gained through work, study, or independent research\n\nExperience performing content review, abuse investigations, policy enforcement, or security analysis\n\nProficiency in SQL and/or Python for data analysis and threat detection\n\nExperience identifying emerging risks and communicating findings to a diverse set of stakeholders\n\nExperience working with generative AI products, including writing effective prompts for content review and enforcement\n\nPreferred qualifications\n\nBackground in mathematics, security research, or signals or cryptologic work in government or industry\n\nExperience in trust & safety, cybersecurity investigations, or threat intelligence in a technology or AI company\n\nExperience with large language models and an understanding of how AI technology could be misused to break or weaken cryptography\n\nExperience operating within abuse monitoring programs or enforcement review systems\n\nUnderstanding of the challenges involved in implementing product policies at scale, including in the content moderation space\n\nExperience working with government agencies, regulated environments, or information sharing communities\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n\n$245,000 — $285,000 USD\n\nLogistics\n\nMinimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience\n\nRequired field of study:  A field relevant to the role as demonstrated through coursework, training, or professional experience\n\nMinimum years of experience: Years of experience required will correlate with the internal job level requirements for the position\n\nLocation-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.\n\nVisa sponsorship:  We do sponsor visas! However, we aren't…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-22T23:57:26+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518008008"
+    },
+    {
+      "id": "d751bb263449aecb",
+      "title": "Technical Incident Manager, Safeguards",
+      "company": "Anthropic",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Rust/C++",
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Oversee all Safeguards Engineering incidents and help keep a high operational bar during incident resolution and post-resolution",
+        "Assess what qualifies as an incident, propose severity, and coordinate responders across Engineering, Product, Security, Legal and research teams as necessary",
+        "Follow the technical investigation closely enough to establish what is known, what has changed, and what is still open, and turn it into regular plain-language updates that partner teams and executives rely on",
+        "Work with engineers to size an incident's impact, including what the available data can and cannot show",
+        "Escalate and work with partner engineering teams, product and enforcement to drive clarity and speedy resolution to incidents, including post-remediation actions",
+        "Track mitigations across every platform where our models run until each one is confirmed live"
+      ],
+      "qualifications": [
+        "Experience coordinating people across many functions who do not report to you, securing their commitments, and following through on them",
+        "Experience getting long-term fixes prioritized after an incident, not only closing the incident",
+        "Experience improving an operational process on your own initiative, and the ability to tell which steps need a person and which can be automated",
+        "Experience as a software, site reliability, or security engineer, or in a similar hands-on technical role",
+        "Familiarity with machine learning systems in production, such as classifiers, and how their performance is measured"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAnthropic's Safeguards team plays a critical role in ensuring our AI systems are deployed safely, responsibly, and in line with our values.\n\nAs a Technical Incident Manager, you will oversee Safeguards Engineering incidents from declaration through closure, working with the engineers and product managers who lead and fix them to keep response and follow-up moving. Safeguards runs on complex production systems across many platforms, and this role brings structure and rigor to how we respond when something needs attention. You will assess severity, bring in the right people from Engineering, Security, Legal, Product and research teams as needed, keep leadership informed, and see follow-up work through.\n\nYou will report to the Incident Response lead in Safeguards, with a dotted line into Safeguards Engineering, so that incidents across Safeguards are managed in one place and what we learn from each one turns into the right long-term fixes. You will also help build and scale the incident response program, including runbooks, post-incident reviews, and automation of routine work.\n\nImportant context for this role: in this position you may be exposed to and engage with explicit content spanning a range of topics, including those of a violent, sexual, or psychologically disturbing nature. A serious incident may occasionally require work outside normal working hours.\n\nKey responsibilities\n\nOversee all Safeguards Engineering incidents and help keep a high operational bar during incident resolution and post-resolution\n\nAssess what qualifies as an incident, propose severity, and coordinate responders across Engineering, Product, Security, Legal and research teams as necessary\n\nFollow the technical investigation closely enough to establish what is known, what has changed, and what is still open, and turn it into regular plain-language updates that partner teams and executives rely on\n\nWork with engineers to size an incident's impact, including what the available data can and cannot show\n\nEscalate and work with partner engineering teams, product and enforcement  to drive clarity and speedy resolution to incidents, including post-remediation actions\n\nTrack mitigations across every platform where our models run until each one is confirmed live\n\nMake sure Legal, Policy, Comms and Enforcement are consulted before decisions that need them, and coordinate any external notifications\n\nRun post-incident reviews with the teams involved, find root causes, assign action items to named owners, and track them through closure\n\nWork with other incident managers across the org when a non-engineering incident has an engineering cause, so that the fix lands and the incident does not repeat\n\nSpot patterns across incidents and bring them to Safeguards Engineering leadership\n\nScope and deliver projects that improve incident response for engineering teams, such as incident readiness, escalation paths, and post-incident reviews and metrics\n\nWork with the engineering team to draft and maintain runbooks and standard operating procedures\n\nMaintain the incident record and the metrics that show leadership how engineering incidents are trending\n\nMinimum qualifications\n\nExperience running or overseeing technical incidents from start to finish in site reliability, security, infrastructure, trust and safety engineering, or a comparable field, and holding owners accountable for progress during and after an incident\n\nA technical background strong enough to understand how production systems fail, follow an engineer's diagnosis, read logs, dashboards, and code changes well enough to ask the right questions, and explain the result plainly\n\nAbility to make clear decisions under time pressure, record your reasoning, and recognize when a decision belongs to Engineering, Legal, Policy, or leadership\n\nAbility to write short, accurate updates that an executive can act on and that hold up to legal and external scrutiny\n\nExperience coordinating people across many functions who do not report to you, securing their commitments, and following through on them\n\nExperience getting long-term fixes prioritized after an incident, not…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-22T23:44:20+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008"
+    },
+    {
+      "id": "b7e369206cf6fd41",
+      "title": "US Public Sector Compliance, Security GRC",
+      "company": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++",
+        "EDR/XDR",
+        "LLM / GenAI",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Co-own FedRAMP 20x work for Claude Enterprise, and help build new authorizations (first-party FedRAMP High, DoW impact levels, StateRAMP and TX-RAMP) with requirements and evidence work",
+        "Support model authorizations in GovCloud and Vertex for every model launch, as the GRC member of the Inference and model delivery pod",
+        "Translate government obligations into partner team requirements, for example vulnerability SLAs in our internal vulnerability reporting platform, and review the evidence",
+        "Answer public sector customer and deal questions (what a boundary allows, CUI, IRS Publication 1075, CJIS, ITAR), and handle questionnaires and RFIs until they move to Customer Trust",
+        "Map US government requirements onto the Common Control Framework with the Controls Assurance Lead and keep one source of truth for status",
+        "Build with Claude: automate mapping, evidence collection and reporting, and verify machine-drafted language before it becomes the record"
+      ],
+      "qualifications": [
+        "Experience writing requirements for engineering teams from a control baseline and reviewing the evidence that came back",
+        "Working knowledge of how a GovCloud or Vertex style government region differs from commercial, and what changes when a model, feature or region is added to an authorized boundary",
+        "Experience with state and local requirements such as StateRAMP, TX-RAMP, IRS Publication 1075 or CJIS",
+        "Hold every certification. CISSP, CISA, CGRC or similar are welcome and not required",
+        "Have prior AI industry experience"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the team\n\nAnthropic's Security Governance, Risk, and Compliance (GRC) team is the connective tissue that holds the company accountable to its security commitments. We translate regulatory, customer, and voluntary obligations into controls that teams act on, and give leadership a bird's-eye view of how well we're meeting them. We're building toward a fundamentally different kind of GRC: one that directs Claude, with the right humans in the loop, to challenge and evidence the performance of controls continuously rather than through periodic audits.\n\nWithin Security GRC, Compliance and Audit Programs (CAP) runs the integrated audit across our frameworks and maintains the Common Control Framework the program hangs off. This role sits in Compliance & Audit Programs and works one regime family, US public sector, from requirements through authorization and ongoing compliance, working alongside the public sector engineering pods rather than downstream of them.\n\nAbout the role\n\nYou'll help drive the compliance programs that keep Anthropic's US government authorizations current: federal civilian (FedRAMP, including FedRAMP 20x for Claude Enterprise), Department of War (DoD impact levels, CMMC, NIST SP 800-171), and state and local (StateRAMP, TX-RAMP and agency requirements). You'll own the recurring cycles those authorizations run on (continuous monitoring, POA&M, annual assessments, significant changes), help build new authorizations as we add them, and keep every frontier model's authorizations current.\n\nYou'll turn government requirements into specific, testable requirements that engineering teams build against, review the evidence that comes back, and say so when a launch is not ready for a government boundary. You'll map US government requirements onto our Common Control Framework so the public sector view and the integrated audit view of the same control stay one framework. Building with Claude is a normal part of the job: mapping, evidence collection and reporting, with you deciding where human judgment stays in the loop.\n\nThis is an individual contributor role, working closely with a peer on US public sector compliance, for someone who works well independently, writes clearly, and gets satisfaction from a government authorization that holds up as the product changes underneath it.\n\nKey responsibilities\n\nRun the recurring compliance cycles for our US government authorizations (continuous monitoring, POA&M, annual assessments, SSP updates, significant changes and incident notifications), starting with C4G on Palantir FedStart and the NIST SP 800-171 assessment with Schellman\n\nCo-own FedRAMP 20x work for Claude Enterprise, and help build new authorizations (first-party FedRAMP High, DoW impact levels, StateRAMP and TX-RAMP) with requirements and evidence work\n\nSupport model authorizations in GovCloud and Vertex for every model launch, as the GRC member of the Inference and model delivery pod\n\nTranslate government obligations into partner team requirements, for example vulnerability SLAs in our internal vulnerability reporting platform, and review the evidence\n\nAnswer public sector customer and deal questions (what a boundary allows, CUI, IRS Publication 1075, CJIS, ITAR), and handle questionnaires and RFIs until they move to Customer Trust\n\nMap US government requirements onto the Common Control Framework with the Controls Assurance Lead and keep one source of truth for status\n\nBuild with Claude: automate mapping, evidence collection and reporting, and verify machine-drafted language before it becomes the record\n\nMinimum qualifications\n\nSeveral years in security compliance or IT audit with hands-on US government compliance for a cloud service (FedRAMP, DoD impact levels, CMMC or NIST SP 800-171, or StateRAMP), including the ongoing compliance cycle after authorization\n\nWorking command of the NIST SP 800-53 Moderate baseline and the mechanics of authorization: boundary definition, control implementation statements, assessment, continuous monitoring, POA&M and significant change\n\nExperience writing requirements for engineering teams from a control baseline and reviewing the evidence…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-22T20:17:51+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517542008"
+    },
+    {
+      "id": "42ab316ace4a105f",
+      "title": "Associate Threat Intelligence Analyst (Global Response)",
+      "company": "Recorded Future",
+      "location": "Tokyo, Japan",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Entry / Junior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "MITRE ATT&CK",
+        "Malware Analysis",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Monitor assigned sources for emerging threats affecting global markets, in line with team priorities.",
+        "Research reported incidents using company disclosures, official notices, security research, and other relevant sources.",
+        "Compare reporting across sources and languages where your skills permit, preserving the meaning of technical details and qualifications.",
+        "Draft daily intelligence reports that clearly explain the event, affected organizations, and material consequences.",
+        "Use internal tools to research relevant entities and indicators, document findings, and identify information gaps.",
+        "Contribute ideas for new automations or AI-assisted workflows to improve the speed and consistency of the team's production process, and share lessons learned/best practices broadly."
+      ],
+      "qualifications": [
+        "Foundational knowledge of cybersecurity concepts and knowledge.",
+        "A relevant degree or equivalent practical experience.",
+        "Familiarity with regional organizations, reporting sources, and cyber threat trends.",
+        "Experience with OSINT, threat intelligence platforms, or MITRE ATT&CK",
+        "Practical experience integrating or leveraging LLMs (for example, GPT, Claude, Gemini) in real-world applications, tools, or workflows to develop efficiencies in intelligence analysis."
+      ],
+      "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Associate Threat Intelligence Analyst: Global Response, Insikt Group, Recorded Future Tokyo, Japan This role: You will help identify, validate, and report on…",
+      "description": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company!\n\nAssociate Threat Intelligence Analyst: Global Response, Insikt Group, Recorded Future\n\nTokyo, Japan\n\nThis role: You will help identify, validate, and report on emerging cyber threats affecting organizations globally. Working with experienced analysts, you will research cyberattacks, data breaches, ransomware activity, and vulnerabilities using open-source intelligence (OSINT), the Recorded Future Operations Platform, and approved artificial intelligence (AI) tools. Your work will help customers and internal stakeholders understand regional developments and their significance.\n\nNote: This role may require shift work to facilitate analytical coverage of weekends and off-hours.\n\nWho You'll Work With: You will join a globally distributed team of threat intelligence analysts. Experienced analysts and editors will support your development in source evaluations, regional research, and intelligence writing.\n\nWhat You'll Do:\n\nMonitor assigned sources for emerging threats affecting global markets, in line with team priorities.\n\nResearch reported incidents using company disclosures, official notices, security research, and other relevant sources.\n\nCompare reporting across sources and languages where your skills permit, preserving the meaning of technical details and qualifications.\n\nDraft daily intelligence reports that clearly explain the event, affected organizations, and material consequences.\n\nUse internal tools to research relevant entities and indicators, document findings, and identify information gaps.\n\nContribute ideas for new automations or AI-assisted workflows to improve the speed and consistency of the team's production process, and share lessons learned/best practices broadly.\n\nAbility to adapt to changing workloads and priorities, and support ad hoc reporting and research tasks as needed.\n\nWhat You’ll Bring (required):\n\nFoundational knowledge of cybersecurity concepts and knowledge.\n\nLanguage fluency or professional proficiency in English and local language depending on geography (e.g. Mandarin, Cantonese, or Japanese)\n\nEvidence of analytical thinking and careful source evaluation through employment, study, internships, or personal projects.\n\nAbility to distinguish confirmed facts, threat actor claims, and analytical assessments.\n\nAbility to work collaboratively with others in a globally distributed environment.\n\nRegular, hands-on use of AI tools such as Claude or ChatGPT in your own research and writing, and the instinct to reach for them to speed up or automate a task.\n\nAbility to write clear, specific AI prompts and iterate as needed, and to fact-check and edit AI output for validity and objectivity.\n\nAdditional skills/experience (preferred but not required):\n\nA relevant degree or equivalent practical experience.\n\nReading and verbal proficiency in an Asia-Pacific language, contributing to one's ability to research and communicate region-specific subject matter. Priority languages include Mandarin, Cantonese, Japanese, Korean, Vietnamese, Bahasa Indonesia, Thai, or Hindi)\n\nFamiliarity with regional organizations, reporting sources, and cyber threat trends.\n\nExperience with OSINT, threat intelligence platforms, or MITRE ATT&CK\n\nPractical experience integrating or leveraging LLMs (for example, GPT, Claude, Gemini) in real-world applications, tools, or workflows to develop efficiencies in intelligence analysis.\n\nResearch interest in at least one of the following areas: malware analysis, vulnerability analysis, detection engineering, cloud security, mobile security, intrusion analysis, AI, data science/analysis.\n\n#LI-Hybrid\n\nWhy should you join Recorded Future?\n\nRecorded Future employees (or “Futurists”), represent over 40 nationalities and embody our core values of having high standards, practicing inclusion, and acting ethically. Our dedication to empowering clients with intelligence to disrupt adversaries has earned us a 4.6-star user rating on G2 and more than 50% of Fortune 100 companies as customers.\n\nWant more info?\n\nBlog & Podcast : Learn everything you want to know (and maybe some things you’d rather not know) about the world of cyber threat intelligence\n\nLinkedin , Instagram  &  Twitter : What’s happening at Recorded Future\n\nThe Record : The Record is a cybersecurity news publication that explores the untold stories in this rapidly changing…",
+      "salary": "",
+      "source": "Recorded Future (Greenhouse)",
+      "publishedAt": "2026-12-22T17:43:11+00:00",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8997464002"
+    },
+    {
+      "id": "48e0a08e44dd1125",
+      "title": "Vice President, Cybersecurity",
+      "company": "Harris",
+      "location": "Canada",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "LLM / GenAI",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Assess the security of software products, architectures, and development practices.",
+        "Identify and prioritize vulnerabilities, including those associated with legacy applications and technical debt.",
+        "Help R&D teams strengthen secure development practices, application security testing, and vulnerability remediation.",
+        "Provide guidance on authentication, access controls, encryption, API security, and data protection.",
+        "Support secure development practices as business units increasingly adopt AI-assisted software development.",
+        "Evaluate the security of business-unit-managed infrastructure, including on-premises, private cloud, and public cloud environments."
+      ],
+      "qualifications": [
+        "Identify opportunities to share security expertise, tools, and best practices across the portfolio.",
+        "Significant cybersecurity experience, including technical leadership in application and infrastructure security.",
+        "Strong understanding of secure software development, vulnerability management, penetration testing, and security architecture.",
+        "Experience securing commercial software products and cloud or self-managed hosting environments.",
+        "Hands-on experience using AI-enabled tools to improve cybersecurity effectiveness, productivity, or risk identification."
+      ],
+      "summary": "Onyx is seeking an experienced, forward-thinking cybersecurity leader to help our business units strengthen the security of their software products and self-managed hosting environments; Onyx is hiring a Vice President of Cybersecurity. The VP of Cybersecurity will work directly with business unit leaders, R&D teams…",
+      "description": "Onyx is seeking an experienced, forward-thinking cybersecurity leader to help our business units strengthen the security of their software products and self-managed hosting environments; Onyx is hiring a Vice President of Cybersecurity.\n\nThe VP of Cybersecurity will work directly with business unit leaders, R&D teams, and technical operations to identify vulnerabilities, assess risks, and implement practical security improvements.\n\nAs artificial intelligence transforms software development, cybersecurity threats, and the capabilities available to defend against them, this leader must understand both the risks and opportunities AI presents. We are looking for someone who can apply AI effectively within cybersecurity practices while helping our businesses securely develop, deploy, and operate AI-enabled products.\n\nThis is a hands-on technical leadership role focused on measurable risk reduction, continuous improvement, and practical execution across a diverse portfolio of software businesses.\n\nThe position is located in Canada.\n\nWhat Your Impact Will be - Responsibilities:\n\nProduct and Application Security\n\nAssess the security of software products, architectures, and development practices.\n\nIdentify and prioritize vulnerabilities, including those associated with legacy applications and technical debt.\n\nHelp R&D teams strengthen secure development practices, application security testing, and vulnerability remediation.\n\nProvide guidance on authentication, access controls, encryption, API security, and data protection.\n\nSupport secure development practices as business units increasingly adopt AI-assisted software development.\n\nInfrastructure and Hosting Security\n\nEvaluate the security of business-unit-managed infrastructure, including on-premises, private cloud, and public cloud environments.\n\nIdentify risks related to system configurations, patch management, network security, and access controls.\n\nSupport improvements in monitoring, threat detection, backup, disaster recovery, and incident response readiness.\n\nHelp business units implement appropriate security controls while maintaining operational reliability.\n\nAI Security and AI-Enabled Cybersecurity\n\nUnderstand emerging cybersecurity threats associated with AI, including prompt injection, data leakage, model manipulation, and vulnerabilities introduced through AI-enabled applications and integrations.\n\nHelp business units establish appropriate security practices for AI-enabled products, agents, and third-party AI services.\n\nAssess security implications of AI-assisted software development, including generated code, dependencies, and automated development workflows.\n\nActively evaluate and apply AI-powered cybersecurity capabilities to improve vulnerability identification, threat detection, security analysis, and remediation.\n\nIdentify opportunities to use AI to improve the effectiveness, efficiency, and scalability of cybersecurity activities across Onyx.\n\nStay current with evolving AI capabilities, attack techniques, and security practices, translating developments into practical guidance for business units.\n\nCybersecurity Improvement and Risk Management\n\nEstablish a consistent approach to assessing cybersecurity posture across Onyx business units.\n\nWork with business units to develop and execute prioritized security improvement plans.\n\nEstablish practical minimum security standards aligned with Harris requirements and recognized industry frameworks.\n\nMonitor material cybersecurity risks, track remediation progress, and escalate significant exposures.\n\nIdentify opportunities to share security expertise, tools, and best practices across the portfolio.\n\nBusiness Unit Partnership\n\nServe as a trusted technical advisor to General Managers, R&D leaders, and infrastructure teams.\n\nProvide hands-on guidance to help business units address security challenges.\n\nSupport cybersecurity assessments related to acquisitions, customer requirements, and product modernization.\n\nCollaborate with Harris corporate cybersecurity and AI teams to ensure alignment and avoid duplication of responsibilities.\n\nHelp business units make informed security investments based on risk, customer impact, and business priorities.\n\nWhat We Look for - Qualifications:\n\nSignificant cybersecurity experience, including technical leadership in application and infrastructure security.\n\nStrong understanding of secure software development, vulnerability management, penetration testing, and security…",
+      "salary": "CAD 170,000–180,000",
+      "source": "Himalayas",
+      "publishedAt": "2026-12-22T17:08:30+00:00",
+      "url": "https://himalayas.app/companies/harris/jobs/vice-president-cybersecurity?utm_source=api"
+    },
+    {
+      "id": "b4e37972e0021c3d",
+      "title": "Product Operations Manager, Safeguards",
+      "company": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY; Seattle, WA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Get every major launch through go/no-go with Safeguards readiness confirmed: pre-read written, classifier and mitigation coverage checked, sign-offs recorded, and any accepted risk written down on purpose.",
+        "Run early access and pilot programs for new safeguards, enabling GTM to interface confidently with our customers and return signal Product and Research can act on.",
+        "Turn a lot of noise into two clear signals: where misuse is showing up and what it means for the roadmap, and where safeguards are blocking legitimate users, on what, and why it matters.",
+        "Make sure Policy and Enforcement, Enforcement and Operations, Threat Intel, and Support hear back about what happened with what they sent.",
+        "Set the team’s pace: support planning, business and execution reviews, goal tracking, offsites.",
+        "Fill the gaps. Every embedded seat carries one or two projects unique to its team."
+      ],
+      "qualifications": [
+        "Have a real commitment to the safe deployment of AI, and experience in AI safety, risk, trust and safety, or integrity operations.",
+        "Have direct experience managing evals, refining system prompts, or adapting to new models.",
+        "Product management, technical program management, chief of staff, or strategy and operations experience at a startup or fast-growing product company."
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nWe’re hiring a Product Operations Manager to embed within our Safeguards product org, the team that keeps Claude safe to use as it gets more capable. You’ll help make sure every model and product launch ships with the safeguards it needs, and that what we learn from misuse in the real world flows back into how we build.\n\nProduct Operations is the connective tissue between Research, Product, and the market. We shorten the distance between what our models can do and what people get to use, safely and together we run one shared operating system for how Anthropic ships and learns.\n\nYou’ll work directly in the Safeguards team as an extension of its leadership. On a given day you might develop and launch a program for access to specific use cases, guide a safeguards launch through its final review, or triage signal from enforcement and human review. The rest of the week you build the systems so the team ships and learns faster next time. Our team is small and gets unusual leverage from Claude, enabling us to fill gaps across the company and deliver outsized value.\n\nResponsibilities\n\n1. Ship with confidence\n\nGet every major launch through go/no-go with Safeguards readiness confirmed: pre-read written, classifier and mitigation coverage checked, sign-offs recorded, and any accepted risk written down on purpose.\n\nProgram manage safeguards for new model launches: readiness goals set in advance, eval and classifier coverage tracked, issues triaged, changes landed, retro run. You won’t write the evals or classifiers. You run the program around them.\n\nRun early access and pilot programs for new safeguards, enabling GTM to interface confidently with our customers and return signal Product and Research can act on.\n\n2. Close the loop with users and enforcement\n\nTurn a lot of noise into two clear signals: where misuse is showing up and what it means for the roadmap, and where safeguards are blocking legitimate users, on what, and why it matters.\n\nMake sure Policy and Enforcement, Enforcement and Operations, Threat Intel, and Support hear back about what happened with what they sent.\n\n3. Run the team’s operating system\n\nSet the team’s pace: support planning, business and execution reviews, goal tracking, offsites.\n\nFill the gaps. Every embedded seat carries one or two projects unique to its team.\n\n4. Build with Claude\n\nBuild the tools you need yourself: Claude-powered triage, dashboards that read and write to our systems of record, skills and agents that take the chasing out of the job.\n\nContribute what you build back to the ProdOps team as reusable patterns (launch checklists, pilot setup, lookbacks) so nobody starts from scratch.\n\nYou may be a good fit if you\n\nHave a real commitment to the safe deployment of AI, and experience in AI safety, risk, trust and safety, or integrity operations.\n\nHave owned an operational program end to end (launches, pilots, feedback, or planning) that a product team relied on to make decisions. You designed it and ran it, not just executed someone else’s plan.\n\nHave built a process from zero to one and then simplified it as it scaled. You treat process as a product: it has users, metrics, and a happy path people want to follow.\n\nAre comfortable with ambiguity. You can drive clarity on the problem to solve, the potential solutions, and the path to execution.\n\nHave worked embedded with product leadership and can move a team without formal authority.\n\nBuild with AI yourself. You have shipped Claude or other LLM-powered workflows, written the prompts, iterated on the outputs, and can describe model behavior with specifics.\n\nHave direct experience managing evals, refining system prompts, or adapting to new models.\n\nStrong candidates may also have\n\nProgram managed model launches, model quality, or safety systems at an AI product.\n\nWorked with enforcement, policy, or human review teams.\n\nProduct management, technical program management, chief of staff, or strategy and operations experience at a startup or fast-growing product company.\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role’s On Target Earnings (\"OTE\")…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-22T15:34:38+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513336008"
+    },
+    {
+      "id": "e65731df54759967",
+      "title": "Network and Security Architect – SASE (f/m)",
+      "company": "Bosch Group",
+      "location": "Warszawa, Województwo mazowieckie, PL",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Go",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead production readiness: Guide major architectural changes into production—owning technical readiness, staged rollout and rollback criteria, and go/no-go recommendations within enterprise change and service management processes.",
+        "Act as architectural escalation point: Resolve complex, cross-domain incidents spanning clients, tunnels, Publishers, identity flows, networks, and cloud or on-premises applications.",
+        "Drive cross-team alignment: Facilitate design reviews across global agile teams, maintain concise architecture diagrams and decision records, and communicate trade-offs and risks clearly to engineers, stakeholders, and leadership.",
+        "Redline: Participation in agreed redline rotation across the team for critical incidents and occasional flexibility outside standard business hours for global changes or are part of this role.",
+        "Deep troubleshooting skills to isolate cross-domain faults using packet captures, client/tunnel logs, and platform telemetry, coupled with disciplined production testing and staged rollout practices.",
+        "Structured analytical mindset and strong stakeholder communication skills to align cross-functional teams, make ownership explicit, and explain complex trade-offs clearly; fluent written and spoken English."
+      ],
+      "qualifications": [
+        "Bachelor’s degree in Computer Science, Information Technology, Cybersecurity, or equivalent practical experience.",
+        "Several years of experience in enterprise network and security architecture, with proven accountability for design decisions and changes in a large-scale live production service.",
+        "Hands-on experience designing, deploying, and supporting an enterprise grade SASE solution (or comparable security solutions), including all components from client to backend.",
+        "Practical experience designing identity-aware access policies and integrating enterprise identity/endpoint platforms (e.g., Microsoft Entra ID) using OAuth/OIDC, SAML, Kerberos, or LDAP.",
+        "Hands-On experience designing and operating Netskope, Zscaler or Cisco SASE solutions including data-protection (DLP/CASB) controls, or AI security capabilities"
+      ],
+      "summary": "At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we enjoy our work, we inspire each other, we provide equal growth opportunities for all team members, all roles are represented in all…",
+      "description": "At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we enjoy our work, we inspire each other, we provide equal growth opportunities for all team members, all roles are represented in all countries. We grow together!\n\nWe are looking for a Network and Security Architect – SASE to shape and evolve the global architecture of Bosch’s Secure Access Service Edge (SASE) service. At enterprise scale, secure and reliable access to the internet and private applications depends on how desktop and mobile endpoints, identity services, networks, and cloud and on-premises workloads operate together across regions.\n\nPartnering closely with product, engineering, operations, workplace, identity, network, and cybersecurity teams, you will guide and implement architectural changes from concept through to production.\n\nKey responsibilities:\n\nOwn the SASE architecture: Lead the end-to-end technical design of Bosch’s global SASE/SSE service, covering Client, endpoint traffic steering (desktop and mobile), Secure Web Gateway (SWG), and Private Access (ZTNA)—built for regional availability, performance, and resilience.\n\nDesign connectivity & integrations: Define scalable patterns for private application onboarding via Netskope Publishers, and specify integration architectures across identity, automation, Cloud Exchange, and security monitoring platforms.\n\nEvaluate emerging capabilities: You work with internal stakeholders to align and assess new platform features and emerging use cases (including AI security and visibility) through proofs of concept, recommending practical options based on security value, operational effort, product limits, licensing, and cost.\n\nSet security & governance standards: Define SASE design standards (least privilege, administrative access, policy exceptions) aligned with Bosch governance, privacy, and compliance requirements (ISO 27001, NIST, GDPR); partner with cybersecurity on risk assessments, advisories, and remediation priorities.\n\nLead production readiness: Guide major architectural changes into production—owning technical readiness, staged rollout and rollback criteria, and go/no-go recommendations within enterprise change and service management processes.\n\nStrengthen service reliability: Translate production risks, recurring incidents, and platform constraints into architectural, monitoring, and release improvements; equip operations teams with clear runbooks, failure-mode guidance, and coaching.\n\nAct as architectural escalation point: Resolve complex, cross-domain incidents spanning clients, tunnels, Publishers, identity flows, networks, and cloud or on-premises applications.\n\nDrive cross-team alignment: Facilitate design reviews across global agile teams, maintain concise architecture diagrams and decision records, and communicate trade-offs and risks clearly to engineers, stakeholders, and leadership.\n\nRedline: Participation in agreed redline rotation across the team for critical incidents and occasional flexibility outside standard business hours for global changes or are part of this role.\n\nRequired experience and skills:\n\nBachelor’s degree in Computer Science, Information Technology, Cybersecurity, or equivalent practical experience.\n\nSeveral years of experience in enterprise network and security architecture, with proven accountability for design decisions and changes in a large-scale live production service.\n\nHands-on experience designing, deploying, and supporting an enterprise grade SASE solution (or comparable security solutions), including all components from client to backend.\n\nStrong networking and protocol fundamentals (TCP/IP, routing, DNS, NAT, HTTP/S, TLS, proxies, and tunneling) alongside experience designing highly available services across firewalls, load balancers, cloud egress, and on-premises networks.\n\nPractical experience designing identity-aware access policies and integrating enterprise identity/endpoint platforms (e.g., Microsoft Entra ID) using OAuth/OIDC, SAML, Kerberos, or LDAP.\n\nDeep troubleshooting skills to isolate cross-domain faults using packet captures, client/tunnel logs, and platform telemetry, coupled with disciplined production testing and staged rollout practices.\n\nStructured analytical mindset and strong stakeholder communication skills to align cross-functional teams, make ownership explicit, and explain complex trade-offs clearly; fluent…",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-22T15:09:03.717000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168552344-network-and-security-architect-sase-f-m-"
+    },
+    {
+      "id": "e0d5429ad8869e0a",
+      "title": "Secure Access Services Network Security Engineer (f/m)",
+      "company": "Bosch Group",
+      "location": "Warszawa, Województwo mazowieckie, PL",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "AppSec",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Identify and shape RAS and SSE feature opportunities with product and service stakeholders; translate user, business, and security needs into requirements, acceptance criteria, and measurable outcomes.",
+        "Assess, configure, and evolve cloud-delivered security capabilities, such as data-protection controls, cloud-application governance and risk visibility, and protections for emerging technology use cases like AI Agents.",
+        "Configure and integrate new and improved capabilities with existing identity, access, Internet-security, and private-application services.",
+        "Evaluate vendor and platform roadmaps, feature options, licensing, and technical constraints; recommend practical capability increments that fit enterprise security and service needs.",
+        "Use SRE practices to make feature changes supportable: plan staged releases and rollback, monitor service health and policy outcomes, reduce avoidable operational toil, and feed incidents and telemetry into product improvements.",
+        "Deliver technical application onboarding and advise internal customers on connectivity, authentication, data-protection, and security-policy requirements; promote reusable onboarding patterns."
+      ],
+      "qualifications": [
+        "Coordinate feature introduction from requirements through design, configuration, testing, release, and adoption. Verify policy behavior, security outcomes, exceptions, and customer experience before and after rollout.",
+        "- Maintain concise feature designs, policy standards, validation evidence, release notes, and knowledge",
+        "Degree in computer science, IT, engineering, or equivalent professional experience.",
+        "Experience configuring or integrating enterprise network-security, remote-access VPN, SASE/SSE, secure web gateway, proxy, cloud-firewall, or comparable services.",
+        "Experience in at least one cloud-security area, such as data protection, cloud-application governance, AI, or SaaS security."
+      ],
+      "summary": "At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we enjoy our work, we inspire each other, we provide equal growth opportunities for all team members, all roles are represented in all…",
+      "description": "At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we enjoy our work, we inspire each other, we provide equal growth opportunities for all team members, all roles are represented in all countries. We grow together!\n\nWe are seeking an experienced Secure Access Services Network Security Engineer to evolve the capabilities of the global Remote Access Services (RAS) and Security Service Edge (SSE) portfolio. The role focuses on secure remote access, Internet access, and cloud-delivered security features, including AI Security, VPN access, secure web gateway/proxy, cloud application firewall, identity-aware access, and policy-based protection for cloud and on-prem applications and data.\n\nThe engineer turns customer and security needs into useful, supportable product capabilities. They assess platform features, shape requirements, configure and integrate controls, validate outcomes, and help bring selected capabilities into service. They work closely with product, architecture, privacy, security, and operations colleagues to deliver reliable, secure, and scalable services for an enterprise environment.\n\nKEY RESPONSIBILITIES:\n\nIdentify and shape RAS and SSE feature opportunities with product and service stakeholders; translate user, business, and security needs into requirements, acceptance criteria, and measurable outcomes.\n\nAssess, configure, and evolve cloud-delivered security capabilities, such as data-protection controls, cloud-application governance and risk visibility, and protections for emerging technology use cases like AI Agents.\n\nConfigure and integrate new and improved capabilities with existing identity, access, Internet-security, and private-application services.\n\nEvaluate vendor and platform roadmaps, feature options, licensing, and technical constraints; recommend practical capability increments that fit enterprise security and service needs.\n\nCoordinate feature introduction from requirements through design, configuration, testing, release, and adoption. Verify policy behavior, security outcomes, exceptions, and customer experience before and after rollout.\n\nUse SRE practices to make feature changes supportable: plan staged releases and rollback, monitor service health and policy outcomes, reduce avoidable operational toil, and feed incidents and telemetry into product improvements.\n\nDeliver technical application onboarding and advise internal customers on connectivity, authentication, data-protection, and security-policy requirements; promote reusable onboarding patterns.\n\nContribute to product roadmap refinement, lifecycle planning, and platform/agent upgrades, including compatibility, resilience, and deprecation considerations.\n\nApply security and compliance requirements throughout feature delivery; support vulnerability remediation and patching for components within the assigned service scope.\n\n- Provide expert support for complex incidents when needed, identify underlying product or policy gaps, and feed corrective actions into the product backlog. Participate in agreed on-call and maintenance arrangements.\n\n- Maintain concise feature designs, policy standards, validation evidence, release notes, and knowledge\n\nREQUIRED EXPERIENCE AND SKILLS:\n\nDegree in computer science, IT, engineering, or equivalent professional experience.\n\nExperience configuring or integrating enterprise network-security, remote-access VPN, SASE/SSE, secure web gateway, proxy, cloud-firewall, or comparable services.\n\nExperience in at least one cloud-security area, such as data protection, cloud-application governance, AI, or SaaS security.\n\nStrong TCP/IP and authentication-protocol fundamentals, including ARP, NAT, routing, DNS, TLS/SSL, HTTP/S, FTP/SFTP, SSH, Kerberos, LDAP, OAuth, and basic authentication.\n\nWorking knowledge of BGP, OSPF, SD-WAN, QoS, and load balancers; able to use packet captures and troubleshoot Linux and Windows environments.\n\nAbility to translate customer and security needs into policies, configurations, tests, and rollout criteria, working with product, architecture, privacy, security, and operations teams.\n\nUnderstanding of data protection, cloud-application security, identity-aware access, application vulnerabilities, and secure service operations.\n\nUnderstanding of production operations, change control, monitoring, and reliability practices.\n\nStrong analytical, problem-solving…",
+      "salary": "",
+      "source": "Bosch Group (SmartRecruiters)",
+      "publishedAt": "2026-12-22T14:49:40.129000+00:00",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168544367-secure-access-services-network-security-engineer-f-m-"
+    },
+    {
+      "id": "ccf40839cfdc9dd9",
+      "title": "SSDLC Engineer, Product Security",
+      "company": "Recorded Future",
+      "location": "Gothenburg, Sweden",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Application / Product Security Engineer",
+      "roleGuide": "Partners with software teams on threat modeling, secure code review, SAST/DAST automation, and fixing vulnerabilities before production.",
+      "skills": [
+        "Python",
+        "Go",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Hands-on coding and scripting ability, ideally in Go and/or Python . You write the tooling yourself.",
+        "A talent for balancing security needs against developer productivity.",
+        "Excellent communication skills and the ability to effectively build relationships across different teams",
+        "A strong ability to assess risks and make informed decisions"
+      ],
+      "qualifications": [
+        "4+ years of proven relevant professional experience",
+        "Strong foundational knowledge of computer security principles",
+        "Background in coding/scripting, preferably Go and/or Python",
+        "Proven background in software development, specifically in designing and implementing robust SDLC processes and CI/CD pipelines",
+        "Solid expertise in computer security principles"
+      ],
+      "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! We’re looking for an SSDLC Engineer to shape how security gets built into our products to join our Product Security team. The role is centered on driving the…",
+      "description": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company!\n\nWe’re looking for an SSDLC Engineer to shape how security gets built into our products to join our Product Security team. The role is centered on driving the continuous evolution of a world-class Security Software Development Lifecycle (SSDLC) process. Our objective is to embed security seamlessly and efficiently into every phase of development, from initial concept to deployment and beyond.\n\nWhat You’ll Do:\n\nThis is a key, hands-on engineering role with a strong emphasis on automation and operational excellence. Your primary responsibilities will include\n\nProduct Security and Design Reviews: Serve as a security subject matter expert during the product development process. Conduct comprehensive security reviews, threat modeling, and risk assessments for proposed new features, architectural changes, and major system updates. Provide actionable feedback to engineering teams to ensure designs meet stringent security standards and comply with internal policies and external regulations.\n\nPartner with engineering: Work side by side with software engineers, DevOps and Product Managers. Answer hard security questions, troubleshoot implementation issues and unblock teams quickly. Mentor engineers on secure coding and security design principles, and grow a culture where security awareness is a shared habit.\n\nHelp run Platform Security: Contribute to the team’s day-to-day operations: documentation, ticket queues and on-call rotation as needed. Drive improvements to team processes and efficiency. We expect you to spot what’s slow or manual and fix it.\n\nWhat You’ll Bring:\n\n4+ years of proven relevant professional experience\n\nStrong foundational knowledge of computer security principles\n\nBackground in coding/scripting, preferably Go and/or Python\n\nProven background in software development, specifically in designing and implementing robust SDLC processes and CI/CD pipelines\n\nSolid expertise in computer security principles\n\nHands-on coding and scripting ability, ideally in Go and/or Python . You write the tooling yourself.\n\nA talent for balancing security needs against developer productivity.\n\nExcellent communication skills and the ability to effectively build relationships across different teams\n\nA strong ability to assess risks and make informed decisions\n\nWhy should you join Recorded Future?\n\nRecorded Future employees (or “Futurists”), represent over 40 nationalities and embody our core values of having high standards, practicing inclusion, and acting ethically. Our dedication to empowering clients with intelligence to disrupt adversaries has earned us a 4.6-star user rating on G2 and more than 50% of Fortune 100 companies as customers.\n\nWant more info?\n\nBlog & Podcast : Learn everything you want to know (and maybe some things you’d rather not know) about the world of cyber threat intelligence\n\nLinkedin , Instagram  &  Twitter : What’s happening at Recorded Future\n\nThe Record : The Record is a cybersecurity news publication that explores the untold stories in this rapidly changing field\n\nTimeline : History of Recorded Future\n\nRecognition : Check out our awards and announcements\n\nWe are committed to maintaining an environment that attracts and retains talent from a diverse range of experiences, backgrounds and lifestyles.  By ensuring all feel included and respected for being unique and bringing their whole selves to work, Recorded Future is made a better place every day.\n\nIf you need any accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to our recruiting team at careers@recordedfuture.com\n\nRecorded Future is an equal opportunity and affirmative action employer and we encourage candidates from all backgrounds to apply. Recorded Future does not discriminate based on race, religion, color, national origin, gender including pregnancy, sexual orientation, gender identity, age, marital status, veteran status, disability or any other characteristic protected by law.\n\nRecorded Future will not discharge, discipline or in any other manner discriminate against any employee or applicant for employment because such employee or applicant has inquired about, discussed, or disclosed the compensation of the employee or applicant or another employee or applicant.\n\nRecorded Future does not administer a lie…",
+      "salary": "",
+      "source": "Recorded Future (Greenhouse)",
+      "publishedAt": "2026-12-22T08:57:18+00:00",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8450923002"
+    },
+    {
+      "id": "98cd6c1dff76dce3",
+      "title": "Data Scientist, Identity",
+      "company": "OpenAI",
+      "location": "San Francisco",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "Python",
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Quantify and communicate trade-offs between growth objectives and abuse prevention outcomes, including risks such as fraud and account takeover.",
+        "Develop methodologies to evaluate identity initiatives when randomized experimentation is not feasible, leveraging causal inference and observational analyses.",
+        "Establish reporting and executive-facing metrics that provide visibility into Identity health, funnel performance, and emerging opportunities.",
+        "Build source-of-truth datasets, dashboards, and analytical systems that enable scalable decision-making across the Identity organization.",
+        "Help shape the culture of data-informed decision-making as the first Data Scientist dedicated to Identity.",
+        "Strong expertise designing experiments and applying causal inference methods in production environments."
+      ],
+      "qualifications": [
+        "Define the north-star metrics and measurement frameworks used to evaluate the identity experience across consumer and enterprise products.",
+        "Design and analyze experiments to optimize top-of-funnel performance, including sign up, sign in, onboarding, and account recovery experiences.",
+        "Partner with Identity Product and Engineering teams to improve activation, authentication success, and user experience while maintaining appropriate safeguards.",
+        "8+ years of experience in product data science, experimentation, or product analytics",
+        "Experience owning product funnels and driving improvements through experimentation and measurement."
+      ],
+      "summary": "About the Team OpenAI’s Financial Engineering and Identity data science team owns how revenue flows through our products and builds the systems that enable people and organizations to access OpenAI products safely, seamlessly, and at global scale. Identity sits at the critical intersection of growth, trust, and user…",
+      "description": "About the Team\n\nOpenAI’s Financial Engineering and Identity data science team owns how revenue flows through our products and builds the systems that enable people and organizations to access OpenAI products safely, seamlessly, and at global scale.\n\nIdentity sits at the critical intersection of growth, trust, and user experience. The team owns the experiences and infrastructure behind sign up, sign in, account recovery, authentication, and identity integrations across both consumer and enterprise products. As OpenAI expands across products and markets, Identity plays an increasingly important role in helping more users get started quickly while protecting them from abuse, fraud, and account compromise.\n\nAbout the Role\n\nWe're looking for the first dedicated Data Scientist to partner with the Identity organization. In this role, you will define how we measure success across the entire identity journey—from first-time sign up and onboarding through authentication, account recovery, and enterprise identity experiences. You'll develop the experimentation frameworks, metrics, and analytical approaches that guide product decisions while helping the team navigate one of Identity's core challenges: optimizing growth while maintaining trust and security.\n\nYou'll work closely with Product, Engineering, Design, Abuse, Risk, and Go-to-Market teams to identify opportunities, quantify trade-offs, and influence strategy. Some questions can be answered through A/B tests. Others require observational analyses, causal inference, and judgment under uncertainty.\n\nThis is an opportunity to shape the analytical foundations of a high-impact product area from the ground up.\n\nThis role is based in San Francisco, CA. We use a hybrid model (3 days/week in office) and offer relocation support.\n\nIn this role, you will\n\nDefine the north-star metrics and measurement frameworks used to evaluate the identity experience across consumer and enterprise products.\n\nDesign and analyze experiments to optimize top-of-funnel performance, including sign up, sign in, onboarding, and account recovery experiences.\n\nPartner with Identity Product and Engineering teams to improve activation, authentication success, and user experience while maintaining appropriate safeguards.\n\nQuantify and communicate trade-offs between growth objectives and abuse prevention outcomes, including risks such as fraud and account takeover.\n\nDevelop methodologies to evaluate identity initiatives when randomized experimentation is not feasible, leveraging causal inference and observational analyses.\n\nEstablish reporting and executive-facing metrics that provide visibility into Identity health, funnel performance, and emerging opportunities.\n\nBuild source-of-truth datasets, dashboards, and analytical systems that enable scalable decision-making across the Identity organization.\n\nHelp shape the culture of data-informed decision-making as the first Data Scientist dedicated to Identity.\n\nYou might thrive in this role if you have\n\n8+ years of experience in product data science, experimentation, or product analytics\n\nExperience owning product funnels and driving improvements through experimentation and measurement.\n\nStrong expertise designing experiments and applying causal inference methods in production environments.\n\nExperience partnering closely with Product and Engineering teams to solve ambiguous, cross-functional problems.\n\nThe ability to translate complex analytical findings into clear recommendations for both technical partners and senior leadership.\n\nAdvanced proficiency in SQL and Python.\n\nA track record of independently defining metrics, building analytical frameworks, and influencing product strategy.\n\nExperience working on identity, authentication, trust and safety, fraud, abuse prevention, growth, or other user-facing platform problems is a plus, but not required.\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion…",
+      "salary": "$293K – $515K • Offers Equity",
+      "source": "OpenAI (Ashby)",
+      "publishedAt": "2026-12-22T04:52:16.716000+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996"
+    },
+    {
+      "id": "0a5d3e56fab699a3",
+      "title": "Staff+ Security Engineer, Strategic Initiatives",
+      "company": "Anthropic",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead large security efforts from threat model through production, with a clear definition of done",
+        "Trace how an attacker would move across hardware, operating systems, cloud, identity and developer workflows, and close the paths that matter most",
+        "Set technical direction on ambiguous problems that cross teams, and drive disagreements to a decision",
+        "Design and build controls yourself, such as workload isolation, least privilege access, multi-party authorization and secure build pipelines",
+        "Work with research, infrastructure and product teams early, so that security shapes their designs",
+        "Explain risk and tradeoffs clearly to engineers, researchers and executives"
+      ],
+      "qualifications": [
+        "Have deep technical expertise in at least one of these: firmware and hardware security, operating systems and kernels, virtualization and sandboxing, cloud infrastructure, identity and access, or CI/CD and software supply chain",
+        "Experience securing high-value assets against well-resourced attackers",
+        "Experience securing AI agents or other automated systems that hold credentials and take actions",
+        "Familiarity with ML infrastructure, such as training pipelines or inference serving, enough to talk with researchers about what their workloads need",
+        "A background in environments built around rapid iteration, such as startups or applied research groups"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nWe are looking for experienced security engineers who can see across the whole stack, work out what matters most and carry it to completion. Security Engineering protects Anthropic's AI systems and the trust of our users, from hardware and firmware to cloud infrastructure, identity, products and the way our engineers and Claude write code. Most of our hardest problems cross those lines, and an attacker doesn't stop at the edge of anyone's system.\n\nYou won't be tied to one team. You will take on the most important security problem we have, set the technical direction, build what's needed and bring the right people together around one outcome. Once it's closed and others can run what you built, you will move on to the next. Our infrastructure is growing quickly, so you will help define the architecture rather than inherit it.\n\nKey responsibilities\n\nLead large security efforts from threat model through production, with a clear definition of done\n\nTrace how an attacker would move across hardware, operating systems, cloud, identity and developer workflows, and close the paths that matter most\n\nSet technical direction on ambiguous problems that cross teams, and drive disagreements to a decision\n\nDesign and build controls yourself, such as workload isolation, least privilege access, multi-party authorization and secure build pipelines\n\nWork with research, infrastructure and product teams early, so that security shapes their designs\n\nExplain risk and tradeoffs clearly to engineers, researchers and executives\n\nUse Claude and agents to build faster and to scale security work across the company\n\nMentor engineers, contribute to hiring and raise the technical bar across Security Engineering\n\nMinimum qualifications\n\nHave designed, built and shipped security controls or security-critical systems that run in production\n\nHave deep technical expertise in at least one of these: firmware and hardware security, operating systems and kernels, virtualization and sandboxing, cloud infrastructure, identity and access, or CI/CD and software supply chain\n\nHave delivered engineering work in a second of those areas\n\nHave threat modeled complex systems and turned the results into controls that were built\n\nHave led a technical security effort that spanned several teams, from design through rollout\n\nPreferred qualifications\n\nExperience securing high-value assets against well-resourced attackers\n\nExperience securing AI agents or other automated systems that hold credentials and take actions\n\nFamiliarity with ML infrastructure, such as training pipelines or inference serving, enough to talk with researchers about what their workloads need\n\nA record of picking up an unfamiliar domain quickly and earning the trust of its senior engineers\n\nSound risk decisions under time pressure\n\nLow ego, high empathy and a history of growing the engineers around you\n\nA background in environments built around rapid iteration, such as startups or applied research groups\n\nCare about AI safety and the part security engineering plays in building trustworthy AI systems\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n\n$485,000 — $625,000 USD\n\nLogistics\n\nMinimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience\n\nRequired field of study:  A field relevant to the role as demonstrated through coursework, training, or professional experience\n\nMinimum years of experience: Years of experience required will correlate with the internal job level requirements for the position\n\nLocation-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.\n\nVisa sponsorship:  We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-22T04:09:24+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008"
+    },
+    {
+      "id": "50e8a749cd5297cc",
+      "title": "Threat Intelligence Analyst (Vulnerability Analyst)",
+      "company": "Recorded Future",
+      "location": "London, UK",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "MITRE ATT&CK",
+        "Malware Analysis",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Prompt identification, thorough analysis, and comprehensive assessment of emerging cybersecurity threats, specifically recently disclosed or exploited vulnerabilities.",
+        "Convert intricate technical insights into engaging and easily understandable blog posts, client disclosures, and intelligence reporting published to the Recorded Future Operations Platform.",
+        "Develop custom lab environments and proof-of-concept code based on specific vulnerability signatures and behaviors.",
+        "Design and develop Nuclei templates for vulnerability scanning, ensuring these templates are tailored to detect new and emerging vulnerabilities efficiently.",
+        "Partner with teams within Insikt Group to augment our collective understanding of emerging threats and vulnerabilities.",
+        "Collaborate on projects across multiple research teams within Insikt Group and Recorded Future more broadly, with weekly content production and tight deadlines."
+      ],
+      "qualifications": [
+        "2+ years of experience in Vulnerability Management/Response, Information Security, or Threat Intelligence",
+        "BA/BS or MA/MS degree; or equivalent experience in Computer Science, Information Security, Cybersecurity, or a related field",
+        "Demonstrable experience in technical writing, showcasing an ability to translate complex technical concepts into engaging, reader-friendly content, to be assessed via a writing sample",
+        "Familiarity with vulnerability intelligence sources, including those focused on disclosure, exploitation coverage, PoCs, and indicator sharing",
+        "Familiarity with identifying and analyzing vulnerability PoCs, with an ability to assess their validity and effectiveness"
+      ],
+      "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Threat Intelligence Analyst (Vulnerability Analyst): New and Emerging Threats (NETs), Insikt Group, Recorded Future London, UK This Role: As a Threat…",
+      "description": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company!\n\nThreat Intelligence Analyst (Vulnerability Analyst): New and Emerging Threats (NETs), Insikt Group, Recorded Future\n\nLondon, UK\n\nThis Role: As a Threat Intelligence Analyst (Vulnerability Analyst) you will be responsible for vulnerability research, analysis, and detection engineering as well as authoring intelligence reports focused on new and emerging vulnerabilities and exploitation campaigns. This role sits within Recorded Future’s Insikt Group, specifically its New and Emerging Threats (NETs) team, which is responsible for providing customers with timely intelligence and detection guidance for novel and developing threats, including vulnerability exploitation, vulnerability PoCs, and threat actor and malware TTPs across traditional operating systems, mobile, and cloud environments.\n\nNote: This role may require shift work to facilitate analytical coverage of weekends and off-hours.\n\nWho You'll Work With: You will join a globally distributed team of threat intelligence analysts, working closely with teams focused on malware analysis, network analysis, detection engineering, cybercrime, geopolitics, state-sponsored threats, and executive briefings. Experienced analysts and editors will support your development in source evaluations, regional research, and intelligence writing.\n\nWhat You’ll Do:\n\nPrompt identification, thorough analysis, and comprehensive assessment of emerging cybersecurity threats, specifically recently disclosed or exploited vulnerabilities.\n\nProduction and review of daily intelligence summaries accessible to all Recorded Future clients. These summaries will detail a variety of cyber threat events, including recent cyber attacks and adjustments in known threat groups’ tactics, techniques, and procedures (TTPs).\n\nConvert intricate technical insights into engaging and easily understandable blog posts, client disclosures, and intelligence reporting published to the Recorded Future Operations Platform.\n\nDevelop custom lab environments and proof-of-concept code based on specific vulnerability signatures and behaviors.\n\nDesign and develop Nuclei templates for vulnerability scanning, ensuring these templates are tailored to detect new and emerging vulnerabilities efficiently.\n\nMaintain an up-to-date repository of Nuclei templates, and continually refine them to improve detection accuracy and performance. This involves creating test cases, simulating attack scenarios, and verifying that the templates correctly identify vulnerabilities without producing false positives.\n\nPartner with teams within Insikt Group to augment our collective understanding of emerging threats and vulnerabilities.\n\nCollaborate on projects across multiple research teams within Insikt Group and Recorded Future more broadly, with weekly content production and tight deadlines.\n\nAnswer customer requests for information (RFIs)\n\nContribute ideas for new automations or AI-assisted workflows to improve the speed and consistency of the team's production process, and share lessons learned/best practices broadly.\n\nWhat You’ll Bring (Required):\n\n2+ years of experience in Vulnerability Management/Response, Information Security, or Threat Intelligence\n\nBA/BS or MA/MS degree; or equivalent experience in Computer Science, Information Security, Cybersecurity, or a related field\n\nDemonstrable experience in technical writing, showcasing an ability to translate complex technical concepts into engaging, reader-friendly content, to be assessed via a writing sample\n\nFamiliarity with vulnerability intelligence sources, including those focused on disclosure, exploitation coverage, PoCs, and indicator sharing\n\nFamiliarity with identifying and analyzing vulnerability PoCs, with an ability to assess their validity and effectiveness\n\nDemonstrable experience deploying known vulnerable infrastructure within a lab environment for analysis.\n\nDemonstrable experience creating and authoring Nuclei templates for vulnerability identification and validation.\n\nExcellent verbal communication, including the ability to convey complex technical and non-technical concepts to audiences of varying expertise\n\nPractical experience using common threat intelligence analysis models such as MITRE ATT&CK, D3FEND, the Diamond Model, and the Cyber Kill Chain\n\nFamiliarity with and use of common cyber threat intelligence tools such…",
+      "salary": "",
+      "source": "Recorded Future (Greenhouse)",
+      "publishedAt": "2026-12-22T00:58:52+00:00",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8996316002"
+    },
+    {
+      "id": "f8a754bd489fd393",
+      "title": "Threat Intelligence Analyst (Cybersecurity Researcher/Reverse Engineer)",
+      "company": "Recorded Future",
+      "location": "London, UK",
+      "regions": [
+        "Europe"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "Sigma/YARA",
+        "Malware Analysis",
+        "AI Red Teaming",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Hunt for new, commodity, and custom malware using retro hunting and detection techniques, and help keep hunting rules current as families evolve",
+        "Write malware-based detection rules (YARA, Sigma, and Snort) for APT and cybercriminal campaigns with minimal guidance",
+        "Correlate your findings to known intrusion sets, threat actors, and malware families",
+        "Track and analyze the development of red team tooling",
+        "Stay on top of developments in malware and malware analysis by following publications, blogs, and mailing lists",
+        "Perform static and dynamic analysis of malware, including APT tools and crimeware, to extract key indicators and behaviors"
+      ],
+      "qualifications": [
+        "Experience with static and dynamic malware analysis of Windows binaries using tools such as IDA Pro, Ghidra, Binary Ninja, WinDbg, x64dbg, dnSpy, and Wireshark",
+        "Experience writing network and endpoint signature detections using YARA, Sigma, and Snort rules",
+        "Experience with threat hunting, malware analysis, and reverse engineering for Windows, macOS, or Linux",
+        "Experience scripting in Python, PowerShell, or Bash",
+        "Knowledge of Windows operating system internals and the Windows API"
+      ],
+      "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Threat Intelligence Analyst (Cybersecurity Researcher/Reverse Engineer) Endpoint Team, Threat Research & Analysis (TR&A), Insikt Group, Recorded Future London…",
+      "description": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company!\n\nThreat Intelligence Analyst (Cybersecurity Researcher/Reverse Engineer)\n\nEndpoint Team, Threat Research & Analysis (TR&A), Insikt Group, Recorded Future\n\nLondon, UK\n\nThe Role\n\nTake apart the malware behind nation-state and cybercriminal intrusions, hunt for the threats nobody has reported yet, and see your work feed research published by Insikt Group, Recorded Future’s widely recognized threat research team. Insikt Group's Endpoint Team, part of Technical Reporting and Analysis (TR&A), is looking for a threat researcher with hands-on malware analysis experience who wants to build their skills in reverse engineering, malware hunting, and detection engineering alongside senior and principal researchers.\n\nThis is a hands-on role: most of your time goes to hunting for malware, analyzing it, and writing detections. You will perform static and dynamic analysis of state-sponsored and cybercriminal malware to extract key indicators and behaviors, correlate findings with known intrusion sets, threat actors, and malware families, and write malware-based detections. Hunting is central to the job: you will hunt for new and evolving malware families and samples, using retro hunting and hunting rules to surface threats rather than waiting for them to arrive.\n\nThe leads you find feed into Insikt Group’s cybercrime and nation-state research; your analysis contributes to finished intelligence published under the Insikt Group name; and your detections help keep the Recorded Future platform effective for customers.\n\nYou will work alongside senior and principal researchers, who will guide you as you take on new research and help you shape your findings into clear, well-structured reports. You will draft tactical reports, share your findings with the team, and take part in peer review.\n\nWe value candidates who are motivated to grow, and we back that up: a defined career path, support for training and conferences, and the opportunity to speak and publish under your own name.\n\nWhat You’ll Do\n\nHunt and detect\n\nHunt for new, commodity, and custom malware using retro hunting and detection techniques, and help keep hunting rules current as families evolve\n\nWrite malware-based detection rules (YARA, Sigma, and Snort) for APT and cybercriminal campaigns with minimal guidance\n\nCorrelate your findings to known intrusion sets, threat actors, and malware families\n\nTrack and analyze the development of red team tooling\n\nStay on top of developments in malware and malware analysis by following publications, blogs, and mailing lists\n\nMalware Analysis\n\nPerform static and dynamic analysis of malware, including APT tools and crimeware, to extract key indicators and behaviors\n\nAnalyze malware to give other threat intelligence analysts leads on actor infrastructure, tooling, and targeting\n\nReporting\n\nDraft tactical reports on your findings, working with senior analysts to shape the narrative\n\nShare your research findings with the team and take part in peer review\n\nContribute to collaborative projects across Insikt Group\n\nWhat You’ll Bring (Required):\n\nExperience with static and dynamic malware analysis of Windows binaries using tools such as IDA Pro, Ghidra, Binary Ninja, WinDbg, x64dbg, dnSpy, and Wireshark\n\nExperience writing network and endpoint signature detections using YARA, Sigma, and Snort rules\n\nExperience with threat hunting, malware analysis, and reverse engineering for Windows, macOS, or Linux\n\nExperience scripting in Python, PowerShell, or Bash\n\nKnowledge of Windows operating system internals and the Windows API\n\nKnowledge of TCP/IP and other networking protocols\n\nA general understanding of the threat actor and malware landscape\n\nAbility to deliver consistent, quality analysis with minimal guidance on familiar tasks, and to ask for guidance on new ones\n\nClear written and verbal communication, including the ability to explain technical findings\n\nHighly Desirable Skills/Experience (not required):\n\nBA/BS or MA/MS degree or equivalent experience in Computer Science, Information Security, Cybersecurity, or a related field\n\n2+ years of experience in static and dynamic malware analysis\n\n2+ years of experience with network analysis tools\n\nProgramming experience in Python, Go, C, C++, or Java\n\nExperience with multiple architectures (x86, ARM, MIPS, etc.)\n\nExperience in the deobfuscation of…",
+      "salary": "",
+      "source": "Recorded Future (Greenhouse)",
+      "publishedAt": "2026-12-22T00:57:59+00:00",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8996326002"
+    },
+    {
+      "id": "54679ee311ab1a50",
+      "title": "Biosecurity Policy Lead",
+      "company": "Anthropic",
+      "location": "Washington, DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "AI Red Teaming"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Run the day-to-day policy operations of our trusted access program for advanced biology capabilities, working with Safeguards",
+        "Execute our biosecurity policy strategy with federal agencies, allied governments, research institutions, and the life sciences community, and serve as their working-level point of contact",
+        "Develop and advance Anthropic's policy positions on institutional review, biosafety, and research ethics at universities and private labs",
+        "Translate research on our models' biological capabilities into policy proposals, working with our CBRNE Safeguards, Frontier Red Team, and biology research teams",
+        "Help shape Anthropic's policies for mitigating biological risks from its products, including commitments under our Responsible Scaling Policy",
+        "Support collaborations with biosecurity practitioners and industry on model testing, red teaming, synthesis screening, and biosurveillance"
+      ],
+      "qualifications": [
+        "Experience in biosecurity policy, biosafety, or research compliance, in government, a university, or a private lab",
+        "Experience running a program or policy process from start to finish",
+        "Experience as a biosecurity or biosafety officer, or on an institutional biosafety committee or dual use review body",
+        "Experience with screening, vetting, or export control programs",
+        "Experience using large language models and agentic tools for research, analysis, and drafting, and a habit of checking their output against primary sources"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAnthropic develops public policy positions on how advanced AI affects biological risk and how it can strengthen defenses against it. We are hiring a biosecurity policy professional to run the day-to-day of this work. You will be a core member of the Biomedical Policy team.\n\nThe AI capabilities that help scientists develop new medicines could also be misused to cause harm. As our models' biological capabilities grow, policy has to keep pace. We want to help prevent misuse while making sure that trusted researchers can put these tools to work.\n\nYou will carry out our biosecurity policy strategy, inside Anthropic and with government, research institutions, and other outside partners. The role suits someone who knows how sensitive research is reviewed and overseen inside universities and private labs, for example a biosecurity or biosafety officer.\n\nKey responsibilities\n\nRun the day-to-day policy operations of our trusted access program for advanced biology capabilities, working with Safeguards\n\nExecute our biosecurity policy strategy with federal agencies, allied governments, research institutions, and the life sciences community, and serve as their working-level point of contact\n\nDevelop and advance Anthropic's policy positions on institutional review, biosafety, and research ethics at universities and private labs\n\nTranslate research on our models' biological capabilities into policy proposals, working with our CBRNE Safeguards, Frontier Red Team, and biology research teams\n\nHelp shape Anthropic's policies for mitigating biological risks from its products, including commitments under our Responsible Scaling Policy\n\nSupport collaborations with biosecurity practitioners and industry on model testing, red teaming, synthesis screening, and biosurveillance\n\nCoordinate with national security policymakers on threat intelligence sharing and safeguards\n\nWrite memos, briefing materials, guidance for research institutions, and responses to government requests\n\nMinimum qualifications\n\nExperience in biosecurity policy, biosafety, or research compliance, in government, a university, or a private lab\n\nExperience running a program or policy process from start to finish\n\nWorking knowledge of the regulatory and ethical frameworks that govern life sciences research, such as institutional biosafety review, oversight of dual use and high-risk life sciences research, and select agent rules, and of the agencies that set them\n\nSkill in policy analysis and writing, shown in work such as memos, briefings, or white papers\n\nAbility to work independently across research, safeguards, legal, and communications teams, and to judge when to escalate\n\nPreferred qualifications\n\nExperience as a biosecurity or biosafety officer, or on an institutional biosafety committee or dual use review body\n\nExperience with screening, vetting, or export control programs\n\nTraining in the life sciences\n\nActive security clearance, or the ability to obtain and maintain one\n\nExperience using large language models and agentic tools for research, analysis, and drafting, and a habit of checking their output against primary sources\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n\n$295,000 — $295,000 USD\n\nLogistics\n\nMinimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience\n\nRequired field of study:  A field relevant to the role as demonstrated through coursework, training, or professional experience\n\nMinimum years of experience: Years of experience required will correlate with the internal job level requirements for the position\n\nLocation-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.\n\nVisa sponsorship:  We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an…",
+      "salary": "",
+      "source": "Anthropic (Greenhouse)",
+      "publishedAt": "2026-12-22T00:40:20+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517744008"
+    },
+    {
+      "id": "ca08d4b9190dca2e",
+      "title": "Associate Threat Intelligence Analyst",
+      "company": "Recorded Future",
+      "location": "Singapore",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Entry / Junior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "MITRE ATT&CK",
+        "Sigma/YARA",
+        "Malware Analysis",
+        "LLM / GenAI",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Write daily intelligence reports detailing identified threat leads. These reports will include a combination of information from open-source reporting and your own analysis (i.e. code review, static malware analysis).",
+        "Using sandbox environments and static analysis tools, analyze malware samples associated with threat leads.",
+        "Partner with teams within Insikt Group to augment our collective understanding of emerging threats and vulnerabilities.",
+        "Collaborate on projects and ad hoc reporting across multiple research teams within Insikt Group and Recorded Future more broadly, with weekly content production and tight deadlines.",
+        "Help answer customer requests for information (RFIs)",
+        "Contribute ideas for new automations or AI-assisted workflows to improve the speed and consistency of the team's production process, and share lessons learned/best practices broadly."
+      ],
+      "qualifications": [
+        "At least six (6) months of professional experience",
+        "Demonstrable experience writing intelligence reports on technical subject matter (e.g. malware infection chains, vulnerability exploitation campaigns) in a clear, concise, and logical format, to be assessed via a writing sample",
+        "Experience working with open-source intelligence (OSINT) and/or large data sets",
+        "Experience working with sandboxes, virtual machines, malware analysis tools, or honeypots",
+        "Familiarity with the MITRE ATT&CK Framework, including the ability to map reported activity to the various MITRE ATT&CK matrices"
+      ],
+      "summary": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company! Associate Threat Intelligence Analyst: New and Emerging Threats (NETs), Insikt Group, Recorded Future Singapore This Role: As an Associate Threat Intelligence…",
+      "description": "With 1,000+ intelligence professionals serving over 1,900 clients worldwide, Recorded Future is the world’s most advanced, and largest, intelligence company!\n\nAssociate Threat Intelligence Analyst: New and Emerging Threats (NETs), Insikt Group, Recorded Future\n\nSingapore\n\nThis Role: As an Associate Threat Intelligence Analyst, you will be responsible for the research, analysis, and authorship of daily intelligence reports focused on an array of security topics such as data breaches, vulnerability disclosures, vulnerability exploitation campaigns, threat actor and malware campaigns, developments in adversary tactics, techniques, and procedures (TTPs), adversarial use of AI, and threats to mobile and cloud security.\n\nThis role sits within Recorded Future’s Insikt Group, specifically its New and Emerging Threats (NETs) team, which is responsible for providing customers with timely intelligence and detection guidance for novel and developing threats.\n\nNote: This role may require shift work to facilitate analytical coverage of weekends and off-hours.\n\nWho You'll Work With: You will join a globally distributed team of threat intelligence analysts, working closely with teams focused on malware analysis, network analysis, detection engineering, cybercrime, geopolitics, state-sponsored threats, and executive briefings. Experienced analysts and editors will support your development in source evaluations, regional research, and intelligence writing.\n\nWhat You’ll Do:\n\nResearch new adversary tactics, techniques, and procedures (TTPs) and indicators of compromise (IoCs) using open sources (public information such as security vendor reporting, social media, code repositories); closed sources (dark web and underground forums); and proprietary sources.\n\nWrite daily intelligence reports detailing identified threat leads. These reports will include a combination of information from open-source reporting and your own analysis (i.e. code review, static malware analysis).\n\nUsing sandbox environments and static analysis tools, analyze malware samples associated with threat leads.\n\nPartner with teams within Insikt Group to augment our collective understanding of emerging threats and vulnerabilities.\n\nCollaborate on projects and ad hoc reporting across multiple research teams within Insikt Group and Recorded Future more broadly, with weekly content production and tight deadlines.\n\nHelp answer customer requests for information (RFIs)\n\nContribute ideas for new automations or AI-assisted workflows to improve the speed and consistency of the team's production process, and share lessons learned/best practices broadly.\n\nWhat You’ll Bring (Required):\n\nB.S. equivalent in computer science, information security, cybersecurity, data science, or a related field\n\nAt least six (6) months of professional experience\n\nDemonstrable experience writing intelligence reports on technical subject matter (e.g. malware infection chains, vulnerability exploitation campaigns) in a clear, concise, and logical format, to be assessed via a writing sample\n\nEagerness to stay abreast of cybersecurity trends and news cycles, building your own repertoire of threat lead sources\n\nExperience working with open-source intelligence (OSINT) and/or large data sets\n\nExperience working with sandboxes, virtual machines, malware analysis tools, or honeypots\n\nFamiliarity with the MITRE ATT&CK Framework, including the ability to map reported activity to the various MITRE ATT&CK matrices\n\nFamiliarity with interpreting and mapping cyberattacks to the Diamond Model of Intrusion Analysis\n\nDisciplined time management\n\nSelf-starting, self-motivated, and thrive in a collaborative environment\n\nAbility to receive and apply constructive feedback from peers and leadership\n\nHighly Desirable Skills/Experience (not required):\n\nPractical experience integrating or leveraging LLMs (for example, GPT, Claude, Gemini) in real-world applications, tools, or workflows to develop efficiencies in intelligence analysis.\n\nExperience creating malware detections (YARA, Sigma, Snort) or vulnerability detections (Nuclei)\n\nProficiency in scripting or programming languages (PHP, C, C#, C++, Python, PowerShell, Go, JavaScript, Rust)\n\n#LI-Hybrid\n\nWhy should you join Recorded Future?\n\nRecorded Future employees (or “Futurists”), represent over 40 nationalities and embody our core values of having high standards, practicing inclusion, and acting ethically. Our dedication to empowering clients with intelligence to disrupt…",
+      "salary": "",
+      "source": "Recorded Future (Greenhouse)",
+      "publishedAt": "2026-12-22T00:36:44+00:00",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8996310002"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-25",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 4,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 2,
+      "soc": 1,
+      "edr": 0,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 4
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        1
+      ],
+      [
+        "AI Security Engineer",
+        1
+      ],
+      [
+        "AI Red Teamer / Safety Researcher",
+        1
+      ],
+      [
+        "Threat Intelligence Analyst",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        3
+      ],
+      [
+        "DFIR",
+        1
+      ],
+      [
+        "LLM / GenAI",
+        1
+      ],
+      [
+        "AI Red Teaming",
+        1
+      ],
+      [
+        "AppSec",
+        1
+      ],
+      [
+        "Penetration Testing",
+        1
+      ],
+      [
+        "Go",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "Azure",
+        1
+      ],
+      [
+        "Kubernetes",
+        1
+      ],
+      [
+        "IAM / Zero Trust",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Anthropic",
+        2
+      ],
+      [
+        "Dropbox",
+        1
+      ],
+      [
+        "Okta",
+        1
+      ]
+    ],
+    "sources": [
+      "Anthropic Careers (Greenhouse)",
+      "Himalayas",
+      "Okta Careers (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "ae371eb3d1264aa0",
+      "title": "Area Lead, Data Center Security Operations (NORAM - North East)",
+      "company": "Anthropic",
+      "location": "New York City, NY",
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "skills": [
+        "DFIR"
+      ],
+      "responsibilities": [
+        "Own the physical security operations program across our North East campuses, from a site's move into operations through steady state",
+        "Act as first call for site issues, including after hours, leading incident response and investigations and writing up what happened and what changes",
+        "Own guard force and vendor performance: post coverage, attrition, SLA grading, and the conversations that follow",
+        "Make time-sensitive operational and escalation decisions at your sites",
+        "Adapt company-wide standards into post orders, patrol standards, and badging and visitor procedures, keeping them consistent across sites and flagging where a standard doesn't fit"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAs Anthropic's Data Center Security Operations Lead , you will own day-to-day physical security operations across our data center campuses in the area, including sites run with operating partners. You will be the person on the ground: the one who knows each site, its guard force, its local responders and what is actually happening on the floor.\n\nThis is a hands-on individual contributor role with no direct reports. You'll be on-site most weeks and get things done through people and companies you don't manage: site operators, guard vendors, construction and infrastructure partners, and your colleagues on the Data Center Security Engineering team. You will have the authority to make operational calls at your sites, and you'll work with the team's systems and delivery roles to take over each new site as it moves into operation.\n\nThe function is still in build mode. The work is ambiguous and changes as strategy changes. We need someone who can scope a loosely defined problem, carry it through to a result without waiting for a mature playbook, and treat security as an enabler of business outcomes.\n\nKey responsibilities\n\nOwn the physical security operations program across our North East campuses, from a site's move into operations through steady state\n\nAct as first call for site issues, including after hours, leading incident response and investigations and writing up what happened and what changes\n\nOwn guard force and vendor performance: post coverage, attrition, SLA grading, and the conversations that follow\n\nMake time-sensitive operational and escalation decisions at your sites\n\nAdapt company-wide standards into post orders, patrol standards, and badging and visitor procedures, keeping them consistent across sites and flagging where a standard doesn't fit\n\nPartner with build, delivery and engineering teams on design and activation so that each turnover to operations is clean\n\nBuild and keep local relationships with law enforcement, emergency services, landlords and site operators\n\nLead cross-functional…",
+      "salary": "",
+      "source": "Anthropic Careers (Greenhouse)",
+      "publishedAt": "2026-11-25T19:04:37+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491501008",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+    },
+    {
+      "id": "14da94d3b7f5b6bb",
+      "title": "Senior Security Engineer, Offensive Security",
+      "company": "Dropbox",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Plan and execute offensive security assessments by defining objectives, scope, rules of engagement, and safeguards, adapting your approach as new evidence emerges.",
+        "Investigate unfamiliar applications, infrastructure, APIs, and trust boundaries to identify and trace meaningful attack paths.",
+        "Develop and safely demonstrate exploits and attack chains that clearly establish potential impact to Dropbox .",
+        "Build and improve offensive security tools, agents, automation, and testing harnesses, ensuring results are reliable, repeatable, and appropriately validated.",
+        "Assess security risks across AI-enabled applications, agents, tool integrations, and supporting infrastructure, including the responsible use of AI-assisted research techniques.",
+        "Partner with security, privacy, legal, and engineering teams to communicate risk, strengthen prevention and detection capabilities, address root causes, and verify improvements through retesting."
+      ],
+      "qualifications": [
+        "9+ years in offensive security, vulnerability research, red teaming or closely related security engineering, or equivalent demonstrated capability.",
+        "Hands-on experience attacking or evaluating LLMs, AI agents, ML systems, AI-enabled applications, or agentic architectures.",
+        "Familiarity with security risks in AI-enabled applications, agents and tool integrations, and the ability to investigate unfamiliar technologies.",
+        "Experience developing novel attacks, repeatable security evaluations or testing frameworks for AI-enabled systems, or building and validating AI-assisted offensive research capabilities.",
+        "Expertise across multiple attack surfaces, or advanced specialist capability in areas such as exploit development, reverse engineering, endpoint security, cloud exploitation or software supply-chain attacks."
+      ],
+      "summary": "Role Description As a Senior Offensive Security Engineer within Dropbox Security, you will investigate how attackers could compromise our products and infrastructure, including AI-enabled applications and agentic systems. You will help identify meaningful attack paths and improve the controls intended to prevent…",
+      "description": "Role Description\n\nAs a Senior Offensive Security Engineer within Dropbox Security, you will investigate how attackers could compromise our products and infrastructure, including AI-enabled applications and agentic systems. You will help identify meaningful attack paths and improve the controls intended to prevent, detect or contain them.\n\nThis is a hands-on offensive security and threat research role with broad scope and meaningful impact. You will independently define and lead complex investigations and multi-phase red team exercises, prioritize work based on risk, develop new attack techniques, and build tooling and automation that expand the reach of our security testing. You will combine practical AI security expertise with broader offensive security skills across applications, cloud infrastructure, and identity systems. Working closely with Product Security, Detection & Response, Threat Intelligence, Privacy, and engineering teams, you will translate technical findings into clear business risk, recommend practical improvements, and validate their effectiveness through retesting. Sound judgment, clear communication, responsible execution, and ownership through verified outcomes are essential to the role. You will help shape the Red Team’s technical direction while strengthening its tools, research methods, and testing practices. Alongside experienced researchers, you will bring your own areas of expertise, investigate emerging technologies, and advance Dropbox ’s offensive security capabilities, with opportunities to deepen your expertise, publish research, and see your work directly influence security decisions across Dropbox .\n\nOur Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here.\n\nResponsibilities\n\nPlan and execute offensive security assessments by defining objectives, scope, rules of engagement, and safeguards, adapting your approach as new evidence emerges.\n\nInvestigate unfamiliar applications, infrastructure, APIs, and trust boundaries to identify and trace meaningful attack paths.\n\nDevelop and safely demonstrate exploits and attack chains that clearly establish potential impact to Dropbox .\n\nBuild and improve offensive security tools, agents, automation, and testing harnesses, ensuring results are reliable, repeatable, and appropriately validated.\n\nAssess security risks across AI-enabled applications, agents, tool integrations, and supporting infrastructure, including the responsible use of AI-assisted research techniques.\n\nPartner with security, privacy, legal, and engineering teams to communicate risk, strengthen prevention and detection capabilities, address root causes, and verify improvements through retesting.\n\nShare research, mentor colleagues and improve the team’s methods through lessons from completed work.\n\nMany teams at Dropbox run Services with on-call rotations, which entails being available for calls during both core and non-core business hours. If a team has an on-call rotation, all engineers on the team are expected to participate in the rotation as part of their employment. Applicants are encouraged to ask for more details of the rotations to which the applicant is applying.\n\nRequirements\n\n9+ years in offensive security, vulnerability research, red teaming or closely related security engineering, or equivalent demonstrated capability.\n\nA track record of independently leading complex investigations or engagements and discovering and exploiting non-trivial vulnerabilities.\n\nUnderstanding of application security, authentication and authorisation, cloud infrastructure, APIs and software supply chains, with deep practical expertise in one or more areas and the ability to trace attack paths across systems and trust boundaries.\n\nHands-on experience attacking or evaluating LLMs, AI agents, ML systems, AI-enabled applications, or agentic architectures.\n\nFamiliarity with security risks in AI-enabled applications, agents and tool integrations, and the ability to investigate unfamiliar technologies.\n\nAbility to write code to build or adapt offensive tools and automation, and to read and investigate unfamiliar production codebases.\n\nPreferred Qualifications\n\nExperience developing novel attacks, repeatable security evaluations or testing frameworks for AI-enabled systems, or building and validating AI-assisted offensive research…",
+      "salary": "USD 190,400–289,800",
+      "source": "Himalayas",
+      "publishedAt": "2026-11-25T14:57:04+00:00",
+      "url": "https://himalayas.app/companies/dropbox/jobs/senior-security-engineer-offensive-security?utm_source=api"
+    },
+    {
+      "id": "dada3e6a0d8ab84c",
+      "title": "Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance",
+      "company": "Anthropic",
+      "location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "skills": [
+        "Rust/C++"
+      ],
+      "responsibilities": [
+        "Design and architect automated enforcement systems and review workflows that scale effectively while maintaining high accuracy",
+        "Partner with Engineering and Data Science teams to optimize detection models for policy violations and automated enforcement systems",
+        "Review flagged content to drive enforcement and policy improvements",
+        "Enforce usage policies with a focus on detecting and mitigating AI-enabled targeting, tracking, and surveillance of individuals and groups, and on distinguishing that activity from legitimate research and journalism",
+        "Support the Safeguards policy design team by providing detailed feedback on policy gaps based on real enforcement scenarios"
+      ],
+      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to…",
+      "description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nAs a Safeguards Analyst focusing on Targeting, Tracking & Surveillance, you will be responsible for building and executing enforcement workflows for our products and services, with a focus on detecting and mitigating attempts to misuse Anthropic's AI systems to track, target, or surveil individuals and groups covertly, without their informed consent, or with malicious intent.\n\nYour work will span an interconnected set of harm areas: the use of AI systems to facilitate stalking, the covert monitoring of people's locations, devices, and online activity, the profiling and identification of individuals or groups, and surveillance at scale.\n\nImportant context for this role: In this position you may be exposed to and engage with explicit content spanning a range of topics, including those of a sexual, violent, or psychologically disturbing nature. This role may require responding to escalations during weekends and holidays.\n\nKey responsibilities\n\nDesign and architect automated enforcement systems and review workflows that scale effectively while maintaining high accuracy\n\nPartner with Engineering and Data Science teams to optimize detection models for policy violations and automated enforcement systems\n\nReview flagged content to drive enforcement and policy improvements\n\nEnforce usage policies with a focus on detecting and mitigating AI-enabled targeting, tracking, and surveillance of individuals and groups, and on distinguishing that activity from legitimate research and journalism\n\nSupport the Safeguards policy design team by providing detailed feedback on policy gaps based on real enforcement scenarios\n\nCollaborate with Policy Managers and Threat Intelligence Investigators to identify emerging trends and flag content for classifier refinement\n\nKeep up to date with emerging AI policy enforcement best practices, evolving threat actor tactics, and the regulatory landscape around privacy and surveillance, using these to inform our decision-making and workflows\n\nMinimum qualifications\n\nExperience in trust & safety…",
+      "salary": "",
+      "source": "Anthropic Careers (Greenhouse)",
+      "publishedAt": "2026-11-25T01:42:41+00:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494145008",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses."
+    },
+    {
+      "id": "a6ecdd467669ccf1",
+      "title": "Senior Software Engineer, Actions (Auth0)",
+      "company": "Okta",
+      "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Threat Intelligence Analyst",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "IAM / Zero Trust"
+      ],
+      "responsibilities": [
+        "Design, architect, and document large-scale distributed systems.",
+        "Implement features across different layers of the stack using technologies such as Go, MongoDB, PostgreSQL, AWS, Azure, and Kubernetes.",
+        "Lead team discussions, mentor other engineers to become senior and improve the team’s productivity.",
+        "Contribute to improving Auth0's architecture, performance, observability, security controls, and best practices.",
+        "Collaborate with Product and Security teams to define and continually improve Auth0’s Extensibility platform and architecture."
+      ],
+      "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes…",
+      "description": "Secure Every Identity, from AI to Human\n\nIdentity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.\n\nThis is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.\n\nWe are looking for a Senior Software Engineer to join our high-caliber Extensibility Engineering team to help us continue to improve our ultra-low latency, secure, and scalable platform for untrusted code execution. In this role, you will have the opportunity to significantly contribute to the foundation of Auth0's Ecosystem, realizing a huge impact for our customers and partners.\n\nAs a member of Developer Experience - Extensibility Platform, you will:\n\nDesign, architect, and document large-scale distributed systems.\n\nImplement features across different layers of the stack using technologies such as Go, MongoDB, PostgreSQL, AWS, Azure, and Kubernetes.\n\nLead team discussions, mentor other engineers to become senior and improve the team’s productivity.\n\nContribute to improving Auth0's architecture, performance, observability, security controls, and best practices.\n\nCollaborate with Product and Security teams to define and continually improve Auth0’s Extensibility platform and architecture.\n\nParticipate in our on-call rotations for troubleshooting production issues.\n\nKey Qualifications:\n\n5+ years of experience in software development, building distributed systems using Go and Node/TypeScript.\n\nStrong experience in API-driven applications using REST and/or gRPC.\n\nExperience with packaging and distributing containerized applications using Docker and Kubernetes.\n\nExperience with sandboxing untrusted code or tenant isolation (both preferred but not required).\n\nA high bar for both code quality as well as quality of user experience.\n\nProven ability to collaborate with others to drive initiatives forward.\n\nAuth/authz product experience is strong plus.\n\n#LI-HYBRID\n\n#LI-SH1\n\nP-1070_3522730\n\nBelow is the annual base salary range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York and Washington. Your actual…",
+      "salary": "",
+      "source": "Okta Careers (Greenhouse)",
+      "publishedAt": "2026-11-25T00:09:56+00:00",
+      "url": "https://www.okta.com/company/careers/opportunity/8415766?gh_jid=8415766",
+      "regions": [
+        "Outside / Global"
+      ],
+      "qualifications": [],
+      "certifications": [],
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance."
+    }
+  ]
+}

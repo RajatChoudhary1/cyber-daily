@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 10,
+    "criticalCount": 4,
+    "cveCount": 4,
+    "topCves": [
+      "CVE-2026-156442",
+      "CVE-2026-156441",
+      "CVE-2026-125615",
+      "CVE-2026-144980"
+    ],
+    "topTags": [
+      [
+        "cisa-kev",
+        4
+      ],
+      [
+        "zero-day",
+        4
+      ],
+      [
+        "vulnerability",
+        4
+      ],
+      [
+        "patch",
+        4
+      ],
+      [
+        "breach",
+        1
+      ],
+      [
+        "malware",
+        1
+      ],
+      [
+        "apt",
+        1
+      ]
+    ],
+    "sources": [
+      "CISA KEV",
+      "Dark Reading",
+      "SANS ISC Diary"
+    ],
+    "highlights": [
+      {
+        "title": "CVE-2026-156442: Quantum CatDV — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-156441: Quantum CatDV — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+        "severity": "critical"
+      },
+      {
+        "title": "CVE-2026-125615: Six Apart Movable Type — Six Apart Movable Type OS Command Injection Vulnerability",
+        "source": "CISA KEV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+        "severity": "critical"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "6431b78fbea6c9dc",
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-23T22:51:14+00:00",
+      "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "9fad54396b720c9d",
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-23T20:00:16+00:00",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "b1294d9a6133a67b",
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-23T18:49:38+00:00",
+      "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "f23dc8a2ef45375c",
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-12-23T17:05:31+00:00",
+      "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+      "cves": [],
+      "tags": [
+        "breach",
+        "malware"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "599becf7f1724039",
+      "title": "CVE-2026-156442: Quantum CatDV — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-23T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based…",
+      "cves": [
+        "CVE-2026-156442"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "21bcd32c8fc7b0db",
+      "title": "CVE-2026-156441: Quantum CatDV — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-23T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04…",
+      "cves": [
+        "CVE-2026-156441"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "99c1b633c32e55f6",
+      "title": "CVE-2026-125615: Six Apart Movable Type — Six Apart Movable Type OS Command Injection Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-23T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see…",
+      "cves": [
+        "CVE-2026-125615"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "eeb9cdd4da77a2d7",
+      "title": "CVE-2026-144980: Six Apart Movable Type — Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "source": "CISA KEV",
+      "category": "advisory",
+      "publishedAt": "2026-12-23T12:00:00+00:00",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and…",
+      "cves": [
+        "CVE-2026-144980"
+      ],
+      "tags": [
+        "cisa-kev",
+        "zero-day",
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "cdfe5234e680065b",
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-23T08:24:03+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "summary": "Wireshark has a new feature: process metadata capture.",
+      "cves": [],
+      "tags": [
+        "apt"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "8e485a1889e463ab",
+      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2026-12-23T02:00:02+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33652",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    }
+  ]
+}

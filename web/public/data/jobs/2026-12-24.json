@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 4,
+    "remoteCount": 3,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 2,
+      "edr": 1,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 4
+    },
+    "topRoles": [
+      [
+        "Application / Product Security Engineer",
+        1
+      ],
+      [
+        "Incident Response / DFIR Specialist",
+        1
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        1
+      ],
+      [
+        "SOC Analyst",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "DFIR",
+        3
+      ],
+      [
+        "SIEM",
+        2
+      ],
+      [
+        "MITRE ATT&CK",
+        2
+      ],
+      [
+        "Go",
+        1
+      ],
+      [
+        "Rust/C++",
+        1
+      ],
+      [
+        "AppSec",
+        1
+      ],
+      [
+        "Penetration Testing",
+        1
+      ],
+      [
+        "EDR/XDR",
+        1
+      ],
+      [
+        "CrowdStrike",
+        1
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        1
+      ],
+      [
+        "Linux / Kernel",
+        1
+      ],
+      [
+        "Python",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "Bybit",
+        1
+      ],
+      [
+        "NVIDIA",
+        1
+      ],
+      [
+        "CrowdStrike",
+        1
+      ],
+      [
+        "Think Ahead",
+        1
+      ]
+    ],
+    "sources": [
+      "Bybit (Greenhouse)",
+      "RemoteOK"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "b7e62bdfd25c29ea",
+      "title": "Senior Application Security Engineer",
+      "company": "Bybit",
+      "location": "Kuala Lumpur, Malaysia",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Application / Product Security Engineer",
+      "roleGuide": "Partners with software teams on threat modeling, secure code review, SAST/DAST automation, and fixing vulnerabilities before production.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Conduct security code audits across Java, Go, C++, JavaScript, and other languages to identify and analyze code-level vulnerabilities.",
+        "Track emerging security threats and vulnerabilities, perform vulnerability analysis, reproduction, and risk assessment.",
+        "Understand business architecture and logic to identify security risks and develop effective security solutions.",
+        "Drive SDL implementation, security solution delivery, and risk remediation to strengthen overall business security.",
+        "Conduct manual code security audits on business code (Java, Golang, JS, C++, etc.) and write audit reports.",
+        "Track domestic and international security developments; analyze and reproduce the latest security vulnerabilities."
+      ],
+      "qualifications": [
+        "Associate degree or above; requirements may be relaxed for candidates with strong capabilities.",
+        "At least 3+ years of business development or audit experience based on Java or Go; has led or participated in SDL (Security Development Lifecycle) implementation.",
+        "Proficient in the underlying principles, discovery methods, vulnerable code scenarios, and exploitation techniques of common security vulnerabilities (not limited to OWASP Top 10).",
+        "Expert-level proficiency in Java and/or Go tech stacks; understands language-specific characteristics and common mainstream development frameworks, with relevant code audit experience.",
+        "Has a solid understanding of penetration testing; proficient in common penetration testing methods and familiar with the principles and exploitation techniques of common vulnerabilities."
+      ],
+      "summary": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading…",
+      "description": "About Us\n\nEstablished in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.\n\n&nbsp;\n\nOur core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.\n\n&nbsp;\n\nToday, Bybit is recognized as one of the most trusted and transparent platforms in the digital asset industry, continuing to expand its global presence while building the infrastructure for the next generation of financial services.\n\nThe Role\n\nConduct security code audits across Java, Go, C++, JavaScript, and other languages to identify and analyze code-level vulnerabilities.\n\nTrack emerging security threats and vulnerabilities, perform vulnerability analysis, reproduction, and risk assessment.\n\nUnderstand business architecture and logic to identify security risks and develop effective security solutions.\n\nDrive SDL implementation, security solution delivery, and risk remediation to strengthen overall business security.\n\nKey Responsibilities\n\nConduct manual code security audits on business code (Java, Golang, JS, C++, etc.) and write audit reports.\n\nTrack domestic and international security developments; analyze and reproduce the latest security vulnerabilities.\n\nDeeply understand and master the company's product business; identify security risks in business architecture, business processes, and business logic; provide corresponding security solutions and drive their implementation.\n\nDrive security solution implementation, risk governance, etc.\n\nRequirements\n\nAssociate degree or above; requirements may be relaxed for candidates with strong capabilities.\n\nAt least 3+ years of business development or audit experience based on Java or Go; has led or participated in SDL (Security Development Lifecycle) implementation.\n\nProficient in the underlying principles, discovery methods, vulnerable code scenarios, and exploitation techniques of common security vulnerabilities (not limited to OWASP Top 10).\n\nExpert-level proficiency in Java and/or Go tech stacks; understands language-specific characteristics and common mainstream development frameworks, with relevant code audit experience.\n\nFamiliar with common white-box audit methodologies, with the ability to track and reproduce the latest vulnerabilities.\n\nFamiliar with mainstream development frameworks such as SpringMVC, SSM, or Gin, GoZero, etc.\n\nHas a solid understanding of penetration testing; proficient in common penetration testing methods and familiar with the principles and exploitation techniques of common vulnerabilities.\n\nAble to proficiently use AI tools to enhance security work efficiency.\n\nHighly proactive with strong logical thinking; possesses good communication, coordination, organizational skills, and documentation writing ability.\n\nExperience with TEE (Trusted Execution Environment) and other security encryption, data protection technical architectures and solution implementation is preferred.\n\nNice to Have:\n\nHas submitted high-quality vulnerabilities to domestic or international SRC/bug bounty platforms.\n\nHas discovered CVE or CNVD general vulnerabilities.\n\nHas Java or Go code audit experience with demonstrated results.\n\nWhy Join Us\n\n&nbsp;\n\nAt Bybit, we are committed to fostering a supportive and enriching work environment.&nbsp;Our benefits include:\n\nStudy Growth Fund: We support your professional development and continuous learning.\n\nInternal Events: Participate in regular team-building activities, workshops, and events designed to promote collaboration and innovation.\n\nGlobal Collaboration: Be part of a diverse, international team, working alongside colleagues from around the world.\n\nCareer Advancement: Access opportunities for growth and advancement within a rapidly expanding global company.\n\nInternal Mobility…",
+      "salary": "",
+      "source": "Bybit (Greenhouse)",
+      "publishedAt": "2026-12-24T17:11:25+00:00",
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4941261101"
+    },
+    {
+      "id": "60e7d7232e888670",
+      "title": "Senior Incident Response Technical Program Manager",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Incident Response / DFIR Specialist",
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "skills": [
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own product security incidents from receipt through remediation and disclosure across NVIDIA product lines",
+        "Participate in the VulnOps on-call rotation and lead the response to urgent product vulnerabilities and active threats, including outside business hours",
+        "Triage and prioritize public and internally discovered vulnerabilities and work with engineering partners and internal support teams to drive each issue to resolution",
+        "Communicate incident status at all levels of management, both internal and external, and handle partner concerns with customers",
+        "Run post-incident reviews and implement the process improvements that come out of them",
+        "Draft security advisories for vulnerability disclosures, as well as notices for lower-severity security-impacting defects"
+      ],
+      "qualifications": [
+        "Experience managing security incidents or vulnerability remediation from report to resolution, including high-severity issues",
+        "Experience with some of the following standards or processes: CVSS, CWE, SDLC, SBOM, VEX, CSAF, threat modeling",
+        "Knowledge of industry practices for responsible disclosure of security threats and product vulnerabilities",
+        "Requires BS/BA degree (or equivalent experience) and 8+ overall years of relevant security experience",
+        "5+ years in a Program or Project Management field"
+      ],
+      "summary": "NVIDIA's Vulnerability Operations (VulnOps) team is searching for a passionate and innovative Principal Technical Program Manager to advance our product incident response program. In this role, you will manage security incidents and vulnerability remediation across NVIDIA's broad product range. You will collaborate…",
+      "description": "NVIDIA's Vulnerability Operations (VulnOps) team is searching for a passionate and innovative Principal Technical Program Manager to advance our product incident response program. In this role, you will manage security incidents and vulnerability remediation across NVIDIA's broad product range. You will collaborate with top engineering teams and engage with groundbreaking technology driving the future of computing. If you are motivated by the challenge of upholding the highest security standards, this role suits you!\n\nWhat you'll be doing:\n\nOwn product security incidents from receipt through remediation and disclosure across NVIDIA product lines\n\nParticipate in the VulnOps on-call rotation and lead the response to urgent product vulnerabilities and active threats, including outside business hours\n\nTriage and prioritize public and internally discovered vulnerabilities and work with engineering partners and internal support teams to drive each issue to resolution\n\nCommunicate incident status at all levels of management, both internal and external, and handle partner concerns with customers\n\nRun post-incident reviews and implement the process improvements that come out of them\n\nDraft security advisories for vulnerability disclosures, as well as notices for lower-severity security-impacting defects\n\nTrack time to triage, time to fix, and time to disclose, and report results to leadership\n\nEngage with the broader industry security community and stay current on industry security trends and requirements\n\nWhat we need to see:\n\nOpenness and capability to be on call within a rotation and to take charge of response during live incidents\n\nExperience managing security incidents or vulnerability remediation from report to resolution, including high-severity issues\n\nAbility to understand technical issues at a high level on a wide range of topics and to learn new product areas quickly\n\nLeadership skills to identify resolutions that are best for NVIDIA and its customers, even if that means going beyond the initial ask\n\nEffective written and verbal communication regardless of audience or issue complexity\n\nAbility to work cross-functionally and remotely with other teams to accomplish complex goals\n\nExperience with some of the following standards or processes: CVSS, CWE, SDLC, SBOM, VEX, CSAF, threat modeling\n\nKnowledge of industry practices for responsible disclosure of security threats and product vulnerabilities\n\nRequires BS/BA degree (or equivalent experience) and 8+ overall years of relevant security experience\n\n5+ years in a Program or Project Management field\n\nWays to stand out from the crowd:\n\nExperience in a previous PSIRT, CSIRT, or other security incident response on-call role\n\nProven experience driving customer-facing issues (security preferred) effectively and efficiently\n\nExperience with a security development lifecycle (SDL) or bug bounty program\n\nUnderstanding of software release processes, e.g. Agile, Unit Testing, etc.\n\nYour base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 172,500 USD â 325,000 USD.\n\nYou will also be eligible for equity and benefits .\n\nApplications for this job will be accepted at least until December 19, 2026.\n\nThis posting is for an existing vacancy.Â\n\nNVIDIA uses AI tools in its recruiting processes.\n\nNVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.\n\nPlease mention the word **SAINTLINESS** and tag RMjQwMTo0OTAwOjg4MWQ6MjZlNTpkOWQ5OjhjZTk6NjdkZjo4MThi when applying to show you read the job post completely (#RMjQwMTo0OTAwOjg4MWQ6MjZlNTpkOWQ5OjhjZTk6NjdkZjo4MThi). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "salary": "",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-24T06:00:22+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506"
+    },
+    {
+      "id": "07b7d9299124387e",
+      "title": "Security Advisor II, Falcon Complete (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [
+        "soc"
+      ],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "SIEM",
+        "EDR/XDR",
+        "CrowdStrike",
+        "MITRE ATT&CK",
+        "DFIR",
+        "ISO 27001 / SOC 2",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Assess customerâs Falcon environment and ensure alignment with Falcon Complete standards.",
+        "Provide Falcon Complete customers with recommendations that align to improved security.",
+        "Create and recommend remediation for components of CrowdStrike products that may lead to improved security posture.",
+        "Contact customers directly upon identification of misalignment with Falcon Complete standards.",
+        "Document, update, and resolve all customer related issues in accordance with established procedures and SLAs.",
+        "Develop and provide customers with service reports and stats as requested."
+      ],
+      "qualifications": [
+        "3+ years in Cybersecurity focused role.",
+        "Experience or demonstrated knowledge of threat detection and incident response.",
+        "Bachelor's degree in Technology and/or Cybersecurity or relevant experience.",
+        "Cybersecurity certifications from reputable organizations such as SANS, ISC2 or equivalent.",
+        "Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes."
+      ],
+      "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large…",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you.\n\nAbout the Role:\n\nThe Falcon Complete Security Advisor works within a team of advisors focused on overall health and security posture of all Falcon Complete customers. The ideal candidate will demonstrate a combination of technical, security, and customer management skills aimed at guiding customers towards a successful and secure experience with Falcon Complete. Under the direction of leadership, this role will execute daily tasks to ensure Falcon Complete can achieve its mission to stop breaches.\n\nWhat You'll Do:\n\nAssess customerâs Falcon environment and ensure alignment with Falcon Complete standards.\n\nProvide Falcon Complete customers with recommendations that align to improved security.\n\nCreate and recommend remediation for components of CrowdStrike products that may lead to improved security posture.\n\nContact customers directly upon identification of misalignment with Falcon Complete standards.\n\nDocument, update, and resolve all customer related issues in accordance with established procedures and SLAs.\n\nDevelop and provide customers with service reports and stats as requested.\n\nPartner with internal teams to ensure customer satisfaction.\n\nLiaise with support team to help troubleshoot and coordinate efforts to resolve technical issues.Â\n\nWhat You'll Need:\n\n3+ years in Cybersecurity focused role.\n\nCustomer empathy and ability to guide customers towards desired outcome.\n\nExcellent customer-facing communication skills including verbal and written.\n\nPartner with CrowdStrike teams to troubleshoot and resolve customer issues.\n\nAdept in Windows, Linux, and MAC operating systems.\n\nExperience or demonstrated knowledge of threat detection and incident response.\n\nBachelor's degree in Technology and/or Cybersecurity or relevant experience.\n\nCybersecurity certifications from reputable organizations such as SANS, ISC2 or equivalent.\n\nUS Citizenship or Green Card Holder\n\nProven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes.\n\nBonus Points:\n\nIncident Management and CSIRT operation\n\nChange Management\n\nMalicious Code: Detection and Response\n\nAudit, Logging, and Monitoring Controls (SIEM, UEBA, MDR/XDR).\n\nIntrusion Detection and Response\n\nExperience working with complex, sophisticated clients\n\nStrong analytical capabilities and a desire to learn new things\n\nAble to work across multiple teams to resolve customer issues and requests\n\nDemonstrated experience as a security advisor or consultant\n\nKnowledge of the following frameworks: ISO 27001/2, NIST Cyber Security Framework, CIS Critical Security, PCI DSS, Cloud Controls Matrix and MITRE Att&ck a plus.\n\n#LI-RC2\n\n#LI-Remote\n\nThis role may require the candidate to periodically undergo and pass alcohol and/or drug test(s) during the course of employment.\n\nÂ\n\nBenefits of Working at CrowdStrike:\n\nMarket leader in compensation and equity awards\n\nComprehensive physical and mental wellness programsÂ\n\nCompetitive vacation and holidays for recharge Â\n\nPaid parental and adoption leaves\n\nProfessional development opportunities for all employees regardless of level or role\n\nEmployee Networks, geographic neighborhood…",
+      "salary": "",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-24T05:20:21+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504"
+    },
+    {
+      "id": "ffad07d9c28d273b",
+      "title": "Senior Security Engineer",
+      "company": "Think Ahead",
+      "location": "US Only",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "SIEM",
+        "MITRE ATT&CK",
+        "DFIR",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes"
+      ],
+      "certifications": [
+        "CISSP",
+        "GCIH",
+        "CCSP"
+      ],
+      "responsibilities": [
+        "Own vendor security solutions across their lifecycle, from strategic definition and implementation through maintenance, process management, and alignment with business needs. Â",
+        "Develop and report meaningful metrics and KPIs to measure the effectiveness of security technologies and communicate results to stakeholders. Â",
+        "Lead cross-functional initiatives, push urgent risk remediation, and coach junior engineers /analysts. Serving as a mentor providing skill development, career navigation, and real-world problem-solving assistance . Â",
+        "Experience assessing vulnerabilities, investigating incidents, and supporting remediation. Â",
+        "Experience serving as a mentor to junior engineers/analysts as well as partnering with leadership to h elp manage incident remediation, project tasks and vendor management. Â",
+        "Security experience in SaaS environments and with cloud providers such as AWS, Azure, or GCP. Â"
+      ],
+      "qualifications": [
+        "Help monitor , investigate, and remediate security events and vulnerabilities, applying incident response practices and knowledge of common attacker techniques. Â",
+        "Bachelorâs degree or equivalent practical experience. Â",
+        "7 or more years of experience in security operations, threat intelligence, or a senior-level systems engineering role. Â",
+        "At least one relevant security certification, such as CISSP, GCIH, SSCP, or CCSP. Â",
+        "Strong understanding of operating systems, networking, and cloud environments, including network protocols, firewalls, VPNs, and Windows or Linux administration. Â"
+      ],
+      "summary": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspectives and voices are…",
+      "description": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation.\n\nÂ\n\nAtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone to speak up, make change, and drive the culture at AHEAD.Â\n\nÂ\n\nWe are an equal opportunity employer,Â andÂ do not discriminateÂ based onÂ an individual's race, national origin, color, gender, gender identity, gender expression, sexual orientation, religion, age, disability, maritalÂ status,Â or any other protected characteristic under applicable law, whether actual or perceived.Â\n\nÂ\n\nWe embraceÂ all candidatesÂ thatÂ willÂ contribute to the diversification and enrichment of ideas andÂ perspectives atÂ AHEAD.Â\n\nThe Senior Security Engineer helps operate and advance AHEADâs enterprise security program. This role combines security engineering and tool ownership with security assessments, investigations, project delivery, and performance measurement. Youâll partner with security leadership and teams across IT, operations, infrastructure, and applications to protect the confidentiality, integrity, and reliability of AHEADâs systems and services. Â\n\nDuties & Responsibilities\n\nDesign, implement, configure, and administer security tools and infrastructure in support of company policies, standards, and security objectives . Â\n\nOwn vendor security solutions across their lifecycle, from strategic definition and implementation through maintenance, process management, and alignment with business needs. Â\n\nAssess security across technology environments, including networks, servers, operating systems, databases, applications, and cloud infrastructure; identify risks and recommend practical improvements. Â\n\nHelp monitor , investigate, and remediate security events and vulnerabilities, applying incident response practices and knowledge of common attacker techniques. Â\n\nWork with management, operations, infrastructure, and application teams to establish processes, procedures, and documentation that support security and compliance obligations. Â\n\nDevelop and report meaningful metrics and KPIs to measure the effectiveness of security technologies and communicate results to stakeholders. Â\n\nImprove security operations through scripting, automation, APIs, and appropriate use of AI-enabled security capabilities. Â\n\nExplain technical risks and security changes clearly to technical teams and leadership and troubleshoot unfamiliar issues collaboratively. Â\n\nLead cross-functional initiatives, push urgent risk remediation, and coach junior engineers /analysts. Serving as a mentor providing skill development, career navigation, and real-world problem-solving assistance . Â\n\nQualifications\n\nBachelorâs degree or equivalent practical experience. Â\n\n7 or more years of experience in security operations, threat intelligence, or a senior-level systems engineering role. Â\n\nAt least one relevant security certification, such as CISSP, GCIH, SSCP, or CCSP. Â\n\nDemonstrated experience deploying and operating multiple security technologies, such as SIEM, intrusion detection or prevention, endpoint protection and hardening, identity and access management, encryption, vulnerability management, file integrity monitoring, or data loss prevention. Â\n\nStrong understanding of operating systems, networking, and cloud environments, including network protocols, firewalls, VPNs, and Windows or Linux administration. Â\n\nUnderstanding of MITRE ATT&CK, incident response best practices, and security frameworks such as NIST and CIS. Â\n\nExperience assessing vulnerabilities, investigating incidents, and supporting remediation. Â\n\nExperience serving as a mentor to junior engineers/analysts as well as partnering with leadership to h elp manage incident remediation, project tasks and vendor management. Â\n\nExcellent written and verbal communication skills, strong organization, and the ability to work independently and across teams. Â\n\nPreferred Qualifications\n\nSecurity experience in SaaS environments and with cloud providers such as AWS, Azure, or GCP. Â\n\nFamiliarity with cloud security posture management (CSPM), configuration monitoring, cloud application and vulnerability monitoring, containers or Kubernetes, and infrastructure as code ( IaC ). Â\n\nProficiency in Python…",
+      "salary": "USD 135,000–165,000",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-24T00:20:20+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489"
+    }
+  ]
+}

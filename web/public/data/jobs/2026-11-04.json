@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-04",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 2,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 0,
+      "edr": 0,
+      "others": 2
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 2
+    },
+    "topRoles": [
+      [
+        "Application / Product Security Engineer",
+        1
+      ],
+      [
+        "Vulnerability / Security Researcher",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Python",
+        2
+      ],
+      [
+        "Rust/C++",
+        2
+      ],
+      [
+        "AppSec",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "1Password",
+        1
+      ],
+      [
+        "Dragos",
+        1
+      ]
+    ],
+    "sources": [
+      "1Password (Ashby)",
+      "Dragos (Greenhouse)"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "4fd03b4ddad769e7",
+      "title": "Senior Director, Product Security",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Application / Product Security Engineer",
+      "roleGuide": "Partners with software teams on threat modeling, secure code review, SAST/DAST automation, and fixing vulnerabilities before production.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Application Security, overseeing our SDLC program.",
+        "Data and Device Security, ensuring that 1Password continues to deliver secure solutions that meet our customers needs.",
+        "Privacy Engineering, building systems and controls to ensure that our data management practices meet the highest privacy standards.",
+        "Security Research, enriching conversations in the security industry with credible and novel research and publications.",
+        "Strong track record of embedding security and privacy into engineering processes and influencing product development.",
+        "Passion for fostering psychological safety and stability in high stress environments."
+      ],
+      "qualifications": [
+        "9+ years of progressive experience in security, with at least 5+ years leading security teams/programs at scale.",
+        "Education: Bachelor's degree in Computer Science, Information Technology, Computer Engineering, or related fields; or equivalent work experience",
+        "Deep expertise in Application Security, Privacy, and Secure SDLC programs.",
+        "Experience overseeing Security Research activities and engaging the security research community.",
+        "Proven experience leading security teams in high-growth technology or security-focused companies."
+      ],
+      "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our…",
+      "description": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing.\n\nAbout 1Password\n\nAt 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents work today. As one of the most loved brands in cybersecurity, we take a human-centric approach in everything from product strategy to user experience. Over 200,000 businesses, from Fortune 100 leaders to the world’s most innovative AI companies, trust 1Password to help their teams protect the secrets and credentials they need to do their best work.\n\nIf you're excited about the opportunity to contribute to the digital safety of millions, to work alongside a team of curious, driven individuals, and to solve hard problems in a fast-paced, dynamic environment, then we want to hear from you. Come join us and help shape a safer, simpler digital future.\n\nWe’re looking for an experienced security leader to lead and mature the Product Security function here at 1Password. You will be responsible for:\n\nApplication Security, overseeing our SDLC program.\n\nData and Device Security, ensuring that 1Password continues to deliver secure solutions that meet our customers needs.\n\nPrivacy Engineering, building systems and controls to ensure that our data management practices meet the highest privacy standards.\n\nSecurity Research, enriching conversations in the security industry with credible and novel research and publications.\n\nAs the Sr. Director of Product Security, you will set the strategy, build and scale programs, and partner with engineering, product, and security leadership to reduce risk while enabling innovation. You’ll manage a team of highly skilled security professionals, serve as a trusted advisor to the CISO, and act as a thought leader both inside and outside the organization. As a member of the security leadership team, you will also partner with other leaders across security and the company to drive great security outcomes for our customers\n\nYou will report directly to the CISO.\n\nHow we’re using AI today\n\nOur Engineering, Product, and Design teams are thoughtfully integrating AI across the full software and product development lifecycle to move faster without sacrificing quality or security. In practice, that looks like engineers using AI-assisted coding tools to accelerate reviews and catch bugs earlier, product managers synthesizing user research at scale, and designers rapidly prototyping and iterating with AI-generated mockups. We approach AI the same way we approach security: with clear principles, human accountability at every consequential decision point, and rigorous evaluation before anything ships to customers.\n\nThis is a remote opportunity within Canada and the US.\n\nWhat we're looking for:\n\n9+ years of progressive experience in security, with at least 5+ years leading security teams/programs at scale.\n\nEducation: Bachelor's degree in Computer Science, Information Technology, Computer Engineering, or related fields; or equivalent work experience\n\nDeep expertise in Application Security, Privacy, and Secure SDLC programs.\n\nExperience overseeing Security Research activities and engaging the security research community.\n\nStrong track record of embedding security and privacy into engineering processes and influencing product development.\n\nProven experience leading security teams in high-growth technology or security-focused companies.\n\nPassion for fostering psychological safety and stability in high stress environments.\n\nExcellent communication skills with ability to convey complex security issues to technical and non-technical stakeholders, including executives and boards.\n\nThought leader with visibility in the security community (public speaking, open-source contributions, bug bounty engagement, etc.) a strong plus.\n\nExperience leading security initiatives that support and/or incorporate AI capabilities.\n\nDemonstrated software development experience with Go, Ruby on Rails, shell scripting, python, or other…",
+      "salary": "",
+      "source": "1Password (Ashby)",
+      "publishedAt": "2026-11-04T21:39:55.220000+00:00",
+      "url": "https://jobs.ashbyhq.com/1password/07c1e54b-43f8-4d1e-b083-1fe1b3e15a41"
+    },
+    {
+      "id": "5b523630c3f5c9b0",
+      "title": "Senior Vulnerability Analyst",
+      "company": "Dragos",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Vulnerability / Security Researcher",
+      "roleGuide": "Discovers zero-day or complex software flaws, analyzes patch diffs, and publishes advisories or detection guidance.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "AWS"
+      ],
+      "certifications": [
+        "CISA"
+      ],
+      "responsibilities": [
+        "Evaluate vulnerability disclosures from CVE, NVD, CISA KEV, vendor advisories, and other public sources, and monitor emerging feeds to ensure timely coverage and assess relevance and impact to OT environments.",
+        "Curate and prioritize vulnerabilities based on asset criticality, exploitability, and operational impact to industrial systems.",
+        "Enrich vulnerability data by mapping affected products, firmware versions, and asset classifications to ensure comprehensive coverage.",
+        "Translate technical vulnerability details into actionable, OT-contextualized content for the Dragos platform, including advisories, asset mappings, and mitigation guidance.",
+        "Leverage platform telemetry and maintain product catalogs to identify detection gaps, prioritize coverage, and improve content accuracy.",
+        "Mentor junior analysts by providing technical guidance and quality review of content outputs."
+      ],
+      "qualifications": [
+        "Strong understanding of the CVE lifecycle, CVSS scoring, CPE, and vulnerability advisory interpretation, with working knowledge of vulnerability databases, threat intelligence feeds, and security content platforms.",
+        "Demonstrated ability to map vulnerabilities to affected products, firmware versions, and asset inventories.",
+        "Scripting experience in Python or a similar language (basic proficiency) to handle data at scale, such as querying databases and generating signatures, along with familiarity with command-line tooling and git workflows.",
+        "Background in asset management or critical infrastructure sectors (e.g., energy, manufacturing, water, transportation) is a plus."
+      ],
+      "summary": "About the Company At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those…",
+      "description": "About the Company\n\nAt Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately &nbsp;at risk.&nbsp; We are the global leader in&nbsp; xOT &nbsp;cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand&nbsp; what is &nbsp;at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place. &nbsp;\n\nAbout the Role : &nbsp;\n\nDragos is seeking an experienced Senior Vulnerability Analyst to join our Vulnerability Analysis Content Team. The ideal candidate will play a critical role in transforming vulnerability data from public sources into actionable intelligence tailored for operational technology (OT) environments. Working alongside a team of analysts and engineers, you will be responsible for evaluating, curating, enriching, and contextualizing vulnerability information from CVEs, NVD, vendor advisories, and various other sources to deliver high-quality findings to our customers. This role directly supports Dragos's mission to safeguard industrial infrastructure by producing timely , accurate , and OT-relevant vulnerability intelligence. &nbsp;\n\nResponsibilities : &nbsp;\n\nEvaluate vulnerability disclosures from CVE, NVD, CISA KEV, vendor advisories, and other public sources, and monitor emerging feeds to ensure timely coverage and assess relevance and impact to OT environments.\n\nCurate and prioritize vulnerabilities based on asset criticality, exploitability, and operational impact to industrial systems.\n\nEnrich vulnerability data by mapping affected products, firmware versions, and asset classifications to ensure comprehensive coverage.\n\nTranslate technical vulnerability details into actionable, OT-contextualized content for the Dragos platform, including advisories, asset mappings, and mitigation guidance.\n\nLeverage platform telemetry and maintain product catalogs to identify detection gaps, prioritize coverage, and improve content accuracy.\n\nMentor junior analysts by providing technical guidance and quality review of content outputs.\n\nCollaborate with engineering teams on content creation workflows and validation processes, and contribute to continuous improvement of team processes, content standards, and analysis methodologies.\n\nQualifications : &nbsp;\n\n4+ years of experience in vulnerability analysis, vulnerability management, or a related technical security discipline, with a strong understanding of how vulnerabilities originate and work, and the ability to analyze them and provide clear remediation and mitigation guidance.\n\nStrong understanding of the CVE lifecycle, CVSS scoring, CPE, and vulnerability advisory interpretation, with working knowledge of vulnerability databases, threat intelligence feeds, and security content platforms.\n\nDemonstrated ability to map vulnerabilities to affected products, firmware versions, and asset inventories.\n\nScripting experience in Python or a similar language (basic proficiency) to handle data at scale, such as querying databases and generating signatures, along with familiarity with command-line tooling and git workflows.\n\nComfort using AI tools (e.g., Claude) in day-to-day work to improve analysis, content creation, and workflow efficiency.\n\nStrong written and verbal communication skills, a self-driven approach to work, and the ability to produce clear, accurate, actionable technical content.&nbsp;\n\nBackground in asset management or critical infrastructure sectors (e.g., energy, manufacturing, water, transportation) is a plus.\n\nCompensation : &nbsp;\n\nSalary: $122,000\n\nCompetitive Equity Package &nbsp;\n\nComprehensive Benefits Plan &nbsp;\n\n&nbsp;\n\n#LI-JF1 #LI-REMOTE&nbsp; &nbsp;\n\n&nbsp;\n\n&nbsp;\n\nDragos is an Equal Opportunity Employer and considers applicants for employment without regard to race, color, religion, sex, orientation, national origin, age, disability, genetics, or any other basis forbidden under federal, state, or local laws. All new hires must pass a background check as…",
+      "salary": "",
+      "source": "Dragos (Greenhouse)",
+      "publishedAt": "2026-11-04T19:54:31+00:00",
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5456643008"
+    }
+  ]
+}

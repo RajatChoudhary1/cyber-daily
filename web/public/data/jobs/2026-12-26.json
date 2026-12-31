@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-31T09:57:59.822054+00:00",
+  "briefing": {
+    "totalJobs": 1,
+    "remoteCount": 1,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 0,
+      "edr": 0,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 0,
+      "Outside / Global": 1
+    },
+    "topRoles": [
+      [
+        "Cybersecurity Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "LLM / GenAI",
+        1
+      ],
+      [
+        "IAM / Zero Trust",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "SkyCell AG",
+        1
+      ]
+    ],
+    "sources": [
+      "RemoteOK"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "420ba927939eb7b2",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": "Remote",
+      "regions": [
+        "Outside / Global"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "LLM / GenAI",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own features end to end, from refinement to production: backend (Java, Quarkus), frontend (TypeScript, React) and the API contract between them",
+        "Design and evolve REST APIs and event-driven integrations (Kafka), with clear contracts, validation, error codes and backward compatibility",
+        "Clarify requirements with Product Owners and QA, spotting gaps and edge cases early and proposing solutions with clear reasoning",
+        "Build UI that matches designs, with attention to UX, accessibility and internationalisation",
+        "Write secure, clean and maintainable code, and review colleagues' code quickly and constructively",
+        "Develop and maintain automated tests (unit, integration, Gherkin, Playwright)"
+      ],
+      "qualifications": [
+        "Professional experience building and running software in production, on both backend and frontend",
+        "Strong Java and TypeScript, with hands-on experience of Quarkus or Spring, and React",
+        "Experience with Domain-Driven Design or similar architectural patterns",
+        "Good testing habits and experience with CI/CD, such as GitHub Actions and Docker",
+        "Experience in a regulated (GxP) environment, or with building LLM-based features"
+      ],
+      "summary": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for…",
+      "description": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter.\n\nð Location: We are open to candidates based anywhere within Poland, Spain and Romania, with remote full working available within these countries .\n\nFounded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions.\n\nOur integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide.\n\nToday, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of connected pharma supply chains.\n\nWhy SkyCell?\n\nð± Purpose-Driven Work: Make a real difference by contributing to a more sustainable future in global logistics and healthcare.\n\nð Innovation at Heart: Work with cutting-edge technology and be at the forefront of supply chain innovation.\n\nð Stronger together: Join a supportive team of talented individuals from over 40 countries, where we work together every step of the way.\n\nð¡ Growth Opportunities: We believe in investing in our people â continuous learning and development are key pillars of SkyCell.\n\nð Award-Winning Culture: Join a workplace recognized for its commitment to excellence with a âGreat Place to workâ award, as well as a Platinum Ecovadis rating highlighting our sustainability and employee well-being.\n\nWhat You'll Do:\n\nYou'll work closely with Product Managers, QA and designers, owning features across our Java/Quarkus backend and TypeScript/React frontend. Our customers are pharmaceutical companies, so our software is built to GxP standards: security, testing and documentation are part of everyday work.\n\nYou will:\n\nOwn features end to end, from refinement to production: backend (Java, Quarkus), frontend (TypeScript, React) and the API contract between them\n\nDesign and evolve REST APIs and event-driven integrations (Kafka), with clear contracts, validation, error codes and backward compatibility\n\nClarify requirements with Product Owners and QA, spotting gaps and edge cases early and proposing solutions with clear reasoning\n\nBuild UI that matches designs, with attention to UX, accessibility and internationalisation\n\nWrite secure, clean and maintainable code, and review colleagues' code quickly and constructively\n\nDevelop and maintain automated tests (unit, integration, Gherkin, Playwright)\n\nKeep technical documentation for new and existing systems up to date\n\nBuild and maintain AI-powered features (LLM integration, model versioning, evaluation) in a GxP-regulated context\n\nMake sure our software meets regulatory standards such as FDA 21 CFR Part 11 and EU GMP Annex 11\n\nMonitor, troubleshoot and improve performance and reliability in production, along with the services, tools and processes around them\n\nWhat You'll Bring:\n\nProfessional experience building and running software in production, on both backend and frontend\n\nStrong Java and TypeScript, with hands-on experience of Quarkus or Spring, and React\n\nSolid PostgreSQL/SQL skills, including query optimisation and migrations\n\nExperience with Domain-Driven Design or similar architectural patterns\n\nSecure coding in practice, including authentication and authorisation (OAuth2/OIDC, role-based access)\n\nGood testing habits and experience with CI/CD, such as GitHub Actions and Docker\n\nEveryday use of AI coding assistants, with the judgement to review and verify what they produce\n\nComfortable working in English and collaborating across teams\n\nNice to have, not required:\n\nExperience in a regulated (GxP) environment, or with building LLM-based features\n\nIf you donât meet every requirement but bring relevant experience and skills, weâd still like to hear from you.\n\nWhat's In It For You?\n\nâ¡ Flexibility & Balance: Flexible working hours and work-life balance allow you to tailor work to fit your life.\n\nð Recognition & Growth…",
+      "salary": "",
+      "source": "RemoteOK",
+      "publishedAt": "2026-12-26T00:00:04+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530"
+    }
+  ]
+}

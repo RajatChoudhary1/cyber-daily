@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-19",
+  "updatedAt": "2026-12-31T09:57:46.214883+00:00",
+  "briefing": {
+    "totalItems": 2,
+    "criticalCount": 0,
+    "cveCount": 0,
+    "topCves": [],
+    "topTags": [
+      [
+        "vulnerability",
+        1
+      ],
+      [
+        "ai-security",
+        1
+      ],
+      [
+        "breach",
+        1
+      ]
+    ],
+    "sources": [
+      "Dark Reading"
+    ],
+    "highlights": [
+      {
+        "title": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
+        "source": "Dark Reading",
+        "url": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
+        "severity": "high"
+      },
+      {
+        "title": "Second Norwegian Energy Company Breached in 2 Days",
+        "source": "Dark Reading",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached",
+        "severity": "high"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "6057d88428e76f2c",
+      "title": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-19T22:40:03+00:00",
+      "url": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
+      "summary": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "ai-security"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "31961e8884c37bb7",
+      "title": "Second Norwegian Energy Company Breached in 2 Days",
+      "source": "Dark Reading",
+      "category": "news",
+      "publishedAt": "2026-11-19T20:14:15+00:00",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached",
+      "summary": "No specific link has been drawn between the two incidents, though they certainly sing the same notes.",
+      "cves": [],
+      "tags": [
+        "breach"
+      ],
+      "severity": "high"
+    }
+  ]
+}
