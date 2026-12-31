@@ -7,9 +7,9 @@
   },
   {
     "date": "2026-12-31",
-    "count": 9,
-    "criticalCount": 2,
-    "cveCount": 0
+    "count": 25,
+    "criticalCount": 3,
+    "cveCount": 2
   },
   {
     "date": "2026-12-30",

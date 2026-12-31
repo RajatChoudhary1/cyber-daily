@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:25:30.758121+00:00",
+  "updatedAt": "2026-12-31T19:13:26.299771+00:00",
   "mode": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
       "type": "arbeitnow",
       "status": "ok",
       "fetchedCount": 300,
-      "matchedCount": 8,
+      "matchedCount": 17,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "type": "arbeitnow",
       "status": "ok",
       "fetchedCount": 100,
-      "matchedCount": 9,
+      "matchedCount": 11,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "name": "Bybit",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 168,
+      "fetchedCount": 170,
       "matchedCount": 7,
       "error": null
     },
@@ -86,7 +86,7 @@
       "name": "Cloudflare",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 533,
+      "fetchedCount": 531,
       "matchedCount": 34,
       "error": null
     },
@@ -126,7 +126,7 @@
       "name": "Databricks",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 684,
+      "fetchedCount": 683,
       "matchedCount": 29,
       "error": null
     },
@@ -174,7 +174,7 @@
       "name": "Elastic",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 295,
+      "fetchedCount": 294,
       "matchedCount": 37,
       "error": null
     },
@@ -214,7 +214,7 @@
       "name": "GitLab",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 243,
+      "fetchedCount": 242,
       "matchedCount": 12,
       "error": null
     },
@@ -246,8 +246,8 @@
       "name": "JFrog",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 95,
-      "matchedCount": 6,
+      "fetchedCount": 96,
+      "matchedCount": 7,
       "error": null
     },
     {
@@ -255,7 +255,7 @@
       "type": "jobicy",
       "status": "ok",
       "fetchedCount": 50,
-      "matchedCount": 4,
+      "matchedCount": 3,
       "error": null
     },
     {
@@ -270,7 +270,7 @@
       "name": "MongoDB",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 430,
+      "fetchedCount": 431,
       "matchedCount": 16,
       "error": null
     },
@@ -278,7 +278,7 @@
       "name": "Netskope",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 127,
+      "fetchedCount": 126,
       "matchedCount": 9,
       "error": null
     },
@@ -342,7 +342,7 @@
       "name": "Recorded Future",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 68,
+      "fetchedCount": 67,
       "matchedCount": 16,
       "error": null
     },
@@ -351,7 +351,7 @@
       "type": "remoteok",
       "status": "ok",
       "fetchedCount": 100,
-      "matchedCount": 15,
+      "matchedCount": 14,
       "error": null
     },
     {
@@ -374,7 +374,7 @@
       "name": "Rubrik",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 235,
+      "fetchedCount": 239,
       "matchedCount": 16,
       "error": null
     },
@@ -414,7 +414,7 @@
       "name": "Snyk",
       "type": "ashby",
       "status": "ok",
-      "fetchedCount": 31,
+      "fetchedCount": 32,
       "matchedCount": 2,
       "error": null
     },
@@ -430,8 +430,8 @@
       "name": "Sutherland",
       "type": "smartrecruiters",
       "status": "ok",
-      "fetchedCount": 47,
-      "matchedCount": 7,
+      "fetchedCount": 42,
+      "matchedCount": 6,
       "error": null
     },
     {
@@ -479,7 +479,7 @@
       "type": "greenhouse",
       "status": "ok",
       "fetchedCount": 303,
-      "matchedCount": 114,
+      "matchedCount": 115,
       "error": null
     }
   ]
