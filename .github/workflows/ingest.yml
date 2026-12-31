@@ -26,6 +26,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -41,6 +43,7 @@ jobs:
         run: python pipeline/ingest_jobs.py
 
       - name: Commit updated date datasets
+        continue-on-error: true
         run: |
           git config user.name "cyber-daily-bot"
           git config user.email "cyber-daily-bot@users.noreply.github.com"
@@ -49,7 +52,8 @@ jobs:
             echo "No new cybersecurity feed or job items."
           else
             git commit -m "chore(data): auto-refresh daily news & jobs [skip ci]"
-            git push
+            git pull --rebase --autostash origin main || true
+            git push origin HEAD:main
           fi
 
       - name: Set up Node.js
