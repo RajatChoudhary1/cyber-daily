@@ -1,25 +1,29 @@
 {
   "date": "2026-11-18",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 14,
+    "totalJobs": 16,
     "remoteCount": 2,
     "countsByTrack": {
-      "ai-security": 3,
-      "soc": 5,
+      "ai-security": 4,
+      "soc": 6,
       "edr": 0,
       "others": 6
     },
     "countsByRegion": {
-      "India": 1,
+      "India": 2,
       "Dubai / UAE": 1,
       "Europe": 1,
-      "Outside / Global": 11
+      "Outside / Global": 12
+    },
+    "countsByScope": {
+      "India": 2,
+      "Outside India": 14
     },
     "topRoles": [
       [
         "SOC Analyst",
-        4
+        5
       ],
       [
         "Cybersecurity Engineer",
@@ -27,7 +31,7 @@
       ],
       [
         "AI Security Engineer",
-        3
+        4
       ],
       [
         "IAM / Zero Trust Engineer",
@@ -45,18 +49,22 @@
     "topSkills": [
       [
         "Rust/C++",
-        11
+        12
       ],
       [
         "IAM / Zero Trust",
         7
       ],
       [
-        "ISO 27001 / SOC 2",
-        4
+        "AppSec",
+        5
       ],
       [
         "LLM / GenAI",
+        5
+      ],
+      [
+        "ISO 27001 / SOC 2",
         4
       ],
       [
@@ -64,32 +72,28 @@
         4
       ],
       [
-        "AppSec",
+        "AWS",
         3
       ],
       [
-        "AWS",
-        2
-      ],
-      [
         "Azure",
-        2
+        3
       ],
       [
         "GCP",
+        3
+      ],
+      [
+        "Penetration Testing",
         2
       ],
       [
-        "Linux / Kernel",
+        "DFIR",
         2
       ],
       [
-        "EDR/XDR",
-        1
-      ],
-      [
-        "Python",
-        1
+        "MITRE ATT&CK",
+        2
       ]
     ],
     "topCompanies": [
@@ -114,15 +118,15 @@
         1
       ],
       [
+        "Freshworks",
+        1
+      ],
+      [
         "Huntress",
         1
       ],
       [
         "Crypto.com",
-        1
-      ],
-      [
-        "Delivery Hero",
         1
       ]
     ],
@@ -130,6 +134,8 @@
       "Crypto.com (Lever)",
       "Delivery Hero (Talabat) (SmartRecruiters)",
       "Dragos (Greenhouse)",
+      "Experian (SmartRecruiters)",
+      "Freshworks (SmartRecruiters)",
       "Huntress Careers (Greenhouse)",
       "Okta Careers (Greenhouse)",
       "OpenAI (Ashby)",
@@ -182,7 +188,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-11-18T20:06:24+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5368582008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5368582008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2c4544fea223dee1",
@@ -217,7 +226,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f12b3c2b9fddb0ce",
@@ -226,6 +238,9 @@
       "location": "San Francisco, Mountain View",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -266,6 +281,9 @@
       "location": "San Francisco",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
@@ -341,7 +359,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-11-18T16:30:50+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5468644008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5468644008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7c4b39b2be33f53e",
@@ -350,6 +371,9 @@
       "location": "Palo Alto, CA",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -385,6 +409,52 @@
       "url": "https://jobs.lever.co/palantir/e8bfc01c-620c-4b6a-b3f8-cd275228db06"
     },
     {
+      "id": "c26601c8055b9e2b",
+      "title": "Principal Engineer — Product & Application Security",
+      "company": "Freshworks",
+      "location": "San Mateo, CA, US",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Define the secure-by-design reference architectures, paradigms, and organization-wide standards (authN/authZ, tenant isolation, data protection, secrets, API security) that thousands of engineers build against",
+        "Act as the final technical decision-maker and tie-breaker on the hardest, highest-risk security-architecture trade-offs",
+        "Lead threat modeling and security design reviews for the most critical, cross-cutting, and highest-risk systems — including identity and access, the integrations/connector framework (300+ apps), and the agent runtime",
+        "Architect and harden multi-tenant security controls: strict tenant isolation, authentication/authorization models, secrets management, data protection, and API gateway security",
+        "Own the security design for AI/agentic features — prompt injection defense, tool-invocation authorization, non-human identity, and permission-scoped context access",
+        "Define the organization-wide, AI-assisted left-shift strategy: how SAST, DAST (e.g., Snyk), SCA/dependency scanning, secret detection, and IaC scanning are embedded across every CI/CD pipeline to catch issues before production"
+      ],
+      "qualifications": [
+        "Set the strategic security agenda for the AI-first platform — securing the AI Agent Platform, Knowledge/Context Graph, and agentic workflows — anticipating threat classes before they reach production",
+        "12+ years in software engineering and/or security, with deep, sustained hands-on ownership of application/product security for production SaaS at enterprise scale",
+        "Deep experience securing multi-tenant, cloud-native SaaS platforms (ideally on AWS), including tenant isolation, authN/authZ, and API security at scale",
+        "Deep cloud security expertise (AWS preferred): IAM and role right-sizing, network/egress controls, KMS/secrets management, BYOK/field-level encryption, and infrastructure-as-code (Terraform/CloudFormation)",
+        "Deep experience securing ITSM, CX/CRM, or service-management products and their data models"
+      ],
+      "summary": "Software should help a business move as one. But too often, disconnected systems, scattered data, and fragmented workflows get in the way. Freshworks is building a better way: AI-powered, unified service operations that turn complexity into coordinated action. Our platform brings together people, AI, data, and…",
+      "description": "Software should help a business move as one. But too often, disconnected systems, scattered data, and fragmented workflows get in the way.\n\nFreshworks is building a better way: AI-powered, unified service operations that turn complexity into coordinated action. Our platform brings together people, AI, data, and workflows so IT and service teams can anticipate what matters, act faster, and keep the business moving forward together. Organizations including Bridgestone, McLaren, New Balance, S&P Global, and Sony Music trust Freshworks to power the services their employees and customers depend on every day.\n\nWe bring that same belief in coordinated action to how we work by giving people the ownership to make bold moves at speed, and a team that moves with them.\n\nWe are looking for a Principal Engineer — Product & Application Security to be the top technical authority for how Freshworks builds secure software. As an IC6 Principal, you set the multi-year security technical vision for our products and platform, make the calls on our hardest security-architecture problems, and are the person the company relies on when the stakes are highest — across a multi-tenant SaaS estate serving 72,000+ customer accounts and hundreds of integrations.\n\nAs Freshworks evolves from a suite of service products into an AI-first system of business intelligence — with autonomous agents, a Knowledge and Context Graph, and a growing agentic surface — the security bar must rise with it. This role goes beyond leading individual reviews and remediations: you define the secure-by-design paradigms, reference architectures, and organization-wide standards that determine how thousands of engineers ship, and you drive the strategic bets (AI/agent security, supply-chain integrity, zero-trust data protection) that keep Freshworks ahead of the threat curve.\n\nYou will operate as a company-wide force multiplier — writing code and reference implementations, setting technical direction that outlives any single project, mentoring Staff and Senior Staff security engineers, and partnering directly with VP Engineering, the CISO organization, and product leadership to make security a durable competitive advantage.\n\nKey Responsibilities\n\nSecurity Technical Vision & Strategy\n\nOwn the multi-year technical vision and architecture strategy for product and application security across all Freshworks products (Freshdesk, Freshservice, and the shared Platform), and drive alignment on it across engineering and the CISO organization\n\nDefine the secure-by-design reference architectures, paradigms, and organization-wide standards (authN/authZ, tenant isolation, data protection, secrets, API security) that thousands of engineers build against\n\nSet the strategic security agenda for the AI-first platform — securing the AI Agent Platform, Knowledge/Context Graph, and agentic workflows — anticipating threat classes before they reach production\n\nAct as the final technical decision-maker and tie-breaker on the hardest, highest-risk security-architecture trade-offs\n\nProduct & Application Security Engineering\n\nLead threat modeling and security design reviews for the most critical, cross-cutting, and highest-risk systems — including identity and access, the integrations/connector framework (300+ apps), and the agent runtime\n\nSet the standard for secure code review, manual and AI-assisted penetration testing, and vulnerability analysis; drive root-cause remediation strategies that eliminate whole vulnerability classes across the estate, not one bug at a time\n\nArchitect and harden multi-tenant security controls: strict tenant isolation, authentication/authorization models, secrets management, data protection, and API gateway security\n\nOwn the security design for AI/agentic features — prompt injection defense, tool-invocation authorization, non-human identity, and permission-scoped context access\n\nLeft-Shift & Secure SDLC at Scale\n\nDefine the organization-wide, AI-assisted left-shift strategy: how SAST, DAST (e.g., Snyk), SCA/dependency scanning, secret detection, and IaC scanning are embedded across every CI/CD pipeline to catch issues before production\n\nSet the direction for security tooling, automation, and paved-road frameworks and libraries that make the secure path the default path — including code-component asset inventory (API/SBOM/RBAC/secrets/integrations) and secure-by-default product hardening\n\nOwn the software supply-chain security strategy: centralized software artifact…",
+      "salary": "",
+      "source": "Freshworks (SmartRecruiters)",
+      "publishedAt": "2026-11-18T14:48:42.602000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Freshworks/744000162318729-principal-engineer-product-application-security"
+    },
+    {
       "id": "c1f73721a18803f9",
       "title": "Principal Security Operations Analyst",
       "company": "Huntress",
@@ -413,7 +483,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "79f76142c6273e65",
@@ -422,6 +495,9 @@
       "location": "California",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
@@ -485,7 +561,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4b66dc31a600a491",
@@ -521,7 +600,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b5d37c6db8b0bcae",
@@ -559,7 +641,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "63bf924ce307d1e8",
@@ -594,7 +679,57 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "75c4169f85b28b53",
+      "title": "Security Vulnerability Analyst",
+      "company": "Experian",
+      "location": "Hyderabad, IN",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "MITRE ATT&CK",
+        "DFIR",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Partner with infrastructure, application, and cloud teams to identify, prioritize, and remediate vulnerabilities using risk-based frameworks such as CVSS and EPSS.",
+        "Monitor emerging threats, zero-day vulnerabilities, and security advisories, providing remediation guidance and risk assessments.",
+        "Track vulnerability remediation efforts, validate fixes, and support adherence to established security SLAs.",
+        "Develop reports and dashboards that provide visibility into vulnerability trends, risk posture, and remediation progress for technical and leadership teams.",
+        "Support vulnerability exceptions, risk acceptance processes, compliance requirements, and incident response activities.",
+        "Maintain vulnerability management processes, documentation, and continuous improvement initiatives to strengthen the organization's overall security posture."
+      ],
+      "qualifications": [
+        "Bachelor’s degree in Cybersecurity, IT, Computer Science, or a related field, with 2-5+ years of experience in vulnerability management or cybersecurity.",
+        "Hands-on experience with vulnerability management tools such as Tenable, Qualys, Rapid7, Microsoft Defender, Wiz, Axonius, or Panaseer.",
+        "Strong understanding of CVSS, CVE, CWE, MITRE ATT&CK, OWASP Top 10, operating systems, and cloud platforms (AWS, Azure, GCP).",
+        "Knowledge of vulnerability remediation, patch management, and security SLAs."
+      ],
+      "summary": "Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the…",
+      "description": "Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the power of data. We have an amazing team of 25,200 people in 32 countries.\n\nWhat You'll Be Doing:\n\nPartner with infrastructure, application, and cloud teams to identify, prioritize, and remediate vulnerabilities using risk-based frameworks such as CVSS and EPSS.\n\nMonitor emerging threats, zero-day vulnerabilities, and security advisories, providing remediation guidance and risk assessments.\n\nTrack vulnerability remediation efforts, validate fixes, and support adherence to established security SLAs.\n\nDevelop reports and dashboards that provide visibility into vulnerability trends, risk posture, and remediation progress for technical and leadership teams.\n\nSupport vulnerability exceptions, risk acceptance processes, compliance requirements, and incident response activities.\n\nMaintain vulnerability management processes, documentation, and continuous improvement initiatives to strengthen the organization's overall security posture.\n\nWhat We’re Looking For:\n\nBachelor’s degree in Cybersecurity, IT, Computer Science, or a related field, with 2-5+ years of experience in vulnerability management or cybersecurity.\n\nHands-on experience with vulnerability management tools such as Tenable, Qualys, Rapid7, Microsoft Defender, Wiz, Axonius, or Panaseer.\n\nStrong understanding of CVSS, CVE, CWE, MITRE ATT&CK, OWASP Top 10, operating systems, and cloud platforms (AWS, Azure, GCP).\n\nKnowledge of vulnerability remediation, patch management, and security SLAs.\n\nStrong analytical, communication, and problem-solving skills, with the ability to work across security domains and communicate risk effectively.\n\nOur uniqueness is that we celebrate yours. Experian's people first, inclusive and purpose driven culture is multi award-winning; World's Best Workplaces™ 2025 (Fortune Global Top 25), Great Place To Work™ in 26 countries to name a few. Check out Experian Life on social or explore our Careers Site to understand why. Experian is also proud to be an Equal Opportunity and Affirmative Action employer. If you have a disability or special need that requires accommodation, please let us know at the earliest opportunity.\n\nRecruitment Fraud Awareness  - Experian's recruitment process is conducted only through authorised channels. Recruitment communications will only be sent from an @experian.com email address. Experian will never ask candidates to make any payment as part of an application, interview, assessment, onboarding, or recruitment process. To apply for roles or verify opportunities, please visit experian.com/careers.\n\nLife at Experian:\n\nSupport for every family: Maternity, paternity and adoption leave for all parents, plus subsidised childcare for all employees.\n\nCare when it matters most: Employee Assistance Program, Mental Health First Aiders, and compassionate and domestic violence leave.\n\nFlexibility that fits your life: Flexible work arrangements, with generous annual, sick and family care leave.\n\nA community where you belong: Employee Resource Groups, paid volunteer leave and recognition through our One Experian program.\n\nGrowth at every stage: Career mentoring, Harvard Manage Mentor, Experian University and e-learning platforms.\n\nExperian Careers - Creating a better tomorrow together\n\nFind out what its like to work for Experian by clicking here",
+      "salary": "",
+      "source": "Experian (SmartRecruiters)",
+      "publishedAt": "2026-11-18T07:23:27.419000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Experian/744000162232089-security-vulnerability-analyst"
     },
     {
       "id": "403003f901f39553",
@@ -603,6 +738,9 @@
       "location": "Riyadh, SA",
       "regions": [
         "Dubai / UAE"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Senior",
@@ -672,7 +810,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "India"
+      ]
     }
   ]
 }

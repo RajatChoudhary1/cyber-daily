@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "mode": "live",
   "sources": [
     {
@@ -99,6 +99,14 @@
       "error": null
     },
     {
+      "name": "Coinbase",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 211,
+      "matchedCount": 25,
+      "error": null
+    },
+    {
       "name": "Cribl",
       "type": "greenhouse",
       "status": "error",
@@ -115,6 +123,14 @@
       "error": null
     },
     {
+      "name": "Databricks",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 684,
+      "matchedCount": 29,
+      "error": null
+    },
+    {
       "name": "Datadog",
       "type": "greenhouse",
       "status": "ok",
@@ -126,7 +142,7 @@
       "name": "Delivery Hero (Talabat)",
       "type": "smartrecruiters",
       "status": "ok",
-      "fetchedCount": 48,
+      "fetchedCount": 49,
       "matchedCount": 6,
       "error": null
     },
@@ -147,6 +163,14 @@
       "error": null
     },
     {
+      "name": "Druva",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 19,
+      "matchedCount": 2,
+      "error": null
+    },
+    {
       "name": "Elastic",
       "type": "greenhouse",
       "status": "ok",
@@ -163,11 +187,35 @@
       "error": null
     },
     {
+      "name": "Experian",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "fetchedCount": 72,
+      "matchedCount": 12,
+      "error": null
+    },
+    {
+      "name": "Freshworks",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "fetchedCount": 32,
+      "matchedCount": 4,
+      "error": null
+    },
+    {
       "name": "Ghobash Group (CNS UAE)",
       "type": "smartrecruiters",
       "status": "ok",
       "fetchedCount": 100,
       "matchedCount": 4,
+      "error": null
+    },
+    {
+      "name": "GitLab",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 243,
+      "matchedCount": 12,
       "error": null
     },
     {
@@ -195,6 +243,14 @@
       "error": null
     },
     {
+      "name": "JFrog",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 95,
+      "matchedCount": 6,
+      "error": null
+    },
+    {
       "name": "Jobicy Security",
       "type": "jobicy",
       "status": "ok",
@@ -203,11 +259,35 @@
       "error": null
     },
     {
+      "name": "Meesho",
+      "type": "lever",
+      "status": "ok",
+      "fetchedCount": 61,
+      "matchedCount": 3,
+      "error": null
+    },
+    {
+      "name": "MongoDB",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 430,
+      "matchedCount": 16,
+      "error": null
+    },
+    {
       "name": "Netskope",
       "type": "greenhouse",
       "status": "ok",
       "fetchedCount": 127,
       "matchedCount": 9,
+      "error": null
+    },
+    {
+      "name": "Notion",
+      "type": "ashby",
+      "status": "ok",
+      "fetchedCount": 174,
+      "matchedCount": 7,
       "error": null
     },
     {
@@ -240,6 +320,14 @@
       "status": "ok",
       "fetchedCount": 315,
       "matchedCount": 29,
+      "error": null
+    },
+    {
+      "name": "Paytm",
+      "type": "lever",
+      "status": "ok",
+      "fetchedCount": 189,
+      "matchedCount": 4,
       "error": null
     },
     {
@@ -315,11 +403,27 @@
       "error": null
     },
     {
+      "name": "Snowflake",
+      "type": "ashby",
+      "status": "ok",
+      "fetchedCount": 390,
+      "matchedCount": 16,
+      "error": null
+    },
+    {
       "name": "Snyk",
       "type": "ashby",
       "status": "ok",
       "fetchedCount": 31,
       "matchedCount": 2,
+      "error": null
+    },
+    {
+      "name": "Stripe",
+      "type": "greenhouse",
+      "status": "ok",
+      "fetchedCount": 717,
+      "matchedCount": 24,
       "error": null
     },
     {

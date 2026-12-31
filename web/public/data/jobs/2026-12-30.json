@@ -1,86 +1,102 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 10,
+    "totalJobs": 17,
     "remoteCount": 6,
     "countsByTrack": {
-      "ai-security": 0,
-      "soc": 8,
-      "edr": 0,
+      "ai-security": 2,
+      "soc": 12,
+      "edr": 1,
       "others": 2
     },
     "countsByRegion": {
-      "India": 2,
+      "India": 3,
       "Dubai / UAE": 0,
       "Europe": 1,
-      "Outside / Global": 7
+      "Outside / Global": 13
+    },
+    "countsByScope": {
+      "India": 3,
+      "Outside India": 14
     },
     "topRoles": [
       [
         "SOC Analyst",
-        6
+        10
       ],
       [
         "Detection & Threat Hunting Engineer",
         2
       ],
       [
+        "AI Security Engineer",
+        2
+      ],
+      [
         "Cybersecurity Engineer",
         2
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        1
       ]
     ],
     "topSkills": [
       [
+        "Rust/C++",
+        11
+      ],
+      [
         "Python",
-        6
+        10
       ],
       [
         "DFIR",
-        6
+        9
       ],
       [
-        "Rust/C++",
+        "AWS",
+        7
+      ],
+      [
+        "Go",
+        7
+      ],
+      [
+        "Kubernetes",
+        5
+      ],
+      [
+        "AppSec",
         5
       ],
       [
         "SIEM",
-        4
-      ],
-      [
-        "AWS",
-        3
-      ],
-      [
-        "Kubernetes",
-        3
-      ],
-      [
-        "CrowdStrike",
-        3
-      ],
-      [
-        "Terraform",
-        2
-      ],
-      [
-        "AppSec",
-        2
-      ],
-      [
-        "ISO 27001 / SOC 2",
-        2
+        5
       ],
       [
         "GCP",
-        2
+        4
       ],
       [
         "EDR/XDR",
-        2
+        4
+      ],
+      [
+        "LLM / GenAI",
+        3
+      ],
+      [
+        "Splunk",
+        3
       ]
     ],
     "topCompanies": [
+      [
+        "JFrog",
+        6
+      ],
       [
         "Proxify AB",
         2
@@ -102,20 +118,18 @@
         1
       ],
       [
+        "Coinbase",
+        1
+      ],
+      [
         "cyberunity AG",
-        1
-      ],
-      [
-        "Robinhood",
-        1
-      ],
-      [
-        "Fundingo",
         1
       ]
     ],
     "sources": [
       "Arbeitnow EU",
+      "Coinbase (Greenhouse)",
+      "JFrog (Greenhouse)",
       "Jobicy",
       "RemoteOK",
       "We Work Remotely",
@@ -130,6 +144,9 @@
       "location": "USA",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Staff / Principal",
@@ -177,6 +194,9 @@
       "location": "Europe",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Senior",
@@ -259,7 +279,59 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-30T19:50:55+00:00",
-      "url": "https://jobicy.com/jobs/173564-security-engineer-detection-response-3"
+      "url": "https://jobicy.com/jobs/173564-security-engineer-detection-response-3",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "b133b0654111756d",
+      "title": "Product Security Engineer, Offensive Security",
+      "company": "Coinbase",
+      "location": "Dallas, TX",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "DFIR",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "AWS",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build, deploy, and maintain custom security scanners that leverage frontier models to detect vulnerabilities at scale across Coinbase's product surface.",
+        "Lead red teaming efforts against internal AI systems, including jailbreak testing, prompt injection analysis, and tool abuse simulation.",
+        "Develop AI-driven automation for vulnerability triage, validation, and remediation workflows to accelerate the bug bounty and vulnerability response pipelines.",
+        "Partner with engineering teams to prioritize, remediate, and verify fixes for critical vulnerabilities discovered through AI-augmented and manual testing.",
+        "Mentor junior security engineers on integrating AI into offensive security workflows to scale team capabilities.",
+        "Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality."
+      ],
+      "qualifications": [
+        "3+ years of experience in application security, penetration testing, or offensive security with demonstrated ability to build custom security tooling.",
+        "Hands-on experience using LLMs or frontier models to automate security tasks, scale vulnerability research, or build security scanners.",
+        "Demonstrated experience red teaming AI-based systems (prompt injection, jailbreak testing, tool abuse).",
+        "Deep understanding of common vulnerability classes (OWASP Top 10, SANS Top 25) and proven track record identifying and exploiting them in production environments.",
+        "Proficiency in at least one programming language (Python, Go, or similar) with experience writing production-grade security tooling."
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nAs an Offensive Security Engineer on the Application Security team within Security, you'll pioneer how Coinbase uses frontier AI models to scale vulnerability discovery, red team AI systems, and automate security workflows. This role bridges traditional penetration testing with next-generation AI-augmented offensive security, directly accelerating our ability to protect products and customers. You'll own the development of AI-driven security tooling and collaborate across Vulnerability Management, Offensive Security, and Incident Response to fundamentally shift how we operate.\n\nWhat you'll do:\n\nBuild, deploy, and maintain custom security scanners that leverage frontier models to detect vulnerabilities at scale across Coinbase's product surface.\n\nLead red teaming efforts against internal AI systems, including jailbreak testing, prompt injection analysis, and tool abuse simulation.\n\nDevelop AI-driven automation for vulnerability triage, validation, and remediation workflows to accelerate the bug bounty and vulnerability response pipelines.\n\nPartner with engineering teams to prioritize, remediate, and verify fixes for critical vulnerabilities discovered through AI-augmented and manual testing.\n\nMentor junior security engineers on integrating AI into offensive security workflows to scale team capabilities.\n\nRequired Skills and Experience:\n\n3+ years of experience in application security, penetration testing, or offensive security with demonstrated ability to build custom security tooling.\n\nHands-on experience using LLMs or frontier models to automate security tasks, scale vulnerability research, or build security scanners.\n\nDemonstrated experience red teaming AI-based systems (prompt injection, jailbreak testing, tool abuse).\n\nDeep understanding of common vulnerability classes (OWASP Top 10, SANS Top 25) and proven track record identifying and exploiting them in production environments.\n\nProficiency in at least one programming language (Python, Go, or similar) with experience writing production-grade security tooling.\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nPay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).\n\nAnnual base salary range (excluding equity and bonus):\n\n$152,405 — $152,405 USD\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial .\n\nData Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-30T19:16:22+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654"
     },
     {
       "id": "11f0b22fbc91dd70",
@@ -268,6 +340,9 @@
       "location": "Lucerne",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
@@ -297,12 +372,302 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/information-security-manager-100-a-lucerne-334517"
     },
     {
+      "id": "ec542f2b5a516e3b",
+      "title": "Team Lead - IR, Cyber Security, SecOps",
+      "company": "JFrog",
+      "location": "Bangalore",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "SIEM",
+        "Splunk",
+        "EDR/XDR",
+        "DFIR",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Incident Command: Act as the primary escalation point for high-priority security incidents, leading the triage, containment, and post-mortem processes.",
+        "Architect Operations: Oversee the design and execution of vulnerability management, SaaS security posture (CASB), and asset management at scale.",
+        "Drive Automation: Champion \"Security as Code\" by leading the development of internal tools (Python/Go) to automate monitoring and remediation.",
+        "Cross-Functional Partnership: Collaborate with SRE, DevOps, and Product teams to drive holistic fixes for systemic architectural vulnerabilities.",
+        "Evangelize Security: Build a culture of security across the organization through training, documentation, and proactive risk management.",
+        "Technical Breadth: Mastery in at least 5 of the following:"
+      ],
+      "qualifications": [
+        "Leadership Experience: 2+ years of experience leading technical teams or acting as a formal mentor/technical lead in a security context.",
+        "Deep Technical Roots: 10+ years of industry experience in security with a focus on Information Security principles.",
+        "Cloud Mastery: Proven expertise in attack and mitigation methods within complex AWS, GCP, or Azure environments.",
+        "Incident Response Prowess: Extensive experience in risk prioritization and managing the lifecycle of security incidents in a global production environment."
+      ],
+      "summary": "At JFrog, we’re reinventing DevOps to help the world’s greatest companies innovate -- and we want you along for the ride. This is a special place with a unique combination of brilliance, spirit, and just all-around great people. Here, if you’re willing to do more, your career can take off. And since software plays a…",
+      "description": "At JFrog, we’re reinventing DevOps to help the world’s greatest companies innovate -- and we want you along for the ride. This is a special place with a unique combination of brilliance, spirit, and just all-around great people. Here, if you’re willing to do more, your career can take off. And since software plays a central role in everyone’s lives, you’ll be part of an important mission. Thousands of customers, including the majority of the Fortune 100, trust JFrog to manage, accelerate, and secure their software delivery from code to production -- a concept we call “Liquid Software”. Wouldn't it be amazing if you could join us in our journey?\n\nThe Role\n\nAs the Tech Lead of IR , you will be the captain of the front-line defence. You won't just respond to threats; you will build the team and the infrastructure that detects them before they happen. You will lead a group of high-performing engineers to mature our Incident Response program, automate security operations, and partner with R&D and DevOps to ensure our \"liquid software\" remains secure.\n\nAs a Team Lead, Cloud IR at JFrog, you will...\n\nIncident Command: Act as the primary escalation point for high-priority security incidents, leading the triage, containment, and post-mortem processes.\n\nArchitect Operations: Oversee the design and execution of vulnerability management, SaaS security posture (CASB), and asset management at scale.\n\nDrive Automation: Champion \"Security as Code\" by leading the development of internal tools (Python/Go) to automate monitoring and remediation.\n\nCross-Functional Partnership: Collaborate with SRE, DevOps, and Product teams to drive holistic fixes for systemic architectural vulnerabilities.\n\nEvangelize Security: Build a culture of security across the organization through training, documentation, and proactive risk management.\n\nTo be an IR Team Lead at JFrog, you need...\n\nLeadership Experience: 2+ years of experience leading technical teams or acting as a formal mentor/technical lead in a security context.\n\nDeep Technical Roots: 10+ years of industry experience in security with a focus on Information Security principles.\n\nCloud Mastery: Proven expertise in attack and mitigation methods within complex AWS, GCP, or Azure environments.\n\nIncident Response Prowess: Extensive experience in risk prioritization and managing the lifecycle of security incidents in a global production environment.\n\nTechnical Breadth: Mastery in at least 5 of the following:\n\nEndpoint Protection (EDR/XDR) & Zero Trust architecture.\n\nIdentity Management (IAM/IDM) and SSO/SAML.\n\nSecurity Analytics (SIEM/Logging) such as ELK or Splunk.\n\nContainer Security (Docker, Kubernetes).\n\nEmail Protection & Patch Management.\n\nCoding Proficiency: Ability to review and guide the development of security tools in Python or Go .\n\nCommunication: Exceptional ability to translate complex technical risks into actionable business insights for stakeholders.\n\nNOTE: We are located in Bangalore (Bellandur) and we follow a hybrid work model. Minimum 3 (fixed) days work from office is a mandatory.",
+      "salary": "",
+      "source": "JFrog (Greenhouse)",
+      "publishedAt": "2026-12-30T14:56:23+00:00",
+      "url": "https://join.jfrog.com/job/?job=8506015&gh_jid=8506015"
+    },
+    {
+      "id": "98f2bab268e782fb",
+      "title": "Full-Stack Engineer - JFrog Security",
+      "company": "JFrog",
+      "location": "Tel Aviv/ Netanya, Israel",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "LLM / GenAI",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design and build scalable microservices, applying DB best practices, performance optimization, and more using Golang & Python",
+        "Develop user interfaces using Vue.js & Angular",
+        "Deliver high-quality code with excellent test coverage",
+        "Act as the technical go-to person for owned domains",
+        "Quick and enthusiastic learner with the ability to learn new and unfamiliar frameworks and technologies",
+        "Familiarity with application security or the open-source package ecosystem - Advantage"
+      ],
+      "qualifications": [
+        "3+ years as a Full-Stack Engineer",
+        "Experience with relational databases and microservices",
+        "Deep knowledge and hands-on experience with design patterns, data structures, and software design methodologies",
+        "Experience with modern front-end frameworks - Vue.js/React/Angular",
+        "Experience with Golang - Advantage"
+      ],
+      "summary": "At JFrog, we’re reinventing DevOps, DevSecOps and governance for the age of AI, helping the world’s greatest companies innovate, and we want you along for the ride. Thousands of customers, including the majority of the Fortune 100, trust JFrog as their control plane and single source of truth for the software supply…",
+      "description": "At JFrog, we’re reinventing DevOps, DevSecOps and governance for the age of AI, helping the world’s greatest companies innovate, and we want you along for the ride. Thousands of customers, including the majority of the Fortune 100, trust JFrog as their control plane and single source of truth for the software supply chain. Whether it’s built by developers, AI agents, or both, JFrog helps create a trusted infrastructure. It’s a concept we call “liquid software,” where trusted code, artifacts, packages, and models flow freely and securely. Our platform was built for this moment, and our customers are already asking what comes next?\n\nBut behind every great product, is a connected team. A team of curious, bold thinkers who embrace change, take real ownership, and refuse to settle for “good enough”. We look out for one another, lead with empathy and transparency, and win together.\n\nIf you are built to solve hard problems, innovate at the cutting edge, and make a lasting impact, JFrog is the place for you. Once you leap forward, you won’t leap back!\n\nJFrog Security is one of the main pillars of JFrog’s long-term strategy. We are pushing the boundaries of security analysis of both binaries and code, shifting left and bringing new and exciting features to both developers and DevOps. We are looking for a Full-Stack Engineer to join an innovative and talented R&D team. To join us, you will need to work well under pressure and deliver high-quality code using the latest cloud frameworks and technologies.\n\nAs a Full-Stack Engineer at JFrog you will...\n\nDesign and build scalable microservices, applying DB best practices, performance optimization, and more using Golang & Python\n\nDevelop user interfaces using Vue.js & Angular\n\nDeliver high-quality code with excellent test coverage\n\nAct as the technical go-to person for owned domains\n\nTo be a Full-Stack Engineer at JFrog you need...\n\n3+ years as a Full-Stack Engineer\n\nExperience with relational databases and microservices\n\nDeep knowledge and hands-on experience with design patterns, data structures, and software design methodologies\n\nExperience with modern front-end frameworks - Vue.js/React/Angular\n\nQuick and enthusiastic learner with the ability to learn new and unfamiliar frameworks and technologies\n\nExperience with Golang - Advantage\n\nFamiliarity with application security or the open-source package ecosystem - Advantage\n\nExperience leveraging AI coding assistants and LLMs to accelerate day-to-day full-stack development workflows, significantly optimizing code generation, automated testing, and rapid debugging - Advantage",
+      "salary": "",
+      "source": "JFrog (Greenhouse)",
+      "publishedAt": "2026-12-30T14:56:22+00:00",
+      "url": "https://join.jfrog.com/job/?job=8497707&gh_jid=8497707"
+    },
+    {
+      "id": "8a0578abc2de5926",
+      "title": "Director of Product Management, AI Security",
+      "company": "JFrog",
+      "location": "Tel Aviv, Israel",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead, mentor and grow a team of product managers.",
+        "Own product strategy and roadmap for AI security across detection, scanning and enforcement.",
+        "Work closely with CISOs and security teams at leading enterprises, turning their needs into product.",
+        "Partner with engineering, security research and other JFrog product groups to deliver one unified platform.",
+        "Drive go-to-market together with product marketing, sales and solution engineering.",
+        "Track the fast-moving AI security landscape and keep JFrog ahead of it."
+      ],
+      "qualifications": [
+        "7+ years of product management experience, with a proven track record building security products – must",
+        "4+ years leading product as a Director or VP of Product, including direct management of product managers",
+        "Deep familiarity with CISOs and security teams – how they buy, evaluate and run security programs – and the ability to drive agendas with them",
+        "Experience in DevOps, DevSecOps or software supply chain security – big advantage"
+      ],
+      "summary": "JFrog Ltd. (Nasdaq: FROG), the creator of the software supply chain system of record, is on a mission to create a world of trusted software delivery without friction from development to production, whether software is written by developers or by AI. Driven by a “Liquid Software” vision, the JFrog Platform is designed…",
+      "description": "JFrog Ltd. (Nasdaq: FROG), the creator of the software supply chain system of record, is on a mission to create a world of trusted software delivery without friction from development to production, whether software is written by developers or by AI. Driven by a “Liquid Software” vision, the JFrog Platform is designed to help organizations manage, secure, and govern binaries, models, agents, and AI-generated assets, and distribute trusted software with speed, scale and control. The universal JFrog Platform is available as a SaaS service across all major cloud providers, as well as via self-managed and hybrid deployments. Millions of users and thousands of organizations worldwide, including a majority of the Fortune 100, depend on JFrog as a single source of truth to securely adopt AI and accelerate business transformation. Learn more at https://jfrog.com or follow us on X @JFrog.\n\nJFrog already leads software supply chain security. AI agents are its newest frontier – they pull MCP servers, skills, and plugins into the enterprise faster than security teams can see them. The category is forming now, and we’re positioned to own it. We’re looking for a Director of Product to lead JFrog AI Security and make that happen.\n\nAs a Director of Product, AI Security you will…\n\nLead, mentor and grow a team of product managers.\n\nOwn product strategy and roadmap for AI security across detection, scanning and enforcement.\n\nWork closely with CISOs and security teams at leading enterprises, turning their needs into product.\n\nPartner with engineering, security research and other JFrog product groups to deliver one unified platform.\n\nDrive go-to-market together with product marketing, sales and solution engineering.\n\nTrack the fast-moving AI security landscape and keep JFrog ahead of it.\n\nTo be a Director of Product at JFrog you need…\n\n7+ years of product management experience, with a proven track record building security products –&nbsp; must\n\n4+ years leading product as a Director or VP of Product, including direct management of product managers\n\nDeep familiarity with CISOs and security teams – how they buy, evaluate and run security programs – and the ability to drive agendas with them\n\nStrong technical depth – able to go deep with engineers and security researchers\n\nHands-on understanding of AI agents and their ecosystem (LLMs, MCP, coding agents) – advantage\n\nExperience in DevOps, DevSecOps or software supply chain security – big advantage",
+      "salary": "",
+      "source": "JFrog (Greenhouse)",
+      "publishedAt": "2026-12-30T14:56:20+00:00",
+      "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
+    },
+    {
+      "id": "4ff4575478073ec8",
+      "title": "Software Architect, Security",
+      "company": "JFrog",
+      "location": "Tel Aviv/ Netanya, Israel",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "EDR/XDR",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Raise the security awareness of JFrog engineers by building and driving programs that help them recognize security best practices, anti-patterns, and common mistakes before code ships.",
+        "Improve adoption of security best practices in JFrog products:",
+        "Define and continuously improve clear security rules and architectural guardrails.",
+        "Build, adopt, and tune automated security reviews as part of the pull-request process.",
+        "Define and adjust AI-assisted skills and workflows so security is considered during design and planning, not only at review time.",
+        "Work in coordination with JFrog's CISO and AppSec teams to help shape and adopt company-wide security policies within the R&D group that builds the JFrog Platform, including Artifactory."
+      ],
+      "qualifications": [
+        "Act as a central technical figure in group-wide initiatives such as FedRAMP certification, post-quantum cryptography readiness, and similar projects as they arise.",
+        "Experience as an Architect, Principal Engineer, or Staff Engineer, with a strong security background. This is a deeply technical, hands-on role, not an advisory one.",
+        "Deep, practical, production-level experience in Java or C# and their ecosystems. Familiarity with Go, TypeScript, or Python is an advantage.",
+        "Strong knowledge of networking fundamentals and authentication/authorization protocols such as OAuth2/OIDC, SAML, and mTLS.",
+        "Practical knowledge of common attack classes and how to fix them correctly, such as SSRF, XSS, SQL injection, and broken access control, among others."
+      ],
+      "summary": "About JFrog JFrog Ltd. (Nasdaq: FROG), the creator of the software supply chain system of record, is on a mission to create a world of trusted software delivery without friction from development to production, whether software is written by developers or by AI. Driven by a “Liquid Software” vision, the JFrog Platform…",
+      "description": "About JFrog\n\nJFrog Ltd. (Nasdaq: FROG), the creator of the software supply chain system of record, is on a mission to create a world of trusted software delivery without friction from development to production, whether software is written by developers or by AI. Driven by a “Liquid Software” vision, the JFrog Platform is designed to help organizations manage, secure, and govern binaries, models, agents, and AI-generated assets, and distribute trusted software with speed, scale and control. The universal JFrog Platform is available as a SaaS service across all major cloud providers, as well as via self-managed and hybrid deployments. Millions of users and thousands of organizations worldwide, including a majority of the Fortune 100, depend on JFrog as a single source of truth to securely adopt AI and accelerate business transformation. Learn more at https://jfrog.com or follow us on X @JFrog.\n\nWe're looking for a Software Architect, Security with a strong background to lead security for the architecture enablement team in the R&D group that builds the JFrog Platform, including Artifactory. This is a hands-on role for an experienced engineer who has built production systems and knows how they get broken. You'll sit with engineering teams, review designs, and help build the guardrails, tooling, and AI-assisted workflows that keep our products secure.\n\nAs a Software Architect, Security, you will…\n\nRaise the security awareness of JFrog engineers by building and driving programs that help them recognize security best practices, anti-patterns, and common mistakes before code ships.\n\nImprove adoption of security best practices in JFrog products:\n\nDefine and continuously improve clear security rules and architectural guardrails.\n\nBuild, adopt, and tune automated security reviews as part of the pull-request process.\n\nDefine and adjust AI-assisted skills and workflows so security is considered during design and planning, not only at review time.\n\nActively participate in preventing and resolving common attacks such as SSRF, XSS, SQL injection, and broken access control, among others. Be the first person engineers go to for how to fix these problems correctly, and proactively propose architectural improvements that solve them centrally rather than one bug at a time.\n\nWork in coordination with JFrog's CISO and AppSec teams to help shape and adopt company-wide security policies within the R&D group that builds the JFrog Platform, including Artifactory.\n\nAct as a central technical figure in group-wide initiatives such as FedRAMP certification, post-quantum cryptography readiness, and similar projects as they arise.\n\nTo be a Software Architect, Security, at JFrog you need…\n\nExperience as an Architect, Principal Engineer, or Staff Engineer, with a strong security background. This is a deeply technical, hands-on role, not an advisory one.\n\nA track record of giving hands-on technical assistance to development teams, not just guidance from a distance.\n\nDeep, practical, production-level experience in Java or C# and their ecosystems. Familiarity with Go, TypeScript, or Python is an advantage.\n\nSolid understanding of modern architecture patterns across cloud-native (AWS, GCP, Azure) and self-hosted/on-prem deployments.\n\nStrong knowledge of networking fundamentals and authentication/authorization protocols such as OAuth2/OIDC, SAML, and mTLS.\n\nPractical knowledge of common attack classes and how to fix them correctly, such as SSRF, XSS, SQL injection, and broken access control, among others.\n\nExcellent communication skills and the ability to self-manage. You'll set direction across a large, multi-team organization with far more influence than direct authority.\n\nComfort operating as an enabler: teaching, tooling, and influencing rather than gatekeeping.\n\nFamiliarity with security and compliance certifications such as FedRAMP and Common Criteria – advantage.\n\nExposure to post-quantum cryptography concepts and migration planning – advantage.\n\nExperience shaping or reviewing AI-assisted development workflows such as AI coding agents or skills – advantage.\n\nPrior experience in an enablement, platform, or developer-experience role influencing many teams at once – advantage.",
+      "salary": "",
+      "source": "JFrog (Greenhouse)",
+      "publishedAt": "2026-12-30T14:56:16+00:00",
+      "url": "https://join.jfrog.com/job/?job=8344450&gh_jid=8344450"
+    },
+    {
+      "id": "f7794d356c6bd658",
+      "title": "Senior Offensive Security Engineer",
+      "company": "JFrog",
+      "location": "Tel Aviv/ Netanya, Israel",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "MITRE ATT&CK",
+        "DFIR",
+        "AI Red Teaming",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead, plan, design, and execute Red Team operations, threat modeling, and adversarial simulations against JFrog’s infrastructure and cloud environments.",
+        "Drive threat research and intelligence initiatives to stay ahead of emerging cyber threats, attack techniques, and vulnerabilities.",
+        "Develop and execute advanced attack scenarios to assess security defenses and provide actionable recommendations for improving JFrog’s security posture.",
+        "Collaborate closely with security engineering, DevOps, and software development teams to implement findings and enhance our defenses.",
+        "Lead the development of tooling, frameworks, and methodologies to automate and optimize Red Team exercises.",
+        "Mentor and guide a team of security professionals, fostering a culture of innovation, collaboration, and continuous learning."
+      ],
+      "qualifications": [
+        "Participate in incident responses when Red Team exercises reveal vulnerabilities, providing expertise on attack techniques, forensics, and post-attack mitigation.",
+        "7+ years of experience in offensive security operations, Red Teaming, threat hunting, or threat research",
+        "Deep knowledge of attack techniques, TTPs (Tactics, Techniques, and Procedures), adversary simulations, and threat-hunting methodologies",
+        "Hands-on experience with Red Team tools, frameworks (e.g., Metasploit, Cobalt Strike, Burp Suite), and custom exploit development",
+        "Strong experience with cloud platforms (AWS, GCP, Azure) and containerized environments (Kubernetes, Docker)"
+      ],
+      "summary": "At JFrog, we’re reinventing DevSecOps to help the world’s greatest companies innovate. Our team of industry-leading software security experts is a true pioneer, constantly pushing the boundaries with original research and technological innovation. JFrog is a special place with a unique combination of brilliance…",
+      "description": "At JFrog, we’re reinventing DevSecOps to help the world’s greatest companies innovate. Our team of industry-leading software security experts is a true pioneer, constantly pushing the boundaries with original research and technological innovation. JFrog is a special place with a unique combination of brilliance, spirit, and just all-around great people. Thousands of customers, including the majority of the Fortune 100, trust JFrog to manage, accelerate, and secure their software delivery from code to production – a concept we call “liquid software”. Wouldn't it be amazing if you could join us on our journey?\n\nAs an Offensive Security Engineer, you will spearhead JFrog’s offensive security operations and lead advanced threat research initiatives, playing a pivotal role in safeguarding our organization and customers from evolving cyber threats. You will develop and execute Red Team exercises, simulate real-world attacks, and identify security weaknesses in JFrog’s systems and applications. We seek a highly skilled, proactive tech leader who thrives in challenging environments and is passionate about advancing security research and offensive strategies.\n\nAs an Offensive Security Engineer, you will…\n\nLead, plan, design, and execute Red Team operations, threat modeling, and adversarial simulations against JFrog’s infrastructure and cloud environments.\n\nDrive threat research and intelligence initiatives to stay ahead of emerging cyber threats, attack techniques, and vulnerabilities.\n\nDevelop and execute advanced attack scenarios to assess security defenses and provide actionable recommendations for improving JFrog’s security posture.\n\nCollaborate closely with security engineering, DevOps, and software development teams to implement findings and enhance our defenses.\n\nLead the development of tooling, frameworks, and methodologies to automate and optimize Red Team exercises.\n\nMentor and guide a team of security professionals, fostering a culture of innovation, collaboration, and continuous learning.\n\nParticipate in incident responses when Red Team exercises reveal vulnerabilities, providing expertise on attack techniques, forensics, and post-attack mitigation.\n\nContinuously assess and improve security processes, playbooks, and threat detection mechanisms.\n\nTo be an  Offensive Security Engineer at JFrog, you need…\n\n7+ years of experience in offensive security operations, Red Teaming, threat hunting, or threat research\n\nDeep knowledge of attack techniques, TTPs (Tactics, Techniques, and Procedures), adversary simulations, and threat-hunting methodologies\n\nHands-on experience with Red Team tools, frameworks (e.g., Metasploit, Cobalt Strike, Burp Suite), and custom exploit development\n\nStrong experience with cloud platforms (AWS, GCP, Azure) and containerized environments (Kubernetes, Docker)\n\nFamiliarity with the MITRE ATT&CK Framework and its application in Red Team and threat-hunting scenarios\n\nProficiency with scripting and automation languages for tool development, threat detection, and attack simulation\n\nSolid understanding of offensive security best practices, vulnerability management, threat detection, and advanced threat analysis\n\nAbility to effectively communicate and collaborate with cross-functional teams, translating complex security concepts into actionable insights\n\nA passion for continuous learning, research, and innovation in the fields of offensive security, threat hunting, and cyber threats",
+      "salary": "",
+      "source": "JFrog (Greenhouse)",
+      "publishedAt": "2026-12-30T14:56:13+00:00",
+      "url": "https://join.jfrog.com/job/?job=8222516&gh_jid=8222516"
+    },
+    {
+      "id": "41aa957f4d68dd4b",
+      "title": "Software Engineer - JFrog Security",
+      "company": "JFrog",
+      "location": "Tel Aviv/ Netanya, Israel",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Develop production-level code that will be run for thousands of customers.",
+        "Collaborate with cross-functional teams to understand requirements, identify infrastructure needs, and implement solutions.",
+        "Write high-quality, testable, and efficient code in Go/Java or other managed languages.",
+        "Initiate and promote new ideas for the continuous improvement of product functionality.",
+        "You know how to use AI tools effectively to work smarter, automate repetitive tasks, and speed up your workflow.",
+        "A disciplined approach to testing and quality assurance"
+      ],
+      "qualifications": [
+        "3 + years of software development experience",
+        "You have experience incorporating agentic AI tools across the entire software development lifecycle.",
+        "Proven deep knowledge of Go or other managed languages",
+        "Experience in investigating and resolving production issues",
+        "Strong hands-on experience with relational databases is a must"
+      ],
+      "summary": "At JFrog, we’re reinventing DevSecOps to help the world’s greatest companies innovate. Our team of industry-leading software security experts is a true pioneer, constantly pushing the boundaries with original research and technological innovation. JFrog is a special place with a unique combination of brilliance…",
+      "description": "At JFrog, we’re reinventing DevSecOps to help the world’s greatest companies innovate. Our team of industry-leading software security experts is a true pioneer, constantly pushing the boundaries with original research and technological innovation. JFrog is a special place with a unique combination of brilliance, spirit, and just all-around great people. Thousands of customers, including the majority of the Fortune 100, trust JFrog to manage, accelerate, and secure their software delivery from code to production – a concept we call “liquid software”. Wouldn't it be amazing if you could join us on our journey?\n\nJFrog Security is one of the main pillars of JFrog’s long-term strategy. We are pushing the boundaries of security analysis of both binaries and code, shifting left and bringing new and exciting features to both developers and DevOps. We are looking for an experienced, hands-on developer to join an innovative and talented R&D team, responsible for delivering fast and high-quality code, using the latest frameworks and technologies.\n\nAs a Software Engineer at JFrog, you will...\n\nDevelop production-level code that will be run for thousands of customers.\n\nCollaborate with cross-functional teams to understand requirements, identify infrastructure needs, and implement solutions.\n\nWrite high-quality, testable, and efficient code in Go/Java or other managed languages.\n\nInitiate and promote new ideas for the continuous improvement of product functionality.\n\nTo be a Software Engineer at JFrog, you need...\n\n3 + years of software development experience\n\nAI-fluent:\n\nYou know how to use AI tools effectively to work smarter, automate repetitive tasks, and speed up your workflow.\n\nYou have experience incorporating agentic AI tools across the entire software development lifecycle.\n\nProven deep knowledge of Go or other managed languages\n\nA disciplined approach to testing and quality assurance\n\nExperience in investigating and resolving production issues\n\nAbility to work independently and collaboratively in a fast-paced environment\n\nExcellent problem-solving skills with keen attention to detail\n\nStrong hands-on experience with relational databases is a must\n\nExperience with Kubernetes and high-scale distributed systems is a strong advantage",
+      "salary": "",
+      "source": "JFrog (Greenhouse)",
+      "publishedAt": "2026-12-30T14:56:11+00:00",
+      "url": "https://join.jfrog.com/job/?job=7275887&gh_jid=7275887"
+    },
+    {
       "id": "d8a5b3a81acab8c9",
       "title": "Senior Cybersecurity Engineer",
       "company": "Proxify AB",
       "location": "Anywhere in the World",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Senior",
@@ -359,6 +724,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Senior",
       "track": "soc",
@@ -409,6 +777,9 @@
       "regions": [
         "India"
       ],
+      "scopes": [
+        "India"
+      ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
       "track": "soc",
@@ -447,6 +818,9 @@
       "company": "Zscaler",
       "location": "Bangalore, IND",
       "regions": [
+        "India"
+      ],
+      "scopes": [
         "India"
       ],
       "workMode": "On-site",
@@ -490,6 +864,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
       "track": "soc",
@@ -531,6 +908,9 @@
       "location": "Remote",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",

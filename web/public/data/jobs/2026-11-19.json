@@ -1,12 +1,12 @@
 {
   "date": "2026-11-19",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 33,
+    "totalJobs": 34,
     "remoteCount": 21,
     "countsByTrack": {
       "ai-security": 3,
-      "soc": 13,
+      "soc": 14,
       "edr": 3,
       "others": 14
     },
@@ -14,12 +14,16 @@
       "India": 6,
       "Dubai / UAE": 0,
       "Europe": 3,
-      "Outside / Global": 28
+      "Outside / Global": 29
+    },
+    "countsByScope": {
+      "India": 6,
+      "Outside India": 29
     },
     "topRoles": [
       [
         "SOC Analyst",
-        13
+        14
       ],
       [
         "Cybersecurity Engineer",
@@ -60,15 +64,15 @@
         12
       ],
       [
+        "DFIR",
+        8
+      ],
+      [
         "AppSec",
         8
       ],
       [
         "AWS",
-        7
-      ],
-      [
-        "DFIR",
         7
       ],
       [
@@ -96,7 +100,7 @@
         3
       ],
       [
-        "Go",
+        "SIEM",
         2
       ]
     ],
@@ -122,15 +126,15 @@
         2
       ],
       [
+        "Experian",
+        1
+      ],
+      [
         "OpenAI",
         1
       ],
       [
         "Cloudflare",
-        1
-      ],
-      [
-        "ERP International",
         1
       ]
     ],
@@ -141,6 +145,7 @@
       "Cloudflare Careers (Greenhouse)",
       "Crypto.com (Lever)",
       "Dragos (Greenhouse)",
+      "Experian (SmartRecruiters)",
       "Himalayas",
       "Okta Careers (Greenhouse)",
       "OpenAI (Ashby)",
@@ -149,12 +154,62 @@
   },
   "jobs": [
     {
+      "id": "2f8a978611a03efc",
+      "title": "Senior Insider Risk Investigator",
+      "company": "Experian",
+      "location": "United States, UNITED STATES, US",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "SIEM",
+        "EDR/XDR",
+        "DFIR"
+      ],
+      "certifications": [
+        "CISSP"
+      ],
+      "responsibilities": [
+        "Lead complex, start-to-finish investigations of suspected insider risk, including data theft, espionage, sabotage, misuse, and security violations",
+        "Hunt for insider threats by analyzing technical, behavioral, and contextual data for anomalies and trends",
+        "Build investigative strategies and test hypotheses using security data and interviews with sources, subjects, and business leaders",
+        "Use security monitoring and investigative technologies to uncover threat patterns and improve insider threat detection",
+        "Separate unusual activity from confirmed risk, recommend ways to reduce it, and share findings with all audiences",
+        "Develop insider threat indicators, detection use cases, guides, and awareness content from investigation lessons and emerging threats"
+      ],
+      "qualifications": [
+        "Bachelor's degree in Information Security, Cybersecurity, Computer Science, or a related field, or equivalent professional experience",
+        "5+ years of experience in cybersecurity investigations, insider risk, security operations, incident response, or digital forensics",
+        "Hands-on experience with security monitoring tools such as SIEM, UEBA, DLP, or EDR to analyze security data and support threat hunting",
+        "Experience leading complex investigations using technical and non-technical information, with documented findings and recommendations",
+        "Experience with insider risk, incident response, computer forensics, and adversary tactics, techniques, and procedures"
+      ],
+      "summary": "Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the…",
+      "description": "Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the power of data. We have an amazing team of 25,200 people in 32 countries.\n\nOverview\n\nYou will join Experian's Cyber Fusion Center to lead insider risk investigations and proactive threat hunting that strengthen our global Insider Risk Management Program. The work combines cybersecurity investigation, threat hunting, and analysis of behavioral and technical data to identify insider risk.\n\nAt Experian, we believe great work happens when people come together. We're focused on attracting talent in and around our designated hub locations who are open to collaborating with colleagues in person. Aligning employees to these talent markets helps foster collaboration, strengthen team connections, and support long-term career growth within Experian. You will report to the Head of Insider Threat, and reside in or near one of our collaboration hubs:\n\nCosta Mesa, CA; San Jose, CA; Allen, TX; Austin, TX; Franklin, TN; New York, NY; Schaumberg, IL; Washington, D.C.; Atlanta, GA; Boston, MA; Seattle, WA\n\nYou will have opportunity to:\n\nLead complex, start-to-finish investigations of suspected insider risk, including data theft, espionage, sabotage, misuse, and security violations\n\nHunt for insider threats by analyzing technical, behavioral, and contextual data for anomalies and trends\n\nBuild investigative strategies and test hypotheses using security data and interviews with sources, subjects, and business leaders\n\nUse security monitoring and investigative technologies to uncover threat patterns and improve insider threat detection\n\nSeparate unusual activity from confirmed risk, recommend ways to reduce it, and share findings with all audiences\n\nDevelop insider threat indicators, detection use cases, guides, and awareness content from investigation lessons and emerging threats\n\nPartner with Cybersecurity, Human Resources, and Legal to investigate insider risk and automate investigative processes\n\nBachelor's degree in Information Security, Cybersecurity, Computer Science, or a related field, or equivalent professional experience\n\n5+ years of experience in cybersecurity investigations, insider risk, security operations, incident response, or digital forensics\n\nHands-on experience with security monitoring tools such as SIEM, UEBA, DLP, or EDR to analyze security data and support threat hunting\n\nExperience leading complex investigations using technical and non-technical information, with documented findings and recommendations\n\nExperience with insider risk, incident response, computer forensics, and adversary tactics, techniques, and procedures\n\nExperience explaining technical findings in writing and in presentations to non-technical and senior audiences\n\nPreferred: counterintelligence experience in cyber or insider risk investigations, and certifications such as GIAC Certified Forensic Analyst, CISSP, or Insider Threat Program Manager\n\nReside in, or near the designated Collaboration Hub(s) for this role.\n\nOur uniqueness is that we celebrate yours. Experian's people first, inclusive and purpose driven culture is multi award-winning; World's Best Workplaces™ 2025 (Fortune Global Top 25), Great Place To Work™ in 26 countries to name a few. Check out Experian Life on social or explore our Careers Site to understand why.\n\nOur compensation reflects the cost of labor across several U.S. geographic markets. The base pay range for this position is listed above. Within this range, individual pay is determined by work location and additional factors such as job-related skills, experience, and education. You will be also eligible for a variable pay opportunity.\n\nExperian is proud to be an Equal Opportunity Employer for all groups protected under applicable federal, state and local law, including protected veterans and individuals with disabilities. If you have a disability or special need that requires accommodation, please let us know at the earliest opportunity.\n\nNon-Sales Benefits/Perks:\n\nGreat compensation package and bonus plan\n\nCore benefits including medical, dental, vision, and matching 401K\n\nFlexible work environment, ability to work remote, hybrid or in-office\n\nFlexible time off including volunteer time off, vacation, sick and…",
+      "salary": "",
+      "source": "Experian (SmartRecruiters)",
+      "publishedAt": "2026-11-19T23:17:31.199000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Experian/744000162618079-senior-insider-risk-investigator"
+    },
+    {
       "id": "9ceef55ae37b85e4",
       "title": "Software Security Architect, Operating Systems | Consumer Devices",
       "company": "OpenAI",
       "location": "San Francisco",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -220,7 +275,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts."
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "da228aa9db214769",
@@ -253,7 +311,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Partners with software teams on threat modeling, secure code review, SAST/DAST automation, and fixing vulnerabilities before production."
+      "roleGuide": "Partners with software teams on threat modeling, secure code review, SAST/DAST automation, and fixing vulnerabilities before production.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ccd545dc1957c2e4",
@@ -294,7 +355,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-11-19T20:14:41+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5480412008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5480412008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9bbfebfa31f3df49",
@@ -338,7 +402,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-11-19T20:03:13+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5480362008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5480362008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "131f06f402d43969",
@@ -376,7 +443,10 @@
       "salary": "USD 180,000–230,000",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T18:18:34+00:00",
-      "url": "https://himalayas.app/companies/erp-international/jobs/cybersecurity-program-manager?utm_source=api"
+      "url": "https://himalayas.app/companies/erp-international/jobs/cybersecurity-program-manager?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "48822e08db757909",
@@ -416,7 +486,10 @@
       "salary": "USD 193,800–285,000",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T18:15:00+00:00",
-      "url": "https://himalayas.app/companies/doordash/jobs/staff-security-engineer-proactive-security-ai?utm_source=api"
+      "url": "https://himalayas.app/companies/doordash/jobs/staff-security-engineer-proactive-security-ai?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b628d944081524cf",
@@ -458,7 +531,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T18:08:42+00:00",
-      "url": "https://himalayas.app/companies/fullscript/jobs/staff-security-engineer?utm_source=api"
+      "url": "https://himalayas.app/companies/fullscript/jobs/staff-security-engineer?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b715c91a77fdbc80",
@@ -501,7 +577,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T18:06:19+00:00",
-      "url": "https://himalayas.app/companies/canonical/jobs/senior-security-operations-engineer?utm_source=api"
+      "url": "https://himalayas.app/companies/canonical/jobs/senior-security-operations-engineer?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d571cd4e11e14eec",
@@ -542,7 +621,10 @@
       "salary": "CAD 60,000–211,000",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T17:38:50+00:00",
-      "url": "https://himalayas.app/companies/arctic-wolf/jobs/principal-information-security-engineer?utm_source=api"
+      "url": "https://himalayas.app/companies/arctic-wolf/jobs/principal-information-security-engineer?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f5d4671ccb4f4a1c",
@@ -583,7 +665,10 @@
       "salary": "USD 160,000–225,000",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T17:24:44+00:00",
-      "url": "https://himalayas.app/companies/metabase/jobs/security-engineer?utm_source=api"
+      "url": "https://himalayas.app/companies/metabase/jobs/security-engineer?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "880cf6b4f92d8618",
@@ -620,7 +705,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T17:10:50+00:00",
-      "url": "https://himalayas.app/companies/vets2pm/jobs/rapidascent-cybersecurity-job-readiness-training?utm_source=api"
+      "url": "https://himalayas.app/companies/vets2pm/jobs/rapidascent-cybersecurity-job-readiness-training?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "403928604aa454b6",
@@ -665,7 +753,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T17:08:01+00:00",
-      "url": "https://himalayas.app/companies/integrity360/jobs/cybersecurity-solution-architect?utm_source=api"
+      "url": "https://himalayas.app/companies/integrity360/jobs/cybersecurity-solution-architect?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "20180e749eeb8c85",
@@ -707,7 +798,10 @@
       "salary": "USD 105,000–155,000",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T17:02:53+00:00",
-      "url": "https://himalayas.app/companies/goldbelt/jobs/cyber-security-subject-matter-expert?utm_source=api"
+      "url": "https://himalayas.app/companies/goldbelt/jobs/cyber-security-subject-matter-expert?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0eb5c2ea816d8f12",
@@ -749,7 +843,10 @@
       "salary": "USD 152,405–179,300",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T17:02:40+00:00",
-      "url": "https://himalayas.app/companies/coinbase/jobs/security-engineer-corporate-security?utm_source=api"
+      "url": "https://himalayas.app/companies/coinbase/jobs/security-engineer-corporate-security?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c43c9cc41c880abe",
@@ -791,7 +888,10 @@
       "salary": "USD 186,065–218,900",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T17:02:40+00:00",
-      "url": "https://himalayas.app/companies/coinbase/jobs/senior-security-engineer-corporate-security?utm_source=api"
+      "url": "https://himalayas.app/companies/coinbase/jobs/senior-security-engineer-corporate-security?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d1e89d838f75b981",
@@ -830,7 +930,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T17:02:34+00:00",
-      "url": "https://himalayas.app/companies/spyrosoft-ltd/jobs/cybersecurity-technical-project-manager-automotive?utm_source=api"
+      "url": "https://himalayas.app/companies/spyrosoft-ltd/jobs/cybersecurity-technical-project-manager-automotive?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a0e5debd4803ce50",
@@ -876,7 +979,10 @@
       "salary": "USD 134,100–241,400",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T17:01:58+00:00",
-      "url": "https://himalayas.app/companies/parsons-corporation/jobs/cybersecurity-regional-manager?utm_source=api"
+      "url": "https://himalayas.app/companies/parsons-corporation/jobs/cybersecurity-regional-manager?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7f76476e3cc0e042",
@@ -913,7 +1019,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T17:01:17+00:00",
-      "url": "https://himalayas.app/companies/autoliv-group/jobs/cybersecurity-engineer?utm_source=api"
+      "url": "https://himalayas.app/companies/autoliv-group/jobs/cybersecurity-engineer?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "33f90775098ac431",
@@ -922,6 +1031,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
@@ -961,6 +1073,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -1033,7 +1148,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-11-19T16:43:03+00:00",
-      "url": "https://himalayas.app/companies/wellhub/jobs/staff-security-engineer-application-security?utm_source=api"
+      "url": "https://himalayas.app/companies/wellhub/jobs/staff-security-engineer-application-security?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ed0f97c6b6e1ec9b",
@@ -1042,6 +1160,9 @@
       "location": "Remote (United States | Canada)",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Senior",
@@ -1109,7 +1230,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c0acaa43059d0bec",
@@ -1149,7 +1273,10 @@
       "salary": "",
       "source": "Bugcrowd (Greenhouse)",
       "publishedAt": "2026-11-19T14:52:24+00:00",
-      "url": "https://boards.greenhouse.io/bugcrowd/jobs/8396259?gh_jid=8396259"
+      "url": "https://boards.greenhouse.io/bugcrowd/jobs/8396259?gh_jid=8396259",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f519e3b17a3f2177",
@@ -1195,7 +1322,11 @@
       "salary": "",
       "source": "Bugcrowd (Greenhouse)",
       "publishedAt": "2026-11-19T14:52:23+00:00",
-      "url": "https://boards.greenhouse.io/bugcrowd/jobs/8327764?gh_jid=8327764"
+      "url": "https://boards.greenhouse.io/bugcrowd/jobs/8327764?gh_jid=8327764",
+      "scopes": [
+        "India",
+        "Outside India"
+      ]
     },
     {
       "id": "3a44469e4dcdbbcd",
@@ -1242,7 +1373,10 @@
       "salary": "",
       "source": "Bugcrowd (Greenhouse)",
       "publishedAt": "2026-11-19T14:52:23+00:00",
-      "url": "https://boards.greenhouse.io/bugcrowd/jobs/8301528?gh_jid=8301528"
+      "url": "https://boards.greenhouse.io/bugcrowd/jobs/8301528?gh_jid=8301528",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "afb448a5af25e2df",
@@ -1282,7 +1416,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-11-19T11:37:55.789000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162495398-cybersecurity-development"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162495398-cybersecurity-development",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "ce1095aa492246c5",
@@ -1317,7 +1454,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "203ac853120dcd72",
@@ -1352,7 +1492,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "16a70edcb2c85d47",
@@ -1387,7 +1530,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "a77f534284ae58c8",
@@ -1421,7 +1567,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance."
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "4ab7bb777aabb239",
@@ -1470,7 +1619,10 @@
       "salary": "",
       "source": "Crypto.com (Lever)",
       "publishedAt": "2026-11-19T02:08:17.612000+00:00",
-      "url": "https://jobs.lever.co/crypto/ba7c8355-8d3b-4c4b-bd8d-c1a5db5c89e0"
+      "url": "https://jobs.lever.co/crypto/ba7c8355-8d3b-4c4b-bd8d-c1a5db5c89e0",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

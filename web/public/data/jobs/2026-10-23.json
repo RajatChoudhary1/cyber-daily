@@ -1,6 +1,6 @@
 {
   "date": "2026-10-23",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 1,
     "remoteCount": 1,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 0,
       "Outside / Global": 1
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 1
     },
     "topRoles": [
       [
@@ -112,7 +116,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-10-23T15:43:53+00:00",
-      "url": "https://himalayas.app/companies/upwind-security/jobs/security-engineer-us?utm_source=api"
+      "url": "https://himalayas.app/companies/upwind-security/jobs/security-engineer-us?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

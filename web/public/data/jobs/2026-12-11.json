@@ -1,25 +1,29 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 22,
-    "remoteCount": 4,
+    "totalJobs": 25,
+    "remoteCount": 6,
     "countsByTrack": {
       "ai-security": 6,
-      "soc": 5,
+      "soc": 7,
       "edr": 1,
-      "others": 10
+      "others": 11
     },
     "countsByRegion": {
-      "India": 6,
+      "India": 7,
       "Dubai / UAE": 0,
       "Europe": 5,
-      "Outside / Global": 13
+      "Outside / Global": 15
+    },
+    "countsByScope": {
+      "India": 7,
+      "Outside India": 18
     },
     "topRoles": [
       [
         "Cybersecurity Engineer",
-        7
+        8
       ],
       [
         "AI Security Engineer",
@@ -27,7 +31,7 @@
       ],
       [
         "SOC Analyst",
-        5
+        6
       ],
       [
         "Cloud / DevSecOps Security Engineer",
@@ -42,6 +46,10 @@
         1
       ],
       [
+        "Detection & Threat Hunting Engineer",
+        1
+      ],
+      [
         "EDR / Endpoint Security Engineer",
         1
       ]
@@ -49,51 +57,51 @@
     "topSkills": [
       [
         "Rust/C++",
-        19
+        20
+      ],
+      [
+        "AWS",
+        12
       ],
       [
         "IAM / Zero Trust",
         12
       ],
       [
-        "AWS",
-        10
-      ],
-      [
         "AppSec",
         10
       ],
       [
-        "ISO 27001 / SOC 2",
-        6
+        "LLM / GenAI",
+        8
       ],
       [
         "Python",
-        6
+        8
       ],
       [
-        "LLM / GenAI",
-        6
-      ],
-      [
-        "DFIR",
-        3
-      ],
-      [
-        "Kubernetes",
-        3
-      ],
-      [
-        "Azure",
-        3
+        "ISO 27001 / SOC 2",
+        7
       ],
       [
         "SIEM",
+        5
+      ],
+      [
+        "DFIR",
+        5
+      ],
+      [
+        "SOAR",
+        4
+      ],
+      [
+        "EDR/XDR",
         3
       ],
       [
-        "Go",
-        2
+        "GCP",
+        3
       ]
     ],
     "topCompanies": [
@@ -104,6 +112,10 @@
       [
         "Datadog",
         3
+      ],
+      [
+        "Coinbase",
+        2
       ],
       [
         "Zscaler",
@@ -124,16 +136,14 @@
       [
         "Reddit",
         1
-      ],
-      [
-        "Wiz",
-        1
       ]
     ],
     "sources": [
       "Anthropic (Greenhouse)",
+      "Coinbase (Greenhouse)",
       "Datadog (Greenhouse)",
       "Delivery Hero (Talabat) (SmartRecruiters)",
+      "Freshworks (SmartRecruiters)",
       "Netskope (Greenhouse)",
       "Okta (Greenhouse)",
       "OpenAI (Ashby)",
@@ -150,6 +160,9 @@
       "location": "San Francisco",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
@@ -180,6 +193,96 @@
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-12-11T22:42:27.097000+00:00",
       "url": "https://jobs.ashbyhq.com/openai/4dbef746-0bbc-44b6-bf99-fca3cafb4bd7"
+    },
+    {
+      "id": "b27944bcbaa4a282",
+      "title": "Cyber Defense & Response Engineer",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "SIEM",
+        "EDR/XDR",
+        "SOAR",
+        "DFIR",
+        "LLM / GenAI",
+        "AWS",
+        "GCP"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Investigate escalated alerts from first-line monitoring, triage alerts directly when needed, and decide on the right response so real threats are acted on quickly.",
+        "Support incident response from investigation and containment through recovery and post-incident review, limiting impact to Coinbase.",
+        "Hunt for threats across the environment and turn findings into response playbooks and detection recommendations for partner teams.",
+        "Build agentic workflows and tooling for triage, hunting, and response that reduce manual work as alert volume grows.",
+        "Partner with security and engineering teams to close gaps found during investigations.",
+        "Join a shared on-call rotation to respond to security incidents"
+      ],
+      "qualifications": [
+        "2+ years of experience in security operations, incident response, threat hunting, or security engineering, including hands-on investigation of security alerts and incidents.",
+        "Hands-on experience using LLM-based tools in security work and automating security workflows through SOAR platforms, APIs, or AI-driven tooling.",
+        "Experience investigating with SIEM and EDR telemetry and in cloud environments such as AWS or GCP."
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nYou'll join the Security Operations team as a Cyber Defense & Response Engineer, protecting Coinbase and its customers through alert triage, threat hunting, and incident response. The team is building an AI-native security operations function where AI agents assist with alert triage, freeing engineers to focus on complex investigations and on improving the systems that do the work. You'll own escalated investigations and build the agentic workflows that let the team scale without adding manual work. This role is based on the US West Coast (Pacific time zone).\n\nWhat you'll do:\n\nInvestigate escalated alerts from first-line monitoring, triage alerts directly when needed, and decide on the right response so real threats are acted on quickly.\n\nSupport incident response from investigation and containment through recovery and post-incident review, limiting impact to Coinbase.\n\nHunt for threats across the environment and turn findings into response playbooks and detection recommendations for partner teams.\n\nBuild agentic workflows and tooling for triage, hunting, and response that reduce manual work as alert volume grows.\n\nPartner with security and engineering teams to close gaps found during investigations.\n\nJoin a shared on-call rotation to respond to security incidents\n\nRequired Skills and Experience:\n\n2+ years of experience in security operations, incident response, threat hunting, or security engineering, including hands-on investigation of security alerts and incidents.\n\nHands-on experience using LLM-based tools in security work and automating security workflows through SOAR platforms, APIs, or AI-driven tooling.\n\nExperience investigating with SIEM and EDR telemetry and in cloud environments such as AWS or GCP.\n\nWritten and verbal communication demonstrated by writing incident updates and explaining findings to technical and non-technical audiences under pressure.\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nPosition ID:  P78767\n\n#LI-Remote\n\nPay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).\n\nAnnual base salary range (excluding equity and bonus):\n\n$144,500 — $170,000 USD\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial .\n\nData Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-11T21:52:03+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388"
+    },
+    {
+      "id": "16cbd9bf2f51b916",
+      "title": "Technology Controls Analyst",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Python",
+        "LLM / GenAI",
+        "AWS",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Advise stakeholders on defining risk-mitigating technology and security controls, guiding owners from control design through monitoring.",
+        "Strengthen the accuracy of control inventories, mappings, ownership records, and evidence requirements.",
+        "Expand continuous control monitoring coverage, improve monitoring data quality, and flag anomalies for review.",
+        "Oversee control remediation initiatives arising from monitoring and assessments, reporting controls posture to leaders.",
+        "Partner with Security, Engineering, Technology Governance, IT, and Operational Risk to validate remediation of identified gaps.",
+        "Build repeatable control-performance analyses and reporting using SQL, workflow tools, and AI."
+      ],
+      "qualifications": [
+        "3+ years in Technology Controls, Security Engineering, or equivalent roles, preferably second-line or first-line experience in crypto or financial services.",
+        "Reads and modifies SQL queries, with working knowledge of joins, primary keys, and data types, plus experience with Python, Looker, or Snowflake."
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nWe're hiring a Technology Controls Analyst to join the Controls Management team within Security, part of our second line of defense. You'll help ensure Coinbase's technology and security controls operate effectively, owning control data quality, monitoring coverage, and remediation oversight. Your work gives leaders a clear view of controls posture and strengthens the Technology Risk and Controls program.\n\nWhat you'll do:\n\nAdvise stakeholders on defining risk-mitigating technology and security controls, guiding owners from control design through monitoring.\n\nStrengthen the accuracy of control inventories, mappings, ownership records, and evidence requirements.\n\nExpand continuous control monitoring coverage, improve monitoring data quality, and flag anomalies for review.\n\nOversee control remediation initiatives arising from monitoring and assessments, reporting controls posture to leaders.\n\nPartner with Security, Engineering, Technology Governance, IT, and Operational Risk to validate remediation of identified gaps.\n\nBuild repeatable control-performance analyses and reporting using SQL, workflow tools, and AI.\n\nRequired Skills and Experience:\n\n3+ years in Technology Controls, Security Engineering, or equivalent roles, preferably second-line or first-line experience in crypto or financial services.\n\nReads and modifies SQL queries, with working knowledge of joins, primary keys, and data types, plus experience with Python, Looker, or Snowflake.\n\nApplies control frameworks such as ISO 27001, NIST CSF, or DORA to judge whether a control, monitor, or remediation plan meets its requirements.\n\nTranslates controls and risk standards into functional requirements for technical and non-technical stakeholders.\n\nDelivers outcomes across cross-functional teams in ambiguous situations with limited supervision.\n\nUnderstands crypto and blockchain fundamentals and picks up new tools quickly.\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nPosition ID: P78171\n\n#LI-Remote\n\nPay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).\n\nAnnual base salary range (excluding equity and bonus):\n\n$135,320 — $159,200 USD\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial .\n\nData Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-11T21:41:47+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288"
     },
     {
       "id": "f78d9986db5a2d65",
@@ -224,7 +327,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-11T20:23:50+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292849007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292849007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "469ea7daaf0b3cfa",
@@ -264,7 +370,10 @@
       "salary": "",
       "source": "Datadog (Greenhouse)",
       "publishedAt": "2026-12-11T20:18:54+00:00",
-      "url": "https://careers.datadoghq.com/detail/8405975/?gh_jid=8405975"
+      "url": "https://careers.datadoghq.com/detail/8405975/?gh_jid=8405975",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "cd572d6525ceaf38",
@@ -303,7 +412,10 @@
       "salary": "",
       "source": "Datadog (Greenhouse)",
       "publishedAt": "2026-12-11T20:18:54+00:00",
-      "url": "https://careers.datadoghq.com/detail/8473449/?gh_jid=8473449"
+      "url": "https://careers.datadoghq.com/detail/8473449/?gh_jid=8473449",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "859e1dbac6fddf16",
@@ -342,7 +454,10 @@
       "salary": "",
       "source": "Datadog (Greenhouse)",
       "publishedAt": "2026-12-11T20:18:54+00:00",
-      "url": "https://careers.datadoghq.com/detail/8462830/?gh_jid=8462830"
+      "url": "https://careers.datadoghq.com/detail/8462830/?gh_jid=8462830",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "409a9db0eec9fd77",
@@ -389,7 +504,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-11T18:34:43+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7ee97cb7fa8155b3",
@@ -432,7 +550,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-11T18:33:22+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1e37fdccefa2d2c0",
@@ -468,7 +589,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-11T17:46:04+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469066"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469066",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "3aa93590ca3d3e8a",
@@ -510,7 +634,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-11T17:45:05+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469071"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469071",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "aaf9b3be25aa76b3",
@@ -556,7 +683,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-11T17:37:26+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464067"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464067",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "452156fdbe33fd85",
@@ -598,7 +728,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-11T17:37:26+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443723"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443723",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "4f2d879d600b9d35",
@@ -607,6 +740,9 @@
       "location": "Canada Remote",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Senior",
@@ -685,7 +821,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-11T17:37:26+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458119"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458119",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a4be055fbcf0ab30",
@@ -727,7 +866,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-11T17:37:26+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450555"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450555",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "3a413da03a69e2d8",
@@ -773,7 +915,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-11T17:37:26+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8130056"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8130056",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "7c8e23ef8f46ae0e",
@@ -815,7 +960,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-11T17:37:26+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443645"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443645",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "de5fbd41673f94ae",
@@ -859,7 +1007,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-11T15:18:40+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5269992007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5269992007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "424c1568c307632d",
@@ -867,6 +1018,9 @@
       "company": "Anthropic",
       "location": "Bangalore, India",
       "regions": [
+        "India"
+      ],
+      "scopes": [
         "India"
       ],
       "workMode": "On-site",
@@ -910,6 +1064,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
       "track": "ai-security",
@@ -951,6 +1108,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
       "track": "soc",
@@ -988,6 +1148,9 @@
       "location": "Berlin, DE",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
@@ -1031,6 +1194,63 @@
       "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000166641189-staff-security-engineer-gsoc"
     },
     {
+      "id": "d63ccd13fab24c7b",
+      "title": "Detection Security Manager",
+      "company": "Freshworks",
+      "location": "Chennai, IN",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "Detection & Threat Hunting Engineer",
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "SIEM",
+        "EDR/XDR",
+        "MITRE ATT&CK",
+        "SOAR",
+        "DFIR",
+        "Malware Analysis"
+      ],
+      "certifications": [
+        "CISSP",
+        "OSCP",
+        "GCIH",
+        "AWS Security"
+      ],
+      "responsibilities": [
+        "Conduct real-time security monitoring, detection, and response to cyber threats targeting cloud, SaaS, and corporate environments.",
+        "Perform in-depth forensic investigations, malware analysis, and root cause analysis to prevent recurrence.",
+        "Develop and maintain threat detection use cases, incident response playbooks, and automation workflows.",
+        "Collaborate with SOC analysts and red teams to simulate, detect, and mitigate adversarial tactics.",
+        "Leverage SIEM, XDR, EDR, and SOAR platforms to automate detection and response processes.",
+        "Develop scripts (Python, PowerShell, Bash) for log analysis, threat hunting, and forensic automation."
+      ],
+      "qualifications": [
+        "10+ years of experience in cyber defense, incident response, SOC operations, or threat intelligence.",
+        "Experience in securing SaaS or cloud-native environments with large-scale security operations.",
+        "Strong knowledge of SIEM, EDR/XDR, forensic analysis, and scripting languages (Python, PowerShell, Bash).",
+        "Hands-on experience with cloud security (AWS, Azure, GCP), DevSecOps, and container security.",
+        "Expertise in threat intelligence, cyber kill chain, and MITRE ATT&CK framework."
+      ],
+      "summary": "Software should help a business move as one. But too often, disconnected systems, scattered data, and fragmented workflows get in the way. Freshworks is building a better way: AI-powered, unified service operations that turn complexity into coordinated action. Our platform brings together people, AI, data, and…",
+      "description": "Software should help a business move as one. But too often, disconnected systems, scattered data, and fragmented workflows get in the way.\n\nFreshworks is building a better way: AI-powered, unified service operations that turn complexity into coordinated action. Our platform brings together people, AI, data, and workflows so IT and service teams can anticipate what matters, act faster, and keep the business moving forward together. Organizations including Bridgestone, McLaren, New Balance, S&P Global, and Sony Music trust Freshworks to power the services their employees and customers depend on every day.\n\nWe bring that same belief in coordinated action to how we work by giving people the ownership to make bold moves at speed, and a team that moves with them.\n\nThe Senior Engineer - Cyber Defense will play a critical role in detecting, investigating, and mitigating security threats in a fast-paced SaaS environment. This position requires expertise in threat detection, incident response, security automation, cloud security, and end-user protection. The Senior Engineer will work closely with SOC, Threat Intelligence, Security Engineering, IT, and DevOps teams to strengthen the organization’s cyber defense capabilities.\n\nThreat Detection & Incident Response\n\nConduct real-time security monitoring, detection, and response to cyber threats targeting cloud, SaaS, and corporate environments.\n\nPerform in-depth forensic investigations, malware analysis, and root cause analysis to prevent recurrence.\n\nDevelop and maintain threat detection use cases, incident response playbooks, and automation workflows.\n\nCollaborate with SOC analysts and red teams to simulate, detect, and mitigate adversarial tactics.\n\nSecurity Automation & Tooling\n\nLeverage SIEM, XDR, EDR, and SOAR platforms to automate detection and response processes.\n\nDevelop scripts (Python, PowerShell, Bash) for log analysis, threat hunting, and forensic automation.\n\nWork with Security Engineering to enhance logging, alerting, and security control effectiveness.\n\nCloud & SaaS Security\n\nInvestigate cloud security incidents, IAM misconfigurations, API threats, and container security breaches.\n\nStrengthen cloud-native security controls for AWS, Azure, and GCP environments.\n\nEnsure visibility and monitoring of SaaS applications for data exfiltration, insider threats, and account takeovers.\n\nEnd-User Security & Identity Protection\n\nInvestigate and mitigate phishing, business email compromise (BEC), and social engineering attacks.\n\nStrengthen endpoint security for laptops, mobile devices, and virtual desktops using EDR solutions.\n\nWork with IT and HR to drive security awareness programs, phishing simulations, and insider threat monitoring.\n\nEnhance identity protection through MFA, behavioral analytics, and zero-trust enforcement.\n\nCross-Team Collaboration & Compliance\n\nWork with Legal, Privacy, and Compliance teams to ensure cyber defense strategies align with regulatory frameworks (SOC 2, ISO 27001, GDPR, HIPAA).\n\nConduct incident response drills, red-blue team exercises, and cyber defense training.\n\nContinuously improve security policies, procedures, and incident documentation based on lessons learned.\n\n10+ years of experience in cyber defense, incident response, SOC operations, or threat intelligence.\n\nExperience in securing SaaS or cloud-native environments with large-scale security operations.\n\nTechnical Expertise\n\nStrong knowledge of SIEM, EDR/XDR, forensic analysis, and scripting languages (Python, PowerShell, Bash).\n\nHands-on experience with cloud security (AWS, Azure, GCP), DevSecOps, and container security.\n\nExpertise in threat intelligence, cyber kill chain, and MITRE ATT&CK framework.\n\nExperience in identity security, phishing detection, and user behavior analytics.\n\nSoft Skills & Leadership\n\nAbility to think like an attacker and respond like a defender in complex security scenarios.\n\nStrong problem-solving and decision-making skills under pressure.\n\nAbility to effectively communicate security risks to both technical and non-technical stakeholders.\n\nExcellent teamwork and collaboration in a fast-paced environment.\n\nCertifications (Preferred but Not Mandatory)\n\nCISSP, GCIH, GCFA, OSCP, AWS Security Specialty, or other relevant certifications.\n\nAt Freshworks, we have fostered an environment that enables everyone to find their true potential, purpose, and passion, welcoming colleagues of all backgrounds, genders, sexual orientations, religions, and ethnicities. We are…",
+      "salary": "",
+      "source": "Freshworks (SmartRecruiters)",
+      "publishedAt": "2026-12-11T07:23:40.948000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Freshworks/744000166591009-detection-security-manager"
+    },
+    {
       "id": "20799e0934a6eb51",
       "title": "Staff / Sr. Staff Software Developement Engineer in Test, Endpoint",
       "company": "Netskope",
@@ -1072,7 +1292,10 @@
       "salary": "",
       "source": "Netskope (Greenhouse)",
       "publishedAt": "2026-12-11T06:08:08+00:00",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8468186"
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8468186",
+      "scopes": [
+        "India"
+      ]
     }
   ]
 }

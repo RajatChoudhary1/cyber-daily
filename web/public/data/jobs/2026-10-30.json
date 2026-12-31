@@ -1,6 +1,6 @@
 {
   "date": "2026-10-30",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 3,
     "remoteCount": 0,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 3,
       "Outside / Global": 0
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 3
     },
     "topRoles": [
       [
@@ -119,7 +123,10 @@
       "salary": "",
       "source": "Recorded Future (Greenhouse)",
       "publishedAt": "2026-10-30T14:08:54+00:00",
-      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8859096002"
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8859096002",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c5d6a66587ae17fc",
@@ -161,7 +168,10 @@
       "salary": "",
       "source": "Recorded Future (Greenhouse)",
       "publishedAt": "2026-10-30T14:08:26+00:00",
-      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8812460002"
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8812460002",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ccf40839cfdc9dd9",
@@ -205,7 +215,10 @@
       "salary": "",
       "source": "Recorded Future (Greenhouse)",
       "publishedAt": "2026-10-30T14:07:27+00:00",
-      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8450923002"
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8450923002",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

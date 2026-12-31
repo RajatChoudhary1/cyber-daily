@@ -1,20 +1,24 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 2,
+    "totalJobs": 3,
     "remoteCount": 1,
     "countsByTrack": {
       "ai-security": 1,
       "soc": 0,
       "edr": 1,
-      "others": 0
+      "others": 1
     },
     "countsByRegion": {
       "India": 1,
       "Dubai / UAE": 0,
       "Europe": 0,
-      "Outside / Global": 2
+      "Outside / Global": 3
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 3
     },
     "topRoles": [
       [
@@ -24,12 +28,16 @@
       [
         "EDR / Endpoint Security Engineer",
         1
+      ],
+      [
+        "GRC / Security Compliance",
+        1
       ]
     ],
     "topSkills": [
       [
         "Rust/C++",
-        2
+        3
       ],
       [
         "Go",
@@ -52,11 +60,16 @@
       [
         "Anthropic",
         1
+      ],
+      [
+        "Stripe",
+        1
       ]
     ],
     "sources": [
       "Anthropic (Greenhouse)",
-      "Himalayas"
+      "Himalayas",
+      "Stripe (Greenhouse)"
     ]
   },
   "jobs": [
@@ -68,6 +81,10 @@
       "regions": [
         "India",
         "Outside / Global"
+      ],
+      "scopes": [
+        "India",
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Senior",
@@ -109,6 +126,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
       "track": "edr",
@@ -137,6 +157,49 @@
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-19T01:09:20+00:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008"
+    },
+    {
+      "id": "e4be7528ca35746e",
+      "title": "Security GRC, Program Manager",
+      "company": "Stripe",
+      "location": "Luxembourg",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "GRC / Security Compliance",
+      "roleGuide": "Manages security risk programs, SOC 2 / ISO 27001 / NIST audits, vendor security reviews, and regulatory governance.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Support audits and regulatory examinations. Coordinate evidence requests, check that submissions cover the right entity and period, and draft responses for review by the responsible teams.",
+        "Track findings through closure. Maintain clear records of issues, owners, and due dates. Follow up on overdue or blocked actions and review closure evidence with the responsible teams.",
+        "Support ICT third-party risk and resilience work. Help assess technology service providers and intra-group arrangements, document dependencies, and track actions from due diligence and resilience exercises.",
+        "Report what needs attention. Prepare risk indicators and concise updates for management and Board reporting that explain what changed, why it matters, and where a decision is needed.",
+        "Act as an information security subject matter expert during cross-functional audit engagements, representing the Security team in walkthrough meetings with auditors and regulators",
+        "Serve as the internal liaison (proxy) between and the Security organization to ensure audits are managed effectively and consistently"
+      ],
+      "qualifications": [
+        "3+ years of experience in Security Governance, Risk, and Compliance or Technology Compliance roles with a strong understanding of audit processes",
+        "Experience conducting security audits and supporting compliance across complex, overlapping regulatory frameworks",
+        "Experience applying regulatory requirements, supporting security risk, audits, or supervisory examinations in Luxembourg or another EU jurisdiction.",
+        "Experience in payments, fintech, digital assets, or another regulated financial-services environment.",
+        "Experience working with engineers to automate security controls and evidence collection"
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\nAbout the team\n\nThe Stripe Security team is dedicated to improving the security of Stripe and its users. Our users trust us with some of their most sensitive information, and we make security a first-class consideration in everything we do. Security concerns are ever-evolving, creating an extremely dynamic environment for the Security team.\n\nSecurity Governance, Risk, and Compliance (SGRC) helps Stripe understand and manage security risk and demonstrate how its security program meets applicable requirements. We support regulatory and commercial audits, assess how new regulations affect Stripe's security program, maintain security policies and standards, and help Stripe's legal entities understand and report on their security risks and controls. We also assess third-party security risk to inform onboarding and risk decisions.\n\nBridge Building S.A. (BBSA) is the Luxembourg regulated entity of Bridge, a Stripe company. We operate as an EMI and future CASP in one of Europe's most demanding regulatory environments (CSSF, DORA, MiCA).\n\nBBSA is building a local regulated platform powered by a global-first technology model.\n\nWhat you'll do\n\nWe're looking for a Security GRC Program Manager with deep expertise in security compliance to serve as the primary interface between Stripe's Security organization and external auditors, regulators, and compliance stakeholders. In this role, you'll represent the Security team in audit engagements, articulate how Stripe's security controls are designed and how they operate, and ensure that compliance obligations across a complex global regulatory landscape are met with consistency and rigor.\n\nIn this role, you will act as a proxy between external entities like regulators and auditors, and our internal security teams, ensuring consistency in compliance responses and helping maintain a lean and effective compliance program. The ideal candidate is adaptable and finds structure in an evolving and maturing organization.\n\nBridge is looking for a Security Governance, Risk, and Compliance (GRC) Analyst to support Bridge Building S.A. (BBSA), its Luxembourg entity. You’ll help translate information security and digital operational resilience requirements into controls that teams can implement, document, and demonstrate.\n\nYou’ll work with Security, Engineering, IT, Risk, Compliance, and Internal Audit. On a typical week, you might review access control evidence, work with an engineer to document a remediation plan, or prepare a summary of technology risks for BBSA leadership.\n\nResponsibilities&nbsp;\n\nMap requirements to controls. Help map applicable Luxembourg and EU requirements, including the Digital Operational Resilience Act (DORA), to local BBSA policies and controls. Document where BBSA relies on shared services and what evidence shows that those controls cover the entity.\n\nAssess technology risk and review controls. Support risk assessments and evaluate evidence for controls such as access management, change management, vulnerability management, and backup and recovery. Distinguish what a policy requires from what the evidence shows.\n\nSupport audits and regulatory examinations. Coordinate evidence requests, check that submissions cover the right entity and period, and draft responses for review by the responsible teams.\n\nTrack findings through closure. Maintain clear records of issues, owners, and due dates. Follow up on overdue or blocked actions and review closure evidence with the responsible teams.\n\nSupport ICT third-party risk and resilience work. Help assess technology service providers and intra-group arrangements, document dependencies, and track actions from due diligence and resilience exercises.\n\nReport what needs attention. Prepare risk indicators and concise updates for management and Board reporting that explain what changed, why it matters, and where a decision is needed.\n\nResponsibilities\n\nAct as an information security subject matter expert during…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-19T00:10:13+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8443028"
     }
   ]
 }

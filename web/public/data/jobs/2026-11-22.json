@@ -1,6 +1,6 @@
 {
   "date": "2026-11-22",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 2,
     "remoteCount": 1,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 2,
       "Outside / Global": 1
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 2
     },
     "topRoles": [
       [
@@ -80,7 +84,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b1f5b716d7ddd3a4",
@@ -90,6 +97,9 @@
       "regions": [
         "Europe",
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",

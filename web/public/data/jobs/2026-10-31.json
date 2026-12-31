@@ -1,6 +1,6 @@
 {
   "date": "2026-10-31",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 1,
     "remoteCount": 1,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 1,
       "Outside / Global": 1
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 1
     },
     "topRoles": [
       [
@@ -84,7 +88,10 @@
       "salary": "CA$230K – CA$320K • Offers Equity • Multiple Ranges",
       "source": "Cohere (Ashby)",
       "publishedAt": "2026-10-31T15:33:10.669000+00:00",
-      "url": "https://jobs.ashbyhq.com/cohere/cb981ecd-a161-482c-8d8e-5f19bb6e7fdd"
+      "url": "https://jobs.ashbyhq.com/cohere/cb981ecd-a161-482c-8d8e-5f19bb6e7fdd",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

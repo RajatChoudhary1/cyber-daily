@@ -1,25 +1,37 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 5,
+    "totalJobs": 7,
     "remoteCount": 1,
     "countsByTrack": {
-      "ai-security": 1,
-      "soc": 2,
+      "ai-security": 2,
+      "soc": 3,
       "edr": 1,
       "others": 1
     },
     "countsByRegion": {
-      "India": 0,
+      "India": 1,
       "Dubai / UAE": 1,
       "Europe": 0,
-      "Outside / Global": 4
+      "Outside / Global": 5
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 6
     },
     "topRoles": [
       [
         "SOC Analyst",
         2
+      ],
+      [
+        "AI Security Engineer",
+        2
+      ],
+      [
+        "Incident Response / DFIR Specialist",
+        1
       ],
       [
         "EDR / Endpoint Security Engineer",
@@ -28,23 +40,27 @@
       [
         "Cybersecurity Engineer",
         1
-      ],
-      [
-        "AI Security Engineer",
-        1
       ]
     ],
     "topSkills": [
       [
         "Rust/C++",
+        6
+      ],
+      [
+        "AWS",
         4
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        3
       ],
       [
         "Python",
         3
       ],
       [
-        "AWS",
+        "IAM / Zero Trust",
         3
       ],
       [
@@ -52,39 +68,35 @@
         3
       ],
       [
-        "IAM / Zero Trust",
+        "SIEM",
         2
       ],
       [
-        "ISO 27001 / SOC 2",
+        "EDR/XDR",
+        2
+      ],
+      [
+        "MITRE ATT&CK",
+        2
+      ],
+      [
+        "SOAR",
+        2
+      ],
+      [
+        "DFIR",
         2
       ],
       [
         "Azure",
-        1
-      ],
-      [
-        "SIEM",
-        1
-      ],
-      [
-        "EDR/XDR",
-        1
-      ],
-      [
-        "MITRE ATT&CK",
-        1
-      ],
-      [
-        "SOAR",
-        1
-      ],
-      [
-        "AI Red Teaming",
-        1
+        2
       ]
     ],
     "topCompanies": [
+      [
+        "Freshworks",
+        1
+      ],
       [
         "Zscaler",
         1
@@ -95,6 +107,10 @@
       ],
       [
         "PDI Technologies",
+        1
+      ],
+      [
+        "Druva",
         1
       ],
       [
@@ -109,6 +125,8 @@
     "sources": [
       "Bosch Group (SmartRecruiters)",
       "Bybit (Greenhouse)",
+      "Druva (Greenhouse)",
+      "Freshworks (SmartRecruiters)",
       "Ghobash Group (CNS UAE) (SmartRecruiters)",
       "RemoteOK",
       "Zscaler (Greenhouse)"
@@ -116,12 +134,67 @@
   },
   "jobs": [
     {
+      "id": "d65b8aa6c392089c",
+      "title": "Lead Incident Responder/SOC Analyst (US, FedRAMP and Commercial)",
+      "company": "Freshworks",
+      "location": "Boston, MA, US",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "Incident Response / DFIR Specialist",
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "EDR/XDR",
+        "MITRE ATT&CK",
+        "SOAR",
+        "DFIR",
+        "Malware Analysis",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Serve as an incident responder and Incident Commander for security incidents in both FedRAMP and commercial environments, applying the same response process regardless of environment.",
+        "Establish incident command for critical incidents, run war rooms, assign action owners, manage escalations, and coordinate SOC, Engineering, IT, Cloud, Legal, Privacy, and leadership teams.",
+        "Act as the Freshworks escalation point for the FedRAMP managed operations provider: take over investigations the provider cannot resolve, and handle events that require Freshworks personnel with access to the environment.",
+        "Provide US-hours and follow-the-sun coverage with the India-based team, including clean shift handoffs, and participate in an on-call rotation.",
+        "Lead forensic investigations, evidence preservation, root cause analysis, and post-incident reviews, and drive corrective and preventive actions to closure, turning lessons learned into updated playbooks and detections.",
+        "Run tabletop exercises and incident simulations, and strengthen incident response playbooks, threat hunting, and response readiness."
+      ],
+      "qualifications": [
+        "6 to 8 years of cybersecurity experience, with significant hands-on experience in incident response, DFIR, threat hunting, or SOC operations.",
+        "Proven experience independently leading high-severity security incidents and managing the complete incident response lifecycle, from detection through closure, with working knowledge of NIST SP 800-61.",
+        "Strong technical knowledge of Windows, Linux, Active Directory, Entra ID, enterprise networking, authentication, and cloud environments.",
+        "Experience investigating AWS (strongly preferred), Azure, GCP, Kubernetes, and SaaS compromise, including OAuth abuse, API key exposure, and identity attacks.",
+        "Hands-on experience with SIEM, EDR/XDR, SOAR, vulnerability management, threat intelligence, and forensic tools (for example Splunk, Microsoft Sentinel, Cortex XSIAM, CrowdStrike, or equivalent)."
+      ],
+      "summary": "Software should help a business move as one. But too often, disconnected systems, scattered data, and fragmented workflows get in the way. Freshworks is building a better way: AI-powered, unified service operations that turn complexity into coordinated action. Our platform brings together people, AI, data, and…",
+      "description": "Software should help a business move as one. But too often, disconnected systems, scattered data, and fragmented workflows get in the way.\n\nFreshworks is building a better way: AI-powered, unified service operations that turn complexity into coordinated action. Our platform brings together people, AI, data, and workflows so IT and service teams can anticipate what matters, act faster, and keep the business moving forward together. Organizations including Bridgestone, McLaren, New Balance, S&P Global, and Sony Music trust Freshworks to power the services their employees and customers depend on every day.\n\nWe bring that same belief in coordinated action to how we work by giving people the ownership to make bold moves at speed, and a team that moves with them.\n\nWe are seeking a US-based Incident Responder / SOC Analyst to join the Incident Response team and provide 24x7, globally distributed response coverage across Freshworks' FedRAMP and commercial environments. Your primary responsibility is incident response. You will lead and support investigations and response actions in both environments, and you will be the Freshworks escalation point when our FedRAMP managed operations provider cannot resolve an event or needs a Freshworks responder.\n\nBecause FedRAMP environments are expected to generate less activity than commercial ones, the role is intentionally broad. Between incidents you will perform SOC analyst work, help the India-based team with incident response maintenance, and support the security tooling and configuration of the FedRAMP environment, including work that falls outside the managed operations provider's scope. You will partner daily with the SOC, Cloud Security, Engineering, SRE, IT, and GRC.\n\nIncident Response (Primary)\n\nServe as an incident responder and Incident Commander for security incidents in both FedRAMP and commercial environments, applying the same response process regardless of environment.\n\nEstablish incident command for critical incidents, run war rooms, assign action owners, manage escalations, and coordinate SOC, Engineering, IT, Cloud, Legal, Privacy, and leadership teams.\n\nAct as the Freshworks escalation point for the FedRAMP managed operations provider: take over investigations the provider cannot resolve, and handle events that require Freshworks personnel with access to the environment.\n\nLead complex investigations across cloud, endpoint, identity, network, and SaaS sources, including account compromise, credential theft, phishing, ransomware, malware, insider threats, cloud compromise, data exfiltration, and software supply chain attacks. Reconstruct attack timelines, assess impact, identify IOCs, persistence, and lateral movement, and map adversary TTPs to MITRE ATT&CK.\n\nDefine and drive containment, eradication, and recovery strategies, including endpoint isolation, credential resets, token revocation, access restrictions, and infrastructure remediation. Validate remediation effectiveness and eliminate attacker persistence.\n\nDeliver timely executive updates on incident status, business impact, risks, investigation findings, and remediation progress. Support incident evaluation and communication in line with FedRAMP incident communications procedures and federal agency customer requirements, and coordinate regulatory and customer notifications with Legal, GRC, and security leadership.\n\nProvide US-hours and follow-the-sun coverage with the India-based team, including clean shift handoffs, and participate in an on-call rotation.\n\nLead forensic investigations, evidence preservation, root cause analysis, and post-incident reviews, and drive corrective and preventive actions to closure, turning lessons learned into updated playbooks and detections.\n\nRun tabletop exercises and incident simulations, and strengthen incident response playbooks, threat hunting, and response readiness.\n\nSOC Analyst and Detection Support\n\nPerform SOC analyst triage and investigation across commercial and FedRAMP environments using SIEM, EDR, cloud-native, and identity telemetry.\n\nReview the quality of alerts and escalations from the FedRAMP managed operations provider and give feedback to improve them.\n\nPartner with Detection Engineering to tune rules, reduce noise, and build new detections mapped to MITRE ATT&CK and informed by incident findings.\n\nBuild and improve automation and SOAR workflows for enrichment, triage, and response.\n\nFedRAMP Environment and Tooling Support\n\nSupport the FedRAMP security…",
+      "salary": "",
+      "source": "Freshworks (SmartRecruiters)",
+      "publishedAt": "2026-12-28T19:16:44.146000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Freshworks/744000169162769-lead-incident-responder-soc-analyst-us-fedramp-and-commercial-"
+    },
+    {
       "id": "a8b8f7f15b98e383",
       "title": "Principal Software Engineer – Platform Intelligence",
       "company": "Zscaler",
       "location": "Santa Clara, California, USA",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
@@ -164,6 +237,9 @@
       "location": "Hong Kong SAR; Kuala Lumpur, Malaysia",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
@@ -213,6 +289,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
       "track": "soc",
@@ -241,12 +320,64 @@
       "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541"
     },
     {
+      "id": "bdcd791b0e0dd23b",
+      "title": "Director, Information Security",
+      "company": "Druva",
+      "location": "Pune, Maharashtra, India",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AppSec",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Cloud infrastructure security – Own cloud security across AWS, GCP and Azure. Manage Wiz/CNAPP and use cloud-native controls to assess configurations, protect workloads and enforce secure architecture.",
+        "Identity security – Lead Druva’s transition to Zero Trust through passwordless authentication, device trust policies, least-privilege access and privileged access management and improve posture / hygiene of non-human identities.",
+        "AI Security - Own technical governance and security guardrails for enterprise AI Usage, including coding assistance, AI enabled business workflows and unsanctioned use of AI.",
+        "Attack surface and exposure management – Continuously assess internal and external assets, identify attack paths to critical systems and work with asset owners to eliminate exposures and attack paths.",
+        "Corporate infrastructure security – Harden endpoints, on-premises servers, CI/CD Pipeline against CIS Benchmarks. Design segmented networks, secure remote access and own the Infoblox platform for DNS security.",
+        "Strategy and execution – Build and mentor the team, assess current capabilities and set a multi-year strategy. Translate it into quarterly priorities and report progress against risk reduction goals."
+      ],
+      "qualifications": [
+        "15+ years of total experience. 10+years of operational on-the-ground information security experience leading technical security teams in high consequence & high threat environments",
+        "Strong foundational knowledge in TCP/IP , HTTP , SSL , CA Hierarchy , DNS , Web Application architectures , Encryption and IAM.",
+        "Knowledge of common web application attack vectors (XXE, SSRF, SQLi, XSS etc)",
+        "Experience leading security engineering teams responsible for production AWS / Azure infrastructure for a multi-tenant SaaS environment.",
+        "Hands-on experience running technical vulnerability management at scale and driving remediation processes across teams that do not report to you."
+      ],
+      "summary": "About Druva Druva is the resilience foundation for the AI enterprise, helping organizations secure and recover from connected risk across data, cyber, identity, and AI. The Resilience Cloud is a fully managed, cloud-native SaaS platform that delivers air-gapped and immutable protection across cloud, SaaS…",
+      "description": "About Druva\n\nDruva is the resilience foundation for the AI enterprise, helping organizations secure and recover from connected risk across data, cyber, identity, and AI. The Resilience Cloud is a fully managed, cloud-native SaaS platform that delivers air-gapped and immutable protection across cloud, SaaS, on-premises, endpoint, and edge environments. Powered by Dru MetaGraph, Druva’s graph-powered intelligence layer, the platform connects critical business context so customers can understand risk, respond faster, recover cleanly, and govern data with greater confidence.\n\nTrusted by nearly 7,500 customers, including 75 of the Fortune 500, Druva helps safeguard the critical information and systems businesses depend on in an increasingly connected world.\n\nVisit  druva.com  and follow us on  LinkedIn ,  X  and  Facebook .\n\nDirector of Enterprise Security\n\nDruva helps organizations protect, manage and recover data across endpoints, servers and cloud applications. Its cloud-native platform brings together backup, disaster recovery, archiving and data governance, reducing the cost and complexity of protecting business-critical data.\n\nLocation     Pune, India\n\nSummary\n\nReporting to Druva’s Chief Security Officer, the Director of Enterprise Security will lead the team responsible for architecting preventive security controls across Druva’s production cloud and corporate infrastructure. The Director will also serve as the technical lead for Information Security in India.\n\nWhat we expect you to do\n\nVulnerability scanning and management – Own vulnerability scanning across cloud and corporate infrastructure. Close coverage gaps, triage and prioritize findings by business risk and work with CloudOps and IT to meet remediation SLAs and verify fixes. Stay on top of emerging threats, zero-days vulnerabilities, OSS compromises and drive internal process to remediate exposures\n\nCloud infrastructure security – Own cloud security across AWS, GCP and Azure. Manage Wiz/CNAPP and use cloud-native controls to assess configurations, protect workloads and enforce secure architecture.\n\nIdentity security – Lead Druva’s transition to Zero Trust through passwordless authentication, device trust policies, least-privilege access and privileged access management and improve posture / hygiene of non-human identities.\n\nAI Security - Own technical governance and security guardrails for enterprise AI Usage, including coding assistance, AI enabled business workflows and unsanctioned use of AI.\n\nAttack surface and exposure management – Continuously assess internal and external assets, identify attack paths to critical systems and work with asset owners to eliminate exposures and attack paths.\n\nCorporate infrastructure security – Harden endpoints, on-premises servers, CI/CD Pipeline against CIS Benchmarks. Design segmented networks, secure remote access and own the Infoblox platform for DNS security.\n\nStrategy and execution – Build and mentor the team, assess current capabilities and set a multi-year strategy. Translate it into quarterly priorities and report progress against risk reduction goals.\n\nTechnical leadership and incident response – Serve as the technical site lead for Information Security in India. Support the Cyber Defence Operations team in investigating, containing and resolving critical security incidents.\n\nWhat we expect you to bring\n\n15+ years of total experience. 10+years of operational on-the-ground information security experience leading technical security teams in high consequence & high threat environments\n\nStrong foundational knowledge in TCP/IP , HTTP , SSL , CA Hierarchy , DNS , Web Application architectures , Encryption and IAM.\n\nUnderstanding of CI/CD Pipeline and Virtualized / Containerized environments\n\nKnowledge of common web application attack vectors (XXE, SSRF, SQLi, XSS etc)\n\nExperience leading security engineering teams responsible for production AWS / Azure infrastructure for a multi-tenant SaaS environment.\n\nProven ability to communicate, collaborate and present to all levels of the organization\n\nHands-on experience running technical vulnerability management at scale and driving remediation processes across teams that do not report to you.\n\nAbility to review infrastructure designs with engineers, challenge risk assessments and explain security trade-offs to executive leadership.\n\nDemonstrate understanding of AI Security risks, controls and secure AI usage patterns",
+      "salary": "",
+      "source": "Druva (Greenhouse)",
+      "publishedAt": "2026-12-28T11:38:29+00:00",
+      "url": "https://www.druva.com/why-druva/explore/careers/jobs/8958152002/?gh_jid=8958152002"
+    },
+    {
       "id": "2cfc59d60a0e33ec",
       "title": "Offensive Security & Cyber Technology Lead",
       "company": "Ghobash Group",
       "location": "Dubai, Dubai, AE",
       "regions": [
         "Dubai / UAE"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
@@ -297,6 +428,9 @@
       "location": "Pu Dong Xin Qu, Shang Hai Shi, CN",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",

@@ -1,20 +1,24 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 104,
-    "remoteCount": 21,
+    "totalJobs": 107,
+    "remoteCount": 24,
     "countsByTrack": {
       "ai-security": 33,
       "soc": 29,
-      "edr": 9,
-      "others": 33
+      "edr": 10,
+      "others": 35
     },
     "countsByRegion": {
-      "India": 9,
+      "India": 10,
       "Dubai / UAE": 0,
       "Europe": 9,
-      "Outside / Global": 88
+      "Outside / Global": 91
+    },
+    "countsByScope": {
+      "India": 10,
+      "Outside India": 98
     },
     "topRoles": [
       [
@@ -22,12 +26,12 @@
         24
       ],
       [
-        "AI Red Teamer / Safety Researcher",
+        "Cybersecurity Engineer",
         18
       ],
       [
-        "Cybersecurity Engineer",
-        17
+        "AI Red Teamer / Safety Researcher",
+        18
       ],
       [
         "AI Security Engineer",
@@ -35,7 +39,7 @@
       ],
       [
         "EDR / Endpoint Security Engineer",
-        9
+        10
       ],
       [
         "IAM / Zero Trust Engineer",
@@ -43,7 +47,7 @@
       ],
       [
         "Cloud / DevSecOps Security Engineer",
-        4
+        5
       ],
       [
         "Detection & Threat Hunting Engineer",
@@ -69,7 +73,7 @@
     "topSkills": [
       [
         "Rust/C++",
-        64
+        66
       ],
       [
         "Python",
@@ -77,11 +81,11 @@
       ],
       [
         "LLM / GenAI",
-        26
+        29
       ],
       [
         "AWS",
-        25
+        28
       ],
       [
         "ISO 27001 / SOC 2",
@@ -97,11 +101,15 @@
       ],
       [
         "Go",
-        12
+        15
       ],
       [
         "Kubernetes",
         10
+      ],
+      [
+        "EDR/XDR",
+        9
       ],
       [
         "Malware Analysis",
@@ -109,10 +117,6 @@
       ],
       [
         "Azure",
-        8
-      ],
-      [
-        "EDR/XDR",
         8
       ]
     ],
@@ -124,6 +128,10 @@
       [
         "Rubrik",
         11
+      ],
+      [
+        "Coinbase",
+        3
       ],
       [
         "Zscaler",
@@ -144,15 +152,12 @@
       [
         "Netskope",
         1
-      ],
-      [
-        "Shakepay",
-        1
       ]
     ],
     "sources": [
       "Anthropic (Greenhouse)",
       "Anthropic Careers (Greenhouse)",
+      "Coinbase (Greenhouse)",
       "Delivery Hero (Talabat) (SmartRecruiters)",
       "Dragos (Greenhouse)",
       "Himalayas",
@@ -193,7 +198,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Manages security risk programs, SOC 2 / ISO 27001 / NIST audits, vendor security reviews, and regulatory governance."
+      "roleGuide": "Manages security risk programs, SOC 2 / ISO 27001 / NIST audits, vendor security reviews, and regulatory governance.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "20bb0cc500bdfbe1",
@@ -226,7 +234,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "be8e85239d60a24c",
@@ -267,7 +278,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-12-01T19:30:25+00:00",
-      "url": "https://himalayas.app/companies/lucayan-technology-solutions-llc/jobs/rmf-cybersecurity-compliance-specialist-pipeline?utm_source=api"
+      "url": "https://himalayas.app/companies/lucayan-technology-solutions-llc/jobs/rmf-cybersecurity-compliance-specialist-pipeline?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "bf5d86ee21cf611d",
@@ -312,7 +326,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-01T19:29:24+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8385495?gh_jid=8385495"
+      "url": "https://www.rubrik.com/company/careers/departments/job.8385495?gh_jid=8385495",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2d3de9df9b8fb47e",
@@ -353,7 +370,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-01T19:29:24+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8391700?gh_jid=8391700"
+      "url": "https://www.rubrik.com/company/careers/departments/job.8391700?gh_jid=8391700",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6b3a320a80fe61d9",
@@ -394,7 +414,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-01T19:29:24+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8391704?gh_jid=8391704"
+      "url": "https://www.rubrik.com/company/careers/departments/job.8391704?gh_jid=8391704",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "18b152a2b1e2f0be",
@@ -435,7 +458,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-01T19:29:23+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8358523?gh_jid=8358523"
+      "url": "https://www.rubrik.com/company/careers/departments/job.8358523?gh_jid=8358523",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "11e05475f872a2b2",
@@ -477,7 +503,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-01T19:29:23+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8370650?gh_jid=8370650"
+      "url": "https://www.rubrik.com/company/careers/departments/job.8370650?gh_jid=8370650",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "8e6f19f275136b58",
@@ -519,7 +548,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-01T19:29:21+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8306164?gh_jid=8306164"
+      "url": "https://www.rubrik.com/company/careers/departments/job.8306164?gh_jid=8306164",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "65b733c06a7deb93",
@@ -558,7 +590,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-01T19:29:21+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8306452?gh_jid=8306452"
+      "url": "https://www.rubrik.com/company/careers/departments/job.8306452?gh_jid=8306452",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0ce2585f6b8fde32",
@@ -602,7 +637,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-01T19:29:21+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8243737?gh_jid=8243737"
+      "url": "https://www.rubrik.com/company/careers/departments/job.8243737?gh_jid=8243737",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c03d09d8d88d6429",
@@ -643,7 +681,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-01T19:29:18+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.7976001?gh_jid=7976001"
+      "url": "https://www.rubrik.com/company/careers/departments/job.7976001?gh_jid=7976001",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "af55cf4298f8bef8",
@@ -686,7 +727,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-01T19:29:18+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.7956918?gh_jid=7956918"
+      "url": "https://www.rubrik.com/company/careers/departments/job.7956918?gh_jid=7956918",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "f4695892d6772805",
@@ -731,7 +775,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-01T19:29:18+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.7715043?gh_jid=7715043"
+      "url": "https://www.rubrik.com/company/careers/departments/job.7715043?gh_jid=7715043",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "a421f41ceb2f7c45",
@@ -741,6 +788,9 @@
       "regions": [
         "Europe",
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -816,7 +866,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:46:34+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5406367008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5406367008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b5fc3e97bb601c8f",
@@ -859,7 +912,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9ee7a9083fb91bc3",
@@ -900,7 +956,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445806008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445806008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "be22f72c23f5a5b0",
@@ -940,7 +999,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5457137008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5457137008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "021f1dc886050cc4",
@@ -980,7 +1042,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462972008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462972008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "197ef385f53fa237",
@@ -1020,7 +1085,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385588008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385588008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "3355fa5b4e980464",
@@ -1057,7 +1125,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5383714008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5383714008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5d270c6ae0c5646c",
@@ -1093,7 +1164,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5383710008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5383710008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d15c301178393093",
@@ -1130,7 +1204,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5379593008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5379593008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "95dad0cc6ef24aaa",
@@ -1170,7 +1247,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445577008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445577008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d36b189550891a50",
@@ -1212,7 +1292,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5436826008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5436826008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4db4f25c66968e8b",
@@ -1252,7 +1335,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462893008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462893008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "362e043384dacded",
@@ -1292,7 +1378,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5394403008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5394403008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "07cdd10a8aeea58f",
@@ -1333,7 +1422,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5013366008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5013366008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ba17bc6f99ccf37a",
@@ -1371,7 +1463,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5397749008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5397749008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0cf2d07d5a661cc8",
@@ -1410,7 +1505,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5205495008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5205495008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7cd4916a5633065e",
@@ -1449,7 +1547,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423737008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423737008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "46d40efde4d1e6e0",
@@ -1490,7 +1591,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5370555008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5370555008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ebb0a04b30cbaa7f",
@@ -1528,7 +1632,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456018008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456018008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "007b41f19503810a",
@@ -1572,7 +1679,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445625008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445625008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5b921f1be30ace71",
@@ -1613,7 +1723,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450479008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450479008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b801ca9df011a9a6",
@@ -1656,7 +1769,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5396384008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5396384008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c2e16382a91d8051",
@@ -1697,7 +1813,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5364804008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5364804008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ce644569accc3c2c",
@@ -1734,7 +1853,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454442008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454442008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "19980e0c3662e91f",
@@ -1772,7 +1894,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391782008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391782008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2a32be11cc289218",
@@ -1811,7 +1936,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4949336008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4949336008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "80576a0b0652e472",
@@ -1850,7 +1978,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445316008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445316008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ff11edf68b9a1d61",
@@ -1891,7 +2022,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392184008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392184008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "314dc81bea138988",
@@ -1933,7 +2067,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5453564008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5453564008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "78e3ccf303a38804",
@@ -1972,7 +2109,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428014008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428014008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f5db8a92512b9bee",
@@ -2011,7 +2151,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400720008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400720008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "97345367bb5922ee",
@@ -2049,7 +2192,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422952008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422952008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "49ad229ad6fb02e0",
@@ -2089,7 +2235,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412944008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412944008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "17ec457fda891a01",
@@ -2129,7 +2278,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5066977008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5066977008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e796c9ee9d2c9533",
@@ -2170,7 +2322,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5319626008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5319626008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a08ab51515e7399d",
@@ -2213,7 +2368,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5311159008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5311159008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "62c6fdfe8ba62789",
@@ -2250,7 +2408,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462966008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462966008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "8cf08f435e23e677",
@@ -2289,7 +2450,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5397319008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5397319008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a6c149dd399079e7",
@@ -2336,7 +2500,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4982193008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4982193008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "916950f44b17098b",
@@ -2385,7 +2552,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5418977008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5418977008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "701f4d5c5906e8ab",
@@ -2429,7 +2599,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458420008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458420008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "182b7b581d0e4891",
@@ -2476,7 +2649,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443871008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443871008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "460ce90f61be1773",
@@ -2520,7 +2696,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5430205008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5430205008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ac9a7d4cbf05ffc9",
@@ -2560,7 +2739,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422950008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422950008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "41c304abfd93245b",
@@ -2606,7 +2788,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4887959008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4887959008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ab86736173fbd90a",
@@ -2653,7 +2838,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5448539008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5448539008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d6ed9e1030f0a8aa",
@@ -2692,7 +2880,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400153008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400153008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "fe73c1f7e57657e5",
@@ -2737,7 +2928,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4502508008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4502508008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "200c3d29c5223b24",
@@ -2779,7 +2973,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5369710008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5369710008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "8a0be443dfeadaf5",
@@ -2821,7 +3018,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5250052008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5250052008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5dfca3573654dde4",
@@ -2861,7 +3061,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5419154008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5419154008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5d50069aa8f94059",
@@ -2899,7 +3102,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434691008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434691008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "948a0f9cf627538c",
@@ -2940,7 +3146,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434559008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434559008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "21eec07472e0343b",
@@ -2980,7 +3189,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433814008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433814008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "138eee57c1b467eb",
@@ -3020,7 +3232,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5123039008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5123039008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ca201c4f7e7396d0",
@@ -3061,7 +3276,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5436293008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5436293008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "159db9409f1d103e",
@@ -3103,7 +3321,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433813008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433813008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "bfece25aa2ff408f",
@@ -3141,7 +3362,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5398227008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5398227008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b5ed4d1787217569",
@@ -3186,7 +3410,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5063007008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5063007008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b48f768084c98f17",
@@ -3229,7 +3456,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424404008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424404008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b330abb6d54bf8d3",
@@ -3274,7 +3504,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5250091008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5250091008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c65d753f93953e0e",
@@ -3315,7 +3548,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5419869008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5419869008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c3f795cfd47bf867",
@@ -3355,7 +3591,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5419868008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5419868008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d4ea5d40bdc8843f",
@@ -3396,7 +3635,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5325909008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5325909008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "73cef794ccc789bf",
@@ -3438,7 +3680,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4951844008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4951844008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "295a73c0a7de04fc",
@@ -3479,7 +3724,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5379140008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5379140008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "92b571656b3c5c3f",
@@ -3519,7 +3767,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5342935008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5342935008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4d01bfd7f7cc1d4c",
@@ -3561,7 +3812,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5074908008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5074908008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "be6873065f0c8be5",
@@ -3604,7 +3858,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5022845008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5022845008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6b95873ab9fc15e1",
@@ -3647,7 +3904,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5120512008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5120512008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "266222d8082181ab",
@@ -3689,7 +3949,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440477008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440477008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9421d3af3d392f99",
@@ -3732,7 +3995,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440475008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440475008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "bea78f900fc57329",
@@ -3774,7 +4040,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5427893008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5427893008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9c6e2d7e5a5ce589",
@@ -3814,7 +4083,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5066997008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5066997008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5e50fba6e96477de",
@@ -3857,7 +4129,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5066995008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5066995008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "311d8e3c639fd4d9",
@@ -3891,7 +4166,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460216008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460216008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "59960bd58f354ef9",
@@ -3929,7 +4207,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5108695008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5108695008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7dd0dfb67d0d46c6",
@@ -3968,7 +4249,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-01T18:29:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4989788008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4989788008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "498014265758907f",
@@ -4012,7 +4296,145 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-12-01T18:03:27+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5482769008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5482769008",
+      "scopes": [
+        "India"
+      ]
+    },
+    {
+      "id": "0079f823e577f665",
+      "title": "Senior Software Engineer, Certificates Management",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "EDR/XDR",
+        "LLM / GenAI",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead the architecture and execution of critical cryptographic infrastructure",
+        "Define technical strategies with a multi-quarter horizon, bringing clarity to highly ambiguous requirements for novel cryptographic solutions",
+        "Own risky and ambitious initiatives, implementing secure and resilient cryptographic protocols in a high-stakes, zero-trust environment",
+        "Shape engineering quality practices as a technical anchor and mentor within a team of senior engineers, driving rigorous code reviews and eliminating single points of failure",
+        "Build alignment and secure commitment from cross-functional partners across Security, Product, and Policy to drive flawless execution",
+        "Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality."
+      ],
+      "qualifications": [
+        "5+ years of experience in software engineering with demonstrated success building highly available, distributed systems",
+        "Extensive programming experience in systems languages such as Golang, Java, C++, or Rust, with ability to operate in a Golang-heavy environment",
+        "Proven track record operating Tier-0 or highly critical infrastructure where system resilience, security, and low latency are absolute prerequisites",
+        "Demonstrated experience leading a team's technical strategy, architecture, and deliverables for large-scale projects, including navigating complex regulatory requirements and translating them into robust engineering solutions"
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nAs a Senior Software Engineer within the Security Platform Engineering group, you'll serve as the primary execution anchor for our most critical regulatory and cryptographic initiatives. This team owns Coinbase's Public and Internal Certificate Management based systems, which is the bedrock for all Coinbase systems. You'll lead the development of high-availability services which provide novel certificate needs internally and with external partners.\n\nWhat you'll do:\n\nLead the architecture and execution of critical cryptographic infrastructure\n\nDefine technical strategies with a multi-quarter horizon, bringing clarity to highly ambiguous requirements for novel cryptographic solutions\n\nOwn risky and ambitious initiatives, implementing secure and resilient cryptographic protocols in a high-stakes, zero-trust environment\n\nShape engineering quality practices as a technical anchor and mentor within a team of senior engineers, driving rigorous code reviews and eliminating single points of failure\n\nBuild alignment and secure commitment from cross-functional partners across Security, Product, and Policy to drive flawless execution\n\nRequired Skills and Experience:\n\n5+ years of experience in software engineering with demonstrated success building highly available, distributed systems\n\nDeep domain expertise in Public Key Infrastructure (PKI) and applied cryptography, with proven experience operating certificate authorities, automating X.509 certificate lifecycles (issuance, renewal, revocation, and trust-chain distribution), and safely protecting private key material with HSMs or cloud KMS\n\nExtensive programming experience in systems languages such as Golang, Java, C++, or Rust, with ability to operate in a Golang-heavy environment\n\nProven track record operating Tier-0 or highly critical infrastructure where system resilience, security, and low latency are absolute prerequisites\n\nDemonstrated experience leading a team's technical strategy, architecture, and deliverables for large-scale projects, including navigating complex regulatory requirements and translating them into robust engineering solutions\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nPosition ID:  P78375\n\n#LI-Remote\n\nPay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).\n\nAnnual base salary range (excluding equity and bonus):\n\n$186,065 — $218,900 USD\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial .\n\nData Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-01T17:17:14+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8326127?gh_jid=8326127"
+    },
+    {
+      "id": "99c039087467dd86",
+      "title": "Software Engineer, Security Platform",
+      "company": "Coinbase",
+      "location": "Remote - India",
+      "regions": [
+        "India",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "India",
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Go",
+        "LLM / GenAI",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Architect and develop platform for security platform engineering org",
+        "Provide technical structure to teams and work closely with management and stakeholders to define strategic roadmaps",
+        "Build new services to meet critical product and business needs using Golang / Java",
+        "Design scalable systems to solve novel problems with modern cloud technology and industry best practices.",
+        "Mentor and train other team members on design techniques and coding standards",
+        "Articulate a long term vision for maintaining and scaling our backend systems and the teams running them."
+      ],
+      "qualifications": [
+        "Manage individual projects priorities, deadlines and deliverables with your technical expertise",
+        "You have at least 3+ years of experience in software engineering"
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nCoinbase stores a large amount of digital currency making us a top tier target on the internet. Security is core to our mission and has been a key competitive differentiator for us as we scale. Security Platform Engineering ( SPE ) team is building platform capabilities for a variety of security use cases critical for security, compliance and privacy at Coinbase. Some of the key functional areas we are developing capabilities for are secrets and key management, identity access and management, onchain security, policy and risk management, vulnerabilities management enabling our product, compliance, security and services teams to protect Coinbase and our customers.\n\nWhat you’ll do:\n\nArchitect and develop platform for security platform engineering org\n\nProvide technical structure to teams and work closely with management and stakeholders to define strategic roadmaps\n\nBuild new services to meet critical product and business needs using Golang / Java\n\nDesign scalable systems to solve novel problems with modern cloud technology and industry best practices.\n\nManage individual projects priorities, deadlines and deliverables with your technical expertise\n\nMentor and train other team members on design techniques and coding standards\n\nArticulate a long term vision for maintaining and scaling our backend systems and the teams running them.\n\nWork with engineers, designers, product managers and senior leadership to turn our product and technical vision into a tangible roadmap every quarter.\n\nWrite high quality, well tested code to meet the needs of your customers. Debugging extremely difficult technical problems, and making systems and products both work better and are easier to deploy, own, operate and diagnose.\n\nReview all feature designs within your product area and across the company for cross-cutting projects. Be an owner of the security, safety, scale, operational integrity, and architectural clarity of these designs.\n\nRequired Skills and Experience:\n\nYou have at least 3+ years of experience in software engineering\n\nYou’ve designed, built, scaled and maintained production services, and know how to compose a service oriented architecture.\n\nYou write high quality, well tested code to meet the needs of your customers.\n\nYou’re passionate about building an open financial system that brings the world together.\n\nYou possess strong technical skills for system design and coding\n\nExcellent written and verbal communication skills, and a bias toward open, transparent cultural practices.\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nPosition ID:  P77743\n\n#LI-Remote\n\nPay Transparency Notice: The target annual base salary for this position can range as detailed below. Total compensation may also include equity and bonus eligibility and benefits (including medical, dental, and vision).\n\nAnnual base salary range (excluding equity and bonus):\n\n₹4,408,400 — ₹4,408,400 INR\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at…",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-01T17:17:00+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441"
+    },
+    {
+      "id": "36e99171c34b1ed4",
+      "title": "Staff Software Engineer",
+      "company": "Coinbase",
+      "location": "Remote - Israel",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "LLM / GenAI",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead the architecture and execution of critical cryptographic infrastructure, including services required for global regulatory compliance",
+        "Define technical strategies with a multi-quarter horizon, bringing clarity to highly ambiguous requirements for novel cryptographic solutions",
+        "Own risky and ambitious initiatives, implementing secure and resilient cryptographic protocols in a high-stakes, zero-trust environment",
+        "Shape engineering quality practices as a technical anchor and mentor within a team of senior engineers, driving rigorous code reviews and eliminating single points of failure",
+        "Build alignment and secure commitment from cross-functional partners across Security, Product, and Policy to drive flawless execution",
+        "Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality."
+      ],
+      "qualifications": [
+        "8+ years of experience in software engineering with demonstrated success building highly available, distributed systems",
+        "Extensive programming experience in systems languages such as Golang, Java, C++, or Rust, with ability to operate in a Golang-heavy environment",
+        "Proven track record operating Tier-0 or highly critical infrastructure where system resilience, security, and low latency are absolute prerequisites",
+        "Demonstrated experience leading a team's technical strategy, architecture, and deliverables for large-scale projects, including navigating complex regulatory requirements and translating them into robust engineering solutions"
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nAs a Staff Software Engineer within the Security Platform Engineering group, you'll serve as the primary execution anchor for our most critical regulatory and cryptographic initiatives. This team owns Coinbase's Tier-0 Multi-Party Computation (MPC) engine, which secures 99% of assets under custody. You'll lead the development of high-availability services that directly protect customer assets and ensure global regulatory compliance from our Israel office.\n\nWhat you'll do:\n\nLead the architecture and execution of critical cryptographic infrastructure, including services required for global regulatory compliance\n\nDefine technical strategies with a multi-quarter horizon, bringing clarity to highly ambiguous requirements for novel cryptographic solutions\n\nOwn risky and ambitious initiatives, implementing secure and resilient cryptographic protocols in a high-stakes, zero-trust environment\n\nShape engineering quality practices as a technical anchor and mentor within a team of senior engineers, driving rigorous code reviews and eliminating single points of failure\n\nBuild alignment and secure commitment from cross-functional partners across Security, Product, and Policy to drive flawless execution\n\nRequired Skills and Experience:\n\n8+ years of experience in software engineering with demonstrated success building highly available, distributed systems\n\nDeep domain expertise in applied cryptography, Key Management Systems (KMS), or Hardware Security Modules (HSMs), with proven experience safely implementing cryptographic protocols (Multi-Party Computation experience strongly preferred)\n\nExtensive programming experience in systems languages such as Golang, Java, C++, or Rust, with ability to operate in a Golang-heavy environment\n\nProven track record operating Tier-0 or highly critical infrastructure where system resilience, security, and low latency are absolute prerequisites\n\nDemonstrated experience leading a team's technical strategy, architecture, and deliverables for large-scale projects, including navigating complex regulatory requirements and translating them into robust engineering solutions\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nPosition ID:  P77422\n\n#LI-Remote\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial .\n\nData Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-01T17:16:56+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8021650?gh_jid=8021650"
     },
     {
       "id": "b0a05764f853106f",
@@ -4055,7 +4477,10 @@
       "salary": "",
       "source": "Netskope (Greenhouse)",
       "publishedAt": "2026-12-01T17:12:19+00:00",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8413320"
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8413320",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "e31930fbe51e5fd7",
@@ -4064,6 +4489,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -4142,7 +4570,10 @@
       "salary": "CAD 170,000–230,000",
       "source": "Himalayas",
       "publishedAt": "2026-12-01T16:56:39+00:00",
-      "url": "https://himalayas.app/companies/shakepay/jobs/senior-security-engineer?utm_source=api"
+      "url": "https://himalayas.app/companies/shakepay/jobs/senior-security-engineer?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "657e95c384c7c642",
@@ -4176,7 +4607,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "83bf48014b468a89",
@@ -4216,7 +4650,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-12-01T15:23:13+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5394075008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5394075008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1dbf404e8be65afd",
@@ -4265,7 +4702,10 @@
       "salary": "",
       "source": "Delivery Hero (Talabat) (SmartRecruiters)",
       "publishedAt": "2026-12-01T08:18:20.245000+00:00",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000164496314-security-engineer-ii-product-security-"
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000164496314-security-engineer-ii-product-security-",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2747af624bca29ab",
@@ -4307,7 +4747,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-01T05:01:57+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271579007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271579007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "fd633188d84e9963",
@@ -4353,7 +4796,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-01T03:35:40+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5304651007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5304651007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "b8ebabbcfef4dfb7",
@@ -4400,7 +4846,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-01T03:24:18+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298629007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298629007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c46bdae00223d984",
@@ -4409,6 +4858,9 @@
       "location": "San Francisco, New York City, Seattle, Washington, DC",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",

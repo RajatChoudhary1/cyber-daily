@@ -1,6 +1,6 @@
 {
   "date": "2026-11-24",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 6,
     "remoteCount": 2,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 0,
       "Outside / Global": 4
+    },
+    "countsByScope": {
+      "India": 2,
+      "Outside India": 4
     },
     "topRoles": [
       [
@@ -141,7 +145,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4d90a8d9b8c559dc",
@@ -178,7 +185,10 @@
       "salary": "$381K – $423K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-11-24T20:36:52.275000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/faaf4418-8fea-4781-95b7-8cfc40f8c818"
+      "url": "https://jobs.ashbyhq.com/openai/faaf4418-8fea-4781-95b7-8cfc40f8c818",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a045a57a9afd8c00",
@@ -227,7 +237,10 @@
       "salary": "",
       "source": "Recorded Future (Greenhouse)",
       "publishedAt": "2026-11-24T19:49:51+00:00",
-      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8958510002"
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8958510002",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2f4abcedb00e700c",
@@ -236,6 +249,9 @@
       "location": "New York City, San Francisco",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
@@ -302,7 +318,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "679fea308db73e20",
@@ -310,6 +329,9 @@
       "company": "Sutherland",
       "location": "Hyderabad, TS, IN",
       "regions": [
+        "India"
+      ],
+      "scopes": [
         "India"
       ],
       "workMode": "On-site",

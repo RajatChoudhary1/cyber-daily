@@ -1,28 +1,32 @@
 {
   "date": "2026-11-27",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 3,
+    "totalJobs": 5,
     "remoteCount": 2,
     "countsByTrack": {
       "ai-security": 1,
       "soc": 1,
       "edr": 0,
-      "others": 1
+      "others": 3
     },
     "countsByRegion": {
-      "India": 0,
+      "India": 1,
       "Dubai / UAE": 0,
       "Europe": 1,
-      "Outside / Global": 2
+      "Outside / Global": 3
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 4
     },
     "topRoles": [
       [
-        "AI Security Engineer",
-        1
+        "Cybersecurity Engineer",
+        3
       ],
       [
-        "Cybersecurity Engineer",
+        "AI Security Engineer",
         1
       ],
       [
@@ -32,19 +36,23 @@
     ],
     "topSkills": [
       [
+        "AWS",
+        2
+      ],
+      [
+        "AppSec",
+        2
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        2
+      ],
+      [
         "Python",
         1
       ],
       [
-        "AWS",
-        1
-      ],
-      [
         "Kubernetes",
-        1
-      ],
-      [
-        "AppSec",
         1
       ],
       [
@@ -56,11 +64,15 @@
         1
       ],
       [
-        "ISO 27001 / SOC 2",
+        "DFIR",
         1
       ]
     ],
     "topCompanies": [
+      [
+        "Experian",
+        1
+      ],
       [
         "Cohere",
         1
@@ -72,14 +84,69 @@
       [
         "PM Consulting",
         1
+      ],
+      [
+        "Paytm",
+        1
       ]
     ],
     "sources": [
       "Cohere (Ashby)",
-      "Himalayas"
+      "Experian (SmartRecruiters)",
+      "Himalayas",
+      "Paytm (Lever)"
     ]
   },
   "jobs": [
+    {
+      "id": "d4f80699ad2b6248",
+      "title": "Information Security Specialist Lead",
+      "company": "Experian",
+      "location": "Heredia, Heredia, CR",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "AWS",
+        "AppSec",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "CISSP",
+        "CISM",
+        "CCSP"
+      ],
+      "responsibilities": [
+        "Support the security risk and control modularization strategy, engaging with the Regional BU, centralized security and IT control owners across the Enterprise to populate the controls library.",
+        "Lead controls implementation for information security controls and facilitate implementation for non-information security controls. Identifies stakeholders, facilitates meetings, and tracks progress.",
+        "Maintain and update the integrated risk and control framework following information security policies, standards, industry-accepted practice, and regulations.",
+        "Review and provide expert check and challenge on first-line business units' defined control activities, ensuring agreement on the requirements outlined in control standards and goals.",
+        "Identify, document, and report control activity gaps, and provide remediation recommendations.",
+        "Compile management reports, summary analysis, and detailed presentations to describe the risk and controls program."
+      ],
+      "qualifications": [
+        "Support strategic projects representing the Information Security Governance team and provide subject matter expertise in the controls space.",
+        "Bachelor's degree in computer science, management information systems or relevant field or equivalent demonstrable experience.",
+        "5+ years of hands-on controls experience, with security control design, implementation, and evaluation.",
+        "Experience with GRC tools, such as Archer.",
+        "A detailed knowledge of governance, risk, and controls principles."
+      ],
+      "summary": "Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the…",
+      "description": "Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the power of data. We have an amazing team of 25,200 people in 32 countries.\n\nJob Description\n\nReporting to the Head of Information Security Policy and Standards, you will lead the identification, documentation, and implementation of the security risk and controls framework across the Enterprise to meet Experian's cybersecurity and risk requirements.\n\nThe Information Security Specialist Lead will contribute to the team's goals of ensuring a sound security posture by designing and implementing risk-based security controls.\n\nYou will contribute to the design and operation of best-practice cyber risk management, collaborating with partners across the business.\n\nResponsibilities :\n\nSupport the security risk and control modularization strategy, engaging with the Regional BU, centralized security and IT control owners across the Enterprise to populate the controls library.\n\nLead controls implementation for information security controls and facilitate implementation for non-information security controls. Identifies stakeholders, facilitates meetings, and tracks progress.\n\nMaintain and update the integrated risk and control framework following information security policies, standards, industry-accepted practice, and regulations.\n\nReview and provide expert check and challenge on first-line business units' defined control activities, ensuring agreement on the requirements outlined in control standards and goals.\n\nIdentify, document, and report control activity gaps, and provide remediation recommendations.\n\nCompile management reports, summary analysis, and detailed presentations to describe the risk and controls program.\n\nDevelop and present content for controls implementation workshops with control owners across the Enterprise.\n\nEnsure information security policies and controls are aligned and mapped to applicable risks (risk types and risk register entries) in the Archer GRC platform.\n\nMonitor and stay informed about internal and external risk indicators that could affect and disrupt Experian and our mission. Provide these risk indicators as inputs to control assurance and other EGSO activities.\n\nContribute to the efficiency of the risk and controls program by standardizing and automating processes, capturing stakeholder feedback to drive improvement, and enhancing the engagement model.\n\nSupport strategic projects representing the Information Security Governance team and provide subject matter expertise in the controls space.\n\nBachelor's degree in computer science, management information systems or relevant field or equivalent demonstrable experience.\n\n5+ years of hands-on controls experience, with security control design, implementation, and evaluation.\n\nExperience with GRC tools, such as Archer.\n\nUnderstanding of industry best practices (e.g., NIST, ISO, COBIT, CMMI, OWASP, ITIL)\n\nA detailed knowledge of governance, risk, and controls principles.\n\nKnowledge of IT technologies and methods to secure them, with a knowledge of Cloud security. A working knowledge of the AWS cloud environment is beneficial.\n\nKnowledge of cybersecurity organization practices, operations, risk management processes, principles, architectural requirements, engineering and threats and vulnerabilities.\n\nIndustry certifications such as CCSP, CRISC, CISSP, CISM or equivalent experience.\n\nUnderstand and translate technical requirements for non-technical audiences.\n\nKnowledge of the financial services industry and its regulations is preferred.\n\nExperience using AI to automate processes is desirable.\n\nOur uniqueness is that we celebrate yours. Experian's people first, inclusive and purpose driven culture is multi award-winning; World's Best Workplaces™ 2025 (Fortune Global Top 25), Great Place To Work™ in 26 countries to name a few. Check out Experian Life on social or explore our Careers Site to understand why.\n\nExperian is proud to be an Equal Opportunity Employer for all groups protected under applicable federal, state and local law, including protected veterans and individuals with disabilities. If you have a disability or special need that requires accommodation, please let us know at the earliest opportunity.\n\nOur benefits include: Medical…",
+      "salary": "",
+      "source": "Experian (SmartRecruiters)",
+      "publishedAt": "2026-11-27T22:08:40.692000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Experian/744000164095359-information-security-specialist-lead"
+    },
     {
       "id": "887e9335fba458f2",
       "title": "AI Engineer - Cybersecurity",
@@ -87,6 +154,9 @@
       "location": "Prague",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -130,6 +200,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Staff / Principal",
       "track": "others",
@@ -168,6 +241,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
       "track": "soc",
@@ -201,6 +277,49 @@
       "source": "Himalayas",
       "publishedAt": "2026-11-27T13:13:47+00:00",
       "url": "https://himalayas.app/companies/pm-consulting/jobs/lead-cybersecurity-engineer-security-engineering-defense?utm_source=api"
+    },
+    {
+      "id": "e6f5f9d8e70df74f",
+      "title": "Vigilance- Forensic Investigation",
+      "company": "Paytm",
+      "location": "Noida, Uttar Pradesh",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Evaluate and Analyze Findings: Analyze investigation findings to determine the severity and impact of ethical violations.",
+        "Develop Investigation Plans: Develop comprehensive investigation plans, including timelines, interview schedules, and evidence collection strategies.",
+        "Report and Document Findings: Prepare detailed investigation reports that clearly document the findings, analysis, and recommended actions.",
+        "Excellent analytical and problem-solving skills, with the ability to collect, analyze, and interpret complex information.",
+        "Exceptional communication skills, both written and verbal, with the ability to present findings to diverse audiences.",
+        "High level of integrity and ethical conduct, with the ability to maintain confidentiality and handle sensitive information."
+      ],
+      "qualifications": [
+        "Bachelor's degree in a related field (e.g., law, ethics, CA, MSW etc) required; advanced degree preferred.",
+        "Proven experience in conducting ethics investigations, preferably in a leadership role.",
+        "Strong knowledge of ethical principles, regulations, and industry best practices.",
+        "Demonstrated ability to identify, define and analyze problems, establish decision-making parameters, assess risks and recommend solutions.",
+        "Proficient in using investigation tools and software."
+      ],
+      "summary": "About Paytm : Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the…",
+      "description": "About Paytm : Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology.\n\nPosition Summary : Employee investigations lead is responsible for managing and overseeing all aspects of ethics investigations within the organization. This role requires strong analytical skills, and the ability to maintain confidentiality. This employee wih investigate  closely with the Ethics Investigation Leads and various stakeholders to ensure compliance with ethical standards and mitigate potential risks.\n\nKey Responsibilities:\n\nConduct Ethics Investigations: Conduct thorough and unbiased investigations into alleged ethical violations, ensuring all relevant information is collected and analyzed. This includes interviewing relevant parties, reviewing documentation, and gathering evidence.\n\nEvaluate and Analyze Findings: Analyze investigation findings to determine the severity and impact of ethical violations.\n\nMaintain Confidentiality: Handle all investigations with the utmost confidentiality and discretion, ensuring that sensitive information is protected. Adhere to privacy policies and legal requirements when handling and sharing investigation findings.\n\nDevelop Investigation Plans: Develop comprehensive investigation plans, including timelines, interview schedules, and evidence collection strategies.\n\nCollaborate with Stakeholders: Work closely with HR, legal, and senior management to ensure alignment of investigation processes and outcomes with organizational policies and objectives. Provide guidance and support to stakeholders throughout the investigation process.\n\nReport and Document Findings: Prepare detailed investigation reports that clearly document the findings, analysis, and recommended actions.\n\nProvide Training and Guidance: Develop and deliver ethics training programs to educate employees on organizational policies, ethical guidelines, and reporting procedures. Provide guidance and support to employees and managers on ethical dilemmas and concerns\n\nExperience- 3-7 Years\n\nQualifications-\n\n-Bachelor's degree in a related field (e.g., law, ethics, CA, MSW etc) required; advanced degree preferred.\n\n-Proven experience in conducting ethics investigations, preferably in a leadership role.\n\n-Strong knowledge of ethical principles, regulations, and industry best practices.\n\n-Excellent analytical and problem-solving skills, with the ability to collect, analyze, and interpret complex information.\n\n-Demonstrated ability to identify, define and analyze problems, establish decision-making parameters, assess risks and recommend solutions.\n\n-Exceptional communication skills, both written and verbal, with the ability to present findings to diverse audiences.\n\n-High level of integrity and ethical conduct, with the ability to maintain confidentiality and handle sensitive information.\n\n-Strong interpersonal skills, with the ability to build relationships and collaborate effectively with stakeholders at all levels.\n\n-Detail-oriented with excellent organizational and time management skills.\n\n-Proficient in using investigation tools and software.",
+      "salary": "",
+      "source": "Paytm (Lever)",
+      "publishedAt": "2026-11-27T07:08:04.063000+00:00",
+      "url": "https://jobs.lever.co/paytm/8eb4449c-09d9-405e-8a25-fa5a4c497c62"
     }
   ]
 }

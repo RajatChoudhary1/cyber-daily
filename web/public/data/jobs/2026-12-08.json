@@ -1,20 +1,24 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 19,
-    "remoteCount": 5,
+    "totalJobs": 21,
+    "remoteCount": 6,
     "countsByTrack": {
       "ai-security": 3,
       "soc": 11,
-      "edr": 3,
-      "others": 2
+      "edr": 4,
+      "others": 3
     },
     "countsByRegion": {
-      "India": 4,
+      "India": 5,
       "Dubai / UAE": 0,
-      "Europe": 7,
-      "Outside / Global": 9
+      "Europe": 8,
+      "Outside / Global": 11
+    },
+    "countsByScope": {
+      "India": 5,
+      "Outside India": 18
     },
     "topRoles": [
       [
@@ -22,22 +26,26 @@
         11
       ],
       [
-        "AI Security Engineer",
-        3
+        "EDR / Endpoint Security Engineer",
+        4
       ],
       [
-        "EDR / Endpoint Security Engineer",
+        "AI Security Engineer",
         3
       ],
       [
         "Cybersecurity Engineer",
         2
+      ],
+      [
+        "Cloud / DevSecOps Security Engineer",
+        1
       ]
     ],
     "topSkills": [
       [
         "Rust/C++",
-        9
+        10
       ],
       [
         "IAM / Zero Trust",
@@ -52,6 +60,14 @@
         6
       ],
       [
+        "Go",
+        6
+      ],
+      [
+        "AWS",
+        6
+      ],
+      [
         "AppSec",
         6
       ],
@@ -60,7 +76,11 @@
         6
       ],
       [
-        "Go",
+        "Azure",
+        5
+      ],
+      [
+        "GCP",
         5
       ],
       [
@@ -70,18 +90,6 @@
       [
         "Kubernetes",
         5
-      ],
-      [
-        "AWS",
-        4
-      ],
-      [
-        "Azure",
-        4
-      ],
-      [
-        "GCP",
-        4
       ]
     ],
     "topCompanies": [
@@ -106,15 +114,15 @@
         1
       ],
       [
+        "Snowflake",
+        1
+      ],
+      [
+        "Coinbase",
+        1
+      ],
+      [
         "Sutherland",
-        1
-      ],
-      [
-        "Delivery Hero",
-        1
-      ],
-      [
-        "Upstart",
         1
       ]
     ],
@@ -122,9 +130,11 @@
       "Arbeitnow EU",
       "Arbeitnow UK",
       "Bosch Group (SmartRecruiters)",
+      "Coinbase (Greenhouse)",
       "Delivery Hero (Talabat) (SmartRecruiters)",
       "Dragos (Greenhouse)",
       "Jobicy",
+      "Snowflake (Ashby)",
       "Sutherland (SmartRecruiters)",
       "We Work Remotely",
       "Zscaler (Greenhouse)"
@@ -167,7 +177,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-12-08T22:58:52+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5490021008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5490021008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f6085bcb6ef65c68",
@@ -210,7 +223,54 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-08T19:38:54+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5212224007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5212224007",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "3b27f4d9207bf4bc",
+      "title": "Principal Security Engineer",
+      "company": "Snowflake",
+      "location": "US-CA-Dublin",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++",
+        "EDR/XDR",
+        "CrowdStrike",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Endpoint security engineering.",
+        "Working with EDR solutions such as Crowdstrike.",
+        "Technical leadership on complex security engineering programs.",
+        "Secure cloud architecture and design."
+      ],
+      "qualifications": [
+        "Master's degree or foreign equivalent in Software Engineering, Computer Engineering or a related field, and ten (10) years of experience in the job offered or a related occupation.",
+        "Network security experience including firewalls, VPNs, and SASE solutions."
+      ],
+      "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core…",
+      "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done.\n\nAS A Principal Security Engineer (MULTIPLE POSITIONS AVAILABLE) AT SNOWFLAKE, YOU WILL:\n\nWork alongside the engineering teams, providing expert leadership and advice on secure cloud architecture, design, and implementation for workloads in AWS, azure and GCP. Securing modern languages and technologies running in a true multi-cloud/SaaS environment like AWS, GCP, azure, salesforce and many more. Use data and the power of Snowflake to drive major security initiatives in the cloud space. Lead the cloud security architecture, complete threat modelling, complete security testing and drive the develop model for partner teams. Telecommuting permitted.\n\nMinimum Requirements for Position:\n\nMaster's degree or foreign equivalent in Software Engineering, Computer Engineering or a related field, and ten (10) years of experience in the job offered or a related occupation.\n\nEducation or experience must include:\n\nEndpoint security engineering.\n\nWorking with EDR solutions such as Crowdstrike.\n\nTechnical leadership on complex security engineering programs.\n\nNetwork security experience including firewalls, VPNs, and SASE solutions.\n\nSecure cloud architecture and design.\n\nSnowflake is growing fast, and we’re scaling our team to help enable and accelerate our growth. We are looking for people who share our values, challenge ordinary thinking, and push the pace of innovation while building a future for themselves and Snowflake.\n\nHow do you want to make your impact?\n\nFor jobs located in the United States, please visit the job posting on the Snowflake Careers Site for salary and benefits information: careers.snowflake.com",
+      "salary": "$249K – $374K",
+      "source": "Snowflake (Ashby)",
+      "publishedAt": "2026-12-08T19:26:07.496000+00:00",
+      "url": "https://jobs.ashbyhq.com/snowflake/875b5512-fefb-4ffb-9062-d6c6c8655d76"
     },
     {
       "id": "d5e3d0557e22c069",
@@ -254,7 +314,54 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-08T19:00:31+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5230409007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5230409007",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "58fdaabb7f649cf7",
+      "title": "Staff Software Engineer, Security Platform",
+      "company": "Coinbase",
+      "location": "Remote - India",
+      "regions": [
+        "India",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "India",
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Go",
+        "LLM / GenAI",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Architect and develop platform for security platform engineering org",
+        "Provide technical structure to teams and work closely with management and stakeholders to define strategic roadmaps",
+        "Build new services to meet critical product and business needs using Golang / Java",
+        "Design scalable systems to solve novel problems with modern cloud technology and industry best practices.",
+        "Mentor and train other team members on design techniques and coding standards",
+        "Articulate a long term vision for maintaining and scaling our backend systems and the teams running them."
+      ],
+      "qualifications": [
+        "Manage individual projects priorities, deadlines and deliverables with your technical expertise",
+        "You have at least 8+ years of experience in software engineering"
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nCoinbase stores a large amount of digital currency making us a top tier target on the internet. Security is core to our mission and has been a key competitive differentiator for us as we scale. Security Platform Engineering ( SPE ) team is building platform capabilities for a variety of security use cases critical for security, compliance and privacy at Coinbase. Some of the key functional areas we are developing capabilities for are secrets and key management, identity access and management, onchain security, policy and risk management, vulnerabilities management enabling our product, compliance, security and services teams to protect Coinbase and our customers.\n\nWhat you’ll do:\n\nArchitect and develop platform for security platform engineering org\n\nProvide technical structure to teams and work closely with management and stakeholders to define strategic roadmaps\n\nBuild new services to meet critical product and business needs using Golang / Java\n\nDesign scalable systems to solve novel problems with modern cloud technology and industry best practices.\n\nManage individual projects priorities, deadlines and deliverables with your technical expertise\n\nMentor and train other team members on design techniques and coding standards\n\nArticulate a long term vision for maintaining and scaling our backend systems and the teams running them.\n\nWork with engineers, designers, product managers and senior leadership to turn our product and technical vision into a tangible roadmap every quarter.\n\nWrite high quality, well tested code to meet the needs of your customers. Debugging extremely difficult technical problems, and making systems and products both work better and are easier to deploy, own, operate and diagnose.\n\nReview all feature designs within your product area and across the company for cross-cutting projects. Be an owner of the security, safety, scale, operational integrity, and architectural clarity of these designs.\n\nRequired Skills and Experience:\n\nYou have at least 8+ years of experience in software engineering\n\nYou’ve designed, built, scaled and maintained production services, and know how to compose a service oriented architecture.\n\nYou write high quality, well tested code to meet the needs of your customers.\n\nYou’re passionate about building an open financial system that brings the world together.\n\nYou possess strong technical skills for system design and coding\n\nExcellent written and verbal communication skills, and a bias toward open, transparent cultural practices.\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nPosition ID:  P78176\n\n#LI-Remote\n\nPay Transparency Notice: The target annual base salary for this position can range as detailed below. Total compensation may also include equity and bonus eligibility and benefits (including medical, dental, and vision).\n\nAnnual base salary range (excluding equity and bonus):\n\n₹9,424,500 — ₹9,424,500 INR\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at…",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-08T18:47:29+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571"
     },
     {
       "id": "379b2dacdda293a5",
@@ -264,6 +371,10 @@
       "regions": [
         "India",
         "Outside / Global"
+      ],
+      "scopes": [
+        "India",
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -305,6 +416,9 @@
       "location": "Barcelona, ES",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Senior",
@@ -382,7 +496,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-12-08T14:38:45.515000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165995918-security-expert"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165995918-security-expert",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "5370db825118e536",
@@ -419,7 +536,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-12-08T09:55:49.155000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165942849-design-proposal-engineer-safety-security-bosch-building-technologies-"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165942849-design-proposal-engineer-safety-security-bosch-building-technologies-",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a3de9328a8def7ba",
@@ -459,7 +579,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-08T06:47:19+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5184110007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5184110007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "491206ec59cda3ba",
@@ -504,7 +627,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-08T06:41:40+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5270971007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5270971007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "7ee7f02748acbf01",
@@ -546,7 +672,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-08T06:03:32+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-iam-analyst-lead?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/upstart-iam-analyst-lead?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d9c2c483bc95b8bb",
@@ -592,7 +721,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-08T03:55:22+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/infrastructure-security-engineer-uk-london-76395"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/infrastructure-security-engineer-uk-london-76395",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ae97b2c3066f7e74",
@@ -638,7 +770,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-08T03:55:22+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/remote-infrastructure-security-engineer-canada-169219"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/remote-infrastructure-security-engineer-canada-169219",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e6656034dc347387",
@@ -684,7 +819,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-08T03:55:22+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/remote-infrastructure-security-engineer-australia-155871"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/remote-infrastructure-security-engineer-australia-155871",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "760a4a23dd2b6eb0",
@@ -709,7 +847,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-12-08T03:27:47.280000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165901389--boot-security-bcsc"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165901389--boot-security-bcsc",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c7b9aad4b6faafb8",
@@ -750,7 +891,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-08T03:08:42+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/legend/senior-security-engineer-london-england-64818"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/legend/senior-security-engineer-london-england-64818",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "95b4b40af7f7208c",
@@ -796,7 +940,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-08T03:08:41+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-security-engineer-azure-gcp-relocation-provided-amsterdam-132029"
+      "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-security-engineer-azure-gcp-relocation-provided-amsterdam-132029",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "02616c645e69d8e7",
@@ -840,7 +987,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-08T03:04:12+00:00",
-      "url": "https://jobicy.com/jobs/159463-devsecops-engineer"
+      "url": "https://jobicy.com/jobs/159463-devsecops-engineer",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4449b2b869f84706",
@@ -883,7 +1033,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-08T00:31:38+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/swisspeak-partners-gmbh/senior-data-protection-engineer-backup-cyber-resilience-windsor-121721"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/swisspeak-partners-gmbh/senior-data-protection-engineer-backup-cyber-resilience-windsor-121721",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "3a3bb3b53d813e14",
@@ -927,7 +1080,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-08T00:31:37+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-it-cybersecurity-auditor-basel-434713"
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-it-cybersecurity-auditor-basel-434713",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

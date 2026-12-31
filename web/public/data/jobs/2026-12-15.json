@@ -1,40 +1,52 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 20,
-    "remoteCount": 5,
+    "totalJobs": 37,
+    "remoteCount": 6,
     "countsByTrack": {
       "ai-security": 3,
-      "soc": 13,
-      "edr": 2,
-      "others": 2
+      "soc": 19,
+      "edr": 3,
+      "others": 12
     },
     "countsByRegion": {
       "India": 5,
       "Dubai / UAE": 0,
-      "Europe": 6,
-      "Outside / Global": 12
+      "Europe": 12,
+      "Outside / Global": 24
+    },
+    "countsByScope": {
+      "India": 5,
+      "Outside India": 32
     },
     "topRoles": [
       [
         "SOC Analyst",
-        12
+        18
+      ],
+      [
+        "IAM / Zero Trust Engineer",
+        5
+      ],
+      [
+        "Cybersecurity Engineer",
+        4
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        3
       ],
       [
         "AI Security Engineer",
         3
       ],
       [
-        "EDR / Endpoint Security Engineer",
+        "Cloud / DevSecOps Security Engineer",
         2
       ],
       [
-        "Cloud / DevSecOps Security Engineer",
-        1
-      ],
-      [
-        "Cybersecurity Engineer",
+        "GRC / Security Compliance",
         1
       ],
       [
@@ -45,26 +57,34 @@
     "topSkills": [
       [
         "Rust/C++",
-        14
-      ],
-      [
-        "AWS",
-        8
+        23
       ],
       [
         "Python",
-        8
+        13
+      ],
+      [
+        "AWS",
+        11
+      ],
+      [
+        "DFIR",
+        9
       ],
       [
         "IAM / Zero Trust",
-        7
+        9
+      ],
+      [
+        "AppSec",
+        6
       ],
       [
         "SIEM",
         6
       ],
       [
-        "DFIR",
+        "LLM / GenAI",
         5
       ],
       [
@@ -72,27 +92,23 @@
         5
       ],
       [
-        "LLM / GenAI",
+        "Linux / Kernel",
         4
       ],
       [
-        "AppSec",
-        3
-      ],
-      [
-        "Go",
+        "Penetration Testing",
         3
       ],
       [
         "GCP",
-        2
-      ],
-      [
-        "Linux / Kernel",
-        2
+        3
       ]
     ],
     "topCompanies": [
+      [
+        "Stripe",
+        16
+      ],
       [
         "Dragos",
         4
@@ -118,11 +134,7 @@
         2
       ],
       [
-        "lemon.io",
-        1
-      ],
-      [
-        "VetsEZ",
+        "Notion",
         1
       ]
     ],
@@ -133,7 +145,9 @@
       "Dragos (Greenhouse)",
       "Himalayas",
       "Netskope (Greenhouse)",
+      "Notion (Ashby)",
       "OpenAI (Ashby)",
+      "Stripe (Greenhouse)",
       "We Work Remotely",
       "Zscaler (Greenhouse)"
     ]
@@ -179,7 +193,705 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-15T23:57:02+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "019b9dfbfd954e88",
+      "title": "Security GRC, Staff Program Manager",
+      "company": "Stripe",
+      "location": "US - Premium",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "GRC / Security Compliance",
+      "roleGuide": "Manages security risk programs, SOC 2 / ISO 27001 / NIST audits, vendor security reviews, and regulatory governance.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead Security’s work on complex regulatory examinations, technology audits, and other compliance assessments. Represent Security in technical walkthroughs, coordinate evidence and responses, and drive follow-up on findings.",
+        "Review new and changing regulatory requirements for security with Legal, Compliance, and Security. Map applicable requirements to existing controls, identify gaps, and agree on owners and next steps.",
+        "Partner with control owners to assess how security controls are designed and whether they work as intended, prioritize fixes, and verify that remediation addresses the underlying risk.",
+        "Develop and maintain Stripe’s security policies and standards. Work with the teams that implement them to keep requirements clear, practical, and aligned with applicable obligations.",
+        "Support security risk assessments as needed and contribute to broader SGRC programs, including security awareness training and advisory work.",
+        "Lead large, cross-functional efforts to scale SGRC with tooling, automation, and AI, including automated evidence collection."
+      ],
+      "qualifications": [
+        "10+ years of experience in information security, security compliance, or security assurance, including direct work with internal and external auditors and regulators as well as a strong understanding of audit processes",
+        "Strong experience leading security audits or assessments and applying overlapping regulatory requirements and security frameworks.",
+        "Experience participating in risk and compliance committees and briefing senior leaders on material security risks, remediation progress, and decisions needed.",
+        "Experience leading complex, cross-functional programs from start to finish across teams such as Security, Engineering, Product, Legal, and Compliance, and driving decisions without direct authority.",
+        "Experience supporting regulated financial services or payments entities across multiple jurisdictions."
+      ],
+      "summary": "Security GRC, Staff Program Manager Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our…",
+      "description": "Security GRC, Staff Program Manager\n\nWho we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\nAbout the team\n\nThe Stripe Security team is dedicated to improving the security of Stripe and its users. Our users trust us with some of their most sensitive information, and we make security a first-class consideration in everything we do. Security concerns are ever-evolving, creating an extremely dynamic environment for the Security team.\n\nSecurity Governance, Risk, and Compliance (SGRC) helps Stripe understand and manage security risk and demonstrate how its security program meets applicable requirements. We support regulatory and commercial audits, assess how new regulations affect Stripe's security program, maintain security policies and standards, and help Stripe's legal entities understand and report on their security risks and controls. We also assess third-party security risk to inform onboarding and risk decisions.\n\nWhat you will do\n\nAs a Staff Program Manager on the SGRC team, part of Stripe's Office of the CISO, you'll be an individual contributor leading security compliance and regulatory work. You'll lead our most complex regulatory examinations and commercial audits, conduct technical deep dives, turn new regulatory requirements into clear actions for control owners, and help Stripe’s legal entities' leadership understand where controls are working and where risks need attention. You’ll represent the Security team in audit engagements, articulate how Stripe's security controls are designed and how they operate, and ensure that compliance obligations across a complex global regulatory landscape are met with consistency and rigor. You'll also improve how we collect evidence, track remediation, and report on risk so teams can respond consistently as Stripe grows.\n\nResponsibilities\n\nLead Security’s work on complex regulatory examinations, technology audits, and other compliance assessments. Represent Security in technical walkthroughs, coordinate evidence and responses, and drive follow-up on findings.\n\nReview new and changing regulatory requirements for security with Legal, Compliance, and Security. Map applicable requirements to existing controls, identify gaps, and agree on owners and next steps.\n\nPartner with control owners to assess how security controls are designed and whether they work as intended, prioritize fixes, and verify that remediation addresses the underlying risk.\n\nSupport Stripe’s legal entities by reporting to local risk and compliance committees and other governance forums. Explain material security risks, control gaps, and remediation progress, and identify decisions that need leadership attention.\n\nDevelop and maintain Stripe’s security policies and standards. Work with the teams that implement them to keep requirements clear, practical, and aligned with applicable obligations.\n\nSupport security risk assessments as needed and contribute to broader SGRC programs, including security awareness training and advisory work.\n\nLead large, cross-functional efforts to scale SGRC with tooling, automation, and AI, including automated evidence collection.\n\nDefine and report on program health and success metrics, and use them to guide priorities and resourcing with leadership\n\nMentor teammates and help them build the judgment and technical depth to lead complex engagements.\n\n&nbsp;\n\nWho you are\n\nYou’re an experienced Security GRC practitioner who can work with engineers to assess whether a security control is working as intended, then explain to a risk committee what any gaps mean and what to do about them. You're comfortable leading a difficult audit walkthrough, making progress when requirements are ambiguous, and getting teams to agree on a path forward without direct authority.&nbsp;\n\nWe are looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\n10+ years of…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:31:54+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8486684"
+    },
+    {
+      "id": "513c0c6ff4fb7164",
+      "title": "Technical Program Manager, Security",
+      "company": "Stripe",
+      "location": "NYC-Privy",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "High urgency: Shipping very small iterations, very fast, to learn very quickly.",
+        "Security mindset: A great portion of our product is trust. While we have a dedicated security team, every engineer brings security to their designs from the start.",
+        "Turn security priorities into plans teams can ship. Work with Security and Engineering leads to sequence work, set milestones, assign owners, and make tradeoffs clear when new work comes in.",
+        "Run security programs that cross team boundaries. Bring Security into designs and launches early, clarify who owns each dependency, and make sure agreed safeguards are in place before the work is considered done.",
+        "Coordinate the security work for launches and licensing programs. Partner with Legal, Compliance, Product, and Engineering to translate agreed requirements into security deliverables and drive those through rollout.",
+        "Make risk and progress visible. Give teams and leaders a clear view of what improved, what remains exposed, and where a decision or change in priorities is needed. Build just enough process to keep that information current."
+      ],
+      "qualifications": [
+        "Product taste: Our customers are developers, and to build effective products for them requires technical knowledge - you will often be \"the PM\".",
+        "Experience leading programs in product or infrastructure security, wallet infrastructure, key management, payments, or another regulated technical environment.",
+        "Experience coordinating incident follow-up, driving security remediation, or working with Legal and Compliance on a product launch or licensing program."
+      ],
+      "summary": "Who we are About Privy Our mission is to make privacy and user ownership the default online. To do so, we build simple, flexible APIs and tools for developers that make it easy to build new products on crypto rails. Privy owns the abstractions and infrastructure layer above wallets, integrating across chains…",
+      "description": "Who we are\n\nAbout Privy\n\nOur mission is to make privacy and user ownership the default online. To do so, we build simple, flexible APIs and tools for developers that make it easy to build new products on crypto rails.\n\nPrivy owns the abstractions and infrastructure layer above wallets, integrating across chains, third-party providers, and Stripe products like Treasury and Link. We get to solve hard technical problems while leveraging Stripe's distribution to reach customers like Ramp, Klarna, Deel, Kraken, Hyperliquid, and Fomo — powering experiences for both mainstream users and crypto natives.\n\nAbout the team\n\nEngineering at Privy is distinguished by:\n\nHigh urgency: Shipping very small iterations, very fast, to learn very quickly.\n\nProduct taste: Our customers are developers, and to build effective products for them requires technical knowledge - you will often be \"the PM\".\n\nSecurity mindset: A great portion of our product is trust. While we have a dedicated security team, every engineer brings security to their designs from the start.\n\nYou’ll work with Security, Engineering, and Product leads across Privy and Stripe Crypto, bringing in GTM, Legal, Compliance, and Partnerships when the work calls for it.\n\nWhat you’ll do\n\nYou’ll lead execution for technical security programs across Privy and Stripe Crypto. You’ll work with Security and Engineering leads to decide what needs attention, turn those priorities into plans teams can ship, and follow through until the work demonstrably reduces risk. You’ll own program execution. Security leads make technical security decisions, and engineering teams own the services they build.\n\nEarly work could include translating the security roadmap into detailed quarterly plans and setting up a repeatable way for GTM to bring Security into the highest-priority deals and customer implementation reviews.\n\nResponsibilities\n\nTurn security priorities into plans teams can ship. Work with Security and Engineering leads to sequence work, set milestones, assign owners, and make tradeoffs clear when new work comes in.\n\nBuild a repeatable process to bring Security into customer deals. Give GTM a clear path to request help, work with Security to decide which deals need hands-on support, and help GTM set expectations with customers about what happens next.\n\nRun security programs that cross team boundaries. Bring Security into designs and launches early, clarify who owns each dependency, and make sure agreed safeguards are in place before the work is considered done.\n\nDrive findings through remediation and validation. Turn findings from security reviews, assessments, and incidents into work with clear owners and timelines. Track whether the fix addressed the issue, not just whether the ticket closed.\n\nCoordinate the security work for launches and licensing programs. Partner with Legal, Compliance, Product, and Engineering to translate agreed requirements into security deliverables and drive those through rollout.\n\nMake risk and progress visible. Give teams and leaders a clear view of what improved, what remains exposed, and where a decision or change in priorities is needed. Build just enough process to keep that information current.\n\nWho you are\n\nWe're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\nYou’ve led complex technical programs alongside Security, Engineering, or Product teams and can point to what changed because of your work.\n\nYou can get into the technical details of a system, ask good questions about how it can fail, and explain a tradeoff clearly to an engineer, a compliance partner, a commercial lead, a customer, or a prospect.\n\nYou know how to take an ambiguous problem, decide what needs to happen first, and build just enough process to make the work repeatable.\n\nYou earn trust across teams and can move work forward even when the people doing it don’t report to you.\n\nYou exercise good judgment under pressure. You can separate what’s known from what isn’t, make a recommendation, and close the loop.\n\nPreferred qualifications\n\nExperience leading programs in product or infrastructure security, wallet infrastructure, key management, payments, or another regulated technical environment.\n\nExperience coordinating incident follow-up, driving security remediation, or working with Legal and Compliance on a…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:31:52+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8431441"
+    },
+    {
+      "id": "387ae0828cf48b2f",
+      "title": "Software Engineer, Vulnerability Management",
+      "company": "Stripe",
+      "location": "na",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Identify vulnerabilities using automated tools and triage them appropriately",
+        "Collaborate with other teams to drive remediation of vulnerabilities",
+        "Contribute to our overall security and risk management strategy",
+        "Continuously improve our security posture, processes, and tools",
+        "Empathy, strong communication skills and a deep respect for the power of collaboration",
+        "Excellent problem-solving skills and attention to detail"
+      ],
+      "qualifications": [
+        "2+ years of industry software engineering experience (does not include internships or co-ops)",
+        "Software engineering experience within the security domain",
+        "Familiarity with automated vulnerability identification tools and triage"
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\nAbout the team\n\nIn this role, you would join Stripe's Vulnerability Management team, whose mission is to \"Surface vulnerabilities at scale across Stripe.\" By joining our team, you will have an unprecedented opportunity to put the global economy within everyone’s reach, securely.\n\nOur vision is to create a culture of continuous excellence in managing vulnerabilities. We want to enhance customer trust by giving users context about threats and vulnerabilities affecting Stripe's systems. We aim to be a key partner in Stripe's risk management by providing visibility into vulnerabilities across Stripe's products and services.\n\nWhat you’ll do\n\nYou’ll build the systems that identify and prioritize vulnerabilities across Stripe’s codebases, production infrastructure, and employee laptops. These collect software bills of materials (SBOMs) across tens of millions of lines of code, scan hundreds of thousands of hosts for package and kernel versions, and connect that inventory to known vulnerabilities (CVEs).\n\nYou’ll also build agentic systems to investigate emerging threats. For example, parsing breaking security news, identifying the technologies involved, and determining whether Stripe is affected.\n\nAlongside this engineering work, you’ll help teams across Stripe understand their exposure, prioritize fixes, and drive remediation. The role combines building data pipelines and security automation with hands-on vulnerability analysis and security guidance for partner teams.\n\nSince our systems interact with the entire Stripe codebase, you'll work in Go, Java, Ruby, and Python. The services we own are written in Go, so most of your hands-on work will be in Go. The typical balance of hands-on work is about 70% coding and 30% reasoning about security issues or providing guidance to partner teams.\n\nResponsibilities\n\nIdentify vulnerabilities using automated tools and triage them appropriately\n\nCollaborate with other teams to drive remediation of vulnerabilities\n\nContribute to our overall security and risk management strategy\n\nContinuously improve our security posture, processes, and tools\n\nWho you are\n\nWe're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\n2+ years of industry software engineering experience (does not include internships or co-ops)\n\nSoftware engineering experience within the security domain\n\nEmpathy, strong communication skills and a deep respect for the power of collaboration\n\nExcellent problem-solving skills and attention to detail\n\nHigh standards for code quality and a constructive attitude to help others raise the bar\n\nPreferred qualifications\n\nAn ability to think creatively and holistically about reducing risk in a complex environment\n\nFamiliarity with automated vulnerability identification tools and triage\n\nDelivery of successful projects using agents to automate human review processes",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:31:51+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8384567"
+    },
+    {
+      "id": "81b8c252a7a5a1fe",
+      "title": "Android Engineer, Identity",
+      "company": "Stripe",
+      "location": "Seattle, WA; San Francisco, CA; New York City, NY",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Solve challenging product and technical problems involving mobile platforms, sensitive data, fraud prevention, and global scale.",
+        "Create SDKs used by developers across industries, including fintech, marketplaces, and online platforms.",
+        "Help shape the future of digital identity and make verification easier, safer, and more accessible.",
+        "Build reliable and extensible SDK APIs and reusable components that make it easy for developers to integrate Stripe Identity into their applications.",
+        "Work across mobile clients, supporting APIs, and services to deliver features end to end rather than treating the mobile application as an isolated layer.",
+        "Improve SDK performance, reliability, observability, testing, release processes, and backward compatibility."
+      ],
+      "qualifications": [
+        "Build mobile experiences that help establish trust between businesses and their users.",
+        "Design, build, and maintain Stripe Identity’s mobile SDKs and verification experiences across iOS, Android, and React Native.",
+        "Create intuitive, polished experiences for complex flows such as identity-document and selfie capture, while accounting for accessibility, device capabilities, and varied real-world conditions.",
+        "Make thoughtful architectural decisions that balance user experience, developer experience, security, privacy, and long-term maintainability.",
+        "3+ years of professional software-development experience, including meaningful experience building and shipping mobile applications or SDKs."
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\n\nAbout the team\n\nBefore Stripe, every growing internet platform needed a payments team. Today, every growing internet platform needs a way to establish trust in its users.\n\nIdentity verification is a core piece of economic infrastructure for online businesses. Stripe Identity enables businesses to digitally verify their users through identity documents and other signals for fraud prevention, regulatory, and trust and safety use cases. We are building the future of identity verification and trust in the digital economy.\n\nThe Identity Product Experience team owns Stripe Identity’s mobile SDKs for iOS, Android, and React Native. These SDKs enable businesses to embed secure, high-quality identity-verification experiences directly in their mobile applications. Our work spans mobile user experience, reusable SDK architecture, camera and document-capture experiences, developer experience, security, accessibility, reliability, and integration with Stripe’s backend systems.&nbsp;\n\nWhy Stripe Identity?\n\nBuild mobile experiences that help establish trust between businesses and their users.\n\nSolve challenging product and technical problems involving mobile platforms, sensitive data, fraud prevention, and global scale.\n\nCreate SDKs used by developers across industries, including fintech, marketplaces, and online platforms.\n\nHelp shape the future of digital identity and make verification easier, safer, and more accessible.\n\nOur vision is to build the world’s most trusted store of verified identities, enabling frictionless identity verification across Stripe and beyond.\n\nWe’re looking for engineers who care deeply about mobile craft and the entire user journey. You should enjoy translating complex technical and regulatory requirements into simple, polished experiences; working through ambiguity; and learning new technologies and systems.\n\nJoin us to build mobile identity-verification experiences that businesses can integrate easily and that their users can trust.\n\nWhat you’ll do\n\nResponsibilities\n\nAs an Android engineer on the Identity team, you will:\n\nDesign, build, and maintain Stripe Identity’s mobile SDKs and verification experiences across iOS, Android, and React Native.\n\nCreate intuitive, polished experiences for complex flows such as identity-document and selfie capture, while accounting for accessibility, device capabilities, and varied real-world conditions.\n\nBuild reliable and extensible SDK APIs and reusable components that make it easy for developers to integrate Stripe Identity into their applications.\n\nWork across mobile clients, supporting APIs, and services to deliver features end to end rather than treating the mobile application as an isolated layer.\n\nImprove SDK performance, reliability, observability, testing, release processes, and backward compatibility.\n\nMake thoughtful architectural decisions that balance user experience, developer experience, security, privacy, and long-term maintainability.\n\nPartner closely with product managers, designers, machine-learning engineers, backend engineers, user researchers, and other mobile teams.\n\nWork with Stripe users and field teams to understand integration challenges and turn their feedback into product and platform improvements.\n\nHelp establish and evolve mobile-engineering practices across Identity and Stripe.\n\nOperate and maintain the systems and SDKs the team owns, including diagnosing production issues and improving them based on what we learn.\n\nWho you are\n\nWe’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\n3+ years of professional software-development experience, including meaningful experience building and shipping mobile applications or SDKs.\n\nExperience developing for at least one major mobile platform using technologies such as Kotlin or Java for Android.\n\nStrong…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:31:49+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8311069"
+    },
+    {
+      "id": "fcf6cfdf20554479",
+      "title": "iOS Engineer, Identity",
+      "company": "Stripe",
+      "location": "Seattle, WA; San Francisco, CA; New York City, NY",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Solve challenging product and technical problems involving mobile platforms, sensitive data, fraud prevention, and global scale.",
+        "Create SDKs used by developers across industries, including fintech, marketplaces, and online platforms.",
+        "Help shape the future of digital identity and make verification easier, safer, and more accessible.",
+        "Build reliable and extensible SDK APIs and reusable components that make it easy for developers to integrate Stripe Identity into their applications.",
+        "Work across mobile clients, supporting APIs, and services to deliver features end to end rather than treating the mobile application as an isolated layer.",
+        "Improve SDK performance, reliability, observability, testing, release processes, and backward compatibility."
+      ],
+      "qualifications": [
+        "Build mobile experiences that help establish trust between businesses and their users.",
+        "Design, build, and maintain Stripe Identity’s mobile SDKs and verification experiences across iOS, Android, and React Native.",
+        "Create intuitive, polished experiences for complex flows such as identity-document and selfie capture, while accounting for accessibility, device capabilities, and varied real-world conditions.",
+        "Make thoughtful architectural decisions that balance user experience, developer experience, security, privacy, and long-term maintainability.",
+        "3+ years of professional software-development experience, including meaningful experience building and shipping mobile applications or SDKs."
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\n\nAbout the team\n\nBefore Stripe, every growing internet platform needed a payments team. Today, every growing internet platform needs a way to establish trust in its users.\n\n&nbsp;\n\nIdentity verification is a core piece of economic infrastructure for online businesses. Stripe Identity enables businesses to digitally verify their users through identity documents and other signals for fraud prevention, regulatory, and trust and safety use cases. We are building the future of identity verification and trust in the digital economy.\n\n&nbsp;\n\nThe Identity Product Experience team owns Stripe Identity’s mobile SDKs for iOS, Android, and React Native. These SDKs enable businesses to embed secure, high-quality identity-verification experiences directly in their mobile applications. Our work spans mobile user experience, reusable SDK architecture, camera and document-capture experiences, developer experience, security, accessibility, reliability, and integration with Stripe’s backend systems.&nbsp;\n\n&nbsp;\n\nWhy Stripe Identity?\n\nBuild mobile experiences that help establish trust between businesses and their users.\n\nSolve challenging product and technical problems involving mobile platforms, sensitive data, fraud prevention, and global scale.\n\nCreate SDKs used by developers across industries, including fintech, marketplaces, and online platforms.\n\nHelp shape the future of digital identity and make verification easier, safer, and more accessible.\n\n&nbsp;\n\nOur vision is to build the world’s most trusted store of verified identities, enabling frictionless identity verification across Stripe and beyond.\n\n&nbsp;\n\nWe’re looking for engineers who care deeply about mobile craft and the entire user journey. You should enjoy translating complex technical and regulatory requirements into simple, polished experiences; working through ambiguity; and learning new technologies and systems.\n\nJoin us to build mobile identity-verification experiences that businesses can integrate easily and that their users can trust.\n\nWhat you’ll do\n\nResponsibilities\n\nAs an iOS engineer on the Identity team, you will:\n\nDesign, build, and maintain Stripe Identity’s mobile SDKs and verification experiences across iOS, Android, and React Native.\n\nCreate intuitive, polished experiences for complex flows such as identity-document and selfie capture, while accounting for accessibility, device capabilities, and varied real-world conditions.\n\nBuild reliable and extensible SDK APIs and reusable components that make it easy for developers to integrate Stripe Identity into their applications.\n\nWork across mobile clients, supporting APIs, and services to deliver features end to end rather than treating the mobile application as an isolated layer.\n\nImprove SDK performance, reliability, observability, testing, release processes, and backward compatibility.\n\nMake thoughtful architectural decisions that balance user experience, developer experience, security, privacy, and long-term maintainability.\n\nPartner closely with product managers, designers, machine-learning engineers, backend engineers, user researchers, and other mobile teams.\n\nWork with Stripe users and field teams to understand integration challenges and turn their feedback into product and platform improvements.\n\nHelp establish and evolve mobile-engineering practices across Identity and Stripe.\n\nOperate and maintain the systems and SDKs the team owns, including diagnosing production issues and improving them based on what we learn.\n\nWho you are\n\nWe’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\n3+ years of professional software-development experience, including meaningful experience building and shipping mobile applications or SDKs.\n\nExperience developing for at least one major mobile platform using technologies such as…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:31:49+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8311082"
+    },
+    {
+      "id": "09da7e75bc53cbb1",
+      "title": "Security Engineer, Privy",
+      "company": "Stripe",
+      "location": "NYC-Privy",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "DFIR",
+        "AWS",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "High urgency: Shipping very small iterations, very fast, to learn very quickly.",
+        "Security mindset: A great portion of our product is trust. While we have a dedicated security team, every engineer brings security to their designs from the start.",
+        "Own security engineering work end to end: investigate alerts, findings, anomalies, and security requests; identify root causes; drive remediation; and clearly document outcomes.",
+        "Participate in Privy’s security on-call rotation, helping respond to incidents, triage alerts, support vulnerability workflows, complete access reviews, and handle security escalations.",
+        "Build and maintain production-quality tooling that reduces manual work, including alert enrichment, automated triage and routing, remediation workflows, access-review automation, and detection improvements.",
+        "Lead focused investigations into suspected security events or compromises, gathering evidence methodically and coordinating the appropriate response."
+      ],
+      "qualifications": [
+        "Product taste: Our customers are developers, and to build effective products for them requires technical knowledge - you will often be \"the PM\".",
+        "Contribute across Privy’s application, infrastructure, cloud, and product-security surface area, developing broad context while building deeper expertise over time.",
+        "Experience as a security engineer, detection engineer, or similarly hands-on engineer in a technically demanding environment.",
+        "Experience investigating security signals, incidents, vulnerabilities, suspicious activity, or other ambiguous technical problems through to resolution.",
+        "Familiarity with security operations, incident response, vulnerability management, detection engineering, access reviews, or related operational-security workflows."
+      ],
+      "summary": "Who we are About Privy Our mission is to make privacy and user ownership the default online. To do so, we build simple, flexible APIs and tools for developers that make it easy to build new products on crypto rails. Privy owns the abstractions and infrastructure layer above wallets, integrating across chains…",
+      "description": "Who we are\n\nAbout Privy\n\nOur mission is to make privacy and user ownership the default online. To do so, we build simple, flexible APIs and tools for developers that make it easy to build new products on crypto rails.\n\nPrivy owns the abstractions and infrastructure layer above wallets, integrating across chains, third-party providers, and Stripe products like Treasury and Link. We get to solve hard technical problems while leveraging Stripe's distribution to reach customers like Ramp, Klarna, Deel, Kraken, Hyperliquid, and Fomo — powering experiences for both mainstream users and crypto natives.\n\nLearn more about Privy:&nbsp; Privy and Stripe: Bringing crypto to everyone\n\nAbout the team\n\nEngineering at Privy is distinguished by:\n\nHigh urgency: Shipping very small iterations, very fast, to learn very quickly.&nbsp;\n\nProduct taste: Our customers are developers, and to build effective products for them requires technical knowledge - you will often be \"the PM\".\n\nSecurity mindset: A great portion of our product is trust. While we have a dedicated security team, every engineer brings security to their designs from the start.\n\nIn practice, we use&nbsp; boring technology like Node, React, and AWS so we can focus our engineering energy entirely on pushing the boundaries of Privy's core product, e.g. through hardware enclaves, multi-region low latency APIs, and blockchain abstractions that are accessible to mainstream developers.\n\nWhat you’ll do\n\nAs a Security Engineer at Privy, you will help keep a rapidly growing platform secure through hands-on investigation, operational ownership, and building real code to solve real problems. You’ll work across security operations, incident response, application and infrastructure security, and internal tooling.\n\nThis is not a role limited to reviewing logs and designs or simply escalating findings. You will carry real ownership for the day-to-day work that protects Privy: investigating anomalies, improving security workflows, and building the automation that makes the team faster and more effective over time. You’ll work closely with engineers across Privy and alongside specialists in cryptography, application security, offensive security, and infrastructure security to turn security expertise into practical, durable outcomes.\n\nResponsibilities\n\nOwn security engineering work end to end: investigate alerts, findings, anomalies, and security requests; identify root causes; drive remediation; and clearly document outcomes.\n\nParticipate in Privy’s security on-call rotation, helping respond to incidents, triage alerts, support vulnerability workflows, complete access reviews, and handle security escalations.\n\nBuild and maintain production-quality tooling that reduces manual work, including alert enrichment, automated triage and routing, remediation workflows, access-review automation, and detection improvements.\n\nLead focused investigations into suspected security events or compromises, gathering evidence methodically and coordinating the appropriate response.\n\nProactively identify recurring sources of operational toil and engineer durable solutions that improve the team’s speed, consistency, and ability to scale.\n\nPartner with product and engineering teams to assess security risks, review lower-complexity designs and implementation plans, and make practical security tradeoffs to deliver quickly with quality and soundness.\n\nContribute across Privy’s application, infrastructure, cloud, and product-security surface area, developing broad context while building deeper expertise over time.&nbsp;\n\nWho you are\n\nWe're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\nExperience as a security engineer, detection engineer, or similarly hands-on engineer in a technically demanding environment.\n\nStrong software-engineering skills in Python, Go, Ruby, or a similar language. You can build maintainable tooling and contribute directly to production fixes, not only one-off scripts.\n\nExperience investigating security signals, incidents, vulnerabilities, suspicious activity, or other ambiguous technical problems through to resolution.\n\nFamiliarity with security operations, incident response, vulnerability management, detection engineering, access reviews, or related operational-security workflows.\n\nA strong understanding of web…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:31:49+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8306475"
+    },
+    {
+      "id": "dda9bd077de58037",
+      "title": "Staff Software Engineer, IAM Control Plane",
+      "company": "Stripe",
+      "location": "San Francisco",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Develop new user-facing permission models, including custom roles and granular access controls",
+        "Architect and implement platform features like Account Groups to simplify access management for large organizations",
+        "Work across the stack to ship end-to-end features, from API design and database modeling to frontend components",
+        "Improve engineering standards, tooling, and processes as well as mentor team members",
+        "A high bar for engineering quality and a passion for building resilient, scalable distributed systems",
+        "The ability to navigate ambiguity and solve complex problems with a product-minded approach"
+      ],
+      "qualifications": [
+        "Design and build the next generation of IAM primitives to securely power AI-driven agentic experiences on Stripe",
+        "Own and operate mission-critical, highly-available backend services that are fundamental to every Stripe user's experience",
+        "This is a Staff-level role, so we're targeting 10+ years in software development",
+        "Experience designing, building, and operating backend services in a professional environment",
+        "Collaborate cross-functionally with engineering, product, and design teams to define product strategy and user experience"
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\n\nAbout the team\n\nThe IAM Control Plane team’s mission is to empower Stripe users to easily and securely manage their access to Stripe products and data. As part of Stripe's Organizations and Auth Platform, we own the platform for API keys, user roles, and access auditing, ensuring the right people have the keys to the kingdom - and no one else.&nbsp;We are a team of around 10 engineers with an ambitious roadmap, blending deep platform work with direct product impact.\n\nWhat you’ll do\n\nYou will design, build, and maintain the critical systems that control our user’s access to Stripe.\n\nResponsibilities\n\nDesign and build the next generation of IAM primitives to securely power AI-driven agentic experiences on Stripe\n\nDevelop new user-facing permission models, including custom roles and granular access controls\n\nArchitect and implement platform features like Account Groups to simplify access management for large organizations\n\nOwn and operate mission-critical, highly-available backend services that are fundamental to every Stripe user's experience\n\nWork across the stack to ship end-to-end features, from API design and database modeling to frontend components\n\nImprove engineering standards, tooling, and processes as well as mentor team members\n\nWho you are\n\nWe’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\nThis is a Staff-level role, so we're targeting 10+ years in software development\n\nA high bar for engineering quality and a passion for building resilient, scalable distributed systems\n\nExperience designing, building, and operating backend services in a professional environment\n\nThe ability to navigate ambiguity and solve complex problems with a product-minded approach\n\nProficiency in a modern backend language such as Go, Ruby, Java, or similar\n\nMentor engineers at all levels, supporting their professional growth and technical leadership development\n\nCollaborate cross-functionally with engineering, product, and design teams to define product strategy and user experience\n\nPreferred qualifications\n\nExperience with Identity and Access Management (IAM), authentication, or authorization systems\n\nFamiliarity with frontend technologies like React and TypeScript\n\nExperience working on developer platforms or infrastructure",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:31:46+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8163540"
+    },
+    {
+      "id": "a2662a8ed7b07038",
+      "title": "Cloud Security Engineer",
+      "company": "Stripe",
+      "location": "Seattle",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "IAM / Zero Trust",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design, build, and operate the core security infrastructure used by all of Stripe's engineering teams in close collaboration with other stakeholders and our users",
+        "Uphold our high engineering standards and bring consistency to the many codebases and processes you'll encounter",
+        "Contribute to team learning by improving engineering standards, tooling, and processes",
+        "Design and build durable solutions that will advance Stripe's security beyond the state of the art",
+        "Help expand Stripe's cloud footprint on top of secure, paved roads and guardrails",
+        "Partner closely with infrastructure and engineering teams building integrations with our cloud infrastructure or adopting new cloud managed services"
+      ],
+      "qualifications": [
+        "Optimize for security controls that have delightful user experiences",
+        "Designing and implementing controls that support security invariants and enforce our security principles while providing a surprisingly great user experience",
+        "A learning mindset, regardless of level or experience",
+        "Software engineering experience in a high-stakes production environment",
+        "Experience with security on one or more of AWS, Azure, or GCP"
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\nAbout the team\n\nStripe powers businesses all over the world. We process payments, run marketplaces, detect fraud, help entrepreneurs start a business from anywhere in the world, build world-class developer-friendly APIs, and more. Nearly every system we operate interacts with sensitive financial or personal data—making security a top priority for Stripe.\n\nStripe will succeed at our mission of increasing the GDP of the internet only if we prove ourselves worthy of our users' trust. As an engineer on the Security team, you'll design and develop frameworks, systems, and solutions to ensure the security of Stripe's engineering infrastructure and, most importantly, privacy of our users' data.\n\nThe Cloud Security team accelerates Stripe's business priorities by building core security controls and services that empower teams to build quickly and securely on top of a well-governed cloud platform and partnering with infrastructure teams to advance select critical business priorities using novel infrastructure or integrations as that platform expands.\n\nWhat you'll do\n\nResponsibilities\n\nDesign, build, and operate the core security infrastructure used by all of Stripe's engineering teams in close collaboration with other stakeholders and our users\n\nUphold our high engineering standards and bring consistency to the many codebases and processes you'll encounter\n\nContribute to team learning by improving engineering standards, tooling, and processes\n\nDesign and build durable solutions that will advance Stripe's security beyond the state of the art\n\nHelp expand Stripe's cloud footprint on top of secure, paved roads and guardrails\n\nOptimize for security controls that have delightful user experiences\n\nPartner closely with infrastructure and engineering teams building integrations with our cloud infrastructure or adopting new cloud managed services\n\nMake impactful decisions about systems and security—their edge cases, failure modes, and life cycles\n\nUse data to determine appropriate baselines against which to measure security\n\nDefine infrastructure that reliably feeds signals to threat teams\n\nEvaluate and prototype new security tools and practices\n\nYou may work on\n\nDesigning and implementing controls that support security invariants and enforce our security principles while providing a surprisingly great user experience\n\nProviding a migration path for newly acquired companies onto the Stripe Secure Platform, embedding with their engineers and biasing for action\n\nCI tooling for platform-related configuration, including IAM roles, SCPs, and associated components\n\nGuardrails and security controls for both commonly used and newer cloud technologies\n\nExpanding our cloud identity infrastructure to provide paved paths for AI and agentic access\n\nAutomation tooling for continually driving down permissions and access across our cloud services\n\nWho you are\n\nMinimum requirements\n\nEmpathy, strong communication skills, and a deep respect for the power of collaboration\n\nA learning mindset, regardless of level or experience\n\nThe ability to drive clear next steps when encountering ambiguous spaces without clear lines of ownership\n\nHigh standards for code quality and a constructive attitude to help others raise the bar\n\nSoftware engineering experience in a high-stakes production environment\n\nA knack for considering how systems can fail and how to fix them\n\nAn ability to think creatively and holistically about reducing risk in a complex environment\n\nExperience with security on one or more of AWS, Azure, or GCP\n\nPreferred qualifications\n\nExperience conducting threat modeling of software or infrastructure in cloud-native environments\n\nExperience with Linux systems, Kubernetes, and container-based platforms\n\nPrior usage of security monitoring tools (e.g., CSPM, CNAAP)\n\nExperience in a multi-cloud or complex cloud environment\n\nA knack for considering how systems can fail and how to fix them\n\nAn ability to think creatively and holistically about…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:31:43+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=7867389"
+    },
+    {
+      "id": "3fbf4721ede36ebd",
+      "title": "Product Manager, Identity",
+      "company": "Stripe",
+      "location": "San Francisco, California",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Set the strategy and roadmap for new ways to verify people, from digital identity to emerging global standards.",
+        "Build AI-powered defenses with ML and data science teams to stay ahead of new fraud, such as deepfakes and synthetic identities.",
+        "Make smart trade-offs between stopping fraud and keeping verification fast for legitimate users.",
+        "Shape pricing and packaging, and own adoption and revenue for new products.",
+        "Partner with go-to-market teams to win and launch with some of Stripe's largest users.",
+        "Expand Identity's reach across countries."
+      ],
+      "qualifications": [
+        "Work across the full stack: the consumer verification experience, the business experience and APIs, the Dashboard, web and mobile SDKs, and the ML foundations that power every decision.",
+        "Build flexible experiences that let platforms bring verification into their own products.",
+        "6+ years of product management experience",
+        "Experience building technical products and working closely with engineering",
+        "Experience with ML- or AI-powered products"
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies — from the world's largest enterprises to the most ambitious startups — use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies — from the world's largest enterprises to the most ambitious startups — use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\nAbout the team\n\nEvery day, businesses across the internet need to answer one question with confidence: is this person real? Stripe Identity answers it millions of times a month for some of the world's largest artificial intelligence (AI) companies, marketplaces, and platforms. As fraudsters turn to generative AI to fake faces and forge documents, we're building the AI that catches them, while real people breeze through.\n\nIdentity is a full-stack product, and we build every layer. That includes the verification experience consumers complete on web and mobile, the application programming interfaces (APIs) and Dashboard businesses use to run and review verifications, the software development kits (SDKs) that bring Identity into any app, and the machine learning (ML) foundations that tell a real face from a deepfake. You'll shape all of it, from the first tap on a phone to the model that makes the call.\n\nWhat you'll do\n\nYou'll help define how the internet verifies people. You'll work with world-class engineering, design, ML, and data science teams, and directly with some of the largest and fastest-growing businesses on Stripe. Together, you'll build verification that's effortless for good users and hard for fraudsters\n\nResponsibilities\n\nSet the strategy and roadmap for new ways to verify people, from digital identity to emerging global standards.\n\nWork across the full stack: the consumer verification experience, the business experience and APIs, the Dashboard, web and mobile SDKs, and the ML foundations that power every decision.\n\nBuild AI-powered defenses with ML and data science teams to stay ahead of new fraud, such as deepfakes and synthetic identities.\n\nMake smart trade-offs between stopping fraud and keeping verification fast for legitimate users.\n\nShape pricing and packaging, and own adoption and revenue for new products.\n\nBuild flexible experiences that let platforms bring verification into their own products.\n\nPartner with go-to-market teams to win and launch with some of Stripe's largest users.\n\nExpand Identity's reach across countries.\n\nBe the go-to partner for teams across Stripe building on Identity.\n\nWho you are\n\nWe're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\n6+ years of product management experience\n\nStrong product intuition and product sense, with a track record of shipping products users love\n\nA proven ability to operate autonomously, lead with high agency, and influence cross-functional teams without authority. This is critical for the role.\n\nExperience building technical products and working closely with engineering\n\nComfort using data and experimentation to make decisions\n\nClear thinking and sound judgment amid ambiguity\n\nExcellent written and verbal communication\n\nAn ownership mindset and a high bar for quality\n\nPreferred qualifications\n\nExperience with ML- or AI-powered products\n\nExperience in fraud, risk, identity, or security\n\nExperience with business-to-business (B2B) products, pricing, or go-to-market",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:31:43+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=7984866"
+    },
+    {
+      "id": "822b0ce0dcf9c57f",
+      "title": "Corporate Security Infrastructure Project Manager, EMEA",
+      "company": "Stripe",
+      "location": "London, Dublin",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Lead end-to-end delivery of security infrastructure for office construction and expansion projects, from site assessment and requirements definition through design, procurement, installation, testing, commissioning, and closeout.",
+        "Own project scope, schedule, budget, risks, dependencies, decisions, and change control; provide clear, outcome-focused reporting to stakeholders and leadership.",
+        "Coordinate security designs and technical requirements with Workplace, IT, Security Operations, Legal, architects, general contractors, landlords, and other project partners.",
+        "Review design drawings, specifications, bills of materials, and implementation plans to ensure alignment with CSI standards and local requirements.",
+        "Manage security integrators, consultants, and contractors, including statements of work, delivery milestones, quality expectations, service levels, and performance reviews.",
+        "Oversee system installation, acceptance testing, commissioning, punch-list resolution, documentation, and first-day-of-business readiness."
+      ],
+      "qualifications": [
+        "5+ years of project management experience delivering complex physical security, workplace technology, low-voltage, construction, or similarly technical infrastructure projects.",
+        "Demonstrated experience managing multiple concurrent projects across the full lifecycle, with ownership of scope, schedule, budget, risk, quality, and stakeholder communication.",
+        "Experience coordinating cross-functional delivery among technical teams, business partners, design and construction teams, vendors, and senior leaders.",
+        "Experience establishing project management processes, tracking performance metrics, and applying lessons learned to improve future delivery.",
+        "Working knowledge of physical security systems such as access control, video management, intrusion detection, intercoms, low-voltage infrastructure, and door hardware."
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\n\nAbout the team\n\nThe Corporate Security Systems and Infrastructure (CSI) team safeguards Stripe’s people, offices, and operations by designing, delivering, and maintaining secure infrastructure across our global workplace portfolio. We take an intelligence-led, risk-based approach and partner closely with Workplace, IT, Security Operations, Legal, and external vendors to build reliable, scalable physical security systems and transition them to our Global Security Operations Center (GSOC) for ongoing monitoring and support.\n\nWhat you’ll do\n\nAs a Corporate Security Infrastructure Project Manager, you will lead the security infrastructure workstream for new offices, expansions, relocations, and major workplace upgrades, with an initial focus on Europe, the Middle East, and Africa (EMEA) and support for global projects as needed. You will manage projects from early site assessment and design through installation, testing, commissioning, and operational handover.\n\nYou will be accountable for scope, schedule, budget, risk, quality, and stakeholder alignment across a portfolio of concurrent projects. In addition to delivering individual projects, you will strengthen the CSI program by improving standards, documentation, vendor performance, reporting, and repeatable project management processes. You will work through ambiguity, surface decisions early, and communicate clearly with technical teams, business partners, vendors, and senior leaders.\n\nResponsibilities\n\nLead end-to-end delivery of security infrastructure for office construction and expansion projects, from site assessment and requirements definition through design, procurement, installation, testing, commissioning, and closeout.\n\nLead requests for proposals (RFPs) for security installations, including defining scope and requirements, coordinating bidders, reviewing submissions, evaluating proposals with relevant stakeholders, and supporting vendor selection recommendations.\n\nOwn project scope, schedule, budget, risks, dependencies, decisions, and change control; provide clear, outcome-focused reporting to stakeholders and leadership.\n\nCoordinate security designs and technical requirements with Workplace, IT, Security Operations, Legal, architects, general contractors, landlords, and other project partners.\n\nReview design drawings, specifications, bills of materials, and implementation plans to ensure alignment with CSI standards and local requirements.\n\nManage security integrators, consultants, and contractors, including statements of work, delivery milestones, quality expectations, service levels, and performance reviews.\n\nOversee system installation, acceptance testing, commissioning, punch-list resolution, documentation, and first-day-of-business readiness.\n\nEnsure completed projects are smoothly handed over to the GSOC and support teams, with accurate system records, operating procedures, training, and ownership established.\n\nMaintain and improve global construction standards, technical specifications, project templates, runbooks, and closeout documentation.\n\nDevelop and track project health metrics, vendor KPIs, budget forecasts, and lessons learned; use insights to improve delivery quality, predictability, and cost efficiency.\n\nSupport new market and site evaluations by identifying security risks, infrastructure constraints, integration needs, and mitigation options.\n\nSupport the security repair and maintenance program, with a focus on the EMEA region, collaborating with regional teams to triage, track, and resolve security system and hardware issues.\n\nPartner with CSI engineers and program leadership to prioritize work, resolve cross-project dependencies, and scale consistent processes across the portfolio.\n\nTravel up to 25%, including international travel, to support site assessments, project milestones, commissioning, and handover.\n\nWho you are\n\nWe’re looking for someone who meets the minimum requirements to be considered for the role. If you…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:30:27+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8311071"
+    },
+    {
+      "id": "05591490db236e68",
+      "title": "Motion Designer 3D, Stripe Identity",
+      "company": "Stripe",
+      "location": "Barcelona",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Work across the Stripe brand ecosystem to develop, establish and create illustration and motion styles in close partnership with brand, product design, and marketing.",
+        "Create photo-realistic 3d compositions that tell editorial stories in static and motion and a variety of advertising surfaces from billboards to video.",
+        "Champion and influence how the Stripe brands expresses itself through image and motion and develop guidelines, systems, and processes to ensure quality and consistency at scale.",
+        "Work collaboratively with non-motion designers, elevating and informing each others’ work.",
+        "Oversee quality and consistency of 3d illustration/motion and how it is used to express our brand—from product, to advertising campaigns and events.",
+        "Oversee the work of external teams in creative strategy, execution, and production."
+      ],
+      "qualifications": [
+        "6+ years of relevant design and art direction experience for technical and product-driven companies.",
+        "Bachelor’s or Master’s degree in art, or equivalent professional experience.",
+        "Have proven track record of using and building AI tools to create exceptional work in new ways"
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\n\nAbout the team\n\nThe Stripe Brand Studio is a multi-disciplinary team that accelerates the awareness and trajectory of our brand. We craft the creative vision and strategy for different types of projects and audiences, and amplify them across various mediums, channels, objects to environments, and digital and physical experiences.\n\nThe Stripe brand identity team is responsible for defining and evolving Stripe’s visual identity, and bringing the Stripe brand to life in new and impactful ways across surfaces. Our goal is to enable the creation of a coherent, high quality brand experience across the user journey, building recognition and trust in Stripe at every turn. We collaborate with other design systems teams to translate our brand for Stripe.com and Dashboard, and partner with teams across the company on high impact user-facing projects to create work that feels authentic to Stripe at scale.\n\nWhat you’ll do\n\n3d illustrator/animators at Stripe demonstrate passion for great design and for expanding, evolving, defining, and documenting flexible illustration systems that achieve bar-raising quality and consistency for the brand at scale. The ideal candidate excels at delivering on brand 3d illustration from conception, to 3d modeling, and all the way to motion. They have a deep understanding of visual storytelling, iterate quickly, and collaborate seamlessly with marketers, product managers, leaders, other designers, and agency partners.\n\nResponsibilities\n\nWork across the Stripe brand ecosystem to develop, establish and create illustration and motion styles in close partnership with brand, product design, and marketing.\n\nCreate photo-realistic 3d compositions that tell editorial stories in static and motion and a variety of advertising surfaces from billboards to video.\n\nChampion and influence how the Stripe brands expresses itself through image and motion and develop guidelines, systems, and processes to ensure quality and consistency at scale.\n\nWork collaboratively with non-motion designers, elevating and informing each others’ work.\n\nOversee quality and consistency of 3d illustration/motion and how it is used to express our brand—from product, to advertising campaigns and events.\n\nOversee the work of external teams in creative strategy, execution, and production.\n\nCollaborate with designers, researchers, product managers, marketers, and other cross-functional partners to serve a global audience.\n\nInspire, create and sustain a culture of excellence by expanding and evolving our best practices, design process, and ideation.\n\nStay curious and experimental as an avid maker, obsessed with tinkering and tool building with AI to create beautiful things\n\nShape a strategic vision that pushes brand boundaries and builds internal awareness of design’s impact at Stripe\n\nWho you are\n\nWe’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\n6+ years of relevant design and art direction experience for technical and product-driven companies.\n\nBachelor’s or Master’s degree in art, or equivalent professional experience.\n\nHave a strong strategic acumen for building leading brands in a fast-paced, global facing environment.\n\nAre a systems-thinker and excel at extrapolating and extending shared patterns and behaviors.\n\nProven excellence in effective art direction, and building and extending 3d illustration systems.\n\nHave proven track record of using and building AI tools to create exceptional work in new ways\n\nHave the ability to express and communicate a brand through distinct graphics, patterns, motion, interaction, and video.\n\nCan effectively communicate concepts, direction and decisions with the team and with external partners.\n\nStrong track record independently delivering work as well as collaborating with and influencing the work of other…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:30:26+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8265389"
+    },
+    {
+      "id": "0b6ac32cd889a8ec",
+      "title": "Security Engineer, New Grad",
+      "company": "Stripe",
+      "location": "Dublin",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Entry / Junior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "DFIR",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "You will learn and apply the principles of secure-by-default design by working closely with product and infrastructure engineering teams.",
+        "You'll develop a foundational understanding of various security domains, such as threat detection, incident response, vulnerability management, or offensive security.",
+        "You'll learn to act as a security subject matter expert, tailoring answers to both engineers and non-engineers.",
+        "You'll contribute to the development of internal tools and automation to scale security efforts across Stripe.",
+        "Work on cross-functional projects, directly collaborating with other engineers",
+        "Give meaningful feedback on code reviews and technical designs"
+      ],
+      "qualifications": [
+        "You will participate in threat modeling discussions, learning to balance security requirements with product advancement and user experience.",
+        "Currently enrolled in a Bachelor’s or Master’s program in Computer Science or related field (graduating by Summer 2026)",
+        "Experience from either previous internships or working collaboratively on multi-person coding projects (in a university or professional setting)",
+        "Experience in code review practices, and an understanding of how to safely update production systems",
+        "Familiarity with navigating and managing work in large code bases"
+      ],
+      "summary": "Who we are: About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are:\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\nAbout the team\n\nStripe offers an interesting middle ground between joining a small startup and going to work for a multinational company. We have systems and processes optimized for early-career professionals. You will be in an environment that prizes rigor, discipline, and reliability—from our products, from our ways of working, and from our colleagues. You will learn how the best teams put together extremely reliable systems, and you will be responsible for operating these systems, with adequate backup when things get tough.\n\nThe Security organization is dedicated to building and maintaining a secure financial infrastructure platform. By joining this team, you will be on the front lines, engineering solutions that protect the sensitive data and systems underpinning a huge portion of the world's economy. You will contribute to core security functions like threat detection and rapid incident response, building and scaling the platforms that manage vulnerabilities, and proactively performing offensive security assessments to identify weaknesses before they can be exploited. This is a chance to apply software engineering principles and new technologies such as AI to solve complex, high-stakes security challenges, ultimately ensuring that Stripe's mission to increase the GDP of the internet is achieved securely.\n\nWhat you’ll do\n\nAs a Security Engineer New Grad you will have the opportunity to work across various security disciplines and own projects from start to finish. Your work will focus on securing Stripe's complex environment by applying software engineering principles to security challenges.\n\nYou will learn and apply the principles of secure-by-default design by working closely with product and infrastructure engineering teams.\n\nYou'll develop a foundational understanding of various security domains, such as threat detection, incident response, vulnerability management, or offensive security.\n\nYou'll learn to act as a security subject matter expert, tailoring answers to both engineers and non-engineers.\n\nYou'll contribute to the development of internal tools and automation to scale security efforts across Stripe.\n\nYou will participate in threat modeling discussions, learning to balance security requirements with product advancement and user experience.\n\nResponsibilities\n\nWork on cross-functional projects, directly collaborating with other engineers\n\nGive meaningful feedback on code reviews and technical designs\n\nContribute to our overall security posture by continuously improving security processes, tooling, and defenses.\n\nDevelop a deep understanding of Stripe’s security primitives, frameworks, and invariants.\n\nProvide actionable insights to help identify, prevent, detect, and respond to anomalous or potentially malicious activity.\n\nWho you are:\n\nWe’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\nCurrently enrolled in a Bachelor’s or Master’s program in Computer Science or related field (graduating by Summer 2026)\n\nSome experience and familiarity with programming, either through side projects or classwork. We work mostly in Java, Ruby, Python, JavaScript, Scala, and Go. We believe new programming languages can be learned if the fundamentals and general knowledge are present\n\nExperience from either previous internships or working collaboratively on multi-person coding projects (in a university or professional setting)\n\nAbility to learn unfamiliar systems and form an understanding of those systems, through independent research and working with a mentor and subject matter experts\n\nAptitude to think like an attacker and reason through different approaches to reducing security risk.\n\nPreferred qualifications\n\nExperience in code review practices, and an understanding of how to safely update production…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:30:25+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8257892"
+    },
+    {
+      "id": "8acb4daa61b2eb53",
+      "title": "Blockchain Security Engineer, Bridge",
+      "company": "Stripe",
+      "location": "Luxembourg",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design and implement the Bridge security roadmap from first principles to production.",
+        "Identify and tackle the most important Bridge security risks quickly and pragmatically.",
+        "Integrate with Stripe infrastructure where it makes sense, and find custom solutions where it doesn't.",
+        "Lead threat modeling and hardening efforts for the Bridge money movement systems in collaboration with crypto and infra teams.",
+        "Build key security capabilities, including monitoring, secrets management, incident response, access controls, and CI/CD hardening.",
+        "Reinforce engineering best practices around secure development and infrastructure."
+      ],
+      "qualifications": [
+        "8+ years of experience in Security engineering.",
+        "Experience building or scaling security programs at a startup or in an embedded role.",
+        "Experience in fast-paced startup environments, building security practices from the ground up.",
+        "Comfort writing and debugging backend application code, with Ruby experience preferred."
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\nAbout the team\n\nWe're creating an entirely new payments platform, built with stablecoins, to simplify global money movement. Bridge enables faster, cheaper payments and borderless access to dollars via stablecoins. Through our APIs, businesses can send and receive funds across borders faster and cheaper vs. SWIFT and other fiat-only rails. Our virtual accounts enable international consumers and businesses to easily access, store, and spend US dollars. Our payouts infrastructure enables platforms to disburse USD to anyone globally. We believe many trillions of dollars will move and settle through stablecoin payment rails. Bridge is pulling this future forward.\n\nWe have a small team of people who have previously built financial infrastructure at some of the world's leading companies (Coinbase, Stripe, Square, Brex, Upstart, DoorDash, Airbnb), and each and every one of them chose Bridge because they fundamentally believe that stablecoins will be a critical piece of financial infrastructure that allows for the improvement of global money movement.\n\nWhat you'll do\n\nWe're hiring a Security Engineer to build and scale the Bridge security foundation. This is a rare opportunity to design a security program from the ground up, while also leveraging the infrastructure, best practices, and tooling of one of the most mature security organizations in the industry.\n\nResponsibilities\n\nDesign and implement the Bridge security roadmap from first principles to production.\n\nIdentify and tackle the most important Bridge security risks quickly and pragmatically.\n\nIntegrate with Stripe infrastructure where it makes sense, and find custom solutions where it doesn't.\n\nLead threat modeling and hardening efforts for the Bridge money movement systems in collaboration with crypto and infra teams.\n\nBuild key security capabilities, including monitoring, secrets management, incident response, access controls, and CI/CD hardening.\n\nReinforce engineering best practices around secure development and infrastructure.\n\nEnsure Bridge meets compliance and audit expectations as we scale to more regulated markets.\n\nCollaborate cross-functionally with engineering, product, and the Stripe security organization to move fast without compromising safety.\n\nWho you are\n\nMinimum requirements\n\n8+ years of experience in Security engineering.\n\nExperience building or scaling security programs at a startup or in an embedded role.\n\nPreferred qualifications\n\nExperience in fast-paced startup environments, building security practices from the ground up.\n\nStartup mindset—scrappy, pragmatic, and quick to solve the most critical problems.\n\nComfort writing and debugging backend application code, with Ruby experience preferred.\n\nComfort with ambiguity and ability to ruthlessly prioritize.\n\nAbility to balance security rigor with speed, especially in fast-moving environments.\n\nClear communication across technical and non-technical stakeholders.\n\nInterest in the potential of crypto and stablecoins to power global financial infrastructure.\n\n&nbsp;",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:30:23+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8336819"
+    },
+    {
+      "id": "0506de80c2e9581a",
+      "title": "Security Engineer, Bridge",
+      "company": "Stripe",
+      "location": "Luxembourg",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design and implement the Bridge security roadmap from first principles to production.",
+        "Identify and tackle the most important Bridge security risks quickly and pragmatically.",
+        "Integrate with Stripe infrastructure where it makes sense, and find custom solutions where it doesn't.",
+        "Lead threat modeling and hardening efforts for the Bridge money movement systems in collaboration with crypto and infra teams.",
+        "Build key security capabilities, including monitoring, secrets management, incident response, access controls, and CI/CD hardening.",
+        "Reinforce engineering best practices around secure development and infrastructure."
+      ],
+      "qualifications": [
+        "8+ years of experience in Security engineering.",
+        "Experience building or scaling security programs at a startup or in an embedded role.",
+        "Experience in fast-paced startup environments, building security practices from the ground up.",
+        "Comfort writing and debugging backend application code, with Ruby experience preferred."
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\nAbout the team\n\nWe're creating an entirely new payments platform, built with stablecoins, to simplify global money movement. Bridge enables faster, cheaper payments and borderless access to dollars via stablecoins. Through our APIs, businesses can send and receive funds across borders faster and cheaper vs. SWIFT and other fiat-only rails. Our virtual accounts enable international consumers and businesses to easily access, store, and spend US dollars. Our payouts infrastructure enables platforms to disburse USD to anyone globally. We believe many trillions of dollars will move and settle through stablecoin payment rails. Bridge is pulling this future forward.\n\nWe have a small team of people who have previously built financial infrastructure at some of the world's leading companies (Coinbase, Stripe, Square, Brex, Upstart, DoorDash, Airbnb), and each and every one of them chose Bridge because they fundamentally believe that stablecoins will be a critical piece of financial infrastructure that allows for the improvement of global money movement.\n\nWhat you'll do\n\nWe're hiring a Security Engineer to build and scale the Bridge security foundation. This is a rare opportunity to design a security program from the ground up, while also leveraging the infrastructure, best practices, and tooling of one of the most mature security organizations in the industry.\n\nResponsibilities\n\nDesign and implement the Bridge security roadmap from first principles to production.\n\nIdentify and tackle the most important Bridge security risks quickly and pragmatically.\n\nIntegrate with Stripe infrastructure where it makes sense, and find custom solutions where it doesn't.\n\nLead threat modeling and hardening efforts for the Bridge money movement systems in collaboration with crypto and infra teams.\n\nBuild key security capabilities, including monitoring, secrets management, incident response, access controls, and CI/CD hardening.\n\nReinforce engineering best practices around secure development and infrastructure.\n\nEnsure Bridge meets compliance and audit expectations as we scale to more regulated markets.\n\nCollaborate cross-functionally with engineering, product, and the Stripe security organization to move fast without compromising safety.\n\nWho you are\n\nMinimum requirements\n\n8+ years of experience in Security engineering.\n\nExperience building or scaling security programs at a startup or in an embedded role.\n\nPreferred qualifications\n\nExperience in fast-paced startup environments, building security practices from the ground up.\n\nStartup mindset—scrappy, pragmatic, and quick to solve the most critical problems.\n\nComfort writing and debugging backend application code, with Ruby experience preferred.\n\nComfort with ambiguity and ability to ruthlessly prioritize.\n\nAbility to balance security rigor with speed, especially in fast-moving environments.\n\nClear communication across technical and non-technical stakeholders.\n\nInterest in the potential of crypto and stablecoins to power global financial infrastructure.\n\n&nbsp;",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:30:23+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8209307"
+    },
+    {
+      "id": "804c87439687fd00",
+      "title": "Security Engineer, ACE",
+      "company": "Stripe",
+      "location": "Dublin, Ireland",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Python",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Control Co-Design: Collaborate closely with teams across Stripe to co-design resilient, secure controls across payment, onboarding, identity, and Connect surfaces.",
+        "Risk Experimentation: Run rigorous experiments and A/B tests to measure risk reduction against legitimate user conversion impact, optimizing controls to minimize friction while neutralizing threats.",
+        "Regression Testing: Build comprehensive regression testing suites and automated attack simulations with Abuse Research to ensure mitigated abuse vectors do not recur.",
+        "Stakeholder Management: Execute ACE’s incubation model by defining handoff criteria, operational documentation, and target dates to transfer successful controls to product teams.",
+        "Strong software development background with expert proficiency in Python, Go, Java, or similar production languages, alongside expert SQL skills for analyzing system telemetry.",
+        "Strong cross-functional collaboration and communication skills, with a track record of partnering across security, product, and platform teams to drive technical outcomes."
+      ],
+      "qualifications": [
+        "3+ years of experience in Security Engineering, Software Engineering, Application Security, or Anti-Abuse Engineering in a high-scale production environment.",
+        "B.S. or M.S. in Computer Science, Cybersecurity, Software Engineering, or a related technical field, or equivalent practical experience.",
+        "Hands-on engineering experience building API-level safeguards, rate-limiting frameworks, authentication/authorization checks, or input validation controls.",
+        "Demonstrated experience with automated testing frameworks, including writing unit, integration, and regression tests for critical backend software.",
+        "Proven track record of designing and executing A/B tests, evaluating control efficacy, and balancing security safeguards against user conversion friction."
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\n\nAbout the team\n\nAbuse Control Engineering (ACE) is Stripe’s rapid-response technical defense and control incubator. When urgent abuse vectors emerge, ACE bridges the gap using real attacker telemetry to prototype, test, and deploy software safeguards before vulnerabilities can be exploited at scale. We partner closely with Fraud, Risk and Product Engineering to run rigorous experiments, balancing aggressive risk mitigation against legitimate user conversion. Operating as both a strike team and an incubator, ACE builds automated regression suites in partnership with Abuse Research to permanently block threat recurrence and seamlessly transfers mature controls to long-term product owners across Stripe.\n\nWhat you’ll do\n\nAs an Abuse Control Engineer on the Abuse Control Engineering (ACE) team, you will design, prototype, and incubate technical defenses that safeguard Stripe’s financial ecosystem against complex, cross-cutting abuse vectors.\n\nWhere emerging threat patterns identify Stripe product weaknesses, ACE steps in to rapidly build and experiment with technical safeguards. Driven by empirical evidence and Stripe’s FT3 (Fraud Taxonomy 3.0) framework, you will translate threat intelligence into hard technical control requirements (e.g., API rate-limiting, step-up challenges, parameter validation, pre-debit holds).  You will carefully balance security and product velocity, running experiments to evaluate risk reduction against user conversion impact. Managing controls through a strict incubation lifecycle, you will build automated regression suites to prevent recurrence and partner with native product teams to hand off mature, long-term defenses.\n\nResponsibilities\n\nRapid Control Prototyping: Design, prototype, and deploy technical controls across API, protocol, and product boundaries to immediately close high-impact abuse vectors.  Evidence-Based Technical Requirements: Translate empirical attacker evidence and FT3 threat research Abuse Research, Fraud and Security into precise technical abuse requirements and control specifications.\n\nControl Co-Design: Collaborate closely with teams across Stripe to co-design resilient, secure controls across payment, onboarding, identity, and Connect surfaces.\n\nRisk Experimentation: Run rigorous experiments and A/B tests to measure risk reduction against legitimate user conversion impact, optimizing controls to minimize friction while neutralizing threats.\n\nRegression Testing: Build comprehensive regression testing suites and automated attack simulations with Abuse Research to ensure mitigated abuse vectors do not recur.\n\nStakeholder Management: Execute ACE’s incubation model by defining handoff criteria, operational documentation, and target dates to transfer successful controls to product teams.\n\nWho you are\n\nWe’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\n3+ years of experience in Security Engineering, Software Engineering, Application Security, or Anti-Abuse Engineering in a high-scale production environment.\n\nB.S. or M.S. in Computer Science, Cybersecurity, Software Engineering, or a related technical field, or equivalent practical experience.\n\nStrong software development background with expert proficiency in Python, Go, Java, or similar production languages, alongside expert SQL skills for analyzing system telemetry.\n\nHands-on engineering experience building API-level safeguards, rate-limiting frameworks, authentication/authorization checks, or input validation controls.\n\nDemonstrated experience with automated testing frameworks, including writing unit, integration, and regression tests for critical backend software.\n\nStrong cross-functional collaboration and communication skills, with a track record of partnering across security, product, and platform teams to drive technical…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:30:20+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8174984"
+    },
+    {
+      "id": "e6d2ff79ffcfb7d5",
+      "title": "Staff Security Engineer, Abuse Control",
+      "company": "Stripe",
+      "location": "Bucharest",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Python",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Rapid control prototyping: Design, prototype, and deploy technical controls across API, protocol, and product boundaries to address high-impact abuse vectors.",
+        "Evidence-based technical requirements: Translate empirical attacker evidence and FT3 threat research from Abuse Research, Fraud, and Security teams into precise technical abuse requirements and control specifications.",
+        "Control co-design: Collaborate with teams across Stripe to design resilient, secure controls across payments, onboarding, identity, and Connect surfaces.",
+        "Risk experimentation: Run rigorous experiments and A/B tests to measure risk reduction against the impact on legitimate user conversion, optimizing controls to minimize friction while neutralizing threats.",
+        "Regression testing: Build comprehensive regression test suites and automated attack simulations with Abuse Research to ensure mitigated abuse vectors do not recur.",
+        "Stakeholder management: Execute ACE’s incubation model by defining handoff criteria, operational documentation, timelines, and target dates for transferring successful controls to product teams."
+      ],
+      "qualifications": [
+        "10+ years of experience in security engineering, software engineering, application security, or anti-abuse engineering in a high-scale production environment.",
+        "A bachelor’s or master’s degree in computer science, cybersecurity, software engineering, or a related technical field, or equivalent practical experience.",
+        "Experience using frontier AI models for software development, learning, and analysis.",
+        "Hands-on experience building API-level safeguards, rate-limiting frameworks, authentication or authorization checks, or input-validation controls.",
+        "Experience with automated testing frameworks, including writing unit, integration, and regression tests for critical backend software."
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\n\nAbout the team\n\nAbuse Control Engineering (ACE) is Stripe’s rapid-response technical defense and control incubator. When urgent abuse vectors emerge, ACE uses real-world attacker telemetry to prototype, test, and deploy software safeguards before vulnerabilities can be exploited at scale.\n\nWe partner closely with Fraud, Risk, Abuse Research, and Product Engineering to run rigorous experiments that balance effective risk mitigation with legitimate user activity and conversion. Operating as both a strike team and an incubator, ACE builds automated regression suites to prevent threats from recurring and transfers mature controls to long-term product owners across Stripe.\n\nWhat you’ll do\n\nAs an Abuse Control Engineer on the ACE team, you will design, prototype, and incubate technical defenses that safeguard Stripe’s financial ecosystem against complex, cross-cutting abuse vectors.\n\nWhen emerging threat patterns reveal weaknesses in Stripe products, ACE rapidly builds and experiments with technical safeguards. Guided by empirical evidence and Stripe’s Fraud Taxonomy 3.0 (FT3) framework, you will translate threat intelligence into precise technical control requirements, such as API rate limits, step-up challenges, parameter validation, and pre-debit holds.\n\nYou will run experiments to evaluate risk reduction against the impact on legitimate user conversion, carefully balancing security and product velocity. You will manage controls through a structured incubation lifecycle, build automated regression suites to prevent threats from recurring, and partner with product engineering teams to transfer mature, long-term defenses.\n\nResponsibilities\n\nRapid control prototyping:  Design, prototype, and deploy technical controls across API, protocol, and product boundaries to address high-impact abuse vectors.\n\nEvidence-based technical requirements:  Translate empirical attacker evidence and FT3 threat research from Abuse Research, Fraud, and Security teams into precise technical abuse requirements and control specifications.\n\nControl co-design:  Collaborate with teams across Stripe to design resilient, secure controls across payments, onboarding, identity, and Connect surfaces.\n\nRisk experimentation:  Run rigorous experiments and A/B tests to measure risk reduction against the impact on legitimate user conversion, optimizing controls to minimize friction while neutralizing threats.\n\nRegression testing:  Build comprehensive regression test suites and automated attack simulations with Abuse Research to ensure mitigated abuse vectors do not recur.\n\nStakeholder management:  Execute ACE’s incubation model by defining handoff criteria, operational documentation, timelines, and target dates for transferring successful controls to product teams.\n\nWho you are\n\nWe’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\n10+ years of experience in security engineering, software engineering, application security, or anti-abuse engineering in a high-scale production environment.\n\nA bachelor’s or master’s degree in computer science, cybersecurity, software engineering, or a related technical field, or equivalent practical experience.\n\nA strong software development background, with proficiency in Python, Go, Java, or a similar production programming language, as well as advanced SQL skills for analyzing system telemetry.\n\nExperience using frontier AI models for software development, learning, and analysis.\n\nHands-on experience building API-level safeguards, rate-limiting frameworks, authentication or authorization checks, or input-validation controls.\n\nExperience with automated testing frameworks, including writing unit, integration, and regression tests for critical backend software.\n\nStrong cross-functional collaboration and communication skills, with a…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-15T22:30:20+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8356912"
     },
     {
       "id": "4e73b00299738473",
@@ -188,6 +900,9 @@
       "location": "San Francisco",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
@@ -229,6 +944,9 @@
         "Europe",
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
       "track": "soc",
@@ -262,6 +980,52 @@
       "url": "https://jobs.ashbyhq.com/openai/3387b210-e788-4d36-b284-be9fa26b3080"
     },
     {
+      "id": "39816a6783026ab2",
+      "title": "Customer Security Assurance Analyst",
+      "company": "Notion",
+      "location": "Dublin, Ireland",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Join customer calls. Sit in on security calls with the team. Start by listening and taking notes, then lead parts of the conversation as your confidence grows.",
+        "Support Sales. Work with account teams on security requests during deals and renewals so customers get clear, accurate answers on time.",
+        "Spot patterns . Keep track of questions customers ask again and again, and of gaps in our answers. Share them with the team so we can improve our content or raise them with Security and Product.",
+        "Help with trust content . Help keep our Trust Center and customer-facing security documents current, and help write new content when customers keep asking for something we don't have yet.",
+        "Make the work faster. Use AI tools and automation to cut repetitive work, with a human checking what goes out to customers.",
+        "Clear, concise writing. You can explain something technical in plain language."
+      ],
+      "qualifications": [
+        "Keep our knowledge base accurate. Update answers in our customer trust tool when our products, controls or policies change, and flag gaps when you spot them.",
+        "An internship, placement or early work experience in security, GRC, IT, audit or a customer-facing role at a tech company.",
+        "Familiarity with frameworks and regulations such as SOC 2, ISO 27001 or GDPR.",
+        "An entry-level security certification from CompTIA or ISC2.",
+        "Experience using Notion is a benefit."
+      ],
+      "summary": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on…",
+      "description": "Who We Are\n\nNotion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\n\nAbout the Role:\n\nBefore a company moves its work into Notion, it wants to know how we protect its data and how we protect our organization. The Customer Security Assurance team answers those questions. We work through security questionnaires, join customer calls, review contract security terms with Legal, and keep our trust content accurate and up to date.\n\nYou don't need experience in customer trust or security assurance, and we're not expecting you to have it. We'll teach you. We're looking for someone who's curious about security, wants to learn, takes feedback well, and aligns with Notion’s Operating Values. You'll be coached day to day by a senior member of the team in Dublin, and you'll see first hand how Security, Compliance, Legal and Sales work together at a fast-growing SaaS company.\n\nThis role is based in Dublin. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We're looking for someone who's excited to work alongside the team during those days.\n\nWhat You'll Achieve:\n\nAnswer customer security questions. Work through security questionnaires, one-off questions and documentation requests from prospects and customers. Draft answers using our knowledge base and trust materials, and learn when a question needs a subject-matter expert.\n\nJoin customer calls. Sit in on security calls with the team. Start by listening and taking notes, then lead parts of the conversation as your confidence grows.\n\nKeep our knowledge base accurate. Update answers in our customer trust tool when our products, controls or policies change, and flag gaps when you spot them.\n\nSupport Sales. Work with account teams on security requests during deals and renewals so customers get clear, accurate answers on time.\n\nSpot patterns . Keep track of questions customers ask again and again, and of gaps in our answers. Share them with the team so we can improve our content or raise them with Security and Product.\n\nHelp with trust content . Help keep our Trust Center and customer-facing security documents current, and help write new content when customers keep asking for something we don't have yet.\n\nMake the work faster. Use AI tools and automation to cut repetitive work, with a human checking what goes out to customers.\n\nSkills You'll Need to Bring:\n\nA basic understanding of security concepts like access control, encryption and authentication, and why companies care about protecting their data. A degree, course, certification or personal projects in security, IT or a related field all count.\n\nClear, concise writing. You can explain something technical in plain language.\n\nCare for accuracy. Customers rely on our answers, so you check your facts and confirm with the right people before you reply.\n\nYou're coachable. You ask questions, take feedback well and act on it.\n\nYou're comfortable talking to people across the business, including customers, salespeople and lawyers, and you ask for help when you need it.\n\nGood organisation. You can manage several requests with different deadlines and keep people updated.\n\nNice to Haves:\n\nAn internship, placement or early work experience in security, GRC, IT, audit or a customer-facing role at a tech company.\n\nFamiliarity with frameworks and regulations such as SOC 2, ISO 27001 or GDPR.\n\nAn entry-level security certification from CompTIA or ISC2.\n\nSome exposure to cloud platforms like AWS.\n\nExperience using Notion is a benefit.\n\nNotion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple…",
+      "salary": "",
+      "source": "Notion (Ashby)",
+      "publishedAt": "2026-12-15T21:26:51.058000+00:00",
+      "url": "https://jobs.ashbyhq.com/notion/1ae1eab7-731f-4cf9-9a7c-adb22dc737c5"
+    },
+    {
       "id": "3ffff40a3ecc3b62",
       "title": "Infrastructure Security Engineer",
       "company": "lemon.io",
@@ -269,6 +1033,9 @@
       "regions": [
         "Europe",
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -346,7 +1113,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-15T20:40:07+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "8dc6099b8d666429",
@@ -354,6 +1124,9 @@
       "company": "Netskope",
       "location": "Bengaluru, Karnataka, India",
       "regions": [
+        "India"
+      ],
+      "scopes": [
         "India"
       ],
       "workMode": "On-site",
@@ -403,6 +1176,9 @@
       "regions": [
         "India"
       ],
+      "scopes": [
+        "India"
+      ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
       "track": "ai-security",
@@ -448,6 +1224,9 @@
       "regions": [
         "India"
       ],
+      "scopes": [
+        "India"
+      ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
       "track": "edr",
@@ -487,6 +1266,9 @@
       "location": "USA - Update Location",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
@@ -531,6 +1313,9 @@
       "regions": [
         "Europe"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
       "track": "ai-security",
@@ -569,6 +1354,9 @@
       "company": "Zscaler",
       "location": "Bangalore, IND",
       "regions": [
+        "India"
+      ],
+      "scopes": [
         "India"
       ],
       "workMode": "On-site",
@@ -639,7 +1427,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-12-15T11:14:43.322000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167160895-jmp-ai-security-engineer-xc-"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167160895-jmp-ai-security-engineer-xc-",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "43fbf878ce649c47",
@@ -648,6 +1439,9 @@
       "location": "Łódź, województwo łódzkie, PL",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -682,6 +1476,9 @@
       "company": "Zscaler",
       "location": "Bangalore, IND",
       "regions": [
+        "India"
+      ],
+      "scopes": [
         "India"
       ],
       "workMode": "On-site",
@@ -726,6 +1523,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Entry / Junior",
@@ -772,6 +1572,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
       "track": "soc",
@@ -815,6 +1618,9 @@
       "location": "Australia",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Entry / Junior",
@@ -896,7 +1702,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-12-15T05:27:19+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5496107008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5496107008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d58171f663e0fa20",
@@ -932,7 +1741,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-15T00:40:11+00:00",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-legal-specialist-customer-care-anywhere-in-france-331372"
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-legal-specialist-customer-care-anywhere-in-france-331372",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "60c966c008b83603",
@@ -941,6 +1753,9 @@
       "location": "San Francisco, CA",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",

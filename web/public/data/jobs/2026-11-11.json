@@ -1,6 +1,6 @@
 {
   "date": "2026-11-11",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 5,
     "remoteCount": 0,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 0,
       "Outside / Global": 3
+    },
+    "countsByScope": {
+      "India": 2,
+      "Outside India": 3
     },
     "topRoles": [
       [
@@ -114,7 +118,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs."
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4e7f06df803418b3",
@@ -150,7 +157,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "8ce429884ca2bba5",
@@ -184,7 +194,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts."
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5a97bbf3ed05a321",
@@ -220,7 +233,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "0bd0c1159c28fc08",
@@ -256,7 +272,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "India"
+      ]
     }
   ]
 }

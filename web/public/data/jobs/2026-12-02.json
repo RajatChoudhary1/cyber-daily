@@ -1,12 +1,12 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 13,
-    "remoteCount": 1,
+    "totalJobs": 14,
+    "remoteCount": 2,
     "countsByTrack": {
       "ai-security": 2,
-      "soc": 4,
+      "soc": 5,
       "edr": 1,
       "others": 6
     },
@@ -14,7 +14,11 @@
       "India": 0,
       "Dubai / UAE": 0,
       "Europe": 2,
-      "Outside / Global": 11
+      "Outside / Global": 12
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 14
     },
     "topRoles": [
       [
@@ -40,6 +44,10 @@
       [
         "EDR / Endpoint Security Engineer",
         1
+      ],
+      [
+        "Detection & Threat Hunting Engineer",
+        1
       ]
     ],
     "topSkills": [
@@ -48,11 +56,19 @@
         4
       ],
       [
+        "DFIR",
+        4
+      ],
+      [
         "ISO 27001 / SOC 2",
         4
       ],
       [
-        "DFIR",
+        "LLM / GenAI",
+        3
+      ],
+      [
+        "Python",
         3
       ],
       [
@@ -73,14 +89,6 @@
       ],
       [
         "IAM / Zero Trust",
-        2
-      ],
-      [
-        "LLM / GenAI",
-        2
-      ],
-      [
-        "Python",
         2
       ],
       [
@@ -130,6 +138,7 @@
       "Anthropic (Greenhouse)",
       "Bosch Group (SmartRecruiters)",
       "Cloudflare Careers (Greenhouse)",
+      "Coinbase (Greenhouse)",
       "Crypto.com (Lever)",
       "Datadog (Greenhouse)",
       "Dragos (Greenhouse)",
@@ -181,7 +190,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-02T23:18:05+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298023007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298023007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1501903dc5e4b1b9",
@@ -220,7 +232,10 @@
       "salary": "",
       "source": "Datadog (Greenhouse)",
       "publishedAt": "2026-12-02T21:50:41+00:00",
-      "url": "https://careers.datadoghq.com/detail/8314006/?gh_jid=8314006"
+      "url": "https://careers.datadoghq.com/detail/8314006/?gh_jid=8314006",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "be30e0efe334c2f9",
@@ -253,7 +268,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "21c45a2b32574c8f",
@@ -293,7 +311,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-02T20:08:04+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497865008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497865008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ab47728b62b47c37",
@@ -333,7 +354,10 @@
       "salary": "$216K – $240K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-12-02T20:06:49.225000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d"
+      "url": "https://jobs.ashbyhq.com/openai/4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "dc1edd036596a18b",
@@ -379,7 +403,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-12-02T19:18:40+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5481751008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5481751008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5def8687df1eb14c",
@@ -413,7 +440,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Discovers zero-day or complex software flaws, analyzes patch diffs, and publishes advisories or detection guidance."
+      "roleGuide": "Discovers zero-day or complex software flaws, analyzes patch diffs, and publishes advisories or detection guidance.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "abb8e7e29d45b9af",
@@ -444,7 +474,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "82f0611be1623413",
@@ -479,7 +512,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4debfe270a80ae59",
@@ -513,7 +549,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ee2c1620583d4f42",
@@ -559,7 +598,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-12-02T12:44:21.147000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164787179-cybersecurity-manager-f-m-"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164787179-cybersecurity-manager-f-m-",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9993c95406a6a96e",
@@ -606,7 +648,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-12-02T12:43:10.515000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164786929-ai-cybersecurity-manager-f-m-"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164786929-ai-cybersecurity-manager-f-m-",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "91ef1bcf71c8e446",
@@ -615,6 +660,9 @@
       "location": "Seoul",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -650,6 +698,49 @@
       "source": "Crypto.com (Lever)",
       "publishedAt": "2026-12-02T01:52:10.907000+00:00",
       "url": "https://jobs.lever.co/crypto/da43da6a-87ba-453a-8b36-74962bfc37db"
+    },
+    {
+      "id": "dc28a124f60e9257",
+      "title": "Sr. Manager, Platform and Detection Engineering",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Detection & Threat Hunting Engineer",
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "skills": [
+        "Python",
+        "DFIR",
+        "Malware Analysis",
+        "LLM / GenAI"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build and evolve security data ingestion pipelines and a security data catalog, onboarding new telemetry sources, improving data cost and efficiency, and reducing time-to-detection-readiness.",
+        "Drive AI-enabled detection workflows that identify coverage gaps, accelerate detection development, and improve alert quality, and design purple team exercises to validate detection coverage and prioritize improvements.",
+        "Establish detection quality standards, testing frameworks, documentation requirements, and ownership models that ensure detections are reliable, actionable, and maintainable at scale.",
+        "Raise the engineering bar through technical design reviews, mentoring, and scalable detection-as-code practices that enable engineers and analysts across the security organization to develop effective detections.",
+        "Principal-level technical leadership, including setting detection strategy, influencing cross-functional partners, and delivering complex security capabilities that scale beyond a single team or system.",
+        "Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality."
+      ],
+      "qualifications": [
+        "12+ years in detection engineering, security engineering, incident response, or a related technical security discipline, with 3+ years leading and scaling a detection engineering function leveraging an AI tech stack.",
+        "Experience designing and leading purple team exercises or adversary emulation activities to validate detection coverage, identify control gaps, and prioritize improvements."
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nAs the Head of Detection and Platform Engineering on the Security Operations team, you'll set the technical vision and AI-native roadmap for Coinbase's detection engineering and security data platform capabilities. This team engineers high-fidelity detections for sophisticated adversary TTPs, builds AI-enabled workflows to scale detection development, and conducts purple team exercises to validate defensive posture. You'll lead two critical functions, detection engineering and platform engineering, scaling coverage and visibility across Coinbase's multicloud ecosystem while reducing mean time to detect.\n\nWhat you'll do:\n\nOwn the technical strategy, architecture, and multi-year AI-native roadmap for detection engineering and platform engineering, defining how Coinbase scales detection coverage and security telemetry ingestion across cloud, identity, endpoint, and infrastructure environments.\n\nLead the full detection lifecycle from threat modeling and coverage assessment through detection design, testing, deployment, tuning, and operational measurement, partnering with Cyber Defense, Insider Threat, Data Protection, and Threat Intelligence to translate adversary tradecraft into actionable detections.\n\nBuild and evolve security data ingestion pipelines and a security data catalog, onboarding new telemetry sources, improving data cost and efficiency, and reducing time-to-detection-readiness.\n\nDrive AI-enabled detection workflows that identify coverage gaps, accelerate detection development, and improve alert quality, and design purple team exercises to validate detection coverage and prioritize improvements.\n\nEstablish detection quality standards, testing frameworks, documentation requirements, and ownership models that ensure detections are reliable, actionable, and maintainable at scale.\n\nRaise the engineering bar through technical design reviews, mentoring, and scalable detection-as-code practices that enable engineers and analysts across the security organization to develop effective detections.\n\nRequired Skills and Experience:\n\n12+ years in detection engineering, security engineering, incident response, or a related technical security discipline, with 3+ years leading and scaling a detection engineering function leveraging an AI tech stack.\n\nPrincipal-level technical leadership, including setting detection strategy, influencing cross-functional partners, and delivering complex security capabilities that scale beyond a single team or system.\n\nDeep expertise across the full detection lifecycle (threat modeling, coverage assessment, detection design, testing, tuning, deployment, measurement) with hands-on proficiency in detection query languages, SQL, Python, CI/CD, and detection-as-code practices.\n\nProven ability to analyze adversary tradecraft (attacker tooling, malware, TTPs, evasion methods) and translate findings into high-fidelity, resilient detection logic that produces actionable signals for investigation and response.\n\nExperience designing and leading purple team exercises or adversary emulation activities to validate detection coverage, identify control gaps, and prioritize improvements.\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nPay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).\n\nAnnual base salary range (excluding equity and bonus):\n\n$253,895 — $298,700 USD\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All…",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-02T01:33:37+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-10",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 7,
     "remoteCount": 4,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 1,
       "Europe": 1,
       "Outside / Global": 5
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 7
     },
     "topRoles": [
       [
@@ -148,7 +152,10 @@
       "salary": "$347K – $510K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-11-10T20:21:15.998000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/6cc80c7c-c4ec-41e8-bbdd-a66be512106b"
+      "url": "https://jobs.ashbyhq.com/openai/6cc80c7c-c4ec-41e8-bbdd-a66be512106b",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9fc8076dccc7c6a2",
@@ -181,7 +188,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "bce58adaf27c4680",
@@ -222,7 +232,10 @@
       "salary": "",
       "source": "1Password (Ashby)",
       "publishedAt": "2026-11-10T18:27:04.646000+00:00",
-      "url": "https://jobs.ashbyhq.com/1password/21ed0b81-f2e7-47cf-8f8b-74d2fd2790c1"
+      "url": "https://jobs.ashbyhq.com/1password/21ed0b81-f2e7-47cf-8f8b-74d2fd2790c1",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9f15d97e232b48e9",
@@ -263,7 +276,10 @@
       "salary": "",
       "source": "Snyk (Ashby)",
       "publishedAt": "2026-11-10T15:31:23.678000+00:00",
-      "url": "https://jobs.ashbyhq.com/Snyk/846693b2-f3c5-4b8c-a15f-02909b09a408"
+      "url": "https://jobs.ashbyhq.com/Snyk/846693b2-f3c5-4b8c-a15f-02909b09a408",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "aa5d5fed6cae617a",
@@ -300,7 +316,10 @@
       "salary": "",
       "source": "1Password (Ashby)",
       "publishedAt": "2026-11-10T15:01:36.995000+00:00",
-      "url": "https://jobs.ashbyhq.com/1password/15658971-e4f4-490b-97fe-5e716ddab770"
+      "url": "https://jobs.ashbyhq.com/1password/15658971-e4f4-490b-97fe-5e716ddab770",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a5c698bc36691c3a",
@@ -341,7 +360,10 @@
       "salary": "",
       "source": "Ghobash Group (CNS UAE) (SmartRecruiters)",
       "publishedAt": "2026-11-10T06:25:08.372000+00:00",
-      "url": "https://jobs.smartrecruiters.com/GhobashGroup/744000160797944-ot-security-engineer"
+      "url": "https://jobs.smartrecruiters.com/GhobashGroup/744000160797944-ot-security-engineer",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6fe46986595cbc83",
@@ -372,7 +394,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Manages security risk programs, SOC 2 / ISO 27001 / NIST audits, vendor security reviews, and regulatory governance."
+      "roleGuide": "Manages security risk programs, SOC 2 / ISO 27001 / NIST audits, vendor security reviews, and regulatory governance.",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

@@ -1,4 +1,4 @@
-export type ThemeId = "soc" | "editorial" | "minimal";
+export type ThemeId = "dark" | "light";
 
 export type PortalView = "news" | "jobs";
 
@@ -69,12 +69,15 @@ export type JobTrack = "ai-security" | "soc" | "edr" | "others";
 
 export type JobRegion = "India" | "Dubai / UAE" | "Europe" | "Outside / Global";
 
+export type JobScope = "India" | "Outside India";
+
 export interface JobItem {
   id: string;
   title: string;
   company: string;
   location: string;
   regions: JobRegion[];
+  scopes?: JobScope[];
   workMode: string;
   seniority: string;
   track: JobTrack;
@@ -98,6 +101,7 @@ export interface JobsDayBriefing {
   remoteCount: number;
   countsByTrack: Record<JobTrack, number>;
   countsByRegion: Record<JobRegion, number>;
+  countsByScope?: Record<JobScope, number>;
   topRoles: [string, number][];
   topSkills: [string, number][];
   topCompanies: [string, number][];

@@ -1,6 +1,6 @@
 {
   "date": "2026-10-27",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 1,
     "remoteCount": 0,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 0,
       "Outside / Global": 1
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 1
     },
     "topRoles": [
       [
@@ -87,7 +91,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-10-27T14:49:40+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5391737008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5391737008",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

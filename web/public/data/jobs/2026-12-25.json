@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 6,
     "remoteCount": 5,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 0,
       "Outside / Global": 6
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 6
     },
     "topRoles": [
       [
@@ -126,6 +130,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Entry / Junior",
       "track": "soc",
@@ -175,6 +182,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
       "track": "others",
@@ -215,6 +225,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
       "track": "soc",
@@ -253,6 +266,10 @@
       "regions": [
         "India",
         "Outside / Global"
+      ],
+      "scopes": [
+        "India",
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -298,6 +315,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
       "track": "soc",
@@ -339,6 +359,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",

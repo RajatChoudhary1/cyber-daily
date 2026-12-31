@@ -1,6 +1,6 @@
 {
   "date": "2026-11-09",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 7,
     "remoteCount": 3,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 0,
       "Outside / Global": 6
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 6
     },
     "topRoles": [
       [
@@ -147,7 +151,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e6756764e2117864",
@@ -186,7 +193,10 @@
       "salary": "$158.4K – $320K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-11-09T21:15:11.647000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/9e7c3009-6a91-4927-b242-3d5aa766c722"
+      "url": "https://jobs.ashbyhq.com/openai/9e7c3009-6a91-4927-b242-3d5aa766c722",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ceeee64e675de6ae",
@@ -220,7 +230,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses."
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4add528111de5ce4",
@@ -267,7 +280,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-11-09T18:15:39+00:00",
-      "url": "https://himalayas.app/companies/upwind-security/jobs/security-engineer?utm_source=api"
+      "url": "https://himalayas.app/companies/upwind-security/jobs/security-engineer?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9c87f467f1dbffc3",
@@ -301,7 +317,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a53a06235cab3d98",
@@ -335,7 +354,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9d305e402888ed1e",
@@ -369,7 +391,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "India"
+      ]
     }
   ]
 }

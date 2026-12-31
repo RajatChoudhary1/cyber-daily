@@ -1,6 +1,6 @@
 {
   "date": "2026-11-06",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 6,
     "remoteCount": 2,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 2,
       "Outside / Global": 3
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 5
     },
     "topRoles": [
       [
@@ -163,7 +167,10 @@
       "salary": "",
       "source": "Recorded Future (Greenhouse)",
       "publishedAt": "2026-11-06T19:46:16+00:00",
-      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8917968002"
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8917968002",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e8000e7887c5920b",
@@ -201,7 +208,10 @@
       "salary": "",
       "source": "Recorded Future (Greenhouse)",
       "publishedAt": "2026-11-06T19:31:11+00:00",
-      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8917956002"
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8917956002",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "de5c996645d17551",
@@ -241,7 +251,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-11-06T15:47:43+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5455171008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5455171008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d9d8bdb3a74ae09a",
@@ -275,7 +288,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0da81d8db2fd37ed",
@@ -309,7 +325,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "4543277cbd67293b",
@@ -351,7 +370,10 @@
       "salary": "",
       "source": "Tailscale (Greenhouse)",
       "publishedAt": "2026-11-06T04:50:12+00:00",
-      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4751755005"
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4751755005",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

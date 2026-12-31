@@ -1,6 +1,6 @@
 {
   "date": "2026-11-16",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 7,
     "remoteCount": 1,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 2,
       "Outside / Global": 3
+    },
+    "countsByScope": {
+      "India": 2,
+      "Outside India": 5
     },
     "topRoles": [
       [
@@ -130,7 +134,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Discovers zero-day or complex software flaws, analyzes patch diffs, and publishes advisories or detection guidance."
+      "roleGuide": "Discovers zero-day or complex software flaws, analyzes patch diffs, and publishes advisories or detection guidance.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f08cc7d7ee8ba143",
@@ -175,7 +182,10 @@
       "salary": "",
       "source": "Black Duck (Greenhouse)",
       "publishedAt": "2026-11-16T20:41:31+00:00",
-      "url": "https://job-boards.greenhouse.io/blackduck/jobs/5287108008"
+      "url": "https://job-boards.greenhouse.io/blackduck/jobs/5287108008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c390231f0f2df58f",
@@ -209,7 +219,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "77f477196a42c757",
@@ -242,7 +255,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts."
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7531ad7ef0eb5fbf",
@@ -276,7 +292,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Defines enterprise-wide security blueprints, defensive reference architectures, and cross-platform cryptographic or network controls."
+      "roleGuide": "Defines enterprise-wide security blueprints, defensive reference architectures, and cross-platform cryptographic or network controls.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "a528bb060c6058ae",
@@ -310,7 +329,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts."
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b3175ac01baecac7",
@@ -346,7 +368,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "India"
+      ]
     }
   ]
 }

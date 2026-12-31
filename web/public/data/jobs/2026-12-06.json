@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 23,
     "remoteCount": 15,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 8,
       "Outside / Global": 18
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 22
     },
     "topRoles": [
       [
@@ -182,7 +186,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-12-06T22:24:32+00:00",
-      "url": "https://himalayas.app/companies/onezero-solutions/jobs/cybersecurity-plan-reviewer?utm_source=api"
+      "url": "https://himalayas.app/companies/onezero-solutions/jobs/cybersecurity-plan-reviewer?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a946145bd07400ea",
@@ -224,7 +231,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-06T21:31:25+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/devops-engineer-iam-ping-am-ds-idm-rotterdam-28111"
+      "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/devops-engineer-iam-ping-am-ds-idm-rotterdam-28111",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "bebe510ac65fd508",
@@ -269,7 +279,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-06T18:33:44+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-network-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-network-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1b0982da1a569fe3",
@@ -309,7 +322,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-06T18:31:43+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-data-scientist-trust-and-safety?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-data-scientist-trust-and-safety?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "11aee2539fc02160",
@@ -359,7 +375,10 @@
       "salary": "",
       "source": "Netskope (Greenhouse)",
       "publishedAt": "2026-12-06T16:57:15+00:00",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=7982600"
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=7982600",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "eb6c2c35d54ddcf9",
@@ -403,7 +422,10 @@
       "salary": "USD 110,000–170,000",
       "source": "RemoteOK",
       "publishedAt": "2026-12-06T16:00:27+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681"
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ea91dd219403213c",
@@ -442,7 +464,10 @@
       "salary": "USD 80–170",
       "source": "Himalayas",
       "publishedAt": "2026-12-06T13:00:14+00:00",
-      "url": "https://himalayas.app/companies/micro1/jobs/intelligence-surveillance-expert-uk?utm_source=api"
+      "url": "https://himalayas.app/companies/micro1/jobs/intelligence-surveillance-expert-uk?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f4cdb9f97cf8109f",
@@ -491,7 +516,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-06T11:20:04+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/vetsez-senior-devsecops-integration-engineer-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/vetsez-senior-devsecops-integration-engineer-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e71af02d32487c5f",
@@ -500,6 +528,9 @@
       "location": "Tel Aviv",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -580,7 +611,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-06T10:40:06+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/zact-inc-it-systems-security-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/zact-inc-it-systems-security-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5c10e1150b1f1fa1",
@@ -633,7 +667,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-06T09:55:17+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/security-engineer-mid-level-london-176774"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/security-engineer-mid-level-london-176774",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "33ceff0a5236cc5b",
@@ -679,7 +716,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-06T08:33:54+00:00",
-      "url": "https://jobicy.com/jobs/167716-senior-security-engineer-7"
+      "url": "https://jobicy.com/jobs/167716-senior-security-engineer-7",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "63854a5de48c8091",
@@ -721,7 +761,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-06T08:20:05+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/sibylline-ltd-embedded-threat-intelligence-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/sibylline-ltd-embedded-threat-intelligence-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "aeebad793b57efda",
@@ -758,7 +801,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-06T06:32:06+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/bsi-software/cyber-security-engineer-analyst-all-genders-ch-baar-451842"
+      "url": "https://www.arbeitnow.ch/jobs/companies/bsi-software/cyber-security-engineer-analyst-all-genders-ch-baar-451842",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "63911541cedfe93d",
@@ -807,7 +853,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-06T06:04:53+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7cdfbe482500f0e4",
@@ -854,7 +903,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-06T06:01:31+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-detection-response-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-detection-response-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a2bb316eb7fce705",
@@ -903,7 +955,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-06T05:34:22+00:00",
-      "url": "https://jobicy.com/jobs/167684-security-analyst-governance-risk-and-compliance"
+      "url": "https://jobicy.com/jobs/167684-security-analyst-governance-risk-and-compliance",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "51696679dbbf53e8",
@@ -953,7 +1008,10 @@
       "salary": "",
       "source": "Tines (Greenhouse)",
       "publishedAt": "2026-12-06T04:51:30+00:00",
-      "url": "https://job-boards.greenhouse.io/tines/jobs/6226345004"
+      "url": "https://job-boards.greenhouse.io/tines/jobs/6226345004",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a1be89e54ab97cbf",
@@ -989,7 +1047,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-06T04:31:12+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/digital-experiences-group-gmbh/lead-manager-governance-risk-compliance-interner-isb-dsb-saarbrucken-113624"
+      "url": "https://www.arbeitnow.com/jobs/companies/digital-experiences-group-gmbh/lead-manager-governance-risk-compliance-interner-isb-dsb-saarbrucken-113624",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f044aa774b2299d0",
@@ -1024,7 +1085,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-06T04:31:10+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/forteil-gmbh-bonify/governance-ict-risk-manager-berlin-213266"
+      "url": "https://www.arbeitnow.com/jobs/companies/forteil-gmbh-bonify/governance-ict-risk-manager-berlin-213266",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "3d27a8339d3c4329",
@@ -1062,7 +1126,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-06T04:31:03+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/allunity-gmbh/risk-manager-in-frankfurt-am-main-258730"
+      "url": "https://www.arbeitnow.com/jobs/companies/allunity-gmbh/risk-manager-in-frankfurt-am-main-258730",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f8a2786ee9613bea",
@@ -1101,7 +1168,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-06T04:22:01+00:00",
-      "url": "https://jobicy.com/jobs/167655-security-compliance-lead"
+      "url": "https://jobicy.com/jobs/167655-security-compliance-lead",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b6e2fe3dcff6126c",
@@ -1144,7 +1214,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-06T04:21:05+00:00",
-      "url": "https://jobicy.com/jobs/167645-senior-security-analyst-security-risk-management"
+      "url": "https://jobicy.com/jobs/167645-senior-security-analyst-security-risk-management",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 40,
     "remoteCount": 13,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 10,
       "Outside / Global": 31
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 40
     },
     "topRoles": [
       [
@@ -192,7 +196,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-05T18:55:32+00:00",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/mobile-device-management-unified-endpoint-management-ops-engineer-lille-btwin-village-nord-paris-paris-79738"
+      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/mobile-device-management-unified-endpoint-management-ops-engineer-lille-btwin-village-nord-paris-paris-79738",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "eedab0b70db11209",
@@ -228,7 +235,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-05T18:55:32+00:00",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/ingenieure-iam-iga-sailpoint-iiq-paris-lille-paris-paris-94184"
+      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/ingenieure-iam-iga-sailpoint-iiq-paris-lille-paris-paris-94184",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9c5935889a3cfaf0",
@@ -272,7 +282,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-05T18:55:29+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-cloud-automation-engineer-aws-azure-sydney-australia-444543"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-cloud-automation-engineer-aws-azure-sydney-australia-444543",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "54a06970acd0144e",
@@ -313,7 +326,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-05T18:55:29+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-business-systems-integration-engineer-sydney-australia-49452"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-business-systems-integration-engineer-sydney-australia-49452",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "98dee683382c5aad",
@@ -355,7 +371,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-05T18:31:54+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-compliance-program-manager-grc?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-compliance-program-manager-grc?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6f35761382994d5e",
@@ -393,7 +412,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-05T15:31:18+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-469827"
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-469827",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "00c1d2f025ff7701",
@@ -434,7 +456,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-05T15:31:18+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-263342"
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-263342",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c2ff17475361ec22",
@@ -471,7 +496,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-05T15:31:18+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150"
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7422421b3c7f3b81",
@@ -507,7 +535,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-05T15:31:18+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468"
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "327476f182392004",
@@ -551,7 +582,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-05T12:55:19+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/elastic/senior-solutions-architect-security-specialist-111482"
+      "url": "https://www.arbeitnow.com/jobs/companies/elastic/senior-solutions-architect-security-specialist-111482",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6b36ad5ce7ae1713",
@@ -589,7 +623,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-05T11:40:05+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/trm-labs-capture-manger-us-national-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-capture-manger-us-national-security?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4353077c10664ee3",
@@ -638,7 +675,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-05T07:48:13+00:00",
-      "url": "https://jobicy.com/jobs/167489-head-of-privacy-security"
+      "url": "https://jobicy.com/jobs/167489-head-of-privacy-security",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "273a6b0f4f2a9ebd",
@@ -676,7 +716,10 @@
       "salary": "USD 99,116–168,000",
       "source": "RemoteOK",
       "publishedAt": "2026-12-05T06:40:03+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602"
+      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "3655d1706b1a26d4",
@@ -710,7 +753,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-05T06:31:40+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/system-engineer-cloud-network-security-steinhausen-223500"
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/system-engineer-cloud-network-security-steinhausen-223500",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "969da1321e7c6793",
@@ -739,7 +785,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-05T06:31:03+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/lead-it-auditor-privatbank-zurich-311987"
+      "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/lead-it-auditor-privatbank-zurich-311987",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c7c53afb64c5a83a",
@@ -788,7 +837,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-05T06:04:29+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-principal-engineer-cloud-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/twilio-principal-engineer-cloud-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "04ce8cc41350994d",
@@ -831,7 +883,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-05T06:04:02+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "3e6d3b0aa79210f7",
@@ -874,7 +929,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:57+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8355159&gh_jid=8355159"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8355159&gh_jid=8355159",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9d4d4bab51f97b99",
@@ -911,7 +969,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:51+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8316745&gh_jid=8316745"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8316745&gh_jid=8316745",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0c467130f82a339d",
@@ -951,7 +1012,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:46+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8301329&gh_jid=8301329"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8301329&gh_jid=8301329",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "003a5706eab8e6f3",
@@ -996,7 +1060,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:34+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8214106&gh_jid=8214106"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8214106&gh_jid=8214106",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b8f19cfc946f32f9",
@@ -1037,7 +1104,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:30+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8173332&gh_jid=8173332"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8173332&gh_jid=8173332",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "208f1be47ff8254b",
@@ -1079,7 +1149,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:28+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8161821&gh_jid=8161821"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8161821&gh_jid=8161821",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9bbbe86932835051",
@@ -1125,7 +1198,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:28+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8161836&gh_jid=8161836"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8161836&gh_jid=8161836",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e4a1b03ff80e063c",
@@ -1168,7 +1244,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:27+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8156268&gh_jid=8156268"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8156268&gh_jid=8156268",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "00d1c9154664b376",
@@ -1212,7 +1291,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:27+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8156239&gh_jid=8156239"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8156239&gh_jid=8156239",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5cc7d3f2235c0c3b",
@@ -1259,7 +1341,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:26+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8153274&gh_jid=8153274"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8153274&gh_jid=8153274",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4415085e4b538bb7",
@@ -1304,7 +1389,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:20+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8108689&gh_jid=8108689"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8108689&gh_jid=8108689",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ae66ee0e364ba7d8",
@@ -1347,7 +1435,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:17+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8082617&gh_jid=8082617"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8082617&gh_jid=8082617",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ba8a6203353d4de3",
@@ -1395,7 +1486,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:16+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8079640&gh_jid=8079640"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8079640&gh_jid=8079640",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "27488c0cc6067923",
@@ -1439,7 +1533,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-05T05:07:05+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8011801&gh_jid=8011801"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8011801&gh_jid=8011801",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9c77a40096e3c54e",
@@ -1480,7 +1577,10 @@
       "salary": "",
       "source": "RemoteOK",
       "publishedAt": "2026-12-05T04:40:03+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596"
+      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-all-source-trm-labs-1138596",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e9f98da016bedda8",
@@ -1521,7 +1621,10 @@
       "salary": "",
       "source": "RemoteOK",
       "publishedAt": "2026-12-05T04:20:05+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595"
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0e0cd3f2ec95c2d8",
@@ -1563,7 +1666,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-05T03:08:41+00:00",
-      "url": "https://jobicy.com/jobs/158946-product-manager-security-2"
+      "url": "https://jobicy.com/jobs/158946-product-manager-security-2",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "04edc0074b2d534b",
@@ -1603,7 +1709,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-05T01:12:56+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9ef05fab2e8cbe88",
@@ -1645,7 +1754,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-05T01:03:24+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4d953b08c2ca1ae8",
@@ -1685,7 +1797,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-05T01:01:07+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503211008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503211008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4cba6f368647a63a",
@@ -1729,7 +1844,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-05T00:16:55+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8087739?gh_jid=8087739"
+      "url": "https://www.okta.com/company/careers/opportunity/8087739?gh_jid=8087739",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "af9a1a470f3c9a17",
@@ -1767,7 +1885,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-05T00:06:20+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e3c01d38a722a6d6",
@@ -1798,7 +1919,10 @@
       "salary": "",
       "source": "RemoteOK",
       "publishedAt": "2026-12-05T00:00:07+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582"
+      "url": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

@@ -1,24 +1,36 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 6,
-    "remoteCount": 3,
+    "totalJobs": 13,
+    "remoteCount": 5,
     "countsByTrack": {
-      "ai-security": 2,
-      "soc": 0,
+      "ai-security": 3,
+      "soc": 4,
       "edr": 1,
-      "others": 3
+      "others": 5
     },
     "countsByRegion": {
-      "India": 2,
-      "Dubai / UAE": 0,
-      "Europe": 2,
-      "Outside / Global": 3
+      "India": 5,
+      "Dubai / UAE": 1,
+      "Europe": 4,
+      "Outside / Global": 6
+    },
+    "countsByScope": {
+      "India": 5,
+      "Outside India": 8
     },
     "topRoles": [
       [
         "AI Security Engineer",
+        3
+      ],
+      [
+        "SOC Analyst",
+        3
+      ],
+      [
+        "Cloud / DevSecOps Security Engineer",
         2
       ],
       [
@@ -30,6 +42,10 @@
         1
       ],
       [
+        "Incident Response / DFIR Specialist",
+        1
+      ],
+      [
         "Threat Intelligence Analyst",
         1
       ]
@@ -37,60 +53,72 @@
     "topSkills": [
       [
         "Rust/C++",
-        5
+        11
       ],
       [
         "IAM / Zero Trust",
-        3
+        6
       ],
       [
         "Python",
-        2
-      ],
-      [
-        "LLM / GenAI",
-        2
-      ],
-      [
-        "AI Red Teaming",
-        2
+        5
       ],
       [
         "AWS",
-        2
+        5
+      ],
+      [
+        "GCP",
+        5
+      ],
+      [
+        "Terraform",
+        4
+      ],
+      [
+        "LLM / GenAI",
+        4
       ],
       [
         "AppSec",
-        2
+        4
       ],
       [
         "Go",
-        1
-      ],
-      [
-        "SIEM",
-        1
-      ],
-      [
-        "Kubernetes",
-        1
+        3
       ],
       [
         "ISO 27001 / SOC 2",
-        1
+        3
       ],
       [
         "Azure",
-        1
+        3
+      ],
+      [
+        "SIEM",
+        2
       ]
     ],
     "topCompanies": [
+      [
+        "GitLab",
+        4
+      ],
       [
         "Okta",
         2
       ],
       [
+        "Databricks",
+        2
+      ],
+      [
         "Elastic",
+        1
+      ],
+      [
+        "Stripe",
         1
       ],
       [
@@ -108,9 +136,12 @@
     ],
     "sources": [
       "Cohere (Ashby)",
+      "Databricks (Greenhouse)",
       "Elastic (Greenhouse)",
+      "GitLab (Greenhouse)",
       "Okta (Greenhouse)",
       "OpenAI (Ashby)",
+      "Stripe (Greenhouse)",
       "Vanta (Ashby)"
     ]
   },
@@ -122,6 +153,9 @@
       "location": "Poland",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
@@ -157,12 +191,247 @@
       "url": "https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438"
     },
     {
+      "id": "a203afed865f95b1",
+      "title": "Software Engineer, Secrets Infrastructure",
+      "company": "Stripe",
+      "location": "na",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design and implement significant features in our certificate authority and secrets management systems",
+        "Work across Go, Java, Ruby, and Python to implement authentication and secrets infrastructure used by every service at Stripe",
+        "Work with with other engineering teams to understand their needs and design secrets and identity integrations",
+        "Develop certificate provisioning and secret management integrations for various compute platforms (Kubernetes, EC2, developer workstations)",
+        "Work on reliability improvements to maintain 99.99%+ availability for critical infrastructure; we take pride in making failure modes impossible instead of reacting to them",
+        "Participate in on-call rotation for critical infrastructure, working alongside senior engineers to debug and resolve production issues"
+      ],
+      "qualifications": [
+        "2+ years of professional software development experience. Strong programming skills in Go, with significant experience in other similar system programming languages (C++, Rust, C#, etc) as a potential alternative.",
+        "Infrastructure and security experience (can overlap with other experience)",
+        "Experience in cryptography, PKI, secret management, or other security topics",
+        "Familiarity with infrastructure tools like Kubernetes, Terraform, and cloud platforms",
+        "Prior experience building PKI or secret management infrastructure (as an SWE - not just provisioning a 3rd party tool or service)"
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\n\nAbout the team\n\nThe Secrets Infrastructure team provides the cryptographic identity and secrets management foundation for Stripe. We build and operate the internal certificate authority that authenticates every person and service at Stripe, and the secrets platform that manages everything from financial partner credentials to infrastructure access keys.&nbsp;\n\nWe build foundational security infrastructure at scale: our certificate authority issues mTLS client certificate identities for thousands of services and engineers, and our secrets platform and libraries protect access to critical financial systems and external partners across all of Stripe’s codebases, services, and platforms. The technical challenges include building systems with 99.99%+ availability, implementing TLS workload identity and attestation logic for new platforms, and designing secret management tools that are both secure and user-friendly. Our infrastructure must be both reliable and developer-friendly—we maintain libraries in Go, Java, Ruby, and Python. As a small team responsible for critical systems, engineers take on meaningful ownership. Through collaboration with teams across Stripe, you'll build and set direction for the authentication and secrets management underpin identity in distributed systems at scale.&nbsp;\n\nSecrets Infrastructure is a fully remote team, with a small presence in the Seattle and New York City offices. We pride ourselves on a friendly, technically rigorous, and supportive team culture.\n\nWhat you'll do\n\nYou'll be responsible for TLS identity and secrets infrastructure that every Stripe service depends on. You'll build infrastructure, developer tools, and guide partner teams on architecture decisions; we regularly need to help other teams reason about cryptographic primitives and PKI, transitive trust, potential failure modes and threat models.&nbsp;\n\nSince our infrastructure and libraries are used across the entire Stripe codebase, you'll work in Go, Java, Ruby, and Python. The services we own are written in Go, so most of your hands-on work will be in Go. The typical balance of hands-on work is about 60% coding, 20% infrastructure work, and 20% security design/guidance with partner teams.\n\nResponsibilities\n\nDesign and implement significant features in our certificate authority and secrets management systems\n\nWork across Go, Java, Ruby, and Python to implement authentication and secrets infrastructure used by every service at Stripe\n\nWork with with other engineering teams to understand their needs and design secrets and identity integrations\n\nDevelop certificate provisioning and secret management integrations for various compute platforms (Kubernetes, EC2, developer workstations)\n\nWork on reliability improvements to maintain 99.99%+ availability for critical infrastructure; we take pride in making failure modes impossible instead of reacting to them\n\nParticipate in on-call rotation for critical infrastructure, working alongside senior engineers to debug and resolve production issues\n\nWho you are\n\nWe’re looking for a senior candidate who has enough prior experience in security, backend API development, and infrastructure to quickly take responsibility for significant projects. We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.&nbsp;\n\nMinimum requirements\n\n2+ years of professional software development experience. Strong programming skills in Go, with significant experience in other similar system programming languages (C++, Rust, C#, etc) as a potential alternative.\n\nInfrastructure and security experience (can overlap with other experience)\n\nExperience in cryptography, PKI, secret management, or other security topics\n\nFamiliarity with infrastructure tools like Kubernetes, Terraform, and cloud platforms\n\nInterest in security, infrastructure, and…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-21T17:41:52+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=7396679"
+    },
+    {
+      "id": "43eb2adcf9516161",
+      "title": "Staff Security Engineer, IAM",
+      "company": "GitLab",
+      "location": "Remote, Canada; Remote, United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "AWS",
+        "GCP",
+        "Terraform",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design comprehensive identity and AI access solutions that scale with our business growth, from AI agent governance frameworks to privileged access workflows that eliminate standing access through just-in-time provisioning",
+        "Replace low-code automation with engineered services, migrating our existingiPaaS automation to Python services on GCP Cloud Run with source control, tests, CI and observability",
+        "Codify our identity platforms in Terraform/OpenTofu/Pulumi , leading the migration of Okta, Lumos, and our NHI platform from click-ops to peer-reviewed infrastructure-as-code, with a focus on global critical policies",
+        "Lead identity and access engineering for our enterprise AI platforms including administration, SSO and SCIM integration, audit logging, data controls, and policy enforcement for Claude (web, Claude Code, Cowork) and adjacent tools",
+        "Drive cross-functional initiatives with Security, IT, Engineering, Enterprise AI, and the Office of the CIO to extract requirements from ambiguous business needs and translate them into actionable technical specifications",
+        "Proficiency writing and shipping Python as a software engineer designed as modular, tested, code-reviewed, deployed as services (GCP Cloud Run or equivalent serverless runtime) and instrumented for failure"
+      ],
+      "qualifications": [
+        "Mentor senior and intermediate engineers on technical implementation and strategic thinking, helping them develop expertise in modern identity and AI security practices",
+        "8+ years of IAM experience designing and implementing enterprise-scale solutions, with demonstrated time at a Staff or senior IC level",
+        "Expert-level Okta expertise including Identity Engine, advanced authentication policies, lifecycle workflows, and API automation",
+        "Strong infrastructure-as-code practice with Terraform/OpenTofu/Pulumi , including provider experience for SaaS identity platforms and a track record of migrating click-ops to code",
+        "Experience with IGA platforms like Lumos, ConductorOne, or similar, with a preference for managing them declaratively"
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nThe Corporate Security Identity Team is on a mission to transform how our workforce ecosystem securely accesses the tools they need to do their best work, advancing from foundational controls to sophisticated, automated governance across our identity platforms and our emerging AI tooling.\n\nAs a Staff Security Engineer, you'll be a senior technical leader and strategic anchor on the team. You're passionate about designing elegant solutions to complex identity challenges, whether that's architecting enterprise-scale conditional access policies, codifying our configuration of our identity platforms, or building governance frameworks for AI agents and non-human identities. You'll be responsible for critical systems, write technical proposals that influence our roadmap, raise the bar through design and code review, and lead cross-functional initiatives that span Security, IT, Engineering, Compliance and People teams.\n\nWe're deliberately moving off click-ops and low-code platforms. Configuration is becoming peer-reviewed code; automation is becoming tested code running on GCP Cloud Run. Join us to lean in!\n\nWhat you’ll do\n\nDesign comprehensive identity and AI access solutions that scale with our business growth, from AI agent governance frameworks to privileged access workflows that eliminate standing access through just-in-time provisioning\n\nReplace low-code automation with engineered services, migrating our existingiPaaS automation to Python services on GCP Cloud Run with source control, tests, CI and observability\n\nCodify our identity platforms in Terraform/OpenTofu/Pulumi , leading the migration of Okta, Lumos, and our NHI platform from click-ops to peer-reviewed infrastructure-as-code, with a focus on global critical policies\n\nHelp re-architect identity and access across our GCP and AWS organizations, partnering on resource hierarchy design, secure-by-default guardrails (org policies, SCPs, permission boundaries), workload identity federation, and a credible path to least privilege for both human and workload access\n\nLead identity and access engineering for our enterprise AI platforms including administration, SSO and SCIM integration, audit logging, data controls, and policy enforcement for Claude (web, Claude Code, Cowork) and adjacent tools\n\nPioneer non-human identity governance by designing monitoring and management solutions for service accounts, API keys, certificates, AI agents, and MCP integrations, and leading deployment, integration, and operationalization of our NHI platform across the SaaS estate\n\nDrive cross-functional initiatives with Security, IT, Engineering, Enterprise AI, and the Office of the CIO to extract requirements from ambiguous business needs and translate them into actionable technical specifications\n\nMentor senior and intermediate engineers on technical implementation and strategic thinking, helping them develop expertise in modern identity and AI security practices\n\nWhat you’ll bring\n\n8+ years of IAM experience designing and implementing enterprise-scale solutions, with demonstrated time at a Staff or senior IC…",
+      "salary": "",
+      "source": "GitLab (Greenhouse)",
+      "publishedAt": "2026-12-21T17:32:48+00:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970034002"
+    },
+    {
+      "id": "a69ffc741d250594",
+      "title": "Staff Software Engineer, Security Foundations",
+      "company": "GitLab",
+      "location": "Bangalore, India",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Go",
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead large technical deliverables from initial problem definition through delivery, often across multiple months or quarters.",
+        "Design and develop backend systems for vulnerability and dependency management, including security report ingestion, storage, indexing, querying, and integrations with key third-party systems.",
+        "Build and improve systems using Ruby on Rails and PostgreSQL, and contribute to newer services using technologies such as Go or Rust where appropriate.",
+        "Shape technical plans, break down complex work, and help other engineers deliver effectively.",
+        "Work directly with product, design, frontend, and engineering partners to make clear decisions, resolve constraints, and deliver measurable progress.",
+        "Influence the team's product and technical roadmap through hands-on investigation, clear proposals, and iterative delivery that demonstrates progress in each monthly release cycle."
+      ],
+      "qualifications": [
+        "Define patterns for modular services, provide technical leadership when vulnerability management work spans multiple GitLab areas, and share that expertise across GitLab Security.",
+        "Experience leading complex backend projects from idea through delivery while remaining hands-on with design and development.",
+        "Strong PostgreSQL experience, including evidence of query optimization, table optimization, and write-ahead log management in data-intensive systems.",
+        "Strong professional experience with Ruby on Rails or Go and comfort working in Ruby on Rails day to day. Experience with large monoliths is helpful, along with an interest in working across languages and services.",
+        "Experience shaping delivery plans, guiding technical decisions, and supporting the work of other engineers."
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs a Staff Software Engineer, you'll help lead two important areas for GitLab Security: the data layer behind our vulnerability and dependency management capabilities, and our move toward services outside the GitLab monolith. You'll design and develop systems that ingest, store, index, and query security report data, including integrations with key third-party systems. With a strong focus on PostgreSQL and scalable backend design, your work will support security features delivered by teams across GitLab.\n\nYou'll take ownership of large deliverables from early ideas through implementation, working directly with product, design, frontend, and engineering partners to shape the technical and product roadmap. You'll stay hands-on across GitLab's Ruby on Rails application and newer services, including greenfield projects, while helping the team build its expertise in modular service design.\n\nWhat you’ll do\n\nLead large technical deliverables from initial problem definition through delivery, often across multiple months or quarters.\n\nDesign and develop backend systems for vulnerability and dependency management, including security report ingestion, storage, indexing, querying, and integrations with key third-party systems.\n\nBuild and improve systems using Ruby on Rails and PostgreSQL, and contribute to newer services using technologies such as Go or Rust where appropriate.\n\nShape technical plans, break down complex work, and help other engineers deliver effectively.\n\nWork directly with product, design, frontend, and engineering partners to make clear decisions, resolve constraints, and deliver measurable progress.\n\nInfluence the team's product and technical roadmap through hands-on investigation, clear proposals, and iterative delivery that demonstrates progress in each monthly release cycle.\n\nApply a security mindset when designing systems, including considering how GitLab identifies and handles malicious or vulnerable software packages.\n\nDefine patterns for modular services, provide technical leadership when vulnerability management work spans multiple GitLab areas, and share that expertise across GitLab Security.\n\nTake part in on-call or operational support where your team’s ownership model requires it.\n\nWhat you’ll bring\n\nExperience leading complex backend projects from idea through delivery while remaining hands-on with design and development.\n\nStrong PostgreSQL experience, including evidence of query optimization, table optimization, and write-ahead log management in data-intensive systems.\n\nStrong professional experience with Ruby on Rails or  Go and comfort working in Ruby on Rails day to day. Experience with large monoliths is helpful, along with an interest in working across languages and services.\n\nExperience shaping delivery plans, guiding technical decisions, and supporting the work of other engineers.\n\nThe ability to collaborate with a range of partners and explain technical trade-offs clearly.\n\nExperience communicating with leaders, leading peers through complex delivery, identifying constraints, and moving work forward.\n\nExperience using security…",
+      "salary": "",
+      "source": "GitLab (Greenhouse)",
+      "publishedAt": "2026-12-21T17:32:48+00:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002"
+    },
+    {
+      "id": "53d5b9c16d47c813",
+      "title": "Staff Software Engineer, Security Platform: Authentication",
+      "company": "GitLab",
+      "location": "Bangalore, India",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "OAuth across Cells: Making OAuth clients, grants, and tokens work when users and organizations live in different cells",
+        "Global identities: One user identity that works across organizations and cells",
+        "Token consolidation: Reducing the number of token types and moving token issuance and validation out of the monolith",
+        "Identity for artificial intelligence (AI) agents and workloads: OAuth for Model Context Protocol (MCP) clients, workload identity federation, and service identities with narrow scopes",
+        "Own the technical direction for authentication protocols at GitLab, including OAuth 2.0, OIDC, SAML, and token exchange, across the Rails monolith and GATE services.",
+        "Write and drive design documents and architecture decision records (ADRs) for multi-quarter work, then break that work into increments that ship behind feature flags."
+      ],
+      "qualifications": [
+        "Mentor senior and intermediate engineers on the team and raise the protocol and security knowledge of the whole group.",
+        "Significant experience building and running production authentication or identity systems at scale, with technical leadership across teams that moves unclear problems to written decisions and shipped code.",
+        "Working knowledge of SAML 2.0 single sign-on and enterprise identity integration (LDAP, System for Cross-domain Identity Management (SCIM), or similar).",
+        "Strong production experience in Ruby on Rails or Go, willingness to work in both, and experience with careful refactors, feature-flagged rollouts, and backward-compatible migrations in large, long-lived codebases.",
+        "Experience with multi-tenant software as a service (SaaS) systems, including data isolation and performance under high request volume."
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs a Staff Software Engineer on GitLab's Authentication team, you'll be the technical lead for how every user, application, token, and automated agent proves who it is on GitLab.com, Self-Managed, and Dedicated.\n\nWe're an OAuth 2.0 and OpenID Connect (OIDC) provider for millions of users. We also accept identity from enterprise identity providers through Security Assertion Markup Language (SAML) and Lightweight Directory Access Protocol (LDAP). Behind that sit more than ten token types and several session methods that grew inside the Ruby on Rails monolith. You'll help us move this work onto GATE, GitLab's new authentication and authorization platform. GATE exchanges external credentials for short-lived tokens at the edge through a Secure Token Service written in Go.You'll set our technical direction, lead the hardest protocol and migration work yourself, and help senior engineers own the rest.\n\nOur projects include:\n\nOAuth across Cells: Making OAuth clients, grants, and tokens work when users and organizations live in different cells\n\nGlobal identities: One user identity that works across organizations and cells\n\nToken consolidation: Reducing the number of token types and moving token issuance and validation out of the monolith\n\nIdentity for artificial intelligence (AI) agents and workloads: OAuth for Model Context Protocol (MCP) clients, workload identity federation, and service identities with narrow scopes\n\nWhat you'll do\n\nOwn the technical direction for authentication protocols at GitLab, including OAuth 2.0, OIDC, SAML, and token exchange, across the Rails monolith and GATE services.\n\nWrite and drive design documents and architecture decision records (ADRs) for multi-quarter work, then break that work into increments that ship behind feature flags.\n\nLead migrations that must not break existing customers: token formats, client and grant state, and session behavior on GitLab.com, Self-Managed, and Dedicated.\n\nBe hands-on in the most complex parts of the code, in Ruby on Rails and Go, and review the designs and merge requests of other engineers.\n\nAgree interface contracts with the GATE Core, GATE Infra, Authorization, and Tenant Scale (Cells and Organizations) teams, and keep them current as the architecture changes.\n\nTreat authentication as a security and availability boundary: threat-model new flows, add rate limits and abuse controls, and lead the technical response to authentication incidents.\n\nMentor senior and intermediate engineers on the team and raise the protocol and security knowledge of the whole group.\n\nWork asynchronously with engineers in India, Europe, and the Americas, with most decisions made in writing.\n\nTake part in on-call or operational support where your team’s ownership model requires it.\n\nWhat you'll bring\n\nSignificant experience building and running production authentication or identity systems at scale, with technical leadership across teams that moves unclear problems to written decisions and shipped code.\n\nDeep, hands-on knowledge of OAuth 2.0 and OIDC: authorization code with Proof Key for Code Exchange (PKCE), refresh…",
+      "salary": "",
+      "source": "GitLab (Greenhouse)",
+      "publishedAt": "2026-12-21T17:32:48+00:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002"
+    },
+    {
+      "id": "f7bd827f5039d3b4",
+      "title": "Threat Research Engineer",
+      "company": "GitLab",
+      "location": "Bangalore, India",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "Malware Analysis",
+        "LLM / GenAI",
+        "GCP",
+        "Terraform",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Research new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems.",
+        "Find and responsibly disclose vulnerabilities in open source projects and developer tools.",
+        "Analyze software supply chain incidents and events.",
+        "Build AI-powered workflows and agents that automate research, analysis, and detection.",
+        "Build and maintain the cloud-based systems behind our detection and advisory work.",
+        "Improve the quality and coverage of our vulnerability and malware advisories."
+      ],
+      "qualifications": [
+        "Hands-on security experience in research, malware analysis, penetration testing, or security tooling, with an understanding of package ecosystems and software supply chain attacks.",
+        "Demonstrated experience using AI in real work, such as building with large language model (LLM) application programming interfaces (APIs) or agent frameworks like LangChain, LangGraph, or agent software development kits (SDKs).",
+        "Experience deploying and running production services on a public cloud.",
+        "You don't need deep knowledge of compilers or static application security testing (SAST) engines. A high-level understanding is enough."
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs an Threat Research Engineer at GitLab, you'll research emerging security threats and turn your findings into protection for GitLab customers. You'll investigate new attack surfaces, including AI coding agents, agent plugins, and package ecosystems, and build systems that help detect threats and improve vulnerability advisories.\n\nThis is a full-stack role: you'll take an idea from the first research question to a working proof of concept, deploy it, and analyze the results yourself. Artificial intelligence (AI) is central to how we work. You'll use AI tools daily and build agentic workflows for research, analysis, and detection.\n\nWhat you'll do\n\nResearch new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems.\n\nFind and responsibly disclose vulnerabilities in open source projects and developer tools.\n\nAnalyze software supply chain incidents and events.\n\nBuild AI-powered workflows and agents that automate research, analysis, and detection.\n\nBuild and maintain the cloud-based systems behind our detection and advisory work.\n\nImprove the quality and coverage of our vulnerability and malware advisories.\n\nWrite up your findings as blog posts and present them at conferences.\n\nTake part in on-call or operational support where your team’s ownership model requires it.\n\nWhat you'll bring\n\nHands-on security experience in research, malware analysis, penetration testing, or security tooling, with an understanding of package ecosystems and software supply chain attacks.\n\nBoth a developer mindset and an adversarial mindset: you can build systems and think about how to break them.\n\nDemonstrated experience using AI in real work, such as building with large language model (LLM) application programming interfaces (APIs) or agent frameworks like LangChain, LangGraph, or agent software development kits (SDKs).\n\nStrong programming skills in Go or Python, with good software engineering practices, including testing, code review, continuous integration and continuous delivery (CI/CD), and writing maintainable code.\n\nExperience deploying and running production services on a public cloud.\n\nThe ability to map attack vectors, explain trade-offs, and use data to move experiments forward, balancing quality, speed, and customer outcomes.\n\nClear writing for engineers and a general audience, and keeping up with security and AI industry trends.\n\nHelpful, but not required: Google Cloud Platform (GCP); Common Vulnerabilities and Exposures (CVE) entries or published findings; research on AI agents, LLM applications, or Model Context Protocol (MCP) servers; blogs, talks, or open source security tools; Terraform or OpenTofu; databases or data pipelines at scale; reverse engineering.\n\nYou don't need deep knowledge of compilers or static application security testing (SAST) engines. A high-level understanding is enough.\n\nAbout the team\n\nWe're the Threat Research group. We maintain the GitLab Advisory Database, which powers GitLab's dependency scanning, and publish our findings on the Security Labs blog.\n\nOur work includes research on the…",
+      "salary": "",
+      "source": "GitLab (Greenhouse)",
+      "publishedAt": "2026-12-21T17:32:48+00:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002"
+    },
+    {
       "id": "90aaabf68546490f",
       "title": "Product Security Engineer, North Security",
       "company": "Cohere",
       "location": "Toronto, San Francisco, Canada, United States, New York, Ottawa, Montreal",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -212,6 +481,9 @@
         "Europe",
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Senior",
       "track": "ai-security",
@@ -250,6 +522,9 @@
       "regions": [
         "India"
       ],
+      "scopes": [
+        "India"
+      ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
       "track": "others",
@@ -284,11 +559,116 @@
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505865"
     },
     {
+      "id": "239a8c8a0a331af0",
+      "title": "Senior Specialist Solutions Engineer (Security, Networking, Cloud Platform)",
+      "company": "Databricks",
+      "location": "London, United Kingdom",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Terraform",
+        "AppSec",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Guide enterprise customers through the full lifecycle of Databricks on their cloud platform, including platform administration from initial architectural design to production deployment",
+        "Architect secure, scalable enterprise deployments that satisfy complex cloud networking (virtual networks, private connectivity), identity (cloud IAM and enterprise identity providers), and security compliance standards.",
+        "Advise customers on securing AI features (model boundaries, partner-hosted models, data residency, audit and evidence) and help them through security reviews to enable them.",
+        "Run cross-account programmes to unblock adoption: track status, escalate, and report to leadership, Product and Security.",
+        "Act as a technical specialist in core areas such as cloud infrastructure, infrastructure-as-code (IaC), cloud networking, and identity management",
+        "Support technical wins in competitive scenarios by demonstrating Databricks' differentiation through custom-built solutions"
+      ],
+      "qualifications": [
+        "4+ years in solutions architecture, technical pre-sales, or a Network architecture hands-on technical role",
+        "Strong expertise across the following areas:",
+        "Proficient on the Databricks Platform (or demonstrated ability to achieve proficiency rapidly) with a developing technical specialisation in one area (e.g. real-time/streaming, ML/AI, data governance, migrations)",
+        "Bachelor's or Master's degree in Computer Science, Engineering, or a quantitative discipline (or equivalent experience)",
+        "Databricks certifications (Data Engineer, ML, Platform)"
+      ],
+      "summary": "ReqID: FEQ427R149 Location:  London Skills: Networking, Security, Platform, DevOps, Databricks, Cloud - AWS, GCP, Azure, Infrastructure - First preference would be GCP experience Recruiter: Dina Hussain As an Infrastructure & Platform Specialist Solutions Engineer, you will serve as a trusted technical advisor…",
+      "description": "ReqID: FEQ427R149\n\nLocation:  London\n\nSkills: Networking, Security, Platform, DevOps, Databricks, Cloud - AWS, GCP, Azure, Infrastructure - First preference would be GCP experience\n\nRecruiter: Dina Hussain\n\nAs an Infrastructure & Platform Specialist Solutions Engineer, you will serve as a trusted technical advisor, helping enterprise customers with the architecture, administration, and security of their Databricks deployments on their cloud of choice (AWS, Azure, or GCP). You combine solid technical expertise with a growing ability to connect architecture decisions to customer outcomes.\n\nThe Impact You Will Have\n\nGuide enterprise customers through the full lifecycle of Databricks on their cloud platform, including platform administration from initial architectural design to production deployment\n\nArchitect secure, scalable enterprise deployments that satisfy complex cloud networking (virtual networks, private connectivity), identity (cloud IAM and enterprise identity providers), and security compliance standards.\n\nAdvise customers on securing AI features (model boundaries, partner-hosted models, data residency, audit and evidence) and help them through security reviews to enable them.\n\nRun cross-account programmes to unblock adoption: track status, escalate, and report to leadership, Product and Security.\n\nAct as a technical specialist in core areas such as cloud infrastructure, infrastructure-as-code (IaC), cloud networking, and identity management\n\nSupport technical wins in competitive scenarios by demonstrating Databricks' differentiation through custom-built solutions\n\nCollaborate with cross-functional resources (DSAs, SAs, FDE, Partners) to contribute to solutions for complex customer needs\n\nOperate with growing autonomy on well-scoped engagements, with guidance from senior architects on the most complex designs\n\nInfluence product direction by providing structured feedback on customer requirements and competitive gaps\n\nWhat We Look For\n\n4+ years in solutions architecture, technical pre-sales, or a Network architecture hands-on technical role\n\nStrong expertise across the following areas:\n\nSecurity & Identity: Cloud security controls, platform/network/data security, encryption, vulnerability management, compliance, and identity protocols. This includes cloud-native IAM (AWS IAM, Microsoft Entra ID / Azure AD, Google Cloud IAM), enterprise identity services (AWS IAM Identity Center, Entra ID, Google Cloud Identity), and federation standards (SCIM, OAuth, SAML, OIDC). Experience with EMEA regulatory frameworks (GDPR, DORA, FCA/PRA, EU AI Act) and turning them into technical controls and evidence.\n\nLead technical answers to customer security, vendor-risk and AI-readiness questionnaires, working with Trust and Security.\n\nNetworking & Deployments: Enterprise cloud networking (VPC/VNet design and peering, dedicated interconnects such as AWS Direct Connect / Azure ExpressRoute / Google Cloud Interconnect, and private connectivity such as AWS PrivateLink / Azure Private Link / GCP Private Service Connect), network routing, performance optimisation, and large-scale deployment management\n\nPlatform Administration: High availability, disaster recovery, cluster orchestration, observability and audit (e.g. Amazon CloudWatch / CloudTrail, Azure Monitor, Google Cloud Operations Suite), and cloud cost management\n\nInfrastructure Automation (InfraOps): Hands-on automation using IaC tools (e.g. Terraform, plus cloud-native tooling such as AWS CloudFormation / CDK, Azure Resource Manager / Bicep, or Google Cloud Deployment Manager) to build, maintain, and scale complex cloud environments\n\nSolid grounding in distributed data systems architecture: scalable pipelines, streaming architectures, lakehouse patterns, and cloud-native data platforms\n\nProficient on the Databricks Platform (or demonstrated ability to achieve proficiency rapidly) with a developing technical specialisation in one area (e.g. real-time/streaming, ML/AI, data governance, migrations)\n\nAbility to contribute to architecture discussions with senior technical stakeholders (including CISOs and risk/compliance stakeholders): whiteboarding, design reviews, and trade-off analysis. Own complex, cross-functional security engagements end to end.\n\nTrack record unblocking adoption of new features (AI, serverless) by clearing security and compliance blockers within accounts.\n\nContribute to Field Engineering thought leadership through customer-facing content, workshops, and…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-21T09:00:58+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657553002"
+    },
+    {
+      "id": "92a234cbff384581",
+      "title": "Staff Security Engineer, Incident Response",
+      "company": "Databricks",
+      "location": "Belgium; Croatia; Finland; Ireland; Israel; Norway; Portugal; Remote - Denmark; Remote - France; Remote - Germany; Remote - Italy; Remote - Netherlands; Remote - Spain; Remote - Sweden; Remote - United Kingdom; Saudi Arabia; Serbia; Sweden; Switzerland",
+      "regions": [
+        "Dubai / UAE",
+        "Europe",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Incident Response / DFIR Specialist",
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "skills": [
+        "SIEM",
+        "SOAR",
+        "DFIR",
+        "Malware Analysis",
+        "LLM / GenAI",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "You will respond to incidents as part of a distributed 24x7 operations and on-call schedule.",
+        "You will triage and respond to security events and alerts, ensuring quick and effective containment.",
+        "You will conduct analysis and forensics across a range of data sources to determine the timeline and impact of security events.",
+        "You will provide technical leadership and influence team direction.",
+        "You will develop solutions, including leveraging AI and agentic platforms, to deliver autonomous capabilities, expedite your work and scale the impact of the team.",
+        "You will communicate technical decisions through design docs and tech talks, and mentor junior security responders via security guidance, design reviews and code reviews."
+      ],
+      "qualifications": [
+        "Bachelor's Degree AND 7+ years experience in Incident Response work OR Master's Degree AND 5+ years experience.",
+        "Cloud security expertise in at least 1 of AWS, GCP or Azure, and proficiency in the others.",
+        "Proficiency in AI/LLM and agentic capabilities. Prefer experience with building and operating agentic systems in a security setting.",
+        "Broad security subject matter expertise.",
+        "Expertise in a few core IR skills (DFIR , Reverse Engineering, Traditional Network Security, Storage and access security, Sandboxing, Compute security, etc.)."
+      ],
+      "summary": "RDQ327R180 Staff Security Engineer, Incident Response The Incident Response team's mission is to respond to security threats, incidents and investigations to protect our customers, employees and enterprise data in a fast, efficient and standardised manner. We're a tight-knit team of security incident responders and…",
+      "description": "RDQ327R180\n\nStaff Security Engineer, Incident Response\n\nThe Incident Response team's mission is to respond to security threats, incidents and investigations to protect our customers, employees and enterprise data in a fast, efficient and standardised manner. We're a tight-knit team of security incident responders and incident handlers doing \"Security for Databricks on Databricks\", using our own platform to create near-real-time log analytics, alerting and forensics.\n\nYou will be an individual contributor on the security Incident Response (IR) team at Databricks, reporting to the regional IR manager. You will be responsible for conducting security analysis and forensics, responding to high-priority alerts and contributing to automations and agentic capabilities. You will be a security multiplier and help the team scale security incident response at Databricks.\n\nThe impact you will have:\n\nYou will respond to incidents as part of a distributed 24x7 operations and on-call schedule.\n\nYou will triage and respond to security events and alerts, ensuring quick and effective containment.\n\nYou will conduct analysis and forensics across a range of data sources to determine the timeline and impact of security events.\n\nYou will provide technical leadership and influence team direction.\n\nYou will develop solutions, including leveraging AI and agentic platforms, to deliver autonomous capabilities, expedite your work and scale the impact of the team.\n\nYou will communicate technical decisions through design docs and tech talks, and mentor junior security responders via security guidance, design reviews and code reviews.\n\nWhat we look for:\n\nBachelor's Degree AND 7+ years experience in Incident Response work OR Master's Degree AND 5+ years experience.\n\nCloud security expertise in at least 1 of AWS, GCP or Azure, and proficiency in the others.\n\nProficiency in AI/LLM and agentic capabilities. Prefer experience with building and operating agentic systems in a security setting.\n\nBroad security subject matter expertise.\n\nExpertise in a few core IR skills (DFIR , Reverse Engineering, Traditional Network Security, Storage and access security, Sandboxing, Compute security, etc.).\n\nExperience with Enterprise Security and SaaS applications.\n\nWorking knowledge of a SIEM and SOAR.\n\nExperience building Incident Response Tooling, scripting language skills and experience with AI coding tools.\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram .\n\nBenefits\n\nAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here .\n\nOur Commitment to Diversity and Inclusion\n\nAt Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.\n\nCompliance\n\nIf access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-21T08:57:06+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612868002"
+    },
+    {
       "id": "affdde901341dadd",
       "title": "Manager, Engineering",
       "company": "Okta",
       "location": "Bengaluru",
       "regions": [
+        "India"
+      ],
+      "scopes": [
         "India"
       ],
       "workMode": "On-site",
@@ -334,6 +714,9 @@
       "location": "New York City, San Francisco",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",

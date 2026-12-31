@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import type {
   JobDateIndexEntry,
   JobItem,
-  JobRegion,
+  JobScope,
   JobsDayData,
   JobsHealthData,
   JobTrack,
@@ -11,22 +11,14 @@ import type {
 const JOBS_DATA_BASE = `${import.meta.env.BASE_URL}data/jobs`;
 
 type TrackFilter = "all" | JobTrack;
-type RegionFilter = "all" | JobRegion;
+type ScopeFilter = "all" | JobScope;
 
-const TRACK_TABS: { id: TrackFilter; label: string; desc: string }[] = [
-  { id: "all", label: "All Jobs", desc: "Every cybersecurity opening on this view" },
-  { id: "ai-security", label: "AI Security", desc: "LLM, GenAI, AI Red Team & Model Safety" },
-  { id: "soc", label: "SOC", desc: "SecOps, SIEM, DFIR, Incident Response & MDR" },
-  { id: "edr", label: "EDR", desc: "Endpoint Detection, XDR & Kernel Sensors" },
-  { id: "others", label: "Others", desc: "CloudSec, AppSec, Pentest, IAM & GRC" },
-];
-
-const REGION_OPTIONS: { id: RegionFilter; label: string }[] = [
-  { id: "all", label: "All Regions" },
-  { id: "India", label: "India" },
-  { id: "Dubai / UAE", label: "Dubai / UAE" },
-  { id: "Europe", label: "Europe" },
-  { id: "Outside / Global", label: "Outside / Global" },
+const TRACK_OPTIONS: { id: TrackFilter; label: string }[] = [
+  { id: "all", label: "All Tracks" },
+  { id: "ai-security", label: "AI Security" },
+  { id: "soc", label: "SOC" },
+  { id: "edr", label: "EDR" },
+  { id: "others", label: "Others" },
 ];
 
 const TRACK_LABEL: Record<JobTrack, string> = {
@@ -36,18 +28,19 @@ const TRACK_LABEL: Record<JobTrack, string> = {
   others: "Others",
 };
 
-function formatPrettyDate(isoDate: string): string {
-  if (isoDate === "recent") return "All Recent Openings (Last 45 Days)";
-  const parts = isoDate.split("-").map(Number);
-  if (parts.length !== 3) return isoDate;
-  const dt = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
-  return dt.toLocaleDateString("en-US", {
-    weekday: "long",
-    year: "numeric",
-    month: "short",
-    day: "numeric",
-    timeZone: "UTC",
-  });
+const INDIA_FALLBACK_RE =
+  /\b(?:india|bengaluru|bangalore|hyderabad|pune|mumbai|delhi|ncr|gurugram|gurgaon|noida|chennai|kolkata|ahmedabad|kochi)\b/i;
+
+function getJobScopes(job: JobItem): JobScope[] {
+  if (job.scopes && job.scopes.length > 0) return job.scopes;
+  const isIndia =
+    (job.regions || []).includes("India") || INDIA_FALLBACK_RE.test(`${job.location} ${job.title}`);
+  const isOutside = (job.regions || []).some(
+    (r) => r === "Dubai / UAE" || r === "Europe" || r === "Outside / Global"
+  );
+  if (isIndia && !isOutside) return ["India"];
+  if (isIndia && isOutside) return ["India", "Outside India"];
+  return ["Outside India"];
 }
 
 function findSimilarJobs(target: JobItem, allJobs: JobItem[]): JobItem[] {
@@ -75,25 +68,27 @@ export default function JobsSection() {
   const [dayData, setDayData] = useState<JobsDayData | null>(null);
   const [health, setHealth] = useState<JobsHealthData | null>(null);
   const [showHealth, setShowHealth] = useState(false);
+  const [showFilters, setShowFilters] = useState(false);
 
   const [loadingIndex, setLoadingIndex] = useState(true);
   const [loadingDay, setLoadingDay] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
-  // Filters
+  // Core 2-category scope + track + search
+  const [scopeFilter, setScopeFilter] = useState<ScopeFilter>("all");
   const [activeTrack, setActiveTrack] = useState<TrackFilter>("all");
-  const [regionFilter, setRegionFilter] = useState<RegionFilter>("all");
   const [searchQuery, setSearchQuery] = useState("");
+
+  // Collapsible secondary filters
   const [seniorityFilter, setSeniorityFilter] = useState("all");
   const [workModeFilter, setWorkModeFilter] = useState("all");
   const [sourceFilter, setSourceFilter] = useState("all");
   const [roleFilter, setRoleFilter] = useState<string | null>(null);
   const [skillFilter, setSkillFilter] = useState<string | null>(null);
 
-  // Role & JD Breakdown Drawer
+  // Drawer
   const [activeJob, setActiveJob] = useState<JobItem | null>(null);
 
-  // Load jobs dates.json & health.json
   useEffect(() => {
     let cancelled = false;
     async function loadManifests() {
@@ -110,15 +105,13 @@ export default function JobsSection() {
         if (cancelled) return;
 
         setDatesIndex(datesJson);
-        const params = new URLSearchParams(window.location.search);
-        const requested = params.get("date");
+        const requested = new URLSearchParams(window.location.search).get("date");
         const availableSet = new Set(datesJson.map((d) => d.date));
-        if (requested === "recent") {
-          setSelectedDate("recent");
-        } else if (requested && availableSet.has(requested)) {
+        if (requested && availableSet.has(requested)) {
           setSelectedDate(requested);
-        } else if (datesJson.length > 0) {
-          setSelectedDate(datesJson[0].date);
+        } else {
+          // Default to "recent" so India & Outside India pools are rich right away
+          setSelectedDate("recent");
         }
 
         if (healthRes && healthRes.ok) {
@@ -127,7 +120,7 @@ export default function JobsSection() {
         }
       } catch (err) {
         if (!cancelled) {
-          setErrorMsg(err instanceof Error ? err.message : "Failed to load job dates index.");
+          setErrorMsg(err instanceof Error ? err.message : "Failed to load job index.");
         }
       } finally {
         if (!cancelled) setLoadingIndex(false);
@@ -139,7 +132,6 @@ export default function JobsSection() {
     };
   }, []);
 
-  // Load selected date JSON (or recent.json) + sync URL ?view=jobs&date=...
   useEffect(() => {
     if (!selectedDate) return;
     let cancelled = false;
@@ -163,16 +155,14 @@ export default function JobsSection() {
             : `${JOBS_DATA_BASE}/${selectedDate}.json`;
         const res = await fetch(targetUrl);
         if (!res.ok) {
-          throw new Error(`No archived job listings found for ${selectedDate}`);
+          throw new Error(`No archived jobs found for ${selectedDate}`);
         }
         const json: JobsDayData = await res.json();
-        if (!cancelled) {
-          setDayData(json);
-        }
+        if (!cancelled) setDayData(json);
       } catch (err) {
         if (!cancelled) {
           setDayData(null);
-          setErrorMsg(err instanceof Error ? err.message : "Failed to load job listings.");
+          setErrorMsg(err instanceof Error ? err.message : "Failed to load jobs.");
         }
       } finally {
         if (!cancelled) setLoadingDay(false);
@@ -193,7 +183,7 @@ export default function JobsSection() {
     selectedDate === "recent"
       ? datesIndex.length > 0
       : currentIdx >= 0 && currentIdx < datesIndex.length - 1;
-  const canGoNext = selectedDate !== "recent" && currentIdx > 0;
+  const canGoNext = selectedDate !== "recent";
 
   const goPrevDay = () => {
     if (selectedDate === "recent" && datesIndex.length > 0) {
@@ -204,7 +194,10 @@ export default function JobsSection() {
   };
 
   const goNextDay = () => {
-    if (canGoNext) setSelectedDate(datesIndex[currentIdx - 1].date);
+    if (selectedDate !== "recent") {
+      if (currentIdx === 0) setSelectedDate("recent");
+      else if (currentIdx > 0) setSelectedDate(datesIndex[currentIdx - 1].date);
+    }
   };
 
   useEffect(() => {
@@ -223,25 +216,59 @@ export default function JobsSection() {
     return () => window.removeEventListener("keydown", onKeyDown);
   });
 
+  // Live 2-category counts: India vs Outside India
+  const scopeCounts = useMemo(() => {
+    if (!dayData) return { all: 0, India: 0, "Outside India": 0 };
+    if (dayData.briefing.countsByScope) {
+      return {
+        all: dayData.briefing.totalJobs,
+        India: dayData.briefing.countsByScope.India,
+        "Outside India": dayData.briefing.countsByScope["Outside India"],
+      };
+    }
+    let india = 0;
+    let outside = 0;
+    for (const j of dayData.jobs) {
+      const sc = getJobScopes(j);
+      if (sc.includes("India")) india += 1;
+      if (sc.includes("Outside India")) outside += 1;
+    }
+    return { all: dayData.jobs.length, India: india, "Outside India": outside };
+  }, [dayData]);
+
+  // Jobs scoped by India / Outside India (used for track pill counts)
+  const scopedJobs = useMemo(() => {
+    if (!dayData) return [];
+    if (scopeFilter === "all") return dayData.jobs;
+    return dayData.jobs.filter((j) => getJobScopes(j).includes(scopeFilter));
+  }, [dayData, scopeFilter]);
+
+  const trackCounts = useMemo(() => {
+    const counts: Record<TrackFilter, number> = {
+      all: scopedJobs.length,
+      "ai-security": 0,
+      soc: 0,
+      edr: 0,
+      others: 0,
+    };
+    for (const j of scopedJobs) {
+      counts[j.track] += 1;
+    }
+    return counts;
+  }, [scopedJobs]);
+
   const seniorityOptions = useMemo(() => {
     if (!dayData) return [];
     return Array.from(new Set(dayData.jobs.map((j) => j.seniority))).sort();
   }, [dayData]);
 
   const filteredJobs = useMemo(() => {
-    if (!dayData) return [];
     const q = searchQuery.trim().toLowerCase();
-    return dayData.jobs.filter((job) => {
+    return scopedJobs.filter((job) => {
       if (
         activeTrack !== "all" &&
         job.track !== activeTrack &&
         !job.secondaryTracks.includes(activeTrack)
-      ) {
-        return false;
-      }
-      if (
-        regionFilter !== "all" &&
-        !(job.regions || []).includes(regionFilter)
       ) {
         return false;
       }
@@ -251,15 +278,14 @@ export default function JobsSection() {
       if (roleFilter && job.roleType !== roleFilter) return false;
       if (skillFilter && !job.skills.includes(skillFilter)) return false;
       if (q) {
-        const hay = `${job.title} ${job.company} ${job.roleType} ${job.location} ${(job.regions || []).join(" ")} ${job.skills.join(" ")} ${(job.certifications || []).join(" ")} ${job.description}`.toLowerCase();
+        const hay = `${job.title} ${job.company} ${job.roleType} ${job.location} ${job.skills.join(" ")} ${(job.certifications || []).join(" ")} ${job.description}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
   }, [
-    dayData,
+    scopedJobs,
     activeTrack,
-    regionFilter,
     searchQuery,
     seniorityFilter,
     workModeFilter,
@@ -273,22 +299,22 @@ export default function JobsSection() {
     return findSimilarJobs(activeJob, dayData.jobs);
   }, [activeJob, dayData]);
 
-  const okSources = health?.sources.filter((s) => s.status === "ok").length ?? 0;
-  const totalSources = health?.sources.length ?? 0;
+  const secondaryFilterCount =
+    (seniorityFilter !== "all" ? 1 : 0) +
+    (workModeFilter !== "all" ? 1 : 0) +
+    (sourceFilter !== "all" ? 1 : 0) +
+    (roleFilter ? 1 : 0) +
+    (skillFilter ? 1 : 0);
 
-  const hasActiveFilter =
+  const hasAnyFilter =
+    scopeFilter !== "all" ||
     activeTrack !== "all" ||
-    regionFilter !== "all" ||
     searchQuery.trim() !== "" ||
-    seniorityFilter !== "all" ||
-    workModeFilter !== "all" ||
-    sourceFilter !== "all" ||
-    roleFilter !== null ||
-    skillFilter !== null;
+    secondaryFilterCount > 0;
 
   const clearAllFilters = () => {
+    setScopeFilter("all");
     setActiveTrack("all");
-    setRegionFilter("all");
     setSearchQuery("");
     setSeniorityFilter("all");
     setWorkModeFilter("all");
@@ -297,116 +323,108 @@ export default function JobsSection() {
     setSkillFilter(null);
   };
 
+  const okSources = health?.sources.filter((s) => s.status === "ok").length ?? 0;
+  const totalSources = health?.sources.length ?? 0;
+
   return (
-    <section aria-label="Date-Based Cybersecurity Jobs Portal">
-      {/* Date Navigator */}
-      <nav className="date-nav" aria-label="Job date navigation">
-        <button
-          type="button"
-          className="nav-btn"
-          onClick={goPrevDay}
-          disabled={!canGoPrev}
-          title="Previous day ([)"
-        >
-          ← Prev
-        </button>
-
-        <input
-          type="date"
-          className="date-picker"
-          aria-label="Jump to job date"
-          value={selectedDate === "recent" ? "" : selectedDate}
-          min={datesIndex.length > 0 ? datesIndex[datesIndex.length - 1].date : undefined}
-          max={datesIndex.length > 0 ? datesIndex[0].date : undefined}
-          onChange={(e) => {
-            if (e.target.value) setSelectedDate(e.target.value);
-          }}
-        />
-
-        <div className="date-pills">
+    <section aria-label="Cybersecurity Jobs">
+      {/* Row 1: 2-Category Switch (India / Outside India) + Compact Date Selector */}
+      <div className="toolbar">
+        <div className="segmented" role="tablist" aria-label="Job location category">
           <button
             type="button"
-            className={`date-pill ${selectedDate === "recent" ? "active" : ""}`}
-            onClick={() => setSelectedDate("recent")}
-            title="Combine recent openings across all dates"
+            role="tab"
+            aria-selected={scopeFilter === "all"}
+            className={`seg-btn ${scopeFilter === "all" ? "active" : ""}`}
+            onClick={() => setScopeFilter("all")}
           >
-            <span>All Recent</span>
+            All ({scopeCounts.all})
           </button>
-          {datesIndex.slice(0, 7).map((d) => (
-            <button
-              key={d.date}
-              type="button"
-              className={`date-pill ${selectedDate === d.date ? "active" : ""}`}
-              onClick={() => setSelectedDate(d.date)}
-            >
-              <span>{d.date.slice(5)}</span>
-              <span className="pill-count">({d.count})</span>
-            </button>
-          ))}
+          <button
+            type="button"
+            role="tab"
+            aria-selected={scopeFilter === "India"}
+            className={`seg-btn ${scopeFilter === "India" ? "active" : ""}`}
+            onClick={() => setScopeFilter("India")}
+          >
+            India ({scopeCounts.India})
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={scopeFilter === "Outside India"}
+            className={`seg-btn ${scopeFilter === "Outside India" ? "active" : ""}`}
+            onClick={() => setScopeFilter("Outside India")}
+          >
+            Outside India ({scopeCounts["Outside India"]})
+          </button>
         </div>
 
-        <button
-          type="button"
-          className="nav-btn"
-          onClick={goNextDay}
-          disabled={!canGoNext}
-          title="Next day (])"
-        >
-          Next →
-        </button>
-
-        {datesIndex.length > 0 && selectedDate !== datesIndex[0].date && (
+        <div className="date-control">
           <button
             type="button"
-            className="nav-btn"
-            onClick={() => setSelectedDate(datesIndex[0].date)}
+            className="icon-btn"
+            onClick={goPrevDay}
+            disabled={!canGoPrev}
+            title="Older date ([)"
           >
-            Latest Date
+            ←
           </button>
-        )}
-
-        <div style={{ position: "relative" }}>
+          <select
+            className="minimal-select"
+            aria-label="Filter by date"
+            value={selectedDate}
+            onChange={(e) => setSelectedDate(e.target.value)}
+          >
+            <option value="recent">All Recent (45d)</option>
+            {datesIndex.map((d) => (
+              <option key={d.date} value={d.date}>
+                {d.date} ({d.count})
+              </option>
+            ))}
+          </select>
           <button
             type="button"
-            className="health-btn"
-            onClick={() => setShowHealth((v) => !v)}
-            title="Inspect internet job portals queried"
+            className="icon-btn"
+            onClick={goNextDay}
+            disabled={!canGoNext}
+            title="Newer date (])"
           >
-            <span>Job Portals:</span>
-            <span style={{ color: "var(--ok)" }}>
-              {totalSources > 0 ? `${okSources}/${totalSources} OK` : "Sample"}
-            </span>
+            →
+          </button>
+
+          <button
+            type="button"
+            className="ghost-btn"
+            onClick={() => setShowHealth((v) => !v)}
+            title="Job portal health"
+            style={{ marginLeft: 4 }}
+          >
+            <span className="dot dot-ok" aria-hidden="true" />
+            <span className="mono">{totalSources > 0 ? `${okSources}/${totalSources}` : "Portals"}</span>
           </button>
 
           {showHealth && health && (
-            <div className="health-popover" role="dialog" aria-label="Job Sources Health">
-              <div className="health-header">
-                <span>Job Portals Queried ({health.mode})</span>
+            <div className="popover" role="dialog" aria-label="Job portals health">
+              <div className="popover-head">
+                <span>Job Portals ({okSources}/{totalSources})</span>
                 <button
                   type="button"
-                  className="action-link"
+                  className="text-link"
                   onClick={() => setShowHealth(false)}
                 >
                   Close
                 </button>
               </div>
-              <div className="day-meta" style={{ marginBottom: 8 }}>
-                Updated: {new Date(health.updatedAt).toLocaleString()}
+              <div className="mono" style={{ fontSize: 11.5, color: "var(--fg-muted)" }}>
+                Updated {new Date(health.updatedAt).toLocaleString()}
               </div>
-              <div className="health-list">
+              <div className="popover-list">
                 {health.sources.map((src) => (
-                  <div key={src.name} className="health-row">
-                    <span>
-                      {src.name}{" "}
-                      <span className="day-meta">({src.type})</span>
-                    </span>
-                    <span
-                      style={{
-                        fontFamily: "var(--font-mono)",
-                        color: src.status === "ok" ? "var(--ok)" : "var(--crit)",
-                      }}
-                    >
-                      {src.status === "ok" ? `${src.matchedCount} sec jobs` : "ERR"}
+                  <div key={src.name} className="popover-row">
+                    <span>{src.name}</span>
+                    <span className="mono" style={{ color: "var(--fg-muted)" }}>
+                      {src.status === "ok" ? src.matchedCount : "ERR"}
                     </span>
                   </div>
                 ))}
@@ -414,403 +432,332 @@ export default function JobsSection() {
             </div>
           )}
         </div>
-      </nav>
+      </div>
 
-      {/* Loading / Error states */}
-      {loadingIndex && <div className="empty-state">Loading available job dates…</div>}
+      {/* Row 2: Track Pills + Search + Collapsible Filters Button */}
+      <div className="toolbar">
+        <div className="pill-group" role="tablist" aria-label="Job track">
+          {TRACK_OPTIONS.map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              role="tab"
+              aria-selected={activeTrack === t.id}
+              className={`pill-btn ${activeTrack === t.id ? "active" : ""}`}
+              onClick={() => setActiveTrack(t.id)}
+            >
+              {t.id !== "all" && <span className={`dot dot-${t.id}`} aria-hidden="true" />}
+              <span>{t.label}</span>
+              <span className="pill-num">{trackCounts[t.id]}</span>
+            </button>
+          ))}
+        </div>
 
-      {!loadingIndex && errorMsg && (
-        <div className="empty-state">
-          <p style={{ margin: "0 0 8px", fontWeight: 700, color: "var(--fg)" }}>{errorMsg}</p>
-          <p style={{ margin: 0, fontSize: "0.85rem" }}>
-            Run <code>python pipeline/ingest_jobs.py</code> to pull fresh job listings.
-          </p>
+        <input
+          type="search"
+          className="search-field"
+          placeholder="Search role, company, city, skill…"
+          value={searchQuery}
+          onChange={(e) => setSearchQuery(e.target.value)}
+        />
+
+        <button
+          type="button"
+          className={`ghost-btn ${showFilters || secondaryFilterCount > 0 ? "active" : ""}`}
+          onClick={() => setShowFilters((v) => !v)}
+        >
+          {secondaryFilterCount > 0 ? `Filters (${secondaryFilterCount})` : "Filters"}
+        </button>
+
+        {hasAnyFilter && (
+          <button type="button" className="ghost-btn" onClick={clearAllFilters}>
+            Reset
+          </button>
+        )}
+      </div>
+
+      {/* Collapsible Advanced Filters Panel (Hidden by Default) */}
+      {showFilters && dayData && (
+        <div className="collapse-panel" aria-label="Advanced job filters">
+          <div className="filter-select-row">
+            <div>
+              <label className="field-label" htmlFor="sel-seniority">Seniority</label>
+              <select
+                id="sel-seniority"
+                className="minimal-select"
+                style={{ width: "100%", fontFamily: "var(--font-sans)" }}
+                value={seniorityFilter}
+                onChange={(e) => setSeniorityFilter(e.target.value)}
+              >
+                <option value="all">All Seniority</option>
+                {seniorityOptions.map((s) => (
+                  <option key={s} value={s}>{s}</option>
+                ))}
+              </select>
+            </div>
+            <div>
+              <label className="field-label" htmlFor="sel-mode">Work Mode</label>
+              <select
+                id="sel-mode"
+                className="minimal-select"
+                style={{ width: "100%", fontFamily: "var(--font-sans)" }}
+                value={workModeFilter}
+                onChange={(e) => setWorkModeFilter(e.target.value)}
+              >
+                <option value="all">All Modes</option>
+                <option value="Remote">Remote</option>
+                <option value="Hybrid">Hybrid</option>
+                <option value="On-site">On-site</option>
+                <option value="Flexible">Flexible</option>
+              </select>
+            </div>
+            <div>
+              <label className="field-label" htmlFor="sel-board">Portal / Company</label>
+              <select
+                id="sel-board"
+                className="minimal-select"
+                style={{ width: "100%", fontFamily: "var(--font-sans)" }}
+                value={sourceFilter}
+                onChange={(e) => setSourceFilter(e.target.value)}
+              >
+                <option value="all">All Portals ({dayData.briefing.sources.length})</option>
+                {dayData.briefing.sources.map((src) => (
+                  <option key={src} value={src}>{src}</option>
+                ))}
+              </select>
+            </div>
+          </div>
+
+          <div className="collapse-grid">
+            <div>
+              <span className="field-label">Role Type</span>
+              <div className="tag-row">
+                {dayData.briefing.topRoles.map(([role, count]) => (
+                  <button
+                    key={role}
+                    type="button"
+                    className={`chip ${roleFilter === role ? "active" : ""}`}
+                    onClick={() => setRoleFilter(roleFilter === role ? null : role)}
+                  >
+                    {role} ({count})
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div>
+              <span className="field-label">Skills</span>
+              <div className="tag-row">
+                {dayData.briefing.topSkills.map(([sk, count]) => (
+                  <button
+                    key={sk}
+                    type="button"
+                    className={`chip ${skillFilter === sk ? "active" : ""}`}
+                    onClick={() => setSkillFilter(skillFilter === sk ? null : sk)}
+                  >
+                    {sk} ({count})
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       )}
 
-      {/* Main Jobs Day Content */}
+      {/* Slim Result Count Line */}
+      {!loadingIndex && dayData && (
+        <div className="summary-bar">
+          <div className="summary-stats">
+            <strong>{loadingDay ? "Loading…" : `${filteredJobs.length} roles`}</strong>
+            <span>·</span>
+            <span>{scopeFilter === "all" ? "India + Outside India" : scopeFilter}</span>
+            <span>·</span>
+            <span>{selectedDate === "recent" ? "Last 45 days" : selectedDate}</span>
+            {roleFilter && (
+              <>
+                <span>·</span>
+                <span>{roleFilter}</span>
+              </>
+            )}
+            {skillFilter && (
+              <>
+                <span>·</span>
+                <span>{skillFilter}</span>
+              </>
+            )}
+          </div>
+          <span className="mono" style={{ fontSize: 11.5 }}>
+            {dayData.briefing.remoteCount} remote
+          </span>
+        </div>
+      )}
+
+      {loadingIndex && <div className="empty-state">Loading cybersecurity jobs…</div>}
+      {!loadingIndex && errorMsg && <div className="empty-state">{errorMsg}</div>}
+
+      {/* Clean 2-Column Job Grid */}
       {!loadingIndex && dayData && (
         <>
-          {/* Track Switcher Tabs: All Jobs, AI Security, SOC, EDR, Others */}
-          <div className="track-tabs" role="tablist" aria-label="Cybersecurity job tracks">
-            {TRACK_TABS.map((tab) => {
-              const count =
-                tab.id === "all"
-                  ? dayData.briefing.totalJobs
-                  : dayData.briefing.countsByTrack[tab.id] ?? 0;
-              return (
-                <button
-                  key={tab.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={activeTrack === tab.id}
-                  className={`track-tab ${activeTrack === tab.id ? "active" : ""}`}
-                  onClick={() => setActiveTrack(tab.id)}
-                >
-                  <div className="track-tab-top">
-                    <span className="track-tab-name">{tab.label}</span>
-                    <span className="track-tab-count">{count}</span>
-                  </div>
-                  <div className="track-tab-desc">{tab.desc}</div>
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Region Quick-Filter Bar: India, Dubai / UAE, Europe, Outside / Global */}
-          <div className="region-bar" role="group" aria-label="Filter by region">
-            <span className="section-label" style={{ margin: 0, marginRight: 4 }}>
-              Regions:
-            </span>
-            {REGION_OPTIONS.map((reg) => {
-              const cnt =
-                reg.id === "all"
-                  ? dayData.briefing.totalJobs
-                  : dayData.briefing.countsByRegion?.[reg.id] ?? 0;
-              return (
-                <button
-                  key={reg.id}
-                  type="button"
-                  className={`region-pill ${regionFilter === reg.id ? "active" : ""}`}
-                  onClick={() => setRegionFilter(reg.id)}
-                >
-                  <span>{reg.label}</span>
-                  <span className="pill-count">({cnt})</span>
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Daily Job Context & Role Archetypes */}
-          <section className="briefing-panel" aria-label="Daily Jobs Context">
-            <div className="briefing-top">
-              <div>
-                <h2 className="day-heading">
-                  Cyber Jobs · {formatPrettyDate(dayData.date)}
-                </h2>
-                <div className="day-meta">
-                  {dayData.date === "recent" ? "Combined recent feed" : `Date bucket: ${dayData.date}`} ·{" "}
-                  {dayData.briefing.remoteCount} remote roles · {dayData.briefing.sources.length} active boards
-                </div>
-              </div>
-
-              <div className="kpi-strip">
-                <div className="kpi-box">
-                  <div className="kpi-val">{dayData.briefing.totalJobs}</div>
-                  <div className="kpi-lbl">Total Roles</div>
-                </div>
-                <div className="kpi-box">
-                  <div className="kpi-val accent">
-                    {dayData.briefing.countsByTrack["ai-security"]}
-                  </div>
-                  <div className="kpi-lbl">AI Security</div>
-                </div>
-                <div className="kpi-box">
-                  <div className="kpi-val">{dayData.briefing.countsByTrack.soc}</div>
-                  <div className="kpi-lbl">SOC / IR</div>
-                </div>
-                <div className="kpi-box">
-                  <div className="kpi-val">{dayData.briefing.countsByTrack.edr}</div>
-                  <div className="kpi-lbl">EDR / XDR</div>
-                </div>
-              </div>
-            </div>
-
-            <div className="briefing-grid">
-              <div>
-                <h3 className="section-label">Identified Roles ({dayData.date})</h3>
-                <div className="chip-wrap">
-                  {dayData.briefing.topRoles.map(([role, count]) => (
-                    <button
-                      key={role}
-                      type="button"
-                      className={`chip role-pill ${roleFilter === role ? "active" : ""}`}
-                      onClick={() => setRoleFilter(roleFilter === role ? null : role)}
-                    >
-                      {role} ({count})
-                    </button>
-                  ))}
-                </div>
-              </div>
-
-              <div>
-                <h3 className="section-label">Top Skills Requested</h3>
-                <div className="chip-wrap">
-                  {dayData.briefing.topSkills.map(([sk, count]) => (
-                    <button
-                      key={sk}
-                      type="button"
-                      className={`chip ${skillFilter === sk ? "active" : ""}`}
-                      onClick={() => setSkillFilter(skillFilter === sk ? null : sk)}
-                    >
-                      {sk} ({count})
-                    </button>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Search & Attribute Filters */}
-          <section className="filter-bar" aria-label="Filter jobs">
-            <input
-              type="search"
-              className="search-input"
-              placeholder="Search title, company, role, India/Dubai/Europe, skills, certs…"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-            />
-
-            <select
-              className="source-select"
-              aria-label="Filter by seniority"
-              value={seniorityFilter}
-              onChange={(e) => setSeniorityFilter(e.target.value)}
-            >
-              <option value="all">All Seniority</option>
-              {seniorityOptions.map((s) => (
-                <option key={s} value={s}>
-                  {s}
-                </option>
-              ))}
-            </select>
-
-            <select
-              className="source-select"
-              aria-label="Filter by work mode"
-              value={workModeFilter}
-              onChange={(e) => setWorkModeFilter(e.target.value)}
-            >
-              <option value="all">All Work Modes</option>
-              <option value="Remote">Remote</option>
-              <option value="Hybrid">Hybrid</option>
-              <option value="On-site">On-site</option>
-              <option value="Flexible">Flexible</option>
-            </select>
-
-            <select
-              className="source-select"
-              aria-label="Filter by job board"
-              value={sourceFilter}
-              onChange={(e) => setSourceFilter(e.target.value)}
-            >
-              <option value="all">All Boards ({dayData.briefing.sources.length})</option>
-              {dayData.briefing.sources.map((src) => (
-                <option key={src} value={src}>
-                  {src}
-                </option>
-              ))}
-            </select>
-
-            {hasActiveFilter && (
-              <button type="button" className="nav-btn" onClick={clearAllFilters}>
-                Clear
-              </button>
-            )}
-          </section>
-
-          <div className="feed-meta-bar">
-            <span>
-              {loadingDay
-                ? "Loading day…"
-                : `Showing ${filteredJobs.length} of ${dayData.jobs.length} cybersecurity openings`}
-            </span>
-            {regionFilter !== "all" && <span>Region: {regionFilter}</span>}
-            {roleFilter && <span>Role: {roleFilter}</span>}
-            {skillFilter && <span>Skill: {skillFilter}</span>}
-          </div>
-
-          {/* Jobs Grid */}
           {filteredJobs.length === 0 ? (
             <div className="empty-state">
-              No matching cybersecurity jobs for this filter on {dayData.date}.{" "}
-              {selectedDate !== "recent" && (
-                <>
-                  Try switching to{" "}
-                  <button
-                    type="button"
-                    className="action-link"
-                    onClick={() => setSelectedDate("recent")}
-                  >
-                    All Recent
-                  </button>{" "}
-                  or{" "}
-                </>
-              )}
-              <button type="button" className="action-link" onClick={clearAllFilters}>
+              No matching roles for this filter.{" "}
+              <button type="button" className="text-link" onClick={clearAllFilters}>
                 Reset filters
               </button>
-              .
             </div>
           ) : (
-            <main className="articles-grid">
-              {filteredJobs.map((job) => (
-                <article
-                  key={job.id}
-                  className="story-card"
-                  onClick={() => setActiveJob(job)}
-                >
-                  <div>
-                    <div className="story-top">
-                      <div className="story-source-group">
-                        <span className={`track-badge track-${job.track}`}>
-                          {TRACK_LABEL[job.track]}
+            <div className="card-grid">
+              {filteredJobs.map((job) => {
+                const scopes = getJobScopes(job);
+                const scopeBadge =
+                  scopes.length === 2 ? "India + Global" : scopes[0];
+                return (
+                  <article
+                    key={job.id}
+                    className="card"
+                    onClick={() => setActiveJob(job)}
+                  >
+                    <div>
+                      <div className="card-meta-row">
+                        <div className="card-meta-left">
+                          <span className={`dot dot-${job.track}`} aria-hidden="true" />
+                          <span className="card-meta-label">{TRACK_LABEL[job.track]}</span>
+                          <span className="chip-plain">{scopeBadge}</span>
+                        </div>
+                        <span className="card-meta-right">
+                          {job.workMode} · {job.seniority}
                         </span>
-                        <span className="chip-static">{job.roleType}</span>
                       </div>
-                      <span className="story-time">
-                        {job.workMode} · {job.seniority}
-                      </span>
+
+                      <h3 className="card-title" style={{ marginTop: 10 }}>
+                        {job.title}
+                      </h3>
+
+                      <p className="card-sub">
+                        <strong>{job.company}</strong> · {job.location}
+                      </p>
+
+                      <p className="card-excerpt" style={{ marginTop: 8 }}>
+                        {job.summary}
+                      </p>
                     </div>
 
-                    <h3 className="story-title" style={{ marginTop: 8 }}>
-                      {job.title}
-                    </h3>
+                    <div className="card-foot" onClick={(e) => e.stopPropagation()}>
+                      <div className="tag-row">
+                        {(job.certifications || []).slice(0, 1).map((cert) => (
+                          <span key={cert} className="chip-plain mono">
+                            {cert}
+                          </span>
+                        ))}
+                        {job.skills.slice(0, 3).map((sk) => (
+                          <button
+                            key={sk}
+                            type="button"
+                            className={`chip ${skillFilter === sk ? "active" : ""}`}
+                            onClick={() => setSkillFilter(skillFilter === sk ? null : sk)}
+                          >
+                            {sk}
+                          </button>
+                        ))}
+                      </div>
 
-                    <div className="job-company-line">
-                      <strong>{job.company}</strong> · {job.location}
-                      {job.salary ? ` · ${job.salary}` : ""}
-                    </div>
-
-                    <p className="story-summary" style={{ marginTop: 6 }}>
-                      {job.summary}
-                    </p>
-                  </div>
-
-                  <div className="story-footer" onClick={(e) => e.stopPropagation()}>
-                    <div className="chip-wrap">
-                      {(job.regions || []).slice(0, 2).map((reg) => (
+                      <div className="card-links">
                         <button
-                          key={reg}
                           type="button"
-                          className={`chip ${regionFilter === reg ? "active" : ""}`}
-                          onClick={() => setRegionFilter(regionFilter === reg ? "all" : reg)}
+                          className="text-link"
+                          onClick={() => setActiveJob(job)}
                         >
-                          {reg}
+                          Details →
                         </button>
-                      ))}
-                      {(job.certifications || []).slice(0, 2).map((cert) => (
-                        <span key={cert} className="cert-chip">
-                          {cert}
-                        </span>
-                      ))}
-                      {job.skills.slice(0, 3).map((sk) => (
-                        <button
-                          key={sk}
-                          type="button"
-                          className={`chip ${skillFilter === sk ? "active" : ""}`}
-                          onClick={() => setSkillFilter(skillFilter === sk ? null : sk)}
+                        <a
+                          className="text-link"
+                          href={job.url}
+                          target="_blank"
+                          rel="noreferrer"
                         >
-                          {sk}
-                        </button>
-                      ))}
+                          Apply ↗
+                        </a>
+                      </div>
                     </div>
-
-                    <div className="story-actions">
-                      <button
-                        type="button"
-                        className="action-link"
-                        onClick={() => setActiveJob(job)}
-                      >
-                        Role &amp; JD Breakdown
-                      </button>
-                      <a
-                        className="action-link"
-                        href={job.url}
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        Apply ↗
-                      </a>
-                    </div>
-                  </div>
-                </article>
-              ))}
-            </main>
+                  </article>
+                );
+              })}
+            </div>
           )}
         </>
       )}
 
-      {/* Role & Job Description Breakdown Drawer */}
+      {/* Clean Slide-Over Role & JD Drawer */}
       {activeJob && (
         <div
           className="drawer-backdrop"
           onClick={() => setActiveJob(null)}
           role="dialog"
           aria-modal="true"
-          aria-label="Role and Job Description Breakdown"
+          aria-label="Job role details"
         >
           <div className="drawer-panel" onClick={(e) => e.stopPropagation()}>
             <div className="drawer-head">
               <div>
-                <div style={{ display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }}>
-                  <span className={`track-badge track-${activeJob.track}`}>
-                    {TRACK_LABEL[activeJob.track]}
+                <div className="card-meta-left" style={{ fontSize: 12 }}>
+                  <span className={`dot dot-${activeJob.track}`} aria-hidden="true" />
+                  <span className="mono" style={{ color: "var(--fg-muted)" }}>
+                    {TRACK_LABEL[activeJob.track]} · {activeJob.roleType}
                   </span>
-                  <span className="chip-static">{activeJob.roleType}</span>
                 </div>
-                <h2 className="drawer-title" style={{ marginTop: 8 }}>
-                  {activeJob.title}
-                </h2>
+                <h2 className="drawer-title">{activeJob.title}</h2>
               </div>
               <button
                 type="button"
-                className="drawer-close"
+                className="ghost-btn"
                 onClick={() => setActiveJob(null)}
               >
-                Esc ✕
+                Esc
               </button>
             </div>
 
             {activeJob.roleGuide && (
-              <div className="role-guide-box">
-                <span className="section-label" style={{ marginBottom: 4, display: "block" }}>
-                  Role Guide · {activeJob.roleType}
-                </span>
-                <div>{activeJob.roleGuide}</div>
+              <div className="drawer-callout">
+                <span className="field-label">Role Guide</span>
+                {activeJob.roleGuide}
               </div>
             )}
 
-            <div className="drawer-meta-grid">
+            <div className="meta-grid">
               <div>
-                <span className="drawer-meta-label">Company</span>
-                <strong>{activeJob.company}</strong>
+                <span className="meta-key">Company</span>
+                <span>{activeJob.company}</span>
               </div>
               <div>
-                <span className="drawer-meta-label">Regions</span>
-                <strong>{(activeJob.regions || []).join(", ")}</strong>
+                <span className="meta-key">Category</span>
+                <span>{getJobScopes(activeJob).join(" · ")}</span>
               </div>
               <div>
-                <span className="drawer-meta-label">Location &amp; Mode</span>
-                <strong>
-                  {activeJob.location} ({activeJob.workMode})
-                </strong>
+                <span className="meta-key">Location &amp; Mode</span>
+                <span>{activeJob.location} ({activeJob.workMode})</span>
               </div>
               <div>
-                <span className="drawer-meta-label">Seniority</span>
-                <strong>{activeJob.seniority}</strong>
+                <span className="meta-key">Seniority</span>
+                <span>{activeJob.seniority}</span>
               </div>
               <div>
-                <span className="drawer-meta-label">Source Portal</span>
-                <strong>{activeJob.source}</strong>
+                <span className="meta-key">Source Portal</span>
+                <span>{activeJob.source}</span>
               </div>
               <div>
-                <span className="drawer-meta-label">Posted Date (UTC)</span>
-                <strong style={{ fontFamily: "var(--font-mono)" }}>
-                  {activeJob.publishedAt.slice(0, 10)}
-                </strong>
+                <span className="meta-key">Posted (UTC)</span>
+                <span className="mono">{activeJob.publishedAt.slice(0, 10)}</span>
               </div>
               {activeJob.salary && (
                 <div style={{ gridColumn: "1 / -1" }}>
-                  <span className="drawer-meta-label">Compensation</span>
-                  <strong>{activeJob.salary}</strong>
+                  <span className="meta-key">Compensation</span>
+                  <span>{activeJob.salary}</span>
                 </div>
               )}
             </div>
 
             {activeJob.responsibilities.length > 0 && (
               <div>
-                <h3 className="section-label">What This Role Does (Key Responsibilities)</h3>
+                <span className="field-label">Key Responsibilities</span>
                 <ul className="jd-bullets">
                   {activeJob.responsibilities.map((bullet, idx) => (
                     <li key={idx}>{bullet}</li>
@@ -821,7 +768,7 @@ export default function JobsSection() {
 
             {(activeJob.qualifications || []).length > 0 && (
               <div>
-                <h3 className="section-label">Key Qualifications &amp; Requirements</h3>
+                <span className="field-label">Qualifications</span>
                 <ul className="jd-bullets">
                   {activeJob.qualifications.map((qual, idx) => (
                     <li key={idx}>{qual}</li>
@@ -832,10 +779,10 @@ export default function JobsSection() {
 
             {((activeJob.certifications || []).length > 0 || activeJob.skills.length > 0) && (
               <div>
-                <h3 className="section-label">Certifications &amp; Skills Detected</h3>
-                <div className="chip-wrap">
+                <span className="field-label">Certifications &amp; Skills</span>
+                <div className="tag-row">
                   {(activeJob.certifications || []).map((cert) => (
-                    <span key={cert} className="cert-chip">
+                    <span key={cert} className="chip-plain mono">
                       {cert}
                     </span>
                   ))}
@@ -857,7 +804,7 @@ export default function JobsSection() {
             )}
 
             <div>
-              <h3 className="section-label">Full Job Description</h3>
+              <span className="field-label">Full Description</span>
               <div className="jd-body">
                 {activeJob.description.split(/\n\n+/).map((para, idx) => (
                   <p key={idx}>{para}</p>
@@ -867,21 +814,21 @@ export default function JobsSection() {
 
             {similarJobs.length > 0 && (
               <div>
-                <h3 className="section-label">
-                  Similar Roles ({similarJobs.length})
-                </h3>
+                <span className="field-label">Similar Roles ({similarJobs.length})</span>
                 <div className="related-list">
                   {similarJobs.map((rel) => (
                     <button
                       key={rel.id}
                       type="button"
-                      className="related-card"
+                      className="related-btn"
                       onClick={() => setActiveJob(rel)}
                     >
-                      <div className="day-meta" style={{ marginBottom: 3 }}>
-                        {TRACK_LABEL[rel.track]} · {rel.company} · {(rel.regions || []).join(", ")}
+                      <div style={{ fontSize: 11.5, color: "var(--fg-muted)", marginBottom: 2 }}>
+                        {TRACK_LABEL[rel.track]} · {rel.company} · {getJobScopes(rel).join(", ")}
                       </div>
-                      <div style={{ fontWeight: 600, fontSize: "0.88rem" }}>{rel.title}</div>
+                      <div style={{ fontSize: 13, fontWeight: 500, color: "var(--fg)" }}>
+                        {rel.title}
+                      </div>
                     </button>
                   ))}
                 </div>
@@ -890,12 +837,12 @@ export default function JobsSection() {
 
             <div style={{ marginTop: "auto", paddingTop: 12 }}>
               <a
-                className="primary-cta"
+                className="cta-btn"
                 href={activeJob.url}
                 target="_blank"
                 rel="noreferrer"
               >
-                Apply Directly at {activeJob.company} ↗
+                Apply at {activeJob.company} ↗
               </a>
             </div>
           </div>

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 1,
     "remoteCount": 0,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 0,
       "Outside / Global": 0
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 0
     },
     "topRoles": [
       [
@@ -45,6 +49,9 @@
       "company": "Bosch Group",
       "location": "bangalore, IN",
       "regions": [
+        "India"
+      ],
+      "scopes": [
         "India"
       ],
       "workMode": "On-site",

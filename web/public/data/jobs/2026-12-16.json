@@ -1,29 +1,33 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 7,
+    "totalJobs": 9,
     "remoteCount": 2,
     "countsByTrack": {
       "ai-security": 1,
       "soc": 4,
       "edr": 0,
-      "others": 2
+      "others": 4
     },
     "countsByRegion": {
       "India": 0,
       "Dubai / UAE": 0,
       "Europe": 1,
-      "Outside / Global": 6
+      "Outside / Global": 8
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 9
     },
     "topRoles": [
       [
-        "SOC Analyst",
+        "Cybersecurity Engineer",
         4
       ],
       [
-        "Cybersecurity Engineer",
-        2
+        "SOC Analyst",
+        4
       ],
       [
         "AI Red Teamer / Safety Researcher",
@@ -33,10 +37,14 @@
     "topSkills": [
       [
         "Rust/C++",
-        5
+        7
       ],
       [
         "Python",
+        3
+      ],
+      [
+        "ISO 27001 / SOC 2",
         3
       ],
       [
@@ -48,10 +56,6 @@
         2
       ],
       [
-        "ISO 27001 / SOC 2",
-        2
-      ],
-      [
         "LLM / GenAI",
         2
       ],
@@ -60,11 +64,11 @@
         2
       ],
       [
-        "SIEM",
-        1
+        "AWS",
+        2
       ],
       [
-        "AWS",
+        "SIEM",
         1
       ],
       [
@@ -81,6 +85,10 @@
       ]
     ],
     "topCompanies": [
+      [
+        "Snowflake",
+        2
+      ],
       [
         "Anthropic",
         2
@@ -107,10 +115,54 @@
       "Cohere (Ashby)",
       "Elastic (Greenhouse)",
       "Himalayas",
+      "Snowflake (Ashby)",
       "Wiz (Greenhouse)"
     ]
   },
   "jobs": [
+    {
+      "id": "f2fe05677dc28ed7",
+      "title": "Security Technology Field Technician/Installer",
+      "company": "Snowflake",
+      "location": "US-CA-Menlo Park",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Physically install, wire, test, and repair enterprise technical security equipment (access control, video surveillance, intrusion detection, intercoms, and supporting low-voltage infrastructure).",
+        "Execute field-level installation requirements accurately based on engineering drawings, defined project scopes, and technical direction.",
+        "Mount field devices, build clean and organized security panels and enclosures, pull and terminate low-voltage wiring, and land conductors cleanly on control boards.",
+        "Use multimeters and diagnostic test equipment to measure voltage and resistance, identify opens and shorts, and verify the health of power supplies, relays, and inputs/outputs (I/O).",
+        "Perform structured troubleshooting at the device and circuit level to isolate and resolve bad terminations, incorrect voltage, wiring faults, relay issues, and failed hardware.",
+        "Determine the correct methods to install, wire, or repair assigned equipment strictly within the approved design and standardized baseline scope boundaries."
+      ],
+      "qualifications": [
+        "10 years proven hands-on experience as a Technical Security Installer, Physical Security Technician, or Low-Voltage Technician in commercial or enterprise environments.",
+        "Strong foundational low-voltage electrical knowledge, including practical fluency using a multimeter to verify voltage, resistance, continuity (opens/shorts), power supplies, relays, and I/O circuits.",
+        "Experience operating within an enterprise corporate security team or self-perform/in-house installation model.",
+        "Familiarity with direct-procurement / box-sale hardware deployments and transitioning sites away from legacy third-party integrator dependencies.",
+        "Experience executing or supporting security installations across multiple regions or international standards (EMEA/APAC familiarity is a plus)."
+      ],
+      "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core…",
+      "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done.\n\nAbout the Role\n\nWe are evolving our global physical security operating model to build a high-performing, in-house installation and technical execution capability. By establishing standardized scope baselines across all regional offices and transitioning to a hybrid delivery model, we are pairing internal execution with strategic third-party integrator partnerships. This approach closes operational gaps while driving substantial cost savings and long-term agility.\n\nBased out of our Menlo Park HQ Campus, the Technical Security Installer / Technician will serve as a core hands-on builder for field-level implementation of our physical security systems. While anchored at HQ for day-to-day campus deployments, repairs, and build-outs, you will also have the opportunity to travel globally on a project basis to execute in-house installations across our Global Offices—maintaining our global baseline standards while adapting smoothly to site-specific and regional variances.\n\nKey Responsibilities\n\nPhysical Installation & Field-Level Implementation\n\nPhysically install, wire, test, and repair enterprise technical security equipment (access control, video surveillance, intrusion detection, intercoms, and supporting low-voltage infrastructure).\n\nExecute field-level installation requirements accurately based on engineering drawings, defined project scopes, and technical direction.\n\nMount field devices, build clean and organized security panels and enclosures, pull and terminate low-voltage wiring, and land conductors cleanly on control boards.\n\nElectrical Testing & Circuit-Level Troubleshooting\n\nUse multimeters and diagnostic test equipment to measure voltage and resistance, identify opens and shorts, and verify the health of power supplies, relays, and inputs/outputs (I/O).\n\nPerform structured troubleshooting at the device and circuit level to isolate and resolve bad terminations, incorrect voltage, wiring faults, relay issues, and failed hardware.\n\nTechnical Decision-Making & Standards Execution\n\nDetermine the correct methods to install, wire, or repair assigned equipment strictly within the approved design and standardized baseline scope boundaries.\n\nSupport our transition to an unbundled, vendor-independent operational model by ensuring all in-house builds are clean, modular, and maintainable without proprietary third-party lock-in.\n\nReceive, inspect, stage, and deploy hardware procured through direct-to-box purchasing workflows to reduce service overhead and streamline project delivery.\n\nDocumentation & As-Built Integrity\n\nMaintain thorough, accurate field documentation by redlining installation drawings and recording all device and wiring changes, test results, commissioning checks, and observed field conditions.\n\nOn-Site & Cross-Functional Coordination\n\nCoordinate daily on-site with lead technicians, project managers, electricians, and other field trades to align installation schedules, resolve pathway or power dependencies, and ensure safe, code-compliant work.\n\nTravel globally on a project basis to deliver in-house installations, retrofits, and technical turn-ups across regional offices, adapting to local building conditions and regional requirements without compromising baseline quality.\n\nRequired Qualifications\n\n10 years proven hands-on experience as a Technical Security Installer, Physical Security Technician, or Low-Voltage Technician in commercial or enterprise environments.\n\nDemonstrated proficiency mounting security hardware, building and dressing panels/enclosures, terminating cabling, and landing conductors on access control and alarm boards.\n\nStrong foundational low-voltage electrical knowledge, including practical fluency using a multimeter to verify voltage, resistance, continuity (opens/shorts), power supplies…",
+      "salary": "$96K – $126K",
+      "source": "Snowflake (Ashby)",
+      "publishedAt": "2026-12-16T23:21:38.434000+00:00",
+      "url": "https://jobs.ashbyhq.com/snowflake/834e9f50-cefa-4266-9e86-31da4e52faaa"
+    },
     {
       "id": "fc9a21b9b4b5bf83",
       "title": "Principal Security Research Engineer, AI Security (Endpoint)",
@@ -118,6 +170,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
@@ -164,6 +219,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
       "track": "soc",
@@ -201,6 +259,9 @@
       "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
@@ -241,6 +302,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
       "track": "soc",
@@ -280,6 +344,9 @@
       "location": "Prague",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -326,6 +393,9 @@
       "location": "Tel Aviv",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -402,7 +472,55 @@
       "salary": "USD 141,700–230,200",
       "source": "Himalayas",
       "publishedAt": "2026-12-16T02:49:36+00:00",
-      "url": "https://himalayas.app/companies/guidewell/jobs/sr-cybersecurity-manager?utm_source=api"
+      "url": "https://himalayas.app/companies/guidewell/jobs/sr-cybersecurity-manager?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "b3a2ecc6dfcad4e4",
+      "title": "Technical Program Manager, National Security",
+      "company": "Snowflake",
+      "location": "US-VA-McLean",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own and drive the deployment program end to end, from scoping and planning through turn-up, authorization and steady-state operations.",
+        "Build and maintain the integrated master schedule: milestones, dependencies across Snowflake engineering, security and product teams, and the customer's own dates.",
+        "Partner with engineering leads, security engineers (ISSE/ISSM) and product managers to define the roadmap, surface dependencies and build execution plans that hold up inside an air-gapped environment.",
+        "Run the program cadence with the customer's program office: status, risks, decisions and change requests, reported accurately and early.",
+        "Bridge the classified and unclassified sides of the work, turning needs from inside the classified environment into requirements commercial engineering teams can act on, without moving information across that boundary.",
+        "Track Assessment and Authorization (A&A) and Risk Management Framework (RMF) milestones with the security engineers who own the packages, and keep them on the critical path."
+      ],
+      "qualifications": [
+        "5+ years as a technical program manager, program manager or engineering lead on software or cloud platform programs, including programs delivered to a government customer.",
+        "Experience delivering in classified or air-gapped environments, and working in an accredited facility (SCIF).",
+        "Working knowledge of government program delivery: integrated master schedules, contract deliverables, key-personnel obligations and status reporting to a program office.",
+        "Familiarity with A&A and RMF (NIST SP 800-53, ICD 503) and how authorization milestones drive a delivery schedule.",
+        "BS/MS in Computer Science, Engineering or a related field, or equivalent practical experience. PMP or an equivalent certification is a plus."
+      ],
+      "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core…",
+      "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done.\n\nTechnical Program Manager, National Security\n\nAt Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work.\n\nSnowflake's National Security team brings the full Snowflake AI Data Cloud to the intelligence community and the Department of War, inside classified environments. Each deployment is its own Snowflake region, with its own accreditation and its own customer program office, built and operated by cleared Snowflake engineers. Our first classified deployment is completing authorization now, and more are planned behind it.\n\nWe are looking for a Technical Program Manager to own delivery on a classified Snowflake deployment. You will connect the dots across cleared engineering, commercial engineering, security, product and the customer's program office, and turn a complex, multi-team effort into a plan everyone can run.\n\nAS A TECHNICAL PROGRAM MANAGER, YOU WILL:\n\nOwn and drive the deployment program end to end, from scoping and planning through turn-up, authorization and steady-state operations.\n\nBuild and maintain the integrated master schedule: milestones, dependencies across Snowflake engineering, security and product teams, and the customer's own dates.\n\nPartner with engineering leads, security engineers (ISSE/ISSM) and product managers to define the roadmap, surface dependencies and build execution plans that hold up inside an air-gapped environment.\n\nRun the program cadence with the customer's program office: status, risks, decisions and change requests, reported accurately and early.\n\nBridge the classified and unclassified sides of the work, turning needs from inside the classified environment into requirements commercial engineering teams can act on, without moving information across that boundary.\n\nTrack Assessment and Authorization (A&A) and Risk Management Framework (RMF) milestones with the security engineers who own the packages, and keep them on the critical path.\n\nReport deliverables, hours and program health against the contract, working with the contract program manager and Snowflake's program management office.\n\nDrive continuous improvement in how we deliver to classified regions: release readiness, cross-domain transfer, change control and operational handoffs.\n\nTranslate complex technical topics into clear narratives for engineering, executive and government audiences.\n\nSupport weekend and after-hours work when the deployment or the customer's schedule requires it.\n\nOUR IDEAL CANDIDATE WILL HAVE:\n\nAn active TS/SCI clearance, and willingness to meet the customer's additional access requirements. US citizenship is required.\n\n5+ years as a technical program manager, program manager or engineering lead on software or cloud platform programs, including programs delivered to a government customer.\n\nExperience delivering in classified or air-gapped environments, and working in an accredited facility (SCIF).\n\nWorking knowledge of government program delivery: integrated master schedules, contract deliverables, key-personnel obligations and status reporting to a program office.\n\nFamiliarity with A&A and RMF (NIST SP 800-53, ICD 503) and how authorization milestones drive a delivery schedule.\n\nTechnical depth to drive technical conversations with engineering and product: cloud infrastructure (AWS preferred), networking, identity and security controls, and data platforms.\n\nStrong program management skills, with the judgment to know when a date is real and the follow-through to keep it.\n\nExcellent written and verbal communication, and the ability to work with both technical and non-technical stakeholders.\n\nAn AI-native approach to planning, tracking and reporting.\n\nBS/MS in…",
+      "salary": "$166K – $238K",
+      "source": "Snowflake (Ashby)",
+      "publishedAt": "2026-12-16T00:30:37.432000+00:00",
+      "url": "https://jobs.ashbyhq.com/snowflake/f5a5a641-e918-4ea0-a5e9-d4d8bca48e4b"
     }
   ]
 }

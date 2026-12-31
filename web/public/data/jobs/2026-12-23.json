@@ -1,20 +1,24 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 15,
-    "remoteCount": 6,
+    "totalJobs": 22,
+    "remoteCount": 8,
     "countsByTrack": {
       "ai-security": 8,
-      "soc": 3,
-      "edr": 1,
-      "others": 3
+      "soc": 5,
+      "edr": 5,
+      "others": 4
     },
     "countsByRegion": {
-      "India": 0,
+      "India": 1,
       "Dubai / UAE": 0,
       "Europe": 0,
-      "Outside / Global": 15
+      "Outside / Global": 21
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 21
     },
     "topRoles": [
       [
@@ -23,11 +27,15 @@
       ],
       [
         "SOC Analyst",
-        3
+        5
+      ],
+      [
+        "EDR / Endpoint Security Engineer",
+        4
       ],
       [
         "Cybersecurity Engineer",
-        1
+        2
       ],
       [
         "Threat Intelligence Analyst",
@@ -49,10 +57,14 @@
     "topSkills": [
       [
         "Rust/C++",
-        8
+        11
       ],
       [
         "Python",
+        7
+      ],
+      [
+        "ISO 27001 / SOC 2",
         6
       ],
       [
@@ -61,38 +73,34 @@
       ],
       [
         "DFIR",
-        3
-      ],
-      [
-        "ISO 27001 / SOC 2",
-        3
+        4
       ],
       [
         "SIEM",
-        2
+        4
+      ],
+      [
+        "EDR/XDR",
+        4
+      ],
+      [
+        "AWS",
+        4
+      ],
+      [
+        "Azure",
+        4
       ],
       [
         "CrowdStrike",
         2
       ],
       [
+        "GCP",
+        2
+      ],
+      [
         "Go",
-        1
-      ],
-      [
-        "Penetration Testing",
-        1
-      ],
-      [
-        "Linux / Kernel",
-        1
-      ],
-      [
-        "AI Red Teaming",
-        1
-      ],
-      [
-        "AWS",
         1
       ]
     ],
@@ -100,6 +108,10 @@
       [
         "Anthropic",
         7
+      ],
+      [
+        "Databricks",
+        6
       ],
       [
         "CrowdStrike",
@@ -124,15 +136,13 @@
       [
         "Cloudflare",
         1
-      ],
-      [
-        "Chainlink Labs",
-        1
       ]
     ],
     "sources": [
       "Anthropic (Greenhouse)",
       "Cloudflare (Greenhouse)",
+      "Databricks (Greenhouse)",
+      "Freshworks (SmartRecruiters)",
       "Himalayas",
       "Huntress (Greenhouse)",
       "RemoteOK"
@@ -146,6 +156,9 @@
       "location": "San Francisco, CA",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -182,6 +195,9 @@
       "location": "US Only",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Senior",
@@ -225,6 +241,9 @@
       "location": "Remote",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
@@ -270,6 +289,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
       "track": "others",
@@ -311,6 +333,9 @@
       "location": "United States of America",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -354,6 +379,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Hybrid",
       "seniority": "Lead / Manager",
       "track": "others",
@@ -384,12 +412,72 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8510106?gh_jid=8510106"
     },
     {
+      "id": "742babae33d278c1",
+      "title": "Senior SOC Analyst",
+      "company": "Freshworks",
+      "location": "Bengaluru, IN",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "SIEM",
+        "EDR/XDR",
+        "MITRE ATT&CK",
+        "DFIR",
+        "AWS",
+        "Azure"
+      ],
+      "certifications": [
+        "CEH",
+        "GCIH",
+        "GCIA",
+        "CCSP",
+        "AWS Security"
+      ],
+      "responsibilities": [
+        "Monitor security event alerts from SIEM, XDR, and cloud-native sources, analyze potential incidents, and respond accordingly.",
+        "Conduct incident investigation and lead incident response for security events, including cloud-related incidents.",
+        "Use security tools and technologies to detect and analyze threats and vulnerabilities across endpoints, networks, and cloud workloads.",
+        "Hunt for and analyze cloud threats, including misuse of access and misconfigured cloud environments.",
+        "Collaborate with the security team to continuously improve threat detection and prevention mechanisms.",
+        "Monitor and respond to alerts from cloud security tools (CSPM, CWPP, CNAPP, CASB) across AWS, Azure, and/or GCP."
+      ],
+      "qualifications": [
+        "Bachelor's degree in Computer Science, Information Security, or a related field, or equivalent practical experience.",
+        "3 to 5 years of experience in security operations, incident response, or a related role, including hands-on work in public cloud environments.",
+        "Strong knowledge of security technologies, network protocols, and systems.",
+        "Relevant certifications are highly desirable, such as GIAC GCIH, GIAC GCIA, or CEH. Cloud certifications are also valued, such as AWS Certified Security - Speciality or CCSP."
+      ],
+      "summary": "Software should help a business move as one. But too often, disconnected systems, scattered data, and fragmented workflows get in the way. Freshworks is building a better way: AI-powered, unified service operations that turn complexity into coordinated action. Our platform brings together people, AI, data, and…",
+      "description": "Software should help a business move as one. But too often, disconnected systems, scattered data, and fragmented workflows get in the way.\n\nFreshworks is building a better way: AI-powered, unified service operations that turn complexity into coordinated action. Our platform brings together people, AI, data, and workflows so IT and service teams can anticipate what matters, act faster, and keep the business moving forward together. Organizations including Bridgestone, McLaren, New Balance, S&P Global, and Sony Music trust Freshworks to power the services their employees and customers depend on every day.\n\nWe bring that same belief in coordinated action to how we work by giving people the ownership to make bold moves at speed, and a team that moves with them.\n\nAs a Senior SOC Analyst at Freshworks, you will play a crucial role in ensuring the security and integrity of our systems, networks, and cloud environments. You will monitor, analyze, and respond to security incidents across on-premises and multi-cloud infrastructure.\n\nKey Responsibilities:\n\n1. Incident Monitoring and Response\n\nMonitor security event alerts from SIEM, XDR, and cloud-native sources, analyze potential incidents, and respond accordingly.\n\nConduct incident investigation and lead incident response for security events, including cloud-related incidents.\n\n2. Threat Detection and Analysis\n\nUse security tools and technologies to detect and analyze threats and vulnerabilities across endpoints, networks, and cloud workloads.\n\nHunt for and analyze cloud threats, including misuse of access and misconfigured cloud environments.\n\nCollaborate with the security team to continuously improve threat detection and prevention mechanisms.\n\n3. Cloud Security Operations\n\nMonitor and respond to alerts from cloud security tools (CSPM, CWPP, CNAPP, CASB) across AWS, Azure, and/or GCP.\n\nReview cloud audit logs and triage findings from native cloud detection services.\n\nWork with the cloud security team on identified threats and remediations, and contribute to secure cloud baselines.\n\n4. Standard Operating Procedures\n\nEnforce and update security standards and procedures for the SOC team, including cloud-specific playbooks.\n\nProvide guidance and recommendations to enhance security measures and practices.\n\n5. Incident Documentation and Reporting\n\nDocument incident reports, investigation findings, and resolution procedures.\n\nCreate and maintain comprehensive documentation related to security incidents and the measures taken.\n\n6. Collaboration and Communication\n\nCollaborate with cross-functional teams (cloud, engineering, IT, and product) to implement security measures and best practices.\n\nCommunicate security risks and recommendations clearly to relevant stakeholders.\n\nBachelor's degree in Computer Science, Information Security, or a related field, or equivalent practical experience.\n\n3 to 5 years of experience in security operations, incident response, or a related role, including hands-on work in public cloud environments.\n\nGood working knowledge of cloud security, including IAM, network security controls, and container, Kubernetes, and serverless security, along with experience handling cloud threats and familiarity with MITRE ATT&CK for Cloud and CSPM/CNAPP tools.\n\nStrong knowledge of security technologies, network protocols, and systems.\n\nProficiency with security tools such as SIEM, XDR, and vulnerability scanners.\n\nScripting ability (Python, Bash, or PowerShell) for automation and log analysis.\n\nRelevant certifications are highly desirable, such as GIAC GCIH, GIAC GCIA, or CEH. Cloud certifications are also valued, such as AWS Certified Security - Speciality or CCSP.\n\nAt Freshworks, we have fostered an environment that enables everyone to find their true potential, purpose, and passion, welcoming colleagues of all backgrounds, genders, sexual orientations, religions, and ethnicities. We are committed to providing equal opportunity and believe that diversity in the workplace creates a more vibrant, richer environment that boosts the goals of our employees, communities, and business. Fresh vision. Real impact. Come build it with us.",
+      "salary": "",
+      "source": "Freshworks (SmartRecruiters)",
+      "publishedAt": "2026-12-23T09:02:34.025000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Freshworks/744000168700409-senior-soc-analyst"
+    },
+    {
       "id": "cbd1ea3372088286",
       "title": "VP, AI Safety",
       "company": "CrowdStrike",
       "location": "US Only",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -434,6 +522,9 @@
       "location": "Asia",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -481,6 +572,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
       "track": "others",
@@ -520,6 +614,9 @@
       "location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -566,6 +663,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
       "track": "ai-security",
@@ -606,6 +706,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
       "track": "ai-security",
@@ -639,12 +742,276 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514581008"
     },
     {
+      "id": "19b981f5534936a0",
+      "title": "Sr. Technology Partner Director, Security & Observability ISV Partnerships",
+      "company": "Databricks",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Define and execute Databricks’ security and observability ISV partnership strategy, including segmentation, prioritization, and success metrics.",
+        "Own executive and working-level relationships with top security and observability ISVs to drive integrations and joint field execution.",
+        "Partner with Product and Security/Trust teams to design, validate, and launch integrations that enhance governance, compliance, security, and observability for Databricks customers.",
+        "Build joint value propositions and scalable GTM motions with ISVs that resonate with CISOs, compliance officers, observability leaders, and data practitioners.",
+        "Partner with Sales leadership to design and land co-sell plays, enablement, and incentives that bring joint solutions to market.",
+        "Drive co-marketing initiatives and category-level campaigns with Marketing to generate joint demand."
+      ],
+      "qualifications": [
+        "10+ years in product partnerships, business development, or partner management, including 7+ years focused on security, observability, or cloud ecosystems.",
+        "Experience navigating co-opetition dynamics and sensitive partner relationships.",
+        "Bachelor’s degree in Computer Science, Engineering, or a related field; or equivalent practical experience."
+      ],
+      "summary": "RDQ428R3 At Databricks, we are obsessed with enabling data teams to solve the world’s toughest problems, from security threat detection to cancer drug development. We do this by building and running the world’s best data and AI infrastructure platform, so our customers can focus on the high-value challenges that are…",
+      "description": "RDQ428R3\n\nAt Databricks, we are obsessed with enabling data teams to solve the world’s toughest problems, from security threat detection to cancer drug development. We do this by building and running the world’s best data and AI infrastructure platform, so our customers can focus on the high-value challenges that are central to their own missions.\n\nFounded in 2013 by the original creators of Apache Spark, Databricks has grown from a tiny corner office in Berkeley, CA to a global organization with over 8,000 employees. Thousands of organizations, from small startups to Fortune 100, trust Databricks with their mission-critical workloads, making us one of the fastest-growing SaaS companies in the world and one of the top 5 move valuable private companies.\n\nAbout the role:\n\nAs the Head of Security & Observability ISV Partnerships, you will be responsible for recruiting, developing, and scaling a global partner ecosystem that makes Databricks the best place to run data-and-AI-intensive security and observability workloads. You will own strategy and execution with top ISVs across cybersecurity (identity, endpoint, governance, compliance, data protection, threat detection) and observability (logging, monitoring, APM, telemetry) — building integrations, co-creating joint GTM plays, and helping our field and customers realize the value of combining Databricks with leading security and observability partners.\n\nWe are looking for someone who has “seen the movie” on what works and what doesn’t at one or more hyperscalers and, ideally, has also worked at a leading cybersecurity or observability ISV. The role demands both technical and GTM acumen — able to work with Product and Engineering teams on integrations across identity, governance, logging, and monitoring, as well as with Sales and Marketing teams on go-to-market execution. It is a fast-paced, cross-functional role requiring strong communication, prioritization, and presentation skills, and the ability to quickly context-switch between product, engineering, and field conversations. Success will require deep subject matter expertise in large-scale technology ecosystems, coupled with a scrappy, entrepreneurial spirit to build high-quality programs that establish Databricks as the best place to run security and observability workloads for years to come.\n\nThe impact you’ll have:\n\nDefine and execute Databricks’ security and observability ISV partnership strategy, including segmentation, prioritization, and success metrics.\n\nOwn executive and working-level relationships with top security and observability ISVs to drive integrations and joint field execution.\n\nPartner with Product and Security/Trust teams to design, validate, and launch integrations that enhance governance, compliance, security, and observability for Databricks customers.\n\nBuild joint value propositions and scalable GTM motions with ISVs that resonate with CISOs, compliance officers, observability leaders, and data practitioners.\n\nPartner with Sales leadership to design and land co-sell plays, enablement, and incentives that bring joint solutions to market.\n\nDrive co-marketing initiatives and category-level campaigns with Marketing to generate joint demand.\n\nRepresent Databricks externally with partners, customers, and industry forums.\n\nAdvocate internally for partner and customer needs, influencing product roadmap and GTM strategy.\n\nWhat we look for:\n\n10+ years in product partnerships, business development, or partner management, including 7+ years focused on security, observability, or cloud ecosystems.\n\nProven success launching ISV integrations and GTM motions in security and/or observability with hyperscalers, with a track record of delivering measurable partner-sourced or partner-influenced revenue.\n\nDeep understanding and network across cybersecurity and observability ecosystems — identity, governance, compliance, threat detection, data protection, logging, monitoring, and APM, and ability to develop joint value propositions that resonate with technical and business decision-makers alike.\n\nStrong cross-functional leadership skills — able to influence Product, Engineering, Sales, Marketing, and Security/Trust teams.\n\nExperience navigating co-opetition dynamics and sensitive partner relationships.\n\nExcellent written, verbal, and presentation skills — able to build crisp narratives for executive and C-level audiences.\n\nGrit, humility, and the ability to operate in a high-growth, founder-led…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-23T00:49:59+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8936511002"
+    },
+    {
+      "id": "224a52d1e5d78f70",
+      "title": "Senior Staff Security Assurance Engineer - Public Sector",
+      "company": "Databricks",
+      "location": "Remote - Virginia; Remote - Washington D.C.; United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++",
+        "EDR/XDR",
+        "AWS",
+        "Azure",
+        "GCP",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Multiply the team: Mentor Staff and Senior Security Assurance Engineers, raise the bar on authorization quality, and act as a thought leader on public sector security assurance across the GRC organization.",
+        "Active U.S. Government Top Secret clearance (TS/SCI & polygraph is a plus).",
+        "Deep understanding of cloud security architecture in AWS and Azure government regions, and the ability to evaluate how data flows, network connections, and new services affect an authorization boundary.",
+        "Proven ability to influence engineering and product leaders across organizational boundaries and drive large, multi-quarter initiatives to completion.",
+        "Excellent written and verbal communication skills, including translating complex authorization requirements into clear engineering requirements and executive-level guidance.",
+        "Experience in managing CJIS programs."
+      ],
+      "qualifications": [
+        "Working knowledge of additional public sector frameworks such as CMMC, NIST SP 800-171, DFARS, GovRAMP, CJIS, and IRS Publication 1075.",
+        "Bachelor's degree in Computer Science, Information Systems, or a related field, or equivalent practical experience.",
+        "Experience using AI to automate compliance operations, including audit preparation, evidence collection, and evidence evaluation.",
+        "Experience designing or leading compliance automation, such as OSCAL, compliance-as-code, automated evidence collection, or continuous control monitoring. Scripting experience (e.g., Python) is a plus.",
+        "Hands-on experience with FedRAMP 20x, Key Security Indicators, or other machine-readable authorization efforts."
+      ],
+      "summary": "RDQ427R604 While candidates in the listed location(s) are encouraged for this role, candidates in other (US) locations will be considered. As a Senior Staff Security Assurance Engineer on the Databricks Public Sector Security Assurance team, you will set the direction for how Databricks earns and keeps the trust of…",
+      "description": "RDQ427R604\n\nWhile candidates in the listed location(s) are encouraged for this role, candidates in other (US) locations will be considered.\n\nAs a Senior Staff Security Assurance Engineer on the Databricks Public Sector Security Assurance team, you will set the direction for how Databricks earns and keeps the trust of U.S. public sector customers. You will lead the most complex, mission-critical authorization efforts in our public sector portfolio, from leading the CJIS compliance program to modernizing how we deliver continuous assurance through FedRAMP 20x.\n\nYou will be an individual contributor reporting to the Sr. Manager of the Public Sector Security Assurance Team, operating with significant autonomy and influence across Security, Engineering, Product, IT, Legal, and our Public Sector go-to-market teams.\n\nOur team enables Databricks to achieve and maintain the third-party certifications and government authorizations that federal, defense, intelligence, and state and local agencies require, including CJIS, FedRAMP Moderate and High, Department of War (DoW) Cloud Service Provider Security Requirements Guide (CSP SRG) Impact Levels 2 through 5, CJIS, and others, across AWS, Azure, and GCP.\n\nThe candidate for this role is required to either already have an active Top Secret security clearance or be able and willing to promptly obtain one upon hire.\n\nThe impact you will have:\n\nSet public sector authorization strategy: Define and drive the multi-year roadmap for Databricks' public sector authorization portfolio (CJIS, FedRAMP, DoW CSP SRG, CMMC, GovRAMP (formerly StateRAMP), IRS Publication 1075, and emerging federal requirements for AI systems), aligned with our product roadmap and business priorities.\n\nLead the most stringent compliance certifications: Own end-to-end delivery of CJIS compliance. Lead new and expanded authorizations, including new ATOs and Provisional Authorizations, boundary expansions for new products and AI capabilities, and accreditation of classified environments (e.g., DoW IL6 and ICD 503 Secret and Top Secret cloud regions).\n\nModernize continuous assurance: Lead our adoption of FedRAMP 20x by mapping NIST SP 800-53 Rev. 5 controls to Key Security Indicators (KSIs), delivering machine-readable authorization packages (e.g., OSCAL), and automating KSI validation, evidence collection, and continuous monitoring so that compliance scales without a proportional increase in manual effort.\n\nShape how Engineering builds: Set the standards and review processes that engineering teams use to build within authorization boundaries, including the significant change program, and influence architecture decisions so new features ship authorization-ready.\n\nRepresent Databricks: Serve as Databricks' senior technical compliance authority with agency Authorizing Officials, DISA, the FedRAMP PMO, 3PAOs, C3PAOs, and customer security teams, and brief senior leadership, including the CISO, on authorization posture, risk, and market opportunity.\n\nMultiply the team: Mentor Staff and Senior Security Assurance Engineers, raise the bar on authorization quality, and act as a thought leader on public sector security assurance across the GRC organization.\n\nWhat we look for:\n\n12+ years of experience in public sector security compliance, GRC, IT audit, or security engineering (or 8+ years with an advanced degree), including significant hands-on leadership of FedRAMP, DoW, and classified (Secret/Top Secret) authorization programs as a CSP, 3PAO, or government assessor.\n\nActive U.S. Government Top Secret clearance (TS/SCI & polygraph is a plus).\n\nExpert knowledge of NIST SP 800-53, the NIST RMF, FedRAMP baselines and processes, the DoW CSP SRG, and the CJIS Security Policy, with a track record of leading at least one FedRAMP High or DoW IL5 authorization from inception to ATO/PA.\n\nWorking knowledge of additional public sector frameworks such as CMMC, NIST SP 800-171, DFARS, GovRAMP, CJIS, and IRS Publication 1075.\n\nDeep understanding of cloud security architecture in AWS and Azure government regions, and the ability to evaluate how data flows, network connections, and new services affect an authorization boundary.\n\nProven ability to influence engineering and product leaders across organizational boundaries and drive large, multi-quarter initiatives to completion.\n\nExcellent written and verbal communication skills, including translating complex authorization requirements into clear engineering requirements and executive-level…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-23T00:27:06+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002"
+    },
+    {
+      "id": "6c11340876786653",
+      "title": "Deputy Facility Security Officer",
+      "company": "Databricks",
+      "location": "Washington, D.C.",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "EDR/XDR",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "CISSP",
+        "CISM"
+      ],
+      "responsibilities": [
+        "Program support : Help the Industrial Security Lead administer the program under 32 CFR Part 117 (NISPOM), including routine contact with DCSA and customer government program security officers.",
+        "Clearance lifecycle : Manage collateral clearances and SCI accesses",
+        "Compliance and reporting: Manage mandatory reporting across our personnel security programs, and keep our SPP audit ready.",
+        "Contract security : Manage DD254s and subdd254 flowdowns, partnering with Legal, Field Engineering, and Sales.",
+        "Data and intake: Manage the security intake queue and its SLAs, and keep DISS, NISS, SWFT, and internal systems sync and audit ready.",
+        "Security Education: Develop on demand security awareness training and briefings."
+      ],
+      "qualifications": [
+        "System fluency: Working experience with DISS-JVS, NISS, SWFT, and NBIS eApp.",
+        "SCIF or ICD 705 experience; NIST SP 800-53, FedRAMP, or DoD IL5 familiarity; ISP, PMP, CISSP, or CISM certification"
+      ],
+      "summary": "GAQ427R228 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. Databricks Federal supports DOW, IC, federal civilian, and state and local customers.  We’re expanding our work across cleared and non-cleared programs and using automation and AI so…",
+      "description": "GAQ427R228\n\nWhile candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered.\n\nDatabricks Federal supports DOW, IC, federal civilian, and state and local customers.  We’re expanding our work across cleared and non-cleared programs and using automation and AI so our security operations scale with the business.\n\nAs Deputy FSO, you'll partner closely with the Industrial Security Lead on the administration of our security programs including personnel and contract security, security education, and government reporting. You'll also work with teammates across Corporate Operations to build the automated workflows and AI assisted processes that help a small team support a growing workforce.\n\nThe impact you will have:\n\nAdminister the Industrial Security and CJIS Programs\n\nProgram support : Help the Industrial Security Lead administer the program under 32 CFR Part 117 (NISPOM), including routine contact with DCSA and customer government program security officers.\n\nClearance lifecycle : Manage collateral clearances and SCI accesses\n\nCompliance and reporting: Manage mandatory reporting across our personnel security programs, and keep our SPP audit ready.\n\nContract security : Manage DD254s and subdd254 flowdowns, partnering with Legal, Field Engineering, and Sales.\n\nAutomate and Scale\n\nAutomation: Partner with the Industrial Security Lead and Corporate Operations teammates to identify repeatable work across clearance tracking, onboarding and offboarding, training compliance, and contract security, and build automated and AI assisted workflows to handle it.\n\nData and intake: Manage the security intake queue and its SLAs, and keep DISS, NISS, SWFT, and internal systems sync and audit ready.\n\nSecurity Education: Develop on demand security awareness training and briefings.\n\nDocumentation and metrics: Write SOPs and playbooks, and report program metrics to Databricks Federal leadership.\n\nGrow the Program\n\nSCIF: Work with the Industrial Security Lead cross functionally to plan, accredit, and operate the future SCIF.\n\nCivil, state, and local customers: Own our CJIS personnel security program under the FBI CJIS Security Policy and support customer security reviews.\n\nHow you’ll work:\n\nWe value how you learn and solve problems as much as what you’ve done\n\nCollaborative: You share context openly and grow your scope alongside the team.\n\nEmpathetic and discreet: You handle sensitive matters with care and sound judgement.\n\nProcess minded: You simplify and automate outcomes, using AI and workflow tools.\n\nSelf directed: You take ownership and stay steady in ambiguity.\n\nWhat we look for:\n\nClearance : An active U.S. government security clearance (Secret minimum, Top Secret preferred) and eligibility for SCI.\n\nIndustrial security foundation : 5+ years in industrial or personnel security at a cleared contractor, government security office, or in the military, with hands-on NISPOM, DCSA, and DD254 experience.  5+ years in industrial or personnel security at a cleared contractor, government security office, or in the military\n\nSystem fluency: Working experience with DISS-JVS, NISS, SWFT, and NBIS eApp.\n\nNice to have:\n\nSCIF or ICD 705 experience; NIST SP 800-53, FedRAMP, or DoD IL5 familiarity; ISP, PMP, CISSP, or CISM certification\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here .\n\nZone 2 Pay Range\n\n$133,700 — $183,800 USD\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-23T00:26:48+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811713002"
+    },
+    {
+      "id": "865736f3cdb9170e",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Public Sector/National Security",
+      "company": "Databricks",
+      "location": "Washington, D.C.",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Own the Architecture: Lead software architecture and system design decisions, ensuring applications are secure, highly available, scalable, and aligned with both modern software engineering standards and Databricks best practices.",
+        "Deliver Technical Components: Work with the Databricks technical team, Project Manager, Architect and Customer engineering teams to ensure the software components of the engagement are delivered to meet customer's needs.",
+        "Cross-Collaborate: Work directly with Databricks Core Engineering and Customer Support to provide product, API, and implementation feedback, guiding rapid resolution for engagement-specific developer issues.",
+        "Customer Immersion: Embed with customer engineering teams, engaging with stakeholders from individual contributor SWEs to technical executives to deeply understand software challenges and deliver code-level impact.",
+        "Advanced proficiency writing production code in Python, Scala, Java, Go, or JavaScript/TypeScript, and modern application frameworks.",
+        "Hands-on experience with CI/CD pipelines, containerization, and infrastructure as code for production deployments."
+      ],
+      "qualifications": [
+        "Reusable Assets & Scale: Contribute code accelerators, development frameworks, open-source libraries, and engineering best practices that scale impact across accounts and influence the Databricks developer experience roadmap.",
+        "6+ years of experience in software engineering, backend development, or distributed systems engineering.",
+        "Bachelor’s degree in Computer Science, Data Science, Information Systems, Applied Science, Mathematics, Engineering, or equivalent relevant years of experience in an Engineering function.",
+        "Working knowledge of two or more common Cloud ecosystems (AWS, Azure, GCP) with expertise in at least one.",
+        "Deep experience with distributed computing with Apache Spark™ and knowledge of Spark runtime internals."
+      ],
+      "summary": "PLEASE NOTE: Due to federal contract requirements and client site access obligations, U.S. citizenship and eligibility for a U. S. government secret clearance are required to access classified information. Candidates with an active Secret or higher clearance are strongly encouraged to apply. About Databricks: At…",
+      "description": "PLEASE NOTE: Due to federal contract requirements and client site access obligations, U.S. citizenship and eligibility for a U. S. government secret clearance are required to access classified information. Candidates with an active Secret or higher clearance are strongly encouraged to apply.\n\nAbout Databricks:\n\nAt Databricks, we are passionate about enabling data teams to solve the world's toughest problems, from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers and deeply customer-obsessed, we leap at every opportunity to solve hard technical challenges, from designing modern application interfaces to architecting highly available, distributed systems at massive scale. And we're only getting started.\n\nThe Role:\n\nAs a Sr. Forward Deployed Engineer (FDE), you will work with federal government customers to build and productionize solutions to their complex software, data, and AI challenge s using the Databricks platform. You will own the software architecture, lead system design decisions, and implement end-to-end applications spanning backend infrastructure, API integration, and AI-powered product development. We work cross-functional ly to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating deeply with client codebases, systems, and technical teams to help customers build robust applications and get the most value out of their data.\n\nThis is a hands-on, customer-facing role for builders who thrive at the intersection of software engineering and business impact. The ideal candidate combines deep backend or full-stack engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to ship high-quality software projects according to specification with exceptional customer empathy.\n\nPlease note: this role is hybrid and has a requirement to travel to customer locations 20-25% of the time.\n\nThe impact you will have:\n\nProduction Solution Delivery: Lead impactful customer technical projects by delivering production-grade software systems. Design and build robust reference architectures, custom enterprise applications, scalable APIs, and seamless integrations with AI/ML models.\n\nTransformational Impact: Guide strategic customers as they implement transformational software projects, including the end-to-end design, build, and deployment of industry-leading, data-intensive and AI applications. Work with engagement managers to scope technical delivery work with input from the customer.\n\nEmpower Customers: Guide customers on software architecture and system design; bootstrap or implement core application components, leading to a customer's successful understanding, evaluation, and adoption of Databricks as a developer platform.\n\nOwn the Architecture: Lead software architecture and system design decisions, ensuring applications are secure, highly available, scalable, and aligned with both modern software engineering standards and Databricks best practices.\n\nDeliver Technical Components: Work with the Databricks technical team, Project Manager, Architect and Customer engineering teams to ensure the software components of the engagement are delivered to meet customer's needs.\n\nCross-Collaborate: Work directly with Databricks Core Engineering and Customer Support to provide product, API, and implementation feedback, guiding rapid resolution for engagement-specific developer issues.\n\nCustomer Immersion: Embed with customer engineering teams, engaging with stakeholders from individual contributor SWEs to technical executives to deeply understand software challenges and deliver code-level impact.\n\nReusable Assets & Scale: Contribute code accelerators, development frameworks, open-source libraries, and engineering best practices that scale impact across accounts and influence the Databricks developer experience roadmap.\n\nWhat We're Looking For:\n\nMinimum Qualifications:\n\n6+ years of experience in software engineering, backend development, or distributed systems engineering.\n\nBachelor’s degree in Computer Science, Data Science, Information Systems, Applied Science…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-23T00:21:03+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657478002"
+    },
+    {
+      "id": "8e5c9c1cd16bd092",
+      "title": "Principal Security Field Engineer",
+      "company": "Databricks",
+      "location": "Remote - California",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "SIEM"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "You will be viewed as a security expert as you work with field teams and customers to understand architectures, address concerns and handle compliance questions",
+        "You might not come from an assurance team, but you’ll come up to speed with common security and compliance regimes to save customers hours of effort and months of uncertainty",
+        "You will identify customer pain points and work with product management and product marketing will improve our product and our messaging",
+        "You will contribute to internal-facing services and automation that make life easier for our field staff and our customers.",
+        "You are probably already great at AI productivity, but you’ll sit in a group focused on becoming legendary.",
+        "Equal love of understanding complex security principles and architectures, and of communicating them simply"
+      ],
+      "qualifications": [
+        "When you’re on the call, you will be directly appreciated. When you’re not, your impact will be felt across the company through the enablement, collateral, knowledge management, and systems you build",
+        "7+ years of technical pre-sales or post-sales experience where you're the person in the room explaining the hard concepts",
+        "Real-world experience in multiple security domains such as IaaS+PaaS+SaaS, network and endpoint security, web applications, vulnerability management, identity management, and SIEM, though not all are needed"
+      ],
+      "summary": "RDQ327R177 While candidates in the listed location(s) are encouraged for this role, candidates in other US locations will be considered. The Security Field Engineering team helps data teams solve the world's toughest problems by empowering customers to understand the security of the Databricks platform and by helping…",
+      "description": "RDQ327R177\n\nWhile candidates in the listed location(s) are encouraged for this role, candidates in other US locations will be considered.\n\nThe Security Field Engineering team helps data teams solve the world's toughest problems by empowering customers to understand the security of the Databricks platform and by helping account teams address questions that come up during security reviews. Reporting to the Head of Security Field Engineering, you will meet with customers to answer questions, train other Databricks team members, build customer-facing content such as slide decks, white papers, and maybe write code that customers can use. Our team prioritizes scale -- we'd rather spend an hour building a doc than be in ten hours of meetings, rather deliver agent skills and knowledge base articles than be the rock star answering all the questions. If you want high growth, autonomy, and to touch all elements of security, look no further.\n\nThe impact you will have:\n\nYou will be viewed as a security expert as you work with field teams and customers to understand architectures, address concerns and handle compliance questions\n\nYour contributions may come in multiple ways, including customer interactions, scalable slides or white paper creation, internal enablement, process improvement, automation, or technical leadership—no one excels in every area, but all are valuable\n\nWhen you’re on the call, you will be directly appreciated. When you’re not, your impact will be felt across the company through the enablement, collateral, knowledge management, and systems you build\n\nYou might not come from an assurance team, but you’ll come up to speed with common security and compliance regimes to save customers hours of effort and months of uncertainty\n\nYou will identify customer pain points and work with product management and product marketing will improve our product and our messaging\n\nYou will contribute to internal-facing services and automation that make life easier for our field staff and our customers.\n\nYou are probably already great at AI productivity, but you’ll sit in a group focused on becoming legendary.\n\nWhat we look for:\n\n7+ years of technical pre-sales or post-sales experience where you're the person in the room explaining the hard concepts\n\nEqual love of understanding complex security principles and architectures, and of communicating them simply\n\nReal-world experience in multiple security domains such as IaaS+PaaS+SaaS, network and endpoint security, web applications, vulnerability management, identity management, and SIEM, though not all are needed\n\nYou've done some scripting or programming, and are excited to use AI relentlessly to scale our impact across many thousands of customers and employees.\n\nUnderstanding of the Databricks platform is a strong plus.\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected base salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipated utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here .\n\nZone 1 Pay Range\n\n$270,300 — $371,700 USD\n\nZone 2 Pay Range\n\n$243,300 — $334,500 USD\n\nZone 3 Pay Range\n\n$229,800 — $315,900 USD\n\nZone 4 Pay Range\n\n$216,200 — $297,350 USD\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram .\n\nBenefits\n\nAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-23T00:18:45+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612863002"
+    },
+    {
+      "id": "f701a25f0c3e6674",
+      "title": "Staff Technical Program Manager - Cleared/Security",
+      "company": "Databricks",
+      "location": "McLean, Virginia; Washington, D.C.",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "EDR/XDR",
+        "AWS",
+        "Azure",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Accelerate Execution: Act as a force multiplier by proactively identifying and neutralizing project blockers, reducing friction, and maintaining high velocity in a cloud-native environment.",
+        "Orchestrate Cross-Functional Decision Making: Navigate complex technical and compliance trade-offs, driving consensus across Engineering, IT, Product, and Security teams to reach timely resolutions.",
+        "Optimize Delivery Methodologies: Continuously refine project frameworks to maximize effectiveness, ensuring that security initiatives are both rigorous and agile.",
+        "Precision Program Management: Masterfully oversee project lifecycles—including milestones, dependencies, and risk mitigation—while providing executive-level transparency through accurate status reporting.",
+        "Build Strategic Partnerships: Forge deep, collaborative relationships with Security Assurance Team subject matter experts and technical stakeholders to ensure seamless alignment on security goals",
+        "Active Clearance: Must hold an active Top Secret security clearance upon hire."
+      ],
+      "qualifications": [
+        "Proven Expertise: 7+ years of experience (with Bachelor’s degree or 5+ years with advanced degree) in security and technical program/project management. Ideally, at a fast-paced, cloud-native organization.",
+        "Complexity Management: Experience navigating projects with intricate technical dependencies, multiple stakeholders, and competing constraints with geo-distributed teams.",
+        "Agility & Continuous Learning: A proven track record of rapidly mastering new processes, methodologies, technologies, and security frameworks to meet evolving business needs.",
+        "Educational Foundation: Bachelor’s degree in Computer Science, Information Systems, or a related technical field (or equivalent practical experience).",
+        "Federal Experience Preferred: Experience supporting U.S. Government, Defense, Intelligence Community, or other highly regulated environments is strongly preferred."
+      ],
+      "summary": "RDQ227R1178 As a Staff Technical Program Manager within the Security Assurance Team, you will help lead high-visibility security compliance implementation initiatives. Reporting directly to the Senior Director, you will serve as a strategic catalyst for these programs, ensuring seamless execution and alignment with…",
+      "description": "RDQ227R1178\n\nAs a Staff Technical Program Manager within the Security Assurance Team, you will\n\nhelp lead high-visibility security compliance implementation initiatives. Reporting directly\n\nto the Senior Director, you will serve as a strategic catalyst for these programs, ensuring\n\nseamless execution and alignment with Databricks’ global security objectives.\n\nYou will navigate a complex, cloud-native landscape, collaborating with Security,\n\nEngineering, Internal Audit, Corporate Operations, and other teams, to assure\n\nsuccessful completion of highly cross-functional projects that enable the growth of our\n\nbusiness and safeguard our customers.\n\nThis role requires an active Top Secret Clearance, the ability to access and work within\n\na SCIF environment, and residence within the Washington, DC metropolitan area.\n\nThe impact you will have:\n\nDrive Project Outcomes: Adopt an ownership mindset to manage the end-to-end delivery of work required for new security certifications, federal authorizations, and compliance initiatives that expand Databricks’ reach across regulated and government markets.\n\nAccelerate Execution: Act as a force multiplier by proactively identifying and neutralizing project blockers, reducing friction, and maintaining high velocity in a cloud-native environment.\n\nOrchestrate Cross-Functional Decision Making: Navigate complex technical and compliance trade-offs, driving consensus across Engineering, IT, Product, and Security teams to reach timely resolutions.\n\nOptimize Delivery Methodologies: Continuously refine project frameworks to maximize effectiveness, ensuring that security initiatives are both rigorous and agile.\n\nPrecision Program Management: Masterfully oversee project lifecycles—including milestones, dependencies, and risk mitigation—while providing executive-level transparency through accurate status reporting.\n\nBuild Strategic Partnerships: Forge deep, collaborative relationships with Security Assurance Team subject matter experts and technical stakeholders to ensure seamless alignment on security goals\n\nWhat We Are Looking For\n\nActive Clearance: Must hold an active Top Secret security clearance upon hire.\n\nSCIF & Pentagon Operational Availability:\n\nMust reside in or be willing to relocate to the Washington, D.C. Metropolitan Area .\n\nAbility and willingness to work on-site out of a local D.C.-area SCIF up to 5 days a week during initial platform buildouts, accreditation pushes, or critical deployment phases.\n\nAbility to travel locally across the D.C. region to the Pentagon and customer SCIFs as required.\n\nProven Technical Program Management & TS Cloud Experience: Direct experience project managing complex security programs, including unclassified enterprise compliance initiatives alongside the technical building and accreditation of cloud platforms in Top Secret IC / classified regions (e.g., AWS C2S/SC2S/Top Secret, Azure Secret/Top Secret, or air-gapped high-side deployments).\n\nProven Expertise: 7+ years of experience (with Bachelor’s degree or 5+ years with advanced degree) in security and technical program/project management. Ideally, at a fast-paced, cloud-native organization.\n\nStrategic Ownership: Demonstrated success in leading high-stakes security compliance initiatives (e.g., FedRAMP, DoD IL5/IL6, NIST 800-53, CMMC, PCI, HIPAA) from inception to authorization or market.\n\nComplexity Management: Experience navigating projects with intricate technical dependencies, multiple stakeholders, and competing constraints with geo-distributed teams.\n\nExecutive Presence: Ability to influence and communicate effectively across the spectrum, from deep-dive technical discussions with engineers to high-level briefings for senior leadership and government stakeholders.\n\nAgility & Continuous Learning: A proven track record of rapidly mastering new processes, methodologies, technologies, and security frameworks to meet evolving business needs.\n\nCommunication Excellence: Superb verbal and written skills, with a knack for translating complex project data into clear, actionable insights and documentation.\n\nEducational Foundation: Bachelor’s degree in Computer Science, Information Systems, or a related technical field (or equivalent practical experience).\n\nFederal Experience Preferred: Experience supporting U.S. Government, Defense, Intelligence Community, or other highly regulated environments is strongly preferred.\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-23T00:14:48+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493148002"
+    },
+    {
       "id": "16720972c7c17818",
       "title": "Safeguards Enforcement Analyst, Account Abuse",
       "company": "Anthropic",
       "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -688,6 +1055,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
       "track": "ai-security",
@@ -727,6 +1097,9 @@
       "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",

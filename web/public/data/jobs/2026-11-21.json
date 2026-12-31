@@ -1,34 +1,42 @@
 {
   "date": "2026-11-21",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 1,
-    "remoteCount": 0,
+    "totalJobs": 2,
+    "remoteCount": 1,
     "countsByTrack": {
       "ai-security": 0,
       "soc": 0,
       "edr": 1,
-      "others": 0
+      "others": 1
     },
     "countsByRegion": {
       "India": 0,
       "Dubai / UAE": 0,
       "Europe": 0,
-      "Outside / Global": 1
+      "Outside / Global": 2
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 2
     },
     "topRoles": [
       [
         "Malware & Endpoint Researcher",
         1
+      ],
+      [
+        "GRC / Security Compliance",
+        1
       ]
     ],
     "topSkills": [
       [
-        "Go",
-        1
+        "Rust/C++",
+        2
       ],
       [
-        "Rust/C++",
+        "Go",
         1
       ],
       [
@@ -44,9 +52,14 @@
       [
         "OpenAI",
         1
+      ],
+      [
+        "Notion",
+        1
       ]
     ],
     "sources": [
+      "Notion (Ashby)",
       "OpenAI (Ashby)"
     ]
   },
@@ -86,7 +99,52 @@
       "salary": "$380K – $500K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-11-21T00:40:42.959000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/0503a31f-5550-44e8-bec3-99b493532000"
+      "url": "https://jobs.ashbyhq.com/openai/0503a31f-5550-44e8-bec3-99b493532000",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "8f1e5c12837c2959",
+      "title": "Senior Principal Risk Analyst",
+      "company": "Notion",
+      "location": "San Francisco, California, New York, New York",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "GRC / Security Compliance",
+      "roleGuide": "Manages security risk programs, SOC 2 / ISO 27001 / NIST audits, vendor security reviews, and regulatory governance.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Mature and scale Notion’s security risk management program, creating practical, and repeatable processes for identifying, assessing, monitoring, and addressing risk.",
+        "Manage the security risk register, partnering with risk owners to document and prioritize risks, maintain current treatment plans, and track progress through resolution or approved acceptance.",
+        "Strengthen third-party risk management across the vendor lifecycle, from due diligence and onboarding through continuous monitoring, reassessment, and offboarding.",
+        "Identify sensitive data exposure risks, assess and improve data loss prevention controls, and drive remediation that protects company and customer data.",
+        "Collaborate across Security, Engineering, IT, Procurement, Legal, and business teams to develop proportionate controls and move risk treatment plans forward.",
+        "Develop risk metrics and reporting that give leadership a clear view of the company’s risk posture, emerging concerns, and remediation progress."
+      ],
+      "qualifications": [
+        "Security risk management: You have experience building or scaling information security risk programs, including work with risk assessments, risk registers, treatment plans, and risk acceptance processes.",
+        "Third-party risk expertise: You have experience evaluating vendor security practices, assessing residual risk, and managing risk throughout the third-party lifecycle.",
+        "Experience or certifications in the governance, risk, or privacy domains.",
+        "Working knowledge of Notion and how AI agents can be used to enhance security programs."
+      ],
+      "summary": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on…",
+      "description": "Who We Are\n\nNotion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\n\nAbout the Role:\n\nMillions of people rely on Notion to do their most important work, and protecting that trust is foundational to everything we build. Notion is flexible, powerful and always evolving. It is a product that needs to scale to meet the needs of many thousands of businesses globally. Those customers rely on us to protect their data and their customers’ data.\n\nThis is where you come in — to help us forge a strong, reliable path forward to the future. Notion is looking for a risk analyst who has a passion for partnering with teams across the organization to envision, plan and enhance Notion's risk management posture.\n\nThis role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days.\n\nWhat You'll Achieve:\n\nMature and scale Notion’s security risk management program, creating practical, and repeatable processes for identifying, assessing, monitoring, and addressing risk.\n\nManage the security risk register, partnering with risk owners to document and prioritize risks, maintain current treatment plans, and track progress through resolution or approved acceptance.\n\nStrengthen third-party risk management across the vendor lifecycle, from due diligence and onboarding through continuous monitoring, reassessment, and offboarding.\n\nIdentify sensitive data exposure risks, assess and improve data loss prevention controls, and drive remediation that protects company and customer data.\n\nCollaborate across Security, Engineering, IT, Procurement, Legal, and business teams to develop proportionate controls and move risk treatment plans forward.\n\nDevelop risk metrics and reporting that give leadership a clear view of the company’s risk posture, emerging concerns, and remediation progress.\n\nIdentify opportunities to improve and automate risk workflows, making it easier for teams to make informed decisions as Notion scales.\n\nSkills You'll Need to Bring:\n\nSecurity risk management: You have experience building or scaling information security risk programs, including work with risk assessments, risk registers, treatment plans, and risk acceptance processes.\n\nTechnical fluency: You understand security concepts across cloud infrastructure, applications, identity and access, and data protection, and can assess how control gaps translate into business risk.\n\nThird-party risk expertise: You have experience evaluating vendor security practices, assessing residual risk, and managing risk throughout the third-party lifecycle.\n\nStrategic judgment: You can prioritize competing risks, navigate ambiguity, and recommend pragmatic solutions that balance security, business needs, and operational realities.\n\nCross-functional influence: You build productive relationships with technical and business partners and drive progress without relying on direct authority.\n\nCommunication and reporting: You translate complex risks into clear, actionable narratives for audiences ranging from engineers and risk owners to senior leadership.\n\nBuilder mentality: You improve processes and use technology or automation to reduce manual work while maintaining sound oversight.\n\nNice to Haves:\n\nExperience or certifications in the governance, risk, or privacy domains.\n\nAwareness of ongoing and recent developments across the security risk landscape.\n\nWorking knowledge of Notion and how AI agents can be used to enhance security programs.\n\nNotion is committed to providing highly competitive cash compensation…",
+      "salary": "",
+      "source": "Notion (Ashby)",
+      "publishedAt": "2026-11-21T00:28:15.210000+00:00",
+      "url": "https://jobs.ashbyhq.com/notion/b2b51423-b2d8-4d87-bc5c-d9cf7ff56432"
     }
   ]
 }

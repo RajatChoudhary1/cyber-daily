@@ -1,20 +1,24 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 30,
-    "remoteCount": 9,
+    "totalJobs": 31,
+    "remoteCount": 10,
     "countsByTrack": {
       "ai-security": 0,
       "soc": 14,
       "edr": 6,
-      "others": 10
+      "others": 11
     },
     "countsByRegion": {
       "India": 3,
       "Dubai / UAE": 1,
       "Europe": 9,
-      "Outside / Global": 19
+      "Outside / Global": 20
+    },
+    "countsByScope": {
+      "India": 3,
+      "Outside India": 28
     },
     "topRoles": [
       [
@@ -31,7 +35,7 @@
       ],
       [
         "IAM / Zero Trust Engineer",
-        2
+        3
       ],
       [
         "Threat Intelligence Analyst",
@@ -49,23 +53,23 @@
     "topSkills": [
       [
         "Rust/C++",
-        15
+        16
+      ],
+      [
+        "Python",
+        11
       ],
       [
         "IAM / Zero Trust",
         10
       ],
       [
-        "Python",
+        "AWS",
         10
       ],
       [
         "AppSec",
         10
-      ],
-      [
-        "AWS",
-        9
       ],
       [
         "DFIR",
@@ -84,15 +88,15 @@
         5
       ],
       [
+        "LLM / GenAI",
+        4
+      ],
+      [
         "Azure",
         4
       ],
       [
         "SIEM",
-        4
-      ],
-      [
-        "ISO 27001 / SOC 2",
         4
       ]
     ],
@@ -134,6 +138,7 @@
       "Arbeitnow EU",
       "Arbeitnow UK",
       "Cloudflare (Greenhouse)",
+      "Coinbase (Greenhouse)",
       "Datadog (Greenhouse)",
       "Huntress (Greenhouse)",
       "Jobicy",
@@ -185,7 +190,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-14T22:18:27+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484371"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484371",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "d9c08966aaca4b5c",
@@ -226,7 +234,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-14T22:18:14+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484346"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484346",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "1344b36cf43d320a",
@@ -268,7 +279,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-14T21:55:32+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/jetbrains/remote-staff-software-developer-iam-388287"
+      "url": "https://www.arbeitnow.com/jobs/companies/jetbrains/remote-staff-software-developer-iam-388287",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "3d7dda57f6583b31",
@@ -300,7 +314,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-14T21:55:32+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swissitsecuritygroup/network-security-engineer-80-100-lucerne-lucerne-235554"
+      "url": "https://www.arbeitnow.ch/jobs/companies/swissitsecuritygroup/network-security-engineer-80-100-lucerne-lucerne-235554",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "28d857568e293ba4",
@@ -345,7 +362,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-14T21:45:26+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/flix/senior-identity-engineer-cloud-and-automation-berlin-90478"
+      "url": "https://www.arbeitnow.com/jobs/companies/flix/senior-identity-engineer-cloud-and-automation-berlin-90478",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7696bac674d2db42",
@@ -390,7 +410,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-14T21:45:26+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/flix/senior-cloud-infrastructure-engineer-identity-and-access-management-berlin-221137"
+      "url": "https://www.arbeitnow.com/jobs/companies/flix/senior-cloud-infrastructure-engineer-identity-and-access-management-berlin-221137",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "21b52fdd8739be88",
@@ -437,7 +460,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-14T21:21:56+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5312770007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5312770007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "cfa11afb44eb1718",
@@ -481,7 +507,10 @@
       "salary": "",
       "source": "Tailscale (Greenhouse)",
       "publishedAt": "2026-12-14T19:25:16+00:00",
-      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764384005"
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764384005",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e0694b3870f22b7e",
@@ -519,7 +548,10 @@
       "salary": "$207K – $294K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-12-14T19:22:01.426000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/c9aff6b7-bded-405f-bd43-b12d24a35b7b"
+      "url": "https://jobs.ashbyhq.com/openai/c9aff6b7-bded-405f-bd43-b12d24a35b7b",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ecc8f9d7e7d519d6",
@@ -562,7 +594,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-14T19:12:49+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458119"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458119",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a9016f665fa2f0f1",
@@ -604,7 +639,10 @@
       "salary": "",
       "source": "Huntress (Greenhouse)",
       "publishedAt": "2026-12-14T19:06:31+00:00",
-      "url": "https://job-boards.greenhouse.io/huntress/jobs/8230131003"
+      "url": "https://job-boards.greenhouse.io/huntress/jobs/8230131003",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "3d163ee6e68d4f1e",
@@ -649,7 +687,10 @@
       "salary": "",
       "source": "Datadog (Greenhouse)",
       "publishedAt": "2026-12-14T18:57:32+00:00",
-      "url": "https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523"
+      "url": "https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "99ffa7e4b76f8bed",
@@ -693,7 +734,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-14T18:55:26+00:00",
-      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/sr-specialist-solutions-architect-platform-security-and-cloud-infrastructure-paris-213363"
+      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/sr-specialist-solutions-architect-platform-security-and-cloud-infrastructure-paris-213363",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "fb911a7efbff9305",
@@ -735,7 +779,10 @@
       "salary": "",
       "source": "Cloudflare (Greenhouse)",
       "publishedAt": "2026-12-14T18:50:44+00:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8473213?gh_jid=8473213"
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8473213?gh_jid=8473213",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4dc42fe54ce38ae0",
@@ -776,7 +823,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-14T18:40:16+00:00",
-      "url": "https://www.arbeitnow.fr/jobs/companies/joko/security-engineer-paris-357931"
+      "url": "https://www.arbeitnow.fr/jobs/companies/joko/security-engineer-paris-357931",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "23f587fc2a392a4d",
@@ -824,7 +874,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-14T18:40:14+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/senior-platform-security-engineer-london-459927"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/senior-platform-security-engineer-london-459927",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "bc2f061aff1d9010",
@@ -856,7 +909,54 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-14T17:30:58+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-dlp-engineer-symantec-microsoft-purview-refnr-48573-zurich-326589"
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-dlp-engineer-symantec-microsoft-purview-refnr-48573-zurich-326589",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "57e667d511d28469",
+      "title": "Senior Identity Risk & Scam Analyst",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own end-to-end risk controls for ATO and scam prevention, scaling processes to maintain coverage as the business expands into new products and regions.",
+        "Define risk success metrics, build reporting frameworks, and drive continuous improvement by identifying and prioritizing control enhancements.",
+        "Leverage data to assess risk and make decisions impacting large customer segments, measuring and quantifying associated tradeoffs through rigorous analysis.",
+        "Partner with Product, Engineering, and Data Science to develop custom risk management strategies and techniques across the Coinbase product suite.",
+        "Synthesize data findings into clear narratives and recommendations that influence senior risk and product leadership decisions.",
+        "Investigate and mitigate fraudulent and scam activities by reviewing alerts on anomalous customer and transaction behavior."
+      ],
+      "qualifications": [
+        "6+ years of hands-on risk experience in e-commerce or financial services, with at least 2 years focused on combating ATO and scams in a Fraud, Trust and Safety, or Account Security function.",
+        "2+ years of professional experience in data analysis using SQL and Python, including working with large-scale databases.",
+        "Familiarity with blockchain analytics and fraud trends within the cryptocurrency ecosystem."
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nAs a Senior Analyst on the Risk Analytics team within the  Consumer & Business group, you'll own the identification and mitigation of account takeover (ATO) and scam risk across the Coinbase ecosystem. You'll build critical defenses that protect our users and platform integrity, using data to drive risk decisions that impact millions of customers. This is a high-impact role where you'll define risk metrics, shape prevention strategies, and partner cross-functionally with Product, Engineering, and Data Science to stay ahead of evolving threats.\n\nWhat you'll do:\n\nOwn end-to-end risk controls for ATO and scam prevention, scaling processes to maintain coverage as the business expands into new products and regions.\n\nDefine risk success metrics, build reporting frameworks, and drive continuous improvement by identifying and prioritizing control enhancements.\n\nLeverage data to assess risk and make decisions impacting large customer segments, measuring and quantifying associated tradeoffs through rigorous analysis.\n\nPartner with Product, Engineering, and Data Science to develop custom risk management strategies and techniques across the Coinbase product suite.\n\nSynthesize data findings into clear narratives and recommendations that influence senior risk and product leadership decisions.\n\nInvestigate and mitigate fraudulent and scam activities by reviewing alerts on anomalous customer and transaction behavior.\n\nRequired Skills and Experience:\n\n6+ years of hands-on risk experience in e-commerce or financial services, with at least 2 years focused on combating ATO and scams in a Fraud, Trust and Safety, or Account Security function.\n\n2+ years of professional experience in data analysis using SQL and Python, including working with large-scale databases.\n\nProficiency with business intelligence and data visualization tools (e.g., Tableau, Looker, Superset) to build dashboards and reporting frameworks.\n\nProven ability to independently scope and deliver analytics projects while collaborating cross-functionally with Product, Data Science, and Engineering teams.\n\nFamiliarity with blockchain analytics and fraud trends within the cryptocurrency ecosystem.\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nPay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).\n\nAnnual base salary range (excluding equity and bonus):\n\n$167,280 — $196,800 USD\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial .\n\nData Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-14T17:24:04+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8260052?gh_jid=8260052"
     },
     {
       "id": "811fd148f52803d0",
@@ -904,7 +1004,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-14T17:20:22+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f13d50a37f050d9b",
@@ -946,7 +1049,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-14T17:00:52+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/xorlab-ag/email-security-analyst-l1-tier-1-triage-berlin-300885"
+      "url": "https://www.arbeitnow.com/jobs/companies/xorlab-ag/email-security-analyst-l1-tier-1-triage-berlin-300885",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "761ce12681c6ce89",
@@ -978,7 +1084,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-14T16:31:04+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/expert-network-security-engineer-firewall-ras-refnr-48572-zurich-416197"
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/expert-network-security-engineer-firewall-ras-refnr-48572-zurich-416197",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "8835ab76f1a477c2",
@@ -1023,7 +1132,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-14T15:55:24+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/principal-product-security-engineer-151748"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/principal-product-security-engineer-151748",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d81183a7507112a4",
@@ -1057,7 +1169,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-14T15:51:29+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-netzwerk-spezialist-voip-security-zurich-296841"
+      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-netzwerk-spezialist-voip-security-zurich-296841",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a33bc6689cf2deff",
@@ -1066,6 +1181,9 @@
       "location": "San Francisco",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -1133,7 +1251,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-14T12:31:29+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/chief-information-security-officer-ciso-eindhoven-58369"
+      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/chief-information-security-officer-ciso-eindhoven-58369",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "eda075f2bcb88d83",
@@ -1173,7 +1294,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-14T12:01:56+00:00",
-      "url": "https://jobicy.com/jobs/169033-senior-security-architect"
+      "url": "https://jobicy.com/jobs/169033-senior-security-architect",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0de77eb804908d1f",
@@ -1214,7 +1338,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-14T12:01:11+00:00",
-      "url": "https://jobicy.com/jobs/169025-security-engineer-application-security-penetration-testing-apac-remote"
+      "url": "https://jobicy.com/jobs/169025-security-engineer-application-security-penetration-testing-apac-remote",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b0cded591a5ea03c",
@@ -1257,7 +1384,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-14T11:49:25+00:00",
-      "url": "https://jobicy.com/jobs/168944-director-of-security-appsec-vulnerability"
+      "url": "https://jobicy.com/jobs/168944-director-of-security-appsec-vulnerability",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0c3b28cc5e6e488a",
@@ -1266,6 +1396,9 @@
       "location": "Dubai, United Arab Emirates",
       "regions": [
         "Dubai / UAE"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Senior",
@@ -1304,6 +1437,9 @@
       "location": "Seoul, South Korea",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -1345,6 +1481,9 @@
       "location": "Singapore",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",

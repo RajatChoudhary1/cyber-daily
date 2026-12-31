@@ -1,6 +1,6 @@
 {
   "date": "2026-11-12",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 8,
     "remoteCount": 3,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 1,
       "Outside / Global": 4
+    },
+    "countsByScope": {
+      "India": 3,
+      "Outside India": 5
     },
     "topRoles": [
       [
@@ -164,7 +168,10 @@
       "salary": "",
       "source": "Palantir (Lever)",
       "publishedAt": "2026-11-12T21:20:57.434000+00:00",
-      "url": "https://jobs.lever.co/palantir/36b26f06-1e25-4c33-8548-c9e70add0784"
+      "url": "https://jobs.lever.co/palantir/36b26f06-1e25-4c33-8548-c9e70add0784",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d443414ca19ddf59",
@@ -204,7 +211,10 @@
       "salary": "",
       "source": "1Password (Ashby)",
       "publishedAt": "2026-11-12T20:58:07.937000+00:00",
-      "url": "https://jobs.ashbyhq.com/1password/13200311-77c5-49ed-a3ce-8460d5c72d91"
+      "url": "https://jobs.ashbyhq.com/1password/13200311-77c5-49ed-a3ce-8460d5c72d91",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "668575e567e15598",
@@ -238,7 +248,10 @@
       "salary": "$401K – $510K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-11-12T17:00:03.556000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/b8ee8378-63a1-4741-a07f-647ece282dea"
+      "url": "https://jobs.ashbyhq.com/openai/b8ee8378-63a1-4741-a07f-647ece282dea",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "78a3c5cc4abcacb7",
@@ -276,7 +289,10 @@
       "salary": "$401K – $510K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-11-12T16:57:25.001000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/f23e6564-d8a4-403c-87ac-5c77c810bf3d"
+      "url": "https://jobs.ashbyhq.com/openai/f23e6564-d8a4-403c-87ac-5c77c810bf3d",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7f372c8b3f885630",
@@ -312,7 +328,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "80fe779086d6068c",
@@ -346,7 +365,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance."
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "01c6b5dc1b5e89b1",
@@ -383,7 +405,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "8806ac05d87f30bd",
@@ -418,7 +443,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "India"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-05",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 10,
     "remoteCount": 4,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 0,
       "Outside / Global": 10
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 10
     },
     "topRoles": [
       [
@@ -157,7 +161,10 @@
       "salary": "$185K – $300K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-11-05T23:48:58.284000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/a84e6109-142f-45ae-80e1-05811732cca1"
+      "url": "https://jobs.ashbyhq.com/openai/a84e6109-142f-45ae-80e1-05811732cca1",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2d36d58a0d5b0237",
@@ -198,7 +205,10 @@
       "salary": "$185K – $300K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-11-05T23:48:15.716000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/9c1aa1f3-b4d0-48fa-814b-37d36ad0ad2e"
+      "url": "https://jobs.ashbyhq.com/openai/9c1aa1f3-b4d0-48fa-814b-37d36ad0ad2e",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "116ebeaaad08468d",
@@ -240,7 +250,10 @@
       "salary": "$230.4K – $500K • Offers Equity • Multiple Ranges",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-11-05T20:14:03.250000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/81864df0-ce84-44af-8aef-e05dc5660793"
+      "url": "https://jobs.ashbyhq.com/openai/81864df0-ce84-44af-8aef-e05dc5660793",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c08c1382d3df1b45",
@@ -281,7 +294,10 @@
       "salary": "",
       "source": "Recorded Future (Greenhouse)",
       "publishedAt": "2026-11-05T19:27:27+00:00",
-      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8932332002"
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8932332002",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "251e7b046de1ec09",
@@ -328,7 +344,10 @@
       "salary": "",
       "source": "Datadog (Greenhouse)",
       "publishedAt": "2026-11-05T17:12:56+00:00",
-      "url": "https://careers.datadoghq.com/detail/8098939/?gh_jid=8098939"
+      "url": "https://careers.datadoghq.com/detail/8098939/?gh_jid=8098939",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "edfe70d30f00f028",
@@ -366,7 +385,10 @@
       "salary": "",
       "source": "Datadog (Greenhouse)",
       "publishedAt": "2026-11-05T17:12:56+00:00",
-      "url": "https://careers.datadoghq.com/detail/8350419/?gh_jid=8350419"
+      "url": "https://careers.datadoghq.com/detail/8350419/?gh_jid=8350419",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6784b80a96d84a32",
@@ -401,7 +423,10 @@
       "salary": "",
       "source": "Datadog (Greenhouse)",
       "publishedAt": "2026-11-05T17:12:56+00:00",
-      "url": "https://careers.datadoghq.com/detail/8281102/?gh_jid=8281102"
+      "url": "https://careers.datadoghq.com/detail/8281102/?gh_jid=8281102",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "361619c8825c4623",
@@ -441,7 +466,10 @@
       "salary": "",
       "source": "Datadog (Greenhouse)",
       "publishedAt": "2026-11-05T17:12:56+00:00",
-      "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588"
+      "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7a18efebbf1e65f4",
@@ -485,7 +513,10 @@
       "salary": "",
       "source": "Tailscale (Greenhouse)",
       "publishedAt": "2026-11-05T15:20:02+00:00",
-      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4733116005"
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4733116005",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "72a30a30a9efde26",
@@ -524,7 +555,10 @@
       "salary": "$207K – $244K • Offers Equity • This role is also eligible for medical benefits, 401(k) plan, and other company perk programs.",
       "source": "Vanta (Ashby)",
       "publishedAt": "2026-11-05T00:08:34.860000+00:00",
-      "url": "https://jobs.ashbyhq.com/vanta/7816b5fe-e916-43b8-9200-d0d45298ba9f"
+      "url": "https://jobs.ashbyhq.com/vanta/7816b5fe-e916-43b8-9200-d0d45298ba9f",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

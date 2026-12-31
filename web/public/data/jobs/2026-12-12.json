@@ -1,11 +1,11 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 17,
+    "totalJobs": 18,
     "remoteCount": 5,
     "countsByTrack": {
-      "ai-security": 5,
+      "ai-security": 6,
       "soc": 3,
       "edr": 4,
       "others": 5
@@ -14,12 +14,16 @@
       "India": 0,
       "Dubai / UAE": 0,
       "Europe": 5,
-      "Outside / Global": 13
+      "Outside / Global": 14
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 18
     },
     "topRoles": [
       [
         "AI Security Engineer",
-        4
+        5
       ],
       [
         "EDR / Endpoint Security Engineer",
@@ -52,19 +56,23 @@
     ],
     "topSkills": [
       [
+        "Python",
+        6
+      ],
+      [
         "EDR/XDR",
         6
       ],
       [
-        "Python",
-        5
+        "LLM / GenAI",
+        6
       ],
       [
         "ISO 27001 / SOC 2",
         5
       ],
       [
-        "LLM / GenAI",
+        "AWS",
         5
       ],
       [
@@ -72,15 +80,15 @@
         4
       ],
       [
-        "AWS",
+        "AppSec",
         4
       ],
       [
-        "SIEM",
+        "Go",
         3
       ],
       [
-        "AppSec",
+        "SIEM",
         3
       ],
       [
@@ -88,15 +96,11 @@
         3
       ],
       [
-        "Go",
-        2
+        "Penetration Testing",
+        3
       ],
       [
         "MITRE ATT&CK",
-        2
-      ],
-      [
-        "GCP",
         2
       ]
     ],
@@ -104,6 +108,10 @@
       [
         "Anthropic",
         3
+      ],
+      [
+        "Coinbase",
+        2
       ],
       [
         "coni+partner AG",
@@ -128,16 +136,13 @@
       [
         "CURRENTA GRUPPE",
         1
-      ],
-      [
-        "Coinbase",
-        1
       ]
     ],
     "sources": [
       "Anthropic (Greenhouse)",
       "Arbeitnow EU",
       "Arbeitnow UK",
+      "Coinbase (Greenhouse)",
       "Jobicy",
       "Okta (Greenhouse)",
       "We Work Remotely"
@@ -189,7 +194,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-12T21:55:14+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-security-engineer-parsdorf-bavaria-435601"
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-security-engineer-parsdorf-bavaria-435601",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "af5a3533a3d4ea21",
@@ -227,7 +235,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-12T21:40:15+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/zable/application-security-and-ai-lead-london-114737"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zable/application-security-and-ai-lead-london-114737",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b956332449916251",
@@ -274,7 +285,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-12T21:40:12+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/security-engineer-london-456994"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/security-engineer-london-456994",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "dac4bd663ea9cd40",
@@ -311,7 +325,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-12T21:31:26+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-67942"
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-67942",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d709634b36fe77ae",
@@ -347,7 +364,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-12T21:31:25+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/physical-security-architect-leverkusen-170659"
+      "url": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/physical-security-architect-leverkusen-170659",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "186e37df8f278f92",
@@ -391,7 +411,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-12T18:30:53+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6bede58f6fa2cfb3",
@@ -425,7 +448,57 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-12T13:20:07+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/the-investigo-group/technical-systems-support-engineer-technisch-systeemondersteuningsingenieur-utrecht-475838"
+      "url": "https://www.arbeitnow.nl/jobs/companies/the-investigo-group/technical-systems-support-engineer-technisch-systeemondersteuningsingenieur-utrecht-475838",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "5830d565b6a3bf1f",
+      "title": "Security Engineer Intern",
+      "company": "Coinbase",
+      "location": "Hybrid - New York, NY",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Hybrid",
+      "seniority": "Intern",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "Go",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "AWS",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build and test tooling that uses frontier AI models to surface vulnerabilities across Coinbase’s products, working alongside senior engineers on design and review.",
+        "Help red team internal AI systems - probing for prompt injection, jailbreak attempts, and tool misuse, then documenting what you find and how to fix it.",
+        "Automate pieces of the vulnerability triage, validation and remediation workflows so the bug bounty, vulnerability response pipelines move faster and become AI native.",
+        "Reproduce and verify reported vulnerabilities across common classes (OWASP Top 10, SANS Top 25), and write findings that engineering partners can act on.",
+        "Practice responsible AI use: keep a human in the loop, measure whether your tooling actually improves speed or quality, and be honest when it doesn’t.",
+        "Proficiency in Python or Go and strong software development skills shown through coursework, personal projects and internships."
+      ],
+      "qualifications": [
+        "Currently pursuing a degree or certificate in Computer Science, Software Engineering, Mathematics or a related area discipline.",
+        "Experience with security tooling such as Burp Suite, Semgrep, fuzzing frameworks, or Metasploit.",
+        "Experience with GitHub and AWS."
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nThis is a 12-week internship during summer 2027.\n\nCoinbase’s Application Security team is rethinking how offensive security works. We use frontier AI models to find vulnerabilities at scale, red team our own AI systems, and automate the parts of security work that don't need a human. As an intern, you'll join that effort on a scoped project and see your work used in real security decisions.\n\nWhat you'll do:\n\nBuild and test tooling that uses frontier AI models to surface vulnerabilities across Coinbase’s products, working alongside senior engineers on design and review.\n\nHelp red team internal AI systems - probing for prompt injection, jailbreak attempts, and tool misuse, then documenting what you find and how to fix it.\n\nAutomate pieces of the vulnerability triage, validation and remediation workflows so the bug bounty, vulnerability response pipelines move faster and become AI native.\n\nReproduce and verify reported vulnerabilities across common classes (OWASP Top 10, SANS Top 25), and write findings that engineering partners can act on.\n\nPractice responsible AI use: keep a human in the loop, measure whether your tooling actually improves speed or quality, and be honest when it doesn’t.\n\nRequired Skills and Experience:\n\nCurrently pursuing a degree or certificate in Computer Science, Software Engineering, Mathematics or a related area discipline.\n\nProficiency in Python or Go and strong software development skills shown through coursework, personal projects and internships.\n\nCuriosity about LLMs and a willingness to experiment: you’ve at least tried building with a model API and thought about how it could be manipulated.\n\nExperience with security tooling such as Burp Suite, Semgrep, fuzzing frameworks, or Metasploit.\n\nHands-on exploration of prompt injection or jailbreak techniques.\n\nClear communication, especially in writing - you can explain a technical finding to someone who has to fix it.\n\nExperience with GitHub and AWS.\n\nPID: P79247\n\nPay Transparency Notice:  Depending on your work location, the target hourly rate for this position can range as detailed below.\n\nHourly Rate:\n\n$60 — $60 USD\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial .\n\nData Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-12T09:46:51+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869"
     },
     {
       "id": "881ea571835d70b0",
@@ -476,7 +549,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-12T09:22:51+00:00",
-      "url": "https://jobicy.com/jobs/168597-senior-application-security-engineer-7"
+      "url": "https://jobicy.com/jobs/168597-senior-application-security-engineer-7",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a35eb03acae2868c",
@@ -514,7 +590,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-12T06:31:56+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/autoriteit-financiele-markten/toezichthouder-cybersecurity-crypto-amsterdam-54148"
+      "url": "https://www.arbeitnow.nl/jobs/companies/autoriteit-financiele-markten/toezichthouder-cybersecurity-crypto-amsterdam-54148",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5909c3eef09faf19",
@@ -546,7 +625,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-12T06:00:37+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/lead-it-group-auditor-cybersecurity-and-tech-controls-zurich-195142"
+      "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/lead-it-group-auditor-cybersecurity-and-tech-controls-zurich-195142",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4bf271eb57679904",
@@ -590,7 +672,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-12T05:35:16+00:00",
-      "url": "https://jobicy.com/jobs/168569-reinforcement-learning-engineer"
+      "url": "https://jobicy.com/jobs/168569-reinforcement-learning-engineer",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6e435a2391b0d68d",
@@ -633,7 +718,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-12T05:33:34+00:00",
-      "url": "https://jobicy.com/jobs/168553-sr-manager-application-security"
+      "url": "https://jobicy.com/jobs/168553-sr-manager-application-security",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "50f821f53e293072",
@@ -660,7 +748,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-12T05:30:22+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/spezialist-marktrisiko-valuation-zurich-168374"
+      "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/spezialist-marktrisiko-valuation-zurich-168374",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "685b02736cca6f30",
@@ -701,7 +792,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-12T03:56:49+00:00",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8088417"
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8088417",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "63ce81d906855b65",
@@ -710,6 +804,9 @@
       "location": "New York City, NY; San Francisco, CA; Washington, DC",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
@@ -751,6 +848,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
       "track": "ai-security",
@@ -790,6 +890,9 @@
       "location": "San Francisco, CA",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",

@@ -1,41 +1,45 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 91,
-    "remoteCount": 9,
+    "totalJobs": 104,
+    "remoteCount": 11,
     "countsByTrack": {
-      "ai-security": 15,
-      "soc": 30,
-      "edr": 9,
-      "others": 37
+      "ai-security": 16,
+      "soc": 34,
+      "edr": 10,
+      "others": 44
     },
     "countsByRegion": {
-      "India": 17,
+      "India": 18,
       "Dubai / UAE": 3,
       "Europe": 7,
-      "Outside / Global": 65
+      "Outside / Global": 77
+    },
+    "countsByScope": {
+      "India": 18,
+      "Outside India": 86
     },
     "topRoles": [
       [
         "SOC Analyst",
-        28
+        30
       ],
       [
         "Cybersecurity Engineer",
-        14
+        17
       ],
       [
         "IAM / Zero Trust Engineer",
-        11
+        13
       ],
       [
         "AI Security Engineer",
-        10
+        11
       ],
       [
         "EDR / Endpoint Security Engineer",
-        9
+        10
       ],
       [
         "AI Red Teamer / Safety Researcher",
@@ -47,7 +51,11 @@
       ],
       [
         "Detection & Threat Hunting Engineer",
-        2
+        4
+      ],
+      [
+        "Cloud / DevSecOps Security Engineer",
+        4
       ],
       [
         "Security Architect",
@@ -58,10 +66,6 @@
         2
       ],
       [
-        "Cloud / DevSecOps Security Engineer",
-        2
-      ],
-      [
         "GRC / Security Compliance",
         1
       ]
@@ -69,51 +73,51 @@
     "topSkills": [
       [
         "Rust/C++",
-        69
+        78
       ],
       [
         "IAM / Zero Trust",
-        43
+        47
       ],
       [
         "ISO 27001 / SOC 2",
-        26
+        29
       ],
       [
         "AWS",
-        23
+        28
       ],
       [
         "LLM / GenAI",
+        18
+      ],
+      [
+        "Python",
+        17
+      ],
+      [
+        "Kubernetes",
+        17
+      ],
+      [
+        "Azure",
+        17
+      ],
+      [
+        "AppSec",
         16
+      ],
+      [
+        "DFIR",
+        15
       ],
       [
         "Go",
         15
       ],
       [
-        "AppSec",
+        "GCP",
         15
-      ],
-      [
-        "Python",
-        14
-      ],
-      [
-        "DFIR",
-        13
-      ],
-      [
-        "Kubernetes",
-        13
-      ],
-      [
-        "Azure",
-        12
-      ],
-      [
-        "Penetration Testing",
-        11
       ]
     ],
     "topCompanies": [
@@ -124,6 +128,10 @@
       [
         "Cloudflare",
         21
+      ],
+      [
+        "Databricks",
+        11
       ],
       [
         "Bybit",
@@ -144,10 +152,6 @@
       [
         "Delivery Hero",
         2
-      ],
-      [
-        "Dragos",
-        1
       ]
     ],
     "sources": [
@@ -156,11 +160,14 @@
       "Arbeitnow EU",
       "Bybit (Greenhouse)",
       "Cloudflare (Greenhouse)",
+      "Databricks (Greenhouse)",
       "Delivery Hero (Talabat) (SmartRecruiters)",
       "Dragos (Greenhouse)",
       "Elastic Careers (Greenhouse)",
+      "Experian (SmartRecruiters)",
       "Himalayas",
       "Huntress (Greenhouse)",
+      "Notion (Ashby)",
       "Okta (Greenhouse)",
       "Recorded Future (Greenhouse)",
       "RemoteOK",
@@ -212,7 +219,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-04T23:59:45+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ba52488b6fe10cf4",
@@ -257,7 +267,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-12-04T23:06:30+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5496107008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5496107008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "bb1ee7cc7f90b9f3",
@@ -297,7 +310,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-04T22:28:21+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5314190007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5314190007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "fcd2ac7d26f45ed5",
@@ -338,7 +354,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-04T21:40:28+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/stream/it-engineer-amsterdam-370255"
+      "url": "https://www.arbeitnow.nl/jobs/companies/stream/it-engineer-amsterdam-370255",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "30c4f867be32e680",
@@ -382,7 +401,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-04T21:33:50+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4e717cf40a09cb4d",
@@ -426,7 +448,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-04T21:26:18+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501564008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501564008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1aa4e4f06d85257c",
@@ -470,7 +495,10 @@
       "salary": "",
       "source": "Huntress (Greenhouse)",
       "publishedAt": "2026-12-04T19:53:00+00:00",
-      "url": "https://job-boards.greenhouse.io/huntress/jobs/8014855003"
+      "url": "https://job-boards.greenhouse.io/huntress/jobs/8014855003",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5eece81ed3d16320",
@@ -479,6 +507,9 @@
       "location": "United States of America",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
@@ -561,7 +592,10 @@
       "salary": "",
       "source": "Huntress (Greenhouse)",
       "publishedAt": "2026-12-04T19:53:00+00:00",
-      "url": "https://job-boards.greenhouse.io/huntress/jobs/7743188003"
+      "url": "https://job-boards.greenhouse.io/huntress/jobs/7743188003",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "910fcd9870c2197a",
@@ -570,6 +604,9 @@
       "location": "United States of America",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Senior",
@@ -645,7 +682,10 @@
       "salary": "",
       "source": "Huntress (Greenhouse)",
       "publishedAt": "2026-12-04T19:52:59+00:00",
-      "url": "https://job-boards.greenhouse.io/huntress/jobs/7663059003"
+      "url": "https://job-boards.greenhouse.io/huntress/jobs/7663059003",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "fbdb0ad1b876713b",
@@ -691,7 +731,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T19:50:49+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/7233212?gh_jid=7233212"
+      "url": "https://www.okta.com/company/careers/opportunity/7233212?gh_jid=7233212",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "776130f8535296ee",
@@ -735,7 +778,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T19:50:49+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/6671260?gh_jid=6671260"
+      "url": "https://www.okta.com/company/careers/opportunity/6671260?gh_jid=6671260",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "36786f31afb8a77e",
@@ -779,7 +825,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T19:50:49+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/7233187?gh_jid=7233187"
+      "url": "https://www.okta.com/company/careers/opportunity/7233187?gh_jid=7233187",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5e40a10397142bc6",
@@ -788,6 +837,9 @@
       "location": "Hybrid",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
@@ -864,7 +916,10 @@
       "salary": "",
       "source": "Cloudflare (Greenhouse)",
       "publishedAt": "2026-12-04T19:24:15+00:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8311164?gh_jid=8311164"
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8311164?gh_jid=8311164",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "144f188dafd5f4c5",
@@ -873,6 +928,9 @@
       "location": "Hybrid",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
@@ -919,6 +977,9 @@
       "location": "Hybrid",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
@@ -987,7 +1048,10 @@
       "salary": "",
       "source": "Cloudflare (Greenhouse)",
       "publishedAt": "2026-12-04T19:24:15+00:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8175615?gh_jid=8175615"
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8175615?gh_jid=8175615",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c83f42e74142da6e",
@@ -996,6 +1060,9 @@
       "location": "Hybrid; In-Office",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Staff / Principal",
@@ -1033,6 +1100,9 @@
       "location": "Hybrid",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
@@ -1077,6 +1147,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
       "track": "soc",
@@ -1118,6 +1191,9 @@
       "location": "In-Office",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -1190,7 +1266,10 @@
       "salary": "",
       "source": "Cloudflare (Greenhouse)",
       "publishedAt": "2026-12-04T19:24:15+00:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8222732?gh_jid=8222732"
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8222732?gh_jid=8222732",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2533bbcb8b529464",
@@ -1236,7 +1315,10 @@
       "salary": "",
       "source": "Cloudflare (Greenhouse)",
       "publishedAt": "2026-12-04T19:24:15+00:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8124227?gh_jid=8124227"
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8124227?gh_jid=8124227",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4d8db25e3748a115",
@@ -1245,6 +1327,9 @@
       "location": "Hybrid",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Senior",
@@ -1287,6 +1372,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Hybrid",
       "seniority": "Senior",
       "track": "ai-security",
@@ -1328,6 +1416,9 @@
       "location": "Distributed",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Senior",
@@ -1372,6 +1463,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Hybrid",
       "seniority": "Senior",
       "track": "others",
@@ -1413,6 +1507,9 @@
       "location": "Hybrid",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Senior",
@@ -1458,6 +1555,9 @@
       "location": "Hybrid",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
@@ -1533,7 +1633,10 @@
       "salary": "",
       "source": "Cloudflare (Greenhouse)",
       "publishedAt": "2026-12-04T19:24:15+00:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8248873?gh_jid=8248873"
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8248873?gh_jid=8248873",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "96bafe6f70f9e7f2",
@@ -1576,7 +1679,10 @@
       "salary": "",
       "source": "Cloudflare (Greenhouse)",
       "publishedAt": "2026-12-04T19:24:15+00:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8257140?gh_jid=8257140"
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8257140?gh_jid=8257140",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "bc72f34c44c278d4",
@@ -1585,6 +1691,9 @@
       "location": "Hybrid",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
@@ -1630,6 +1739,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
       "track": "ai-security",
@@ -1664,12 +1776,63 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7579269?gh_jid=7579269"
     },
     {
+      "id": "f886a71111ae5e73",
+      "title": "Security Engineer, Detection and Response",
+      "company": "Notion",
+      "location": "Tokyo, Japan",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Detection & Threat Hunting Engineer",
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "skills": [
+        "Python",
+        "DFIR",
+        "Malware Analysis",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build and tune detections across cloud services, identity systems, devices, and SaaS applications. Use threat intelligence and incident findings to decide which gaps in coverage to close first.",
+        "Lead investigations as part of the shared on-call rotation. Establish what happened, assess the impact, and coordinate containment and recovery with the teams responsible for the affected systems.",
+        "Keep teams informed as an incident develops. When handing work across time zones, make clear what’s known, which decisions are pending, and who owns the next steps.",
+        "Improve how we test, deploy, and measure detections, and build tools that help responders gather evidence faster.",
+        "Ability to lead a project from planning through delivery, document decisions clearly, and share what you learn with other engineers.",
+        "Experience detecting threats in container environments, securing endpoints or AI systems, or using AI to support investigations."
+      ],
+      "qualifications": [
+        "Experience leading a security investigation that involved multiple teams. You can explain how you assessed incomplete evidence, made decisions, and followed through after recovery.",
+        "Experience writing and tuning production detections. You can explain the behavior a rule was designed to catch and how you verified that it worked.",
+        "Hands-on experience investigating activity in AWS, GCP, or Azure. You can write detection rules or queries, or bring strong SQL or Python skills and a willingness to learn a detection language.",
+        "Experience running incident response exercises or using digital forensics or malware analysis in an investigation.",
+        "Experience operating a security monitoring platform at scale or building workflows to test and deploy detections as code."
+      ],
+      "summary": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on…",
+      "description": "Who We Are\n\nNotion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\n\nAbout The Role\n\nYou’ll be Notion’s first security engineer based in Japan. You’ll share responsibility for detection and incident response with engineers in the US and Dublin. Together, you’ll build detections, lead investigations, and work with Engineering, Infrastructure, and Corporate Security to contain threats and recover from incidents.\n\nYou’ll help decide where to invest in detection coverage and response tooling. You’ll also have the chance to mentor other engineers at Notion by reviewing detections together and pairing on investigations.\n\nWhat You'll Achieve\n\nBuild and tune detections across cloud services, identity systems, devices, and SaaS applications. Use threat intelligence and incident findings to decide which gaps in coverage to close first.\n\nLead investigations as part of the shared on-call rotation. Establish what happened, assess the impact, and coordinate containment and recovery with the teams responsible for the affected systems.\n\nKeep teams informed as an incident develops. When handing work across time zones, make clear what’s known, which decisions are pending, and who owns the next steps.\n\nImprove how we test, deploy, and measure detections, and build tools that help responders gather evidence faster.\n\nSkills You'll Need to Bring\n\nIf this role interests you, we encourage you to apply even if you don’t meet every requirement listed below.\n\n4+ years of experience in detection engineering, incident response, security operations, threat hunting, or a related security or software engineering role.\n\nExperience leading a security investigation that involved multiple teams. You can explain how you assessed incomplete evidence, made decisions, and followed through after recovery.\n\nExperience writing and tuning production detections. You can explain the behavior a rule was designed to catch and how you verified that it worked.\n\nHands-on experience investigating activity in AWS, GCP, or Azure. You can write detection rules or queries, or bring strong SQL or Python skills and a willingness to learn a detection language.\n\nAbility to lead a project from planning through delivery, document decisions clearly, and share what you learn with other engineers.\n\nNice to Have\n\nExperience running incident response exercises or using digital forensics or malware analysis in an investigation.\n\nExperience operating a security monitoring platform at scale or building workflows to test and deploy detections as code.\n\nExperience detecting threats in container environments, securing endpoints or AI systems, or using AI to support investigations.\n\nBy clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy .\n\n#LI-Onsite\n\nA Note on AI\n\nYou don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on.\n\nEqual Opportunity & Accommodations\n\nWe hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for…",
+      "salary": "",
+      "source": "Notion (Ashby)",
+      "publishedAt": "2026-12-04T18:04:28.015000+00:00",
+      "url": "https://jobs.ashbyhq.com/notion/0421eae1-7c22-4cd0-a040-53bb021d89b6"
+    },
+    {
       "id": "8781b2a9f9a91fc1",
       "title": "Security Engineer, Product & Production Infrastructure",
       "company": "Wiz",
       "location": "Remote - USA",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -1718,6 +1881,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Senior",
       "track": "soc",
@@ -1761,6 +1927,9 @@
       "regions": [
         "Europe",
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Staff / Principal",
@@ -1836,7 +2005,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8157885?gh_jid=8157885"
+      "url": "https://www.okta.com/company/careers/opportunity/8157885?gh_jid=8157885",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "884056ee3a64a870",
@@ -1880,7 +2052,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8036390?gh_jid=8036390"
+      "url": "https://www.okta.com/company/careers/opportunity/8036390?gh_jid=8036390",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "8e3f8e3b6cf41bab",
@@ -1921,7 +2096,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8107083?gh_jid=8107083"
+      "url": "https://www.okta.com/company/careers/opportunity/8107083?gh_jid=8107083",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b091621ce040cb92",
@@ -1963,7 +2141,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8220226?gh_jid=8220226"
+      "url": "https://www.okta.com/company/careers/opportunity/8220226?gh_jid=8220226",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "3a2e8dd4096780e0",
@@ -2004,7 +2185,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8242296?gh_jid=8242296"
+      "url": "https://www.okta.com/company/careers/opportunity/8242296?gh_jid=8242296",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "2deb29efd2f28a62",
@@ -2047,7 +2231,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/7696955?gh_jid=7696955"
+      "url": "https://www.okta.com/company/careers/opportunity/7696955?gh_jid=7696955",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "e7372a00521e14ed",
@@ -2088,7 +2275,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8007078?gh_jid=8007078"
+      "url": "https://www.okta.com/company/careers/opportunity/8007078?gh_jid=8007078",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "02f2982ab792ee55",
@@ -2129,7 +2319,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8229910?gh_jid=8229910"
+      "url": "https://www.okta.com/company/careers/opportunity/8229910?gh_jid=8229910",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "a5694daa216da9b7",
@@ -2175,7 +2368,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8130056?gh_jid=8130056"
+      "url": "https://www.okta.com/company/careers/opportunity/8130056?gh_jid=8130056",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "e95220f895b7097e",
@@ -2217,7 +2413,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8037616?gh_jid=8037616"
+      "url": "https://www.okta.com/company/careers/opportunity/8037616?gh_jid=8037616",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "8eec5440d85a4930",
@@ -2258,7 +2457,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/7821050?gh_jid=7821050"
+      "url": "https://www.okta.com/company/careers/opportunity/7821050?gh_jid=7821050",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "0d46af21007f9033",
@@ -2294,7 +2496,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/7905576?gh_jid=7905576"
+      "url": "https://www.okta.com/company/careers/opportunity/7905576?gh_jid=7905576",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9b949884b651e6ba",
@@ -2335,7 +2540,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8214073?gh_jid=8214073"
+      "url": "https://www.okta.com/company/careers/opportunity/8214073?gh_jid=8214073",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b9152ca1bb35d0e5",
@@ -2372,7 +2580,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8213755?gh_jid=8213755"
+      "url": "https://www.okta.com/company/careers/opportunity/8213755?gh_jid=8213755",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7bfe3753be7b68d6",
@@ -2413,7 +2624,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8113501?gh_jid=8113501"
+      "url": "https://www.okta.com/company/careers/opportunity/8113501?gh_jid=8113501",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "7470f1362e02f93e",
@@ -2460,7 +2674,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8256688?gh_jid=8256688"
+      "url": "https://www.okta.com/company/careers/opportunity/8256688?gh_jid=8256688",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1c014dc26ca4c61d",
@@ -2503,7 +2720,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/7593555?gh_jid=7593555"
+      "url": "https://www.okta.com/company/careers/opportunity/7593555?gh_jid=7593555",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "639adec4340e6296",
@@ -2544,7 +2764,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8247059?gh_jid=8247059"
+      "url": "https://www.okta.com/company/careers/opportunity/8247059?gh_jid=8247059",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "962c615b779b669d",
@@ -2582,7 +2805,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8248427?gh_jid=8248427"
+      "url": "https://www.okta.com/company/careers/opportunity/8248427?gh_jid=8248427",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "258e2229e7bf0f5d",
@@ -2629,7 +2855,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8281124?gh_jid=8281124"
+      "url": "https://www.okta.com/company/careers/opportunity/8281124?gh_jid=8281124",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f5189bce258fa5df",
@@ -2674,7 +2903,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8156825?gh_jid=8156825"
+      "url": "https://www.okta.com/company/careers/opportunity/8156825?gh_jid=8156825",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7185c98a5c0883ee",
@@ -2717,7 +2949,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8242386?gh_jid=8242386"
+      "url": "https://www.okta.com/company/careers/opportunity/8242386?gh_jid=8242386",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "404421c5f6010d3f",
@@ -2759,7 +2994,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8262963?gh_jid=8262963"
+      "url": "https://www.okta.com/company/careers/opportunity/8262963?gh_jid=8262963",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7735887b3c807218",
@@ -2805,7 +3043,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/7560775?gh_jid=7560775"
+      "url": "https://www.okta.com/company/careers/opportunity/7560775?gh_jid=7560775",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f38a1317b3a8a12d",
@@ -2849,7 +3090,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/7831189?gh_jid=7831189"
+      "url": "https://www.okta.com/company/careers/opportunity/7831189?gh_jid=7831189",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "e986999f2c9e3078",
@@ -2890,7 +3134,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8237681?gh_jid=8237681"
+      "url": "https://www.okta.com/company/careers/opportunity/8237681?gh_jid=8237681",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c2bf5be5511a3e40",
@@ -2934,7 +3181,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8267556?gh_jid=8267556"
+      "url": "https://www.okta.com/company/careers/opportunity/8267556?gh_jid=8267556",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5acbb8ca3d72d052",
@@ -2976,7 +3226,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8211380?gh_jid=8211380"
+      "url": "https://www.okta.com/company/careers/opportunity/8211380?gh_jid=8211380",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "eb19408219ba94ef",
@@ -3017,7 +3270,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:59:27+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8007091?gh_jid=8007091"
+      "url": "https://www.okta.com/company/careers/opportunity/8007091?gh_jid=8007091",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "2c517e7fa46fb4a6",
@@ -3059,7 +3315,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:41:55+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8312605?gh_jid=8312605"
+      "url": "https://www.okta.com/company/careers/opportunity/8312605?gh_jid=8312605",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "7892e9eba494874c",
@@ -3100,7 +3359,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:41:55+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8311018?gh_jid=8311018"
+      "url": "https://www.okta.com/company/careers/opportunity/8311018?gh_jid=8311018",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "be38d84a0320e4b6",
@@ -3144,7 +3406,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:41:55+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8333434?gh_jid=8333434"
+      "url": "https://www.okta.com/company/careers/opportunity/8333434?gh_jid=8333434",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "986d0eccb1592f8b",
@@ -3191,7 +3456,10 @@
       "salary": "",
       "source": "Okta (Greenhouse)",
       "publishedAt": "2026-12-04T16:41:55+00:00",
-      "url": "https://www.okta.com/company/careers/opportunity/8325962?gh_jid=8325962"
+      "url": "https://www.okta.com/company/careers/opportunity/8325962?gh_jid=8325962",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "7ffdec3d25800426",
@@ -3232,7 +3500,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-04T16:39:19+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8274666?gh_jid=8274666"
+      "url": "https://www.rubrik.com/company/careers/departments/job.8274666?gh_jid=8274666",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "05bc099d0a613451",
@@ -3280,7 +3551,10 @@
       "salary": "",
       "source": "Recorded Future (Greenhouse)",
       "publishedAt": "2026-12-04T16:16:38+00:00",
-      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8972261002"
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8972261002",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "acca7d6809736e0c",
@@ -3320,7 +3594,10 @@
       "salary": "",
       "source": "1Password (Ashby)",
       "publishedAt": "2026-12-04T15:22:10.390000+00:00",
-      "url": "https://jobs.ashbyhq.com/1password/a3078b9e-113f-4067-959b-abaf4dc0363e"
+      "url": "https://jobs.ashbyhq.com/1password/a3078b9e-113f-4067-959b-abaf4dc0363e",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0013ec6ff559591f",
@@ -3329,6 +3606,9 @@
       "location": "İstanbul, TR",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -3410,7 +3690,10 @@
       "salary": "",
       "source": "Delivery Hero (Talabat) (SmartRecruiters)",
       "publishedAt": "2026-12-04T11:33:44.449000+00:00",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000165220269-senior-security-engineer"
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000165220269-senior-security-engineer",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "24559d1f5e7f5b78",
@@ -3441,7 +3724,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Defines enterprise-wide security blueprints, defensive reference architectures, and cross-platform cryptographic or network controls."
+      "roleGuide": "Defines enterprise-wide security blueprints, defensive reference architectures, and cross-platform cryptographic or network controls.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5dbc9ac12fe9d5db",
@@ -3488,7 +3774,10 @@
       "salary": "",
       "source": "Bybit (Greenhouse)",
       "publishedAt": "2026-12-04T09:33:48+00:00",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019139101"
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019139101",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6e5f2c9be20058a8",
@@ -3535,7 +3824,10 @@
       "salary": "",
       "source": "Bybit (Greenhouse)",
       "publishedAt": "2026-12-04T09:33:48+00:00",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5005752101"
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5005752101",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1f677dbb9f7f6431",
@@ -3576,7 +3868,10 @@
       "salary": "",
       "source": "Bybit (Greenhouse)",
       "publishedAt": "2026-12-04T09:33:48+00:00",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4941216101"
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4941216101",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b8477a3193f484b5",
@@ -3619,7 +3914,10 @@
       "salary": "",
       "source": "Bybit (Greenhouse)",
       "publishedAt": "2026-12-04T09:33:48+00:00",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4882185101"
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4882185101",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7cd6b73567a06cfe",
@@ -3662,7 +3960,10 @@
       "salary": "",
       "source": "Bybit (Greenhouse)",
       "publishedAt": "2026-12-04T09:33:48+00:00",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4941220101"
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4941220101",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "17fed1ab86982f37",
@@ -3711,7 +4012,10 @@
       "salary": "",
       "source": "Bybit (Greenhouse)",
       "publishedAt": "2026-12-04T09:33:48+00:00",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019120101"
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019120101",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "62f5a742cd968b48",
@@ -3759,7 +4063,10 @@
       "salary": "",
       "source": "Bybit (Greenhouse)",
       "publishedAt": "2026-12-04T09:33:48+00:00",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019129101"
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019129101",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1ca33df736b95f94",
@@ -3803,7 +4110,10 @@
       "salary": "",
       "source": "Bybit (Greenhouse)",
       "publishedAt": "2026-12-04T09:33:48+00:00",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019167101"
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5019167101",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b7e62bdfd25c29ea",
@@ -3846,7 +4156,10 @@
       "salary": "",
       "source": "Bybit (Greenhouse)",
       "publishedAt": "2026-12-04T09:33:48+00:00",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4941261101"
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4941261101",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6428ed958130c842",
@@ -3885,7 +4198,545 @@
       "salary": "",
       "source": "Bybit (Greenhouse)",
       "publishedAt": "2026-12-04T09:33:48+00:00",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948720101"
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948720101",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "7525eaffaba1320b",
+      "title": "Senior Staff Software Engineer - IAM",
+      "company": "Databricks",
+      "location": "Mountain View, California",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "Rust/C++",
+        "Kubernetes",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Make Databricks safer for our customers by identifying and plugging key gaps in our infrastructure and services",
+        "Attract top talent from across the industry.",
+        "Represent the security engineering discipline throughout the organization, having a powerful voice to make us more data-driven",
+        "Represent Databricks at academic and industry conferences & events",
+        "Strong communication skills to explain and evangelize Data Security to senior leaders across the company",
+        "Bias to action and passion for delivering high-quality solutions"
+      ],
+      "qualifications": [
+        "15+ years of experience building large scale distributed systems with high availability",
+        "Leadership skills and experience to lead across functional and organizational lines"
+      ],
+      "summary": "P-1126 Summary At Databricks, we are obsessed with enabling data teams to solve the world's toughest problems, from security threat detection to cancer drug development. We do this by building and running the world's best data and AI infrastructure platform, so our customers can focus on the high-value challenges…",
+      "description": "P-1126\n\nSummary\n\nAt Databricks, we are obsessed with enabling data teams to solve the world's toughest problems, from security threat detection to cancer drug development. We do this by building and running the world's best data and AI infrastructure platform, so our customers can focus on the high-value challenges that are central to their missions.\n\nOur engineering teams build highly technical products that fulfill real, important needs in the world. We constantly push the boundaries of data and AI technology, while simultaneously operating with the resilience, security, and scale that is critical to making customers successful on our platform.\n\nCustomers trust Databricks with their most valuable data and Trust & Safety has the mission to build the most trusted data analytics and ML platform in the world. Security Engineering is an integral part of Trust & Safety and has  a critical role to play in keeping customer data from bad actors. We are looking for senior leaders such as yourselves to create the vision and define the strategy for this space.\n\nThe impact you will have:\n\nMake Databricks safer for our customers by identifying and plugging key gaps in our infrastructure and services\n\nAttract top talent from across the industry.\n\nRepresent the security engineering discipline throughout the organization, having a powerful voice to make us more data-driven\n\nRepresent Databricks at academic and industry conferences & events\n\nWhat we look for:\n\n9+ years of experience in Data Security or related areas  and expertise in two or more of the following--Cryptography, Kubernetes Security, Web Security, Governance, Privacy, Trust, Safety, Authentication, Identity Management, Access Control, Key Management, Inter-Service Authentication, Secure Application Frameworks, Detection & Response. Experience building systems at large scale internet companies is a huge plus.\n\n15+ years of experience building large scale distributed systems with high availability\n\nLeadership skills and experience to lead across functional and organizational lines\n\nStrong communication skills to explain and evangelize Data Security to senior leaders across the company\n\nBias to action and passion for delivering high-quality solutions\n\nMS or Ph.D. in Computer Science or related fields\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here .\n\nLocal Pay Range\n\n$232,000 — $313,000 USD\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram .\n\nBenefits\n\nAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here .\n\nOur Commitment to Diversity and Inclusion\n\nAt Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-04T09:21:30+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002"
+    },
+    {
+      "id": "fc4605eefa3d2d6d",
+      "title": "Senior Staff Software Engineer - Security Infrastructure",
+      "company": "Databricks",
+      "location": "Bellevue, Washington",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Rust/C++",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Make Databricks safer for our customers by identifying and plugging key gaps in our infrastructure and services",
+        "Attract top talent from across the industry.",
+        "Represent the security engineering discipline throughout the organization, having a powerful voice to make us more data-driven",
+        "Represent Databricks at academic and industry conferences & events",
+        "Strong communication skills to explain and evangelize Data Security to senior leaders across the company",
+        "Bias to action and passion for delivering high-quality solutions"
+      ],
+      "qualifications": [
+        "15+ years of experience building large scale distributed systems with high availability",
+        "Leadership skills and experience to lead across functional and organizational lines"
+      ],
+      "summary": "P-1124 Summary At Databricks, we are obsessed with enabling data teams to solve the world's toughest problems, from security threat detection to cancer drug development. We do this by building and running the world's best data and AI infrastructure platform, so our customers can focus on the high-value challenges…",
+      "description": "P-1124\n\nSummary\n\nAt Databricks, we are obsessed with enabling data teams to solve the world's toughest problems, from security threat detection to cancer drug development. We do this by building and running the world's best data and AI infrastructure platform, so our customers can focus on the high-value challenges that are central to their missions.\n\nOur engineering teams build highly technical products that fulfill real, important needs in the world. We constantly push the boundaries of data and AI technology, while simultaneously operating with the resilience, security, and scale that is critical to making customers successful on our platform.\n\nCustomers trust Databricks with their most valuable data and Trust & Safety has the mission to build the most trusted data analytics and ML platform in the world. Security Engineering is an integral part of Trust & Safety and has  a critical role to play in keeping customer data from bad actors. We are looking for senior leaders such as yourselves to create the vision and define the strategy for this space.\n\nThe impact you will have:\n\nMake Databricks safer for our customers by identifying and plugging key gaps in our infrastructure and services\n\nAttract top talent from across the industry.\n\nRepresent the security engineering discipline throughout the organization, having a powerful voice to make us more data-driven\n\nRepresent Databricks at academic and industry conferences & events\n\nWhat we look for:\n\n9+ years of experience in Data Security or related areas  and expertise in two or more of the following--Cryptography, Kubernetes Security, Web Security, Governance, Privacy, Trust, Safety, Authentication, Identity Management, Access Control, Key Management, Inter-Service Authentication, Secure Application Frameworks, Detection & Response. Experience building systems at large scale internet companies is a huge plus.\n\n15+ years of experience building large scale distributed systems with high availability\n\nLeadership skills and experience to lead across functional and organizational lines\n\nStrong communication skills to explain and evangelize Data Security to senior leaders across the company\n\nBias to action and passion for delivering high-quality solutions\n\nMS or Ph.D. in Computer Science or related fields\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here .\n\nLocal Pay Range\n\n$217,200 — $288,400 USD\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram .\n\nBenefits\n\nAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here .\n\nOur Commitment to Diversity and Inclusion\n\nAt Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-04T09:21:30+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274902002"
+    },
+    {
+      "id": "6759dfd6bd2ad0dd",
+      "title": "Sr. Staff Product Security Engineer",
+      "company": "Databricks",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead threat modeling and security design for complex, multi-service systems spanning product lines and cloud environments",
+        "Break down open-ended security problems into structured plans: known risks, unknowns, and risk reduction paths",
+        "Lead Agentic security reviews and advocate for class-level fixes over one-off patches",
+        "Drive org-wide security requirements with engineering leadership to uplevel Databricks' security posture",
+        "Scale secure AI Native SDLC practices, paved pathways, and guardrails that let developers ship securely by default",
+        "Partner with the team building our AI-driven security tooling to improve signal quality, coverage, and reliability"
+      ],
+      "qualifications": [
+        "Demonstrate expert knowledge of major defect classes, including writing working exploits and chaining them to show real-world impact",
+        "12+ years of experience in product security, application security, or security software engineering, with demonstrated organizational-level impact",
+        "Expert knowledge of major security defect classes, including exploit development and exploit chaining",
+        "Strong automation skills and hands-on experience applying AI/LLM tooling to security work",
+        "Demonstrated ability to drive org-wide security requirements and influence architecture across organizational boundaries"
+      ],
+      "summary": "P-1572 - This role can be based remotely anywhere in the United States. About the Team The Product Security team at Databricks is responsible for embedding security throughout the Software Development Lifecycle (SDLC). Our mission is to left-shift security — ensuring that all code, whether powering customer-facing…",
+      "description": "P-1572 - This role can be based remotely anywhere in the United States.\n\nAbout the Team\n\nThe Product Security team at Databricks is responsible for embedding security throughout the Software Development Lifecycle (SDLC). Our mission is to left-shift security — ensuring that all code, whether powering customer-facing features or supporting internal infrastructure, is developed with security in mind from the start. AI is already a core part of how we work, and we're investing in making it a dependable, continuous part of how Databricks finds and fixes security issues.\n\nThe Role\n\nAs a Sr. Staff Security Software Engineer , you are a senior technical leader across product security at Databricks — shaping security architecture, driving scalable security practices into the AI Native SDLC, and serving as a recognized authority across multiple security domains.\n\nYou'll also help mature the AI-driven security and continuous testing capabilities, bringing the expert judgment that turns promising tooling into high-signal, trusted programs.\n\nThe Impact You Will Have\n\nSecurity Architecture & Vulnerability Research\n\nLead threat modeling and security design for complex, multi-service systems spanning product lines and cloud environments\n\nBreak down open-ended security problems into structured plans: known risks, unknowns, and risk reduction paths\n\nDemonstrate expert knowledge of major defect classes, including writing working exploits and chaining them to show real-world impact\n\nLead Agentic security reviews and advocate for class-level fixes over one-off patches\n\nEngineering-Led Product Security\n\nDrive org-wide security requirements with engineering leadership to uplevel Databricks' security posture\n\nScale secure AI Native SDLC practices, paved pathways, and guardrails that let developers ship securely by default\n\nAI-Driven Security & Continuous Testing\n\nPartner with the team building our AI-driven security tooling to improve signal quality, coverage, and reliability\n\nHelp evolve continuous security testing — static, dynamic, and AI-assisted — into a mature program with clear metrics that engineers trust\n\nTurn validated findings into durable protections that keep the same class of bug from coming back\n\nCross-Functional Influence & Mentorship\n\nMake decisions with direct impact on Databricks' long-term security posture; drive consensus on security strategy\n\nAct as a force multiplier and mentor across the security team, and represent Databricks in the external security community\n\nWhat We Look For\n\n12+ years of experience in product security, application security, or security software engineering, with demonstrated organizational-level impact\n\nSubject matter expert in at least two of the following: web application security, cloud infrastructure security, systems security, applied cryptography, AI/ML security\n\nExpert knowledge of major security defect classes, including exploit development and exploit chaining\n\nStrong automation skills and hands-on experience applying AI/LLM tooling to security work\n\nTrack record of delivering company-level security projects with measurable impact\n\nProven ability to write effective threat models for high-complexity, multi-service ecosystems\n\nDemonstrated ability to drive org-wide security requirements and influence architecture across organizational boundaries\n\nExpert in at least one major cloud platform (AWS, Azure, GCP)\n\nNice to Have\n\nExperience maturing SAST, DAST, fuzzing, or AI-assisted vulnerability discovery programs\n\nPublicly disclosed CVEs, bug bounty contributions, or conference talks (e.g., DEF CON, Black Hat)\n\nContributions to open-source security tooling or research\n\nMake the formatting Greenhouse-friendlyKeep headings and bullets clean\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected base salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipated utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-04T09:21:30+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002"
+    },
+    {
+      "id": "530676fd03f7df0b",
+      "title": "Sr Staff Technical Program Manager- Security",
+      "company": "Databricks",
+      "location": "Bellevue, Washington; Seattle, Washington",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Architect and drive execution of strategic security initiatives across Trust & Safety Engineering, Identity and Access Management, Security, and IT.",
+        "Establish company-wide processes to identify, track, and resolve high-risk security issues while influencing architecture and infrastructure decisions.",
+        "Connect core security infrastructure to platform services so unified identity, data lineage, and audit controls extend across structured, unstructured, and AI workloads.",
+        "Resolve cross-organizational blockers with Director-, VP-, and C-suite engineering leaders while balancing technical tradeoffs and resource constraints.",
+        "Mentor TPMs and strengthen standards for technical rigor, operational execution, and program management.",
+        "Represent Databricks’ security architecture and posture in executive technical reviews and, where appropriate, industry forums."
+      ],
+      "qualifications": [
+        "Bachelor’s degree in Computer Science, Computer Engineering, or equivalent technical experience.",
+        "10+ years of progressive experience in technical program management, engineering program management, security program management, or an equivalent technical leadership role.",
+        "Demonstrated ability to translate security, privacy, policy, and compliance objectives into technical strategy, architecture decisions, execution plans, and measurable outcomes.",
+        "Demonstrated ability to resolve conflicting priorities and resource constraints across cross-functional teams without direct authority, establish organization-wide engineering processes, and deliver complex, multi-team roadmaps.",
+        "Experience using AI-enabled tools to accelerate program strategy, technical problem-solving, analysis, and automation."
+      ],
+      "summary": "P-1489 About Databricks At Databricks, we are passionate about enabling data teams to solve the world's toughest problems;  from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure…",
+      "description": "P-1489\n\nAbout Databricks\n\nAt Databricks, we are passionate about enabling data teams to solve the world's toughest problems;  from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers and customer obsessed, we leap at every opportunity to solve technical challenges, from designing next-gen UI/UX for interfacing with data to scaling our services and infrastructure across millions of virtual machines. And we're only getting started.\n\nThe Role\n\nWe are seeking a Senior Staff Technical Program Manager to own and lead a company-wide portfolio of security programs spanning Trust & Safety Engineering, Identity and Access Management, Platform Security, Security Operations, Product Security, and IT.\n\nThis role will take a major security risk portfolio from strategy to measurable risk reduction by driving prioritization, architecture alignment, investment planning, execution, adoption, and operationalization. The scope connects customer-facing product security with internal engineering and enterprise controls across Databricks’ product, corporate, and Databricks-on-Databricks environments.\n\nSuccess means advancing a complex security domain, creating clarity where direction is incomplete, and materially improving Databricks’ security posture, customer trust, and ability to operate at scale. The TPM will structure ambiguous problems, evaluate technical and resourcing tradeoffs, establish durable decision mechanisms, and align VP- and Director-level organizations with competing priorities and shared dependencies.\n\nThis is an executive-facing role and a trusted partner to C-suite executives, VPs of Engineering and Product, Security executives, and senior architects. The TPM will communicate risk, options, decisions, progress, and escalations with precision; embed security commitments in technical roadmaps and launch processes; and strengthen secure-by-default controls, measurable risk ownership, and operational readiness. The role will also elevate the broader TPM community through mentorship, reusable operating mechanisms, and high standards for technical program leadership.\n\nThis position is located on-site in Bellevue, WA; Seattle, WA; San Francisco, CA; or Mountain View, CA.\n\nThe Impact You’ll Have\n\nArchitect and drive execution of strategic security initiatives across Trust & Safety Engineering, Identity and Access Management, Security, and IT.\n\nEstablish company-wide processes to identify, track, and resolve high-risk security issues while influencing architecture and infrastructure decisions.\n\nConnect core security infrastructure to platform services so unified identity, data lineage, and audit controls extend across structured, unstructured, and AI workloads.\n\nResolve cross-organizational blockers with Director-, VP-, and C-suite engineering leaders while balancing technical tradeoffs and resource constraints.\n\nMentor TPMs and strengthen standards for technical rigor, operational execution, and program management.\n\nRepresent Databricks’ security architecture and posture in executive technical reviews and, where appropriate, industry forums.\n\nWhat We're Looking For\n\nMinimum Qualifications\n\nBachelor’s degree in Computer Science, Computer Engineering, or equivalent technical experience.\n\n10+ years of progressive experience in technical program management, engineering program management, security program management, or an equivalent technical leadership role.\n\nDemonstrated ability to translate security, privacy, policy, and compliance objectives into technical strategy, architecture decisions, execution plans, and measurable outcomes.\n\nDemonstrated ability to resolve conflicting priorities and resource constraints across cross-functional teams without direct authority, establish organization-wide engineering processes, and deliver complex, multi-team roadmaps.\n\nStrong written and verbal communication skills, with the ability to present complex technical strategies to executive engineering leaders.\n\nExperience using AI-enabled tools to accelerate program strategy, technical problem-solving, analysis, and automation.\n\nAbility to work onsite three days per week in Bellevue, Seattle, San Francisco, or Mountain View.\n\nPreferred Qualifications\n\nExperience operating in hyperscale cloud environments such…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-04T09:21:30+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8818416002"
+    },
+    {
+      "id": "f99db77fad56665b",
+      "title": "Staff Product Manager, Security",
+      "company": "Databricks",
+      "location": "Seattle, Washington",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Make security a market differentiator that enables Databricks to succeed in enterprise and regulated industries.",
+        "Help Databricks gain the trust of CSO teams of security sensitive customers and qualify the Lakehouse platform for all data classes in the customer organization.",
+        "Build a vision for a best-in-class network and data security policy model that provides secure access to customer workloads and data while minimizing exposure to unauthorized access and risk of data loss.",
+        "Partner with privacy, legal, and security teams to deliver anonymization, retention, and residency for regulated data and sensitive assets such as AI models.",
+        "Deepen our understanding of evolving threats and corresponding technologies in data security. Use customer inputs to serve as an expert and propose new innovations or best practices from the industry.",
+        "Partner with cloud providers and support confidential compute"
+      ],
+      "qualifications": [
+        "Rationalize and refine the differences in customer experience and data security technologies across multiple clouds including Azure, AWS and Google Cloud.",
+        "7+ years of product management experience with enterprise B2B or SaaS products, with experience delivering successful customer-facing products/features.",
+        "Domain expertise in data security, data privacy, and encryption",
+        "Experience partnering with senior engineering leadership with an ability to deep-dive into complex technical concepts.",
+        "Experience driving business results through influential leadership across multiple partner teams including engineering, sales, marketing, solution architects and customer success."
+      ],
+      "summary": "P-1016 At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our…",
+      "description": "P-1016\n\nAt Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. To achieve our mission, we strive to radically simplify the experience of our users as they undertake complex data management projects, while ensuring that we protect their data with the highest standards of security.\n\nIn this role, you will lead all aspects of data security for the Databricks Lakehouse platform. You will drive the product strategy to identify, prioritize and deliver both the external and internal controls necessary for customers to meet their privacy, confidentiality, digital sovereignty and other regulatory obligations. You will create elegant yet simple policy models that enable customers to control access to their most important assets. Your work will help IT and security administrators feel at ease with increasing Databricks usage in their organization. Our data champions will benefit from the data security and operational simplicity you provide, to ensure that they can focus their time on creating most value for their users. You will report to a Senior Director of Product management.\n\nThe impact you will have:\n\nMake security a market differentiator that enables Databricks to succeed in enterprise and regulated industries.\n\nHelp Databricks gain the trust of CSO teams of security sensitive customers and qualify the Lakehouse platform for all data classes in the customer organization.\n\nBuild a vision for a best-in-class network and data security policy model that provides secure access to customer workloads and data while minimizing exposure to unauthorized access and risk of data loss.\n\nPartner with privacy, legal, and security teams to deliver anonymization, retention, and residency for regulated data and sensitive assets such as AI models.\n\nDeepen our understanding of evolving threats and corresponding technologies in data security. Use customer inputs to serve as an expert and propose new innovations or best practices from the industry.\n\nPartner with cloud providers and support confidential compute\n\nRationalize and refine the differences in customer experience and data security technologies across multiple clouds including Azure, AWS and Google Cloud.\n\nWhat we look for:\n\n7+ years of product management experience with enterprise B2B or SaaS products, with experience delivering successful customer-facing products/features.\n\nDomain expertise in data security, data privacy, and encryption\n\nAn accomplished senior product manager who can define and deliver on success metrics, summarize customer inputs into actionable requirements, and crisply communicate product value propositions to customers and sales teams.\n\nExperience partnering with senior engineering leadership with an ability to deep-dive into complex technical concepts.\n\nExperience driving business results through influential leadership across multiple partner teams including engineering, sales, marketing, solution architects and customer success.\n\nPassion for designing products that simplify user experience of technically complex products.\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here .\n\nLocal Pay Range\n\n$129,000 — $228,000 USD\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-04T09:21:30+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110509002"
+    },
+    {
+      "id": "9b8f73ecf46da2c8",
+      "title": "Staff Security Assurance Engineer",
+      "company": "Databricks",
+      "location": "Remote - Washington D.C.; Washington, D.C.",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "EDR/XDR",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Accelerate Execution: Act as a force multiplier by proactively identifying and neutralizing project blockers, reducing friction, and maintaining high velocity in a cloud-native environment.",
+        "Orchestrate Cross-Functional Decision Making: Navigate complex technical and compliance trade-offs, driving consensus across Engineering, IT, Product, and Security teams to reach timely resolutions.",
+        "Optimize Delivery Methodologies: Continuously refine project frameworks to maximize effectiveness, ensuring that security initiatives are both rigorous and agile.",
+        "Precision Program Management: Masterfully oversee project lifecycles—including milestones, dependencies, and risk mitigation—while providing executive-level transparency through accurate status reporting.",
+        "Build Strategic Partnerships: Forge deep, collaborative relationships with Security Assurance Team subject matter experts and technical stakeholders to ensure seamless alignment on security goals.",
+        "Active Top Secret (TS) Clearance with the ability to access and work within a SCIF environment."
+      ],
+      "qualifications": [
+        "Proven Expertise: 7+ years of experience (with Bachelor’s degree or 5+ years with advanced degree) in security and technical program/project management. Ideally, at a fast-paced, cloud-native organization.",
+        "Complexity Management: Experience navigating projects with intricate technical dependencies, multiple stakeholders, and competing constraints with geo-distributed teams.",
+        "Agility & Continuous Learning: A proven track record of rapidly mastering new processes, methodologies, technologies, and security frameworks to meet evolving business needs.",
+        "Educational Foundation: Bachelor’s degree in Computer Science, Information Systems, or a related technical field (or equivalent practical experience).",
+        "Federal Experience Preferred: Experience supporting U.S. Government, Defense, Intelligence Community, or other highly regulated environments is strongly preferred."
+      ],
+      "summary": "P-1528 As a Staff Security Assurance Engineer within the Security Assurance Team, you will help lead high-visibility security compliance implementation initiatives. Reporting directly to the Senior Director, you will serve as a strategic catalyst for these programs, ensuring seamless execution and alignment with…",
+      "description": "P-1528\n\nAs a Staff Security Assurance Engineer within the Security Assurance Team, you will help lead high-visibility security compliance implementation initiatives. Reporting directly to the Senior Director, you will serve as a strategic catalyst for these programs, ensuring seamless execution and alignment with Databricks’ global security objectives.\n\nYou will navigate a complex, cloud-native landscape, collaborating with Security, IT, Engineering, Internal Audit, Corporate Operations, and other teams, to assure successful completion of highly cross-functional projects that enable the growth of our business and safeguard our customers.\n\nThis role requires an active Top Secret Clearance, the ability to access and work within a SCIF environment, and residence within the Washington, DC metropolitan area.\n\nThe impact you will have:\n\nDrive Project Outcomes: Adopt an ownership mindset to manage the end-to-end delivery of work required for new security certifications, federal authorizations, and compliance initiatives that expand Databricks’ reach across regulated and government markets.\n\nAccelerate Execution: Act as a force multiplier by proactively identifying and neutralizing project blockers, reducing friction, and maintaining high velocity in a cloud-native environment.\n\nOrchestrate Cross-Functional Decision Making: Navigate complex technical and compliance trade-offs, driving consensus across Engineering, IT, Product, and Security teams to reach timely resolutions.\n\nOptimize Delivery Methodologies: Continuously refine project frameworks to maximize effectiveness, ensuring that security initiatives are both rigorous and agile.\n\nPrecision Program Management: Masterfully oversee project lifecycles—including milestones, dependencies, and risk mitigation—while providing executive-level transparency through accurate status reporting.\n\nBuild Strategic Partnerships: Forge deep, collaborative relationships with Security Assurance Team subject matter experts and technical stakeholders to ensure seamless alignment on security goals.\n\nWhat we look for:\n\nWe are looking for a professional with the following skills and practical experience in:\n\nActive Top Secret (TS) Clearance with the ability to access and work within a SCIF environment.\n\nLocation Requirement: Must be located in, or willing to relocate to, the Washington, DC metropolitan area.\n\nProven Expertise: 7+ years of experience (with Bachelor’s degree or 5+ years with advanced degree) in security and technical program/project management. Ideally, at a fast-paced, cloud-native organization.\n\nStrategic Ownership: Demonstrated success in leading high-stakes security compliance initiatives (e.g., FedRAMP, DoD IL5/IL6, NIST 800-53, CMMC, PCI, HIPAA) from inception to authorization or market.\n\nComplexity Management: Experience navigating projects with intricate technical dependencies, multiple stakeholders, and competing constraints with geo-distributed teams.\n\nExecutive Presence: Ability to influence and communicate effectively across the spectrum, from deep-dive technical discussions with engineers to high-level briefings for senior leadership and government stakeholders.\n\nAgility & Continuous Learning: A proven track record of rapidly mastering new processes, methodologies, technologies, and security frameworks to meet evolving business needs.\n\nCommunication Excellence: Superb verbal and written skills, with a knack for translating complex project data into clear, actionable insights and documentation.\n\nEducational Foundation: Bachelor’s degree in Computer Science, Information Systems, or a related technical field (or equivalent practical experience).\n\nFederal Experience Preferred: Experience supporting U.S. Government, Defense, Intelligence Community, or other highly regulated environments is strongly preferred.\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram .\n\nBenefits\n\nAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-04T09:21:30+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8430837002"
+    },
+    {
+      "id": "cdc8263010f6b1c6",
+      "title": "Staff Security Detection Engineer",
+      "company": "Databricks",
+      "location": "Mountain View, California; San Francisco, California",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Detection & Threat Hunting Engineer",
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "skills": [
+        "Python",
+        "DFIR",
+        "LLM / GenAI",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own one or more detection domains end-to-end, including cloud control plane, platform security, or SaaS environments, setting technical direction and ensuring detection quality.",
+        "Define and drive the detection roadmap for your area by translating threats, incidents, and business requirements into prioritized work.",
+        "Build and operate rule-based and ML-based detections on the Databricks platform using Apache Spark™ and Python, maintaining high standards for code quality, testing, and documentation.",
+        "Analyze new log sources and collaborate with product and data engineering teams to improve ingestion pipelines and detection coverage.",
+        "Partner with Incident Response to develop threat hunting capabilities, refine alerts, and create effective playbooks.",
+        "Identify detection gaps from incidents and post-incident reviews, then drive solutions across teams to close those gaps."
+      ],
+      "qualifications": [
+        "8+ years of software engineering experience.",
+        "Experience building and operating security detection systems at scale in production environments.",
+        "Experience with distributed data processing frameworks and programming languages including Python, Scala, or Java.",
+        "Experience working with cloud platforms including AWS, Azure, or GCP and their security models.",
+        "B.S., M.S., or Ph.D. in Computer Science, Engineering, or a related field, or equivalent practical experience."
+      ],
+      "summary": "P-1466 At Databricks, we are passionate about enabling data teams to solve the world’s toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world’s best data and AI infrastructure platform so our…",
+      "description": "P-1466\n\nAt Databricks, we are passionate about enabling data teams to solve the world’s toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world’s best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers — and customer obsessed — we leap at every opportunity to tackle technical challenges, from designing next-gen UI/UX for interfacing with data to scaling our services and infrastructure across millions of virtual machines. And we’re only getting started.\n\nThe Security Detection team protects Databricks products, cloud infrastructure, endpoints, and employees from modern threats. We work in a detection-as-code model and build our detections on the Databricks platform. We are an AI-native team that uses coding agents and builds agentic workflows to scale detection and triage capabilities.\n\nYou will be an individual contributor on the Security Detection team at Databricks, reporting to the Sr Manager of Detection Engineering.\n\nThe Impact You Will Have\n\n- Own one or more detection domains end-to-end, including cloud control plane, platform security, or SaaS environments, setting technical direction and ensuring detection quality.\n\n- Define and drive the detection roadmap for your area by translating threats, incidents, and business requirements into prioritized work.\n\n- Build and operate rule-based and ML-based detections on the Databricks platform using Apache Spark™ and Python, maintaining high standards for code quality, testing, and documentation.\n\n- Analyze new log sources and collaborate with product and data engineering teams to improve ingestion pipelines and detection coverage.\n\n- Partner with Incident Response to develop threat hunting capabilities, refine alerts, and create effective playbooks.\n\n- Identify detection gaps from incidents and post-incident reviews, then drive solutions across teams to close those gaps.\n\n- Advance AI-assisted detection engineering by building agent skills, tools, and LLM-assisted workflows that accelerate the path from threat intelligence to production.\n\nWhat We Look For\n\n- 8+ years of software engineering experience.\n\n- Experience building and operating security detection systems at scale in production environments.\n\n- Experience with distributed data processing frameworks and programming languages including Python, Scala, or Java.\n\n- Understanding of modern security threats, detection methodologies, and incident response practices.\n\n- Ability to analyze complex log data, identify patterns, and translate security requirements into technical solutions.\n\n- Experience working with cloud platforms including AWS, Azure, or GCP and their security models.\n\n- Strong technical judgment and ability to drive ambiguous problems to completion with minimal direction.\n\n- Excellent communication skills and ability to collaborate effectively across security, engineering, and product teams.\n\n- B.S., M.S., or Ph.D. in Computer Science, Engineering, or a related field, or equivalent practical experience.\n\nIn this role, you will be expected to work autonomously and take ownership of large projects. Your work will directly contribute to shaping the long-term success of Databricks' security infrastructure, and you'll be a key driver in the continued evolution of our detection systems.\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here .\n\nLocal Pay Range\n\n$190,000 — $261,250 USD\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-04T09:21:30+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8184634002"
+    },
+    {
+      "id": "42ea87e6f7c230dd",
+      "title": "Staff Software Engineer - IAM",
+      "company": "Databricks",
+      "location": "Bellevue, Washington",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "Rust/C++",
+        "Kubernetes",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Make Databricks safer for our customers by identifying and plugging key gaps in our infrastructure and services",
+        "Attract top talent from across the industry.",
+        "Represent the security engineering discipline throughout the organization, having a powerful voice to make us more data-driven",
+        "Represent Databricks at academic and industry conferences & events",
+        "Strong communication skills to explain and evangelize Data Security to senior leaders across the company",
+        "Bias to action and passion for delivering high-quality solutions"
+      ],
+      "qualifications": [
+        "10+ years of experience building large scale distributed systems with high availability",
+        "Leadership skills and experience to lead across functional and organizational lines"
+      ],
+      "summary": "P-1126 Summary At Databricks, we are obsessed with enabling data teams to solve the world's toughest problems, from security threat detection to cancer drug development. We do this by building and running the world's best data and AI infrastructure platform, so our customers can focus on the high-value challenges…",
+      "description": "P-1126\n\nSummary\n\nAt Databricks, we are obsessed with enabling data teams to solve the world's toughest problems, from security threat detection to cancer drug development. We do this by building and running the world's best data and AI infrastructure platform, so our customers can focus on the high-value challenges that are central to their missions.\n\nOur engineering teams build highly technical products that fulfill real, important needs in the world. We constantly push the boundaries of data and AI technology, while simultaneously operating with the resilience, security, and scale that is critical to making customers successful on our platform.\n\nCustomers trust Databricks with their most valuable data and Trust & Safety has the mission to build the most trusted data analytics and ML platform in the world. Security Engineering is an integral part of Trust & Safety and has  a critical role to play in keeping customer data from bad actors. We are looking for senior leaders such as yourselves to create the vision and define the strategy for this space.\n\nThe impact you will have:\n\nMake Databricks safer for our customers by identifying and plugging key gaps in our infrastructure and services\n\nAttract top talent from across the industry.\n\nRepresent the security engineering discipline throughout the organization, having a powerful voice to make us more data-driven\n\nRepresent Databricks at academic and industry conferences & events\n\nWhat we look for:\n\n7+ years of experience in Data Security or related areas and expertise in two or more of the following--Cryptography, Kubernetes Security, Web Security, Governance, Privacy, Trust, Safety, Authentication, Identity Management, Access Control, Key Management, Inter-Service Authentication, Secure Application Frameworks, Detection & Response. Experience building systems at large scale internet companies is a huge plus.\n\n10+ years of experience building large scale distributed systems with high availability\n\nLeadership skills and experience to lead across functional and organizational lines\n\nStrong communication skills to explain and evangelize Data Security to senior leaders across the company\n\nBias to action and passion for delivering high-quality solutions\n\nMS or Ph.D. in Computer Science or related fields\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here .\n\nLocal Pay Range\n\n$181,300 — $261,000 USD\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram .\n\nBenefits\n\nAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here .\n\nOur Commitment to Diversity and Inclusion\n\nAt Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-04T09:21:30+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7994790002"
+    },
+    {
+      "id": "1cbb568c09615f32",
+      "title": "Staff Software Engineer - Security Infrastructure",
+      "company": "Databricks",
+      "location": "Mountain View, California",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cloud / DevSecOps Security Engineer",
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "skills": [
+        "Rust/C++",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Make Databricks safer for our customers by identifying and plugging key gaps in our infrastructure and services",
+        "Attract top talent from across the industry.",
+        "Represent the security engineering discipline throughout the organization, having a powerful voice to make us more data-driven",
+        "Represent Databricks at academic and industry conferences & events",
+        "Strong communication skills to explain and evangelize Data Security to senior leaders across the company",
+        "Bias to action and passion for delivering high-quality solutions"
+      ],
+      "qualifications": [
+        "10+ years of experience building large scale distributed systems with high availability",
+        "Leadership skills and experience to lead across functional and organizational lines"
+      ],
+      "summary": "P-1124 Summary At Databricks, we are obsessed with enabling data teams to solve the world's toughest problems, from security threat detection to cancer drug development. We do this by building and running the world's best data and AI infrastructure platform, so our customers can focus on the high-value challenges…",
+      "description": "P-1124\n\nSummary\n\nAt Databricks, we are obsessed with enabling data teams to solve the world's toughest problems, from security threat detection to cancer drug development. We do this by building and running the world's best data and AI infrastructure platform, so our customers can focus on the high-value challenges that are central to their missions.\n\nOur engineering teams build highly technical products that fulfill real, important needs in the world. We constantly push the boundaries of data and AI technology, while simultaneously operating with the resilience, security, and scale that is critical to making customers successful on our platform.\n\nCustomers trust Databricks with their most valuable data and Trust & Safety has the mission to build the most trusted data analytics and ML platform in the world. Security Engineering is an integral part of Trust & Safety and has  a critical role to play in keeping customer data from bad actors. We are looking for senior leaders such as yourselves to create the vision and define the strategy for this space.\n\nThe impact you will have:\n\nMake Databricks safer for our customers by identifying and plugging key gaps in our infrastructure and services\n\nAttract top talent from across the industry.\n\nRepresent the security engineering discipline throughout the organization, having a powerful voice to make us more data-driven\n\nRepresent Databricks at academic and industry conferences & events\n\nWhat we look for:\n\n7+ years of experience in Data Security or related areas and expertise in two or more of the following--Cryptography, Kubernetes Security, Web Security, Governance, Privacy, Trust, Safety, Authentication, Identity Management, Access Control, Key Management, Inter-Service Authentication, Secure Application Frameworks, Detection & Response. Experience building systems at large scale internet companies is a huge plus.\n\n10+ years of experience building large scale distributed systems with high availability\n\nLeadership skills and experience to lead across functional and organizational lines\n\nStrong communication skills to explain and evangelize Data Security to senior leaders across the company\n\nBias to action and passion for delivering high-quality solutions\n\nMS or Ph.D. in Computer Science or related fields\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here .\n\nLocal Pay Range\n\n$190,900 — $253,750 USD\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram .\n\nBenefits\n\nAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here .\n\nOur Commitment to Diversity and Inclusion\n\nAt Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-04T09:21:30+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7994770002"
+    },
+    {
+      "id": "b40979b6f5c0701b",
+      "title": "Staff Software Engineer - Threat and Abuse Defense",
+      "company": "Databricks",
+      "location": "Mountain View, California",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Set the technical direction and own the architecture of the real-time decision platform, driving improvements in latency, availability, and safe deployment of detection rules and enforcement actions.",
+        "Design and build inline enforcement integrations with product and internal systems, partnering with teams across the organization to ensure safe adoption.",
+        "Build shared data foundations including online and offline feature stores, entity graphs, and streaming pipelines that reduce detection latency and enable real-time threat response.",
+        "Lead the technical response to security and abuse incidents, conducting root cause analysis and implementing systemic improvements to prevent recurrence.",
+        "Drive cross-team technical initiatives from design through production, influencing roadmaps across Security, Platform, and Product organizations.",
+        "Mentor engineers, review technical designs, and raise the engineering standard across the team and broader organization."
+      ],
+      "qualifications": [
+        "8+ years of software engineering experience.",
+        "Experience architecting and operating large-scale distributed systems with strong requirements for reliability, performance, and security.",
+        "Experience building real-time decision systems, streaming data pipelines, or high-throughput services with strict latency requirements.",
+        "Experience with security engineering, threat detection, abuse prevention, or related domains.",
+        "Experience with machine learning systems, feature engineering, or model deployment in production environments."
+      ],
+      "summary": "P-211 At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our…",
+      "description": "P-211\n\nAt Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers — and customer obsessed — we leap at every opportunity to tackle technical challenges, from designing next-gen UI/UX for interfacing with data to scaling our services and infrastructure across millions of virtual machines. And we're only getting started.\n\nThe Threat and Abuse Defense team protects Databricks, its customers, and its employees from attackers and misuse of the product. Our mission is to deter, detect, and disrupt threats and abuse before they cause business-impacting incidents. Engineers on this team build and operate a real-time, highly-scalable decision platform that includes inline enforcement at critical chokepoints, shared infrastructure for feature stores and entity graphs, machine learning model scoring, and an agent framework for triaging and investigating threats. We measure our impact through quantifiable metrics and leverage frontier AI to ensure the trust and safety of the Databricks platform.\n\nThe Impact You Will Have\n\nSet the technical direction and own the architecture of the real-time decision platform, driving improvements in latency, availability, and safe deployment of detection rules and enforcement actions.\n\nDesign and build inline enforcement integrations with product and internal systems, partnering with teams across the organization to ensure safe adoption.\n\nBuild shared data foundations including online and offline feature stores, entity graphs, and streaming pipelines that reduce detection latency and enable real-time threat response.\n\nLead the technical response to security and abuse incidents, conducting root cause analysis and implementing systemic improvements to prevent recurrence.\n\nDrive cross-team technical initiatives from design through production, influencing roadmaps across Security, Platform, and Product organizations.\n\nMentor engineers, review technical designs, and raise the engineering standard across the team and broader organization.\n\nWhat We Look For\n\n8+ years of software engineering experience.\n\nExperience architecting and operating large-scale distributed systems with strong requirements for reliability, performance, and security.\n\nExperience building real-time decision systems, streaming data pipelines, or high-throughput services with strict latency requirements.\n\nExperience with security engineering, threat detection, abuse prevention, or related domains.\n\nAbility to lead complex technical projects involving multiple teams and system boundaries, from conception through production delivery.\n\nStrong technical judgment and communication skills, with the ability to influence technical direction and drive alignment across organizations.\n\nExperience with machine learning systems, feature engineering, or model deployment in production environments.\n\nB.S., M.S., or Ph.D. in Computer Science, Engineering, or a related field, or equivalent practical experience.\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here .\n\nLocal Pay Range\n\n$180,500 — $203,025 USD\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-04T09:21:30+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002"
+    },
+    {
+      "id": "557690f574b7109e",
+      "title": "Staff Technical Program Manager- Security",
+      "company": "Databricks",
+      "location": "Mountain View, California; San Francisco, California",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Define, articulate, and own the security program strategy and roadmap, ensuring alignment with Databricks’ business and product goals.",
+        "Drive initiatives across Identity Infrastructure, Data Governance, Platform Security, Machine Learning, and Trust Engineering.",
+        "Oversee execution of complex security engineering multi-half initiatives (AuthN/AuthZ/Secret/PKI/Cryptography,etc), demonstrating ownership from strategy through outcomes.",
+        "Define and track security metrics (KPIs, OKRs), using data to drive decisions, communicate program health, and measure business impact.",
+        "Present program status, risks, and progress to executive and technical audiences, building trust and ensuring transparency around security posture.",
+        "Strong strategic thinking, with the ability to see the big picture, translate vision into execution, and drive alignment across senior stakeholders."
+      ],
+      "qualifications": [
+        "Leverage deep technical knowledge of cloud, distributed systems, and security engineering to influence design decisions, proactively identify risks, and remove roadblocks.",
+        "Proven experience leading large-scale, ambiguous security programs that operate across organizational boundaries, ideally in cloud-native or SaaS environments.",
+        "Bachelor’s degree in Computer Science, Computer Engineering, or equivalent technical experience.",
+        "8+ years of progressive experience in technical program management, engineering program management, security program management, or an equivalent technical leadership role.",
+        "Demonstrated ability to translate security, privacy, with data privacy, identity access, and trust engineering requirements/ objectives into technical strategy, architecture decisions, execution plans, and measurable outcomes."
+      ],
+      "summary": "P-1489 About Databricks At Databricks, we are passionate about enabling data teams to solve the world's toughest problems, from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure…",
+      "description": "P-1489\n\nAbout Databricks\n\nAt Databricks, we are passionate about enabling data teams to solve the world's toughest problems, from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers, and customer obsessed, we leap at every opportunity to solve technical challenges, from designing next-gen UI/UX for interfacing with data to scaling our services and infrastructure across millions of virtual machines. And we're only getting started.\n\nAbout the Role\n\nAs a Staff Technical Program Manager (TPM) for Trust & Safety Engineering, you will drive technical execution across infrastructure initiatives that protect platform integrity, user identity, and data privacy at scale. You will work directly with Security Engineering, Identity Infrastructure, Machine Learning, and Core Platform teams to design, build, and deploy systems for authentication, access control, and anomaly detection.\n\nWorking embedded within engineering groups, you will translate identity protocols, privacy-by-design principles, and threat mitigation models into clear technical specifications, system dependencies, and actionable execution roadmaps. This role is focused on technical execution, resolving complex engineering dependencies, and delivering scalable systems that guarantee identity integrity and prevent platform abuse.\n\nKey Responsibilities\n\nDefine, articulate, and own the security program strategy and roadmap, ensuring alignment with Databricks’ business and product goals.\n\nDrive initiatives across Identity Infrastructure, Data Governance, Platform Security, Machine Learning, and Trust Engineering.\n\nOversee execution of complex security engineering multi-half initiatives (AuthN/AuthZ/Secret/PKI/Cryptography,etc), demonstrating ownership from strategy through outcomes.\n\nLeverage deep technical knowledge of cloud, distributed systems, and security engineering to influence design decisions, proactively identify risks, and remove roadblocks.\n\nDefine and track security metrics (KPIs, OKRs), using data to drive decisions, communicate program health, and measure business impact.\n\nPresent program status, risks, and progress to executive and technical audiences, building trust and ensuring transparency around security posture.\n\nWhat You'll Bring\n\nProven experience leading large-scale, ambiguous security programs that operate across organizational boundaries, ideally in cloud-native or SaaS environments.\n\nStrong strategic thinking, with the ability to see the big picture, translate vision into execution, and drive alignment across senior stakeholders.\n\nDeep technical literacy in IAM (OAuth 2.0 / OIDC), data privacy controls, anomaly detection pipelines, abuse prevention systems and risk assessment, comfortable partnering directly with engineering leaders and architects.\n\nAbility to develop scalable solutions, optimize processes, and foster a “security by default” mindset across engineering and developer teams.\n\nData-driven approach: skilled at defining effective metrics, surfacing insights, and using results to shape strategy and demonstrate impact.\n\nA track record of building consensus and driving outcomes in a fast-paced, highly collaborative environment.\n\nWhat We're Looking For\n\nMinimum Qualifications\n\nBachelor’s degree in Computer Science, Computer Engineering, or equivalent technical experience.\n\n8+ years of progressive experience in technical program management, engineering program management, security program management, or an equivalent technical leadership role.\n\nDemonstrated ability to translate security, privacy, with data privacy, identity access, and trust engineering requirements/ objectives into technical strategy, architecture decisions, execution plans, and measurable outcomes.\n\nDemonstrated ability to resolve conflicting priorities and resource constraints across cross-functional teams without direct authority, establish organization-wide engineering processes, and deliver complex, multi-team roadmaps.\n\nStrong written and verbal communication skills, with the ability to present complex technical strategies to executive engineering leaders.\n\nExperience using AI-enabled tools to accelerate program strategy, technical problem-solving, analysis, and automation.\n\nAbility to work onsite three days per week in Bellevue…",
+      "salary": "",
+      "source": "Databricks (Greenhouse)",
+      "publishedAt": "2026-12-04T09:21:30+00:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8864290002"
+    },
+    {
+      "id": "23c7c8e6b1b5b45f",
+      "title": "Operations Engineer - SailPoint Identity Security Cloud (ISC)",
+      "company": "Experian",
+      "location": "Hyderabad, IN",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "AWS",
+        "Azure",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "CISSP",
+        "CISM",
+        "CISA",
+        "AWS Security"
+      ],
+      "responsibilities": [
+        "Provide Level 2/3 support for SailPoint ISC, including incident, problem, request, and production support.",
+        "Monitor and troubleshoot sources, connectors, virtual appliances, aggregations, identity refreshes, provisioning, workflows, roles, and access governance processes.",
+        "Manage source onboarding, connector configurations, certificate renewals, and environment promotions.",
+        "Perform root cause analysis and implement preventive measures to improve platform stability.",
+        "Develop automation using SailPoint APIs, Python, PowerShell, JavaScript, and CLI tools.",
+        "Create dashboards, reports, alerts, runbooks, and operational documentation."
+      ],
+      "qualifications": [
+        "Support Joiner-Mover-Leaver (JML) processes, access requests, certifications, provisioning, and governance controls.",
+        "Strong experience with SailPoint Identity Security Cloud (ISC) and IAM operations.",
+        "Experience with REST APIs, Python, PowerShell, and automation.",
+        "Knowledge of identity lifecycle management, access governance, certifications, RBAC, and provisioning.",
+        "Experience integrating IAM platforms with Active Directory, Entra ID, ServiceNow, HR, and cloud applications."
+      ],
+      "summary": "Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the…",
+      "description": "Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the power of data. We have an amazing team of 25,200 people in 32 countries.\n\nWhat You'll Do:\n\nProvide Level 2/3 support for SailPoint ISC, including incident, problem, request, and production support.\n\nMonitor and troubleshoot sources, connectors, virtual appliances, aggregations, identity refreshes, provisioning, workflows, roles, and access governance processes.\n\nManage source onboarding, connector configurations, certificate renewals, and environment promotions.\n\nPerform root cause analysis and implement preventive measures to improve platform stability.\n\nDevelop automation using SailPoint APIs, Python, PowerShell, JavaScript, and CLI tools.\n\nCreate dashboards, reports, alerts, runbooks, and operational documentation.\n\nSupport Joiner-Mover-Leaver (JML) processes, access requests, certifications, provisioning, and governance controls.\n\nMaintain integrations with Active Directory, Microsoft Entra ID, ServiceNow, HR systems, and cloud/SaaS applications.\n\nSupport SailPoint IIQ operations and migration activities between IIQ and ISC.\n\nParticipate in on-call support and major incident management.\n\nEnsure compliance with SOX, GDPR, HIPAA, PCI-DSS, NIST, and internal audit requirements.\n\nRequired Skills & Experience\n\nStrong experience with SailPoint Identity Security Cloud (ISC) and IAM operations.\n\nExposure to SailPoint IdentityIQ (IIQ) administration and support.\n\nExperience with REST APIs, Python, PowerShell, and automation.\n\nKnowledge of identity lifecycle management, access governance, certifications, RBAC, and provisioning.\n\nExperience integrating IAM platforms with Active Directory, Entra ID, ServiceNow, HR, and cloud applications.\n\nStrong troubleshooting, analytical, and stakeholder management skills.\n\nWhat We're Looking For:\n\n3+ years of experience in Identity & Access Management (IAM) operations and support.\n\n2+ years of hands-on experience with SailPoint Identity Security Cloud (ISC) in enterprise environments.\n\nStrong knowledge of Identity Lifecycle Management (JML), Access Requests, Certifications, Provisioning, RBAC, and Segregation of Duties (SoD).\n\nExperience supporting ISC connectors, aggregations, transforms, workflows, rules, and Virtual Appliance (VA) clusters.\n\nHands-on experience integrating SailPoint with Microsoft Entra ID, Active Directory, ServiceNow, and cloud/SaaS applications.\n\nExperience with REST APIs, automation, and scripting using Python, PowerShell, or JavaScript.\n\nFamiliarity with ITSM processes, incident and change management, monitoring, and logging tools.\n\nStrong troubleshooting, analytical, communication, and stakeholder management skills.\n\nExperience working in Agile, DevOps, or DevSecOps environments.\n\nBachelor's degree in Computer Science, Information Technology, Cybersecurity, or related field (or equivalent experience)\n\nPreferred Qualifications:\n\nExperience with SailPoint IdentityIQ (IIQ), including workflows, rules, and connector support.\n\nExposure to IIQ-to-ISC migration projects.\n\nSailPoint ISC/IIQ certifications.\n\nMicrosoft, Azure, AWS Security, CISSP, CISM, or CISA certifications.\n\nExperience with Privileged Access Management (PAM) and Identity Threat Detection & Response (ITDR) solutions.\n\nExposure to AI-driven automation within IAM/IGA operations.\n\nOur uniqueness is that we celebrate yours. Experian's people first, inclusive and purpose driven culture is multi award-winning; World's Best Workplaces™ 2025 (Fortune Global Top 25), Great Place To Work™ in 26 countries to name a few. Check out Experian Life on social or explore our Careers Site to understand why. Experian is also proud to be an Equal Opportunity and Affirmative Action employer. If you have a disability or special need that requires accommodation, please let us know at the earliest opportunity.\n\nRecruitment Fraud Awareness - Experian's recruitment process is conducted only through authorised channels. Recruitment communications will only be sent from an @experian.com email address. Experian will never ask candidates to make any payment as part of an application, interview, assessment, onboarding, or recruitment process. To apply for roles or verify opportunities, please visit…",
+      "salary": "",
+      "source": "Experian (SmartRecruiters)",
+      "publishedAt": "2026-12-04T07:15:48.450000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Experian/744000165175779-operations-engineer-sailpoint-identity-security-cloud-isc-"
     },
     {
       "id": "7971a479dd245c65",
@@ -3927,7 +4778,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-04T02:36:34+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5257689008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5257689008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "db9a4c8bd851a091",
@@ -3967,7 +4821,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-04T01:54:17+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498585008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498585008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e474b94cf0c86b07",
@@ -4005,7 +4862,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-04T01:50:46+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498583008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498583008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "8e4ec9b97ff5d99b",
@@ -4052,7 +4912,10 @@
       "salary": "",
       "source": "RemoteOK",
       "publishedAt": "2026-12-04T00:00:30+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532"
+      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

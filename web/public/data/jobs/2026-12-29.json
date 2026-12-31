@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 9,
     "remoteCount": 2,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 1,
       "Outside / Global": 7
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 8
     },
     "topRoles": [
       [
@@ -140,6 +144,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
       "track": "others",
@@ -183,6 +190,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Hybrid",
       "seniority": "Lead / Manager",
       "track": "others",
@@ -224,6 +234,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Senior",
       "track": "soc",
@@ -259,6 +272,9 @@
       "location": "Remote",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -297,6 +313,9 @@
       "location": "Mc Lean",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Staff / Principal",
@@ -338,6 +357,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
       "track": "others",
@@ -369,6 +391,9 @@
       "location": "Belfast",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
@@ -413,6 +438,9 @@
       "regions": [
         "Europe"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Senior",
       "track": "others",
@@ -452,6 +480,9 @@
       "company": "Zscaler",
       "location": "Bangalore, IND",
       "regions": [
+        "India"
+      ],
+      "scopes": [
         "India"
       ],
       "workMode": "On-site",

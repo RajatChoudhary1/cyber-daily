@@ -1,6 +1,6 @@
 {
   "date": "2026-11-17",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 7,
     "remoteCount": 0,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 0,
       "Outside / Global": 4
+    },
+    "countsByScope": {
+      "India": 3,
+      "Outside India": 4
     },
     "topRoles": [
       [
@@ -131,7 +135,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility."
+      "roleGuide": "Hardens AWS/Azure/GCP environments, Kubernetes clusters, and CI/CD pipelines through Infrastructure-as-Code guardrails and runtime visibility.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7e8a0de89dba64fc",
@@ -165,7 +172,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance."
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "afe35385ba030e08",
@@ -201,7 +211,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-11-17T17:42:04.841000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162140578-security-officer"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162140578-security-officer",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5978a75a0a1eab17",
@@ -237,7 +250,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a0f1e2dc08c57e7b",
@@ -273,7 +289,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "ea474c211d0a3013",
@@ -312,7 +331,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-11-17T12:06:22.094000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162062348-ot-security-consultant-and-cybersecurity-solution-architect"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162062348-ot-security-consultant-and-cybersecurity-solution-architect",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "e0f55f330e8234da",
@@ -347,7 +369,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "India"
+      ]
     }
   ]
 }

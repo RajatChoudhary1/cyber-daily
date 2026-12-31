@@ -1,6 +1,6 @@
 {
   "date": "2026-11-20",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 23,
     "remoteCount": 8,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 4,
       "Outside / Global": 21
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 22
     },
     "topRoles": [
       [
@@ -178,7 +182,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance."
+      "roleGuide": "Tracks threat actors, ransomware groups, and emerging CVEs to turn raw adversary TTPs into actionable defensive guidance.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "78e0f0f634e25783",
@@ -211,7 +218,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions."
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e1f2b3887ef9b0f8",
@@ -220,6 +230,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
@@ -288,7 +301,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f0d3b882e439be89",
@@ -328,7 +344,10 @@
       "salary": "USD 80,000–120,000",
       "source": "Himalayas",
       "publishedAt": "2026-11-20T16:56:09+00:00",
-      "url": "https://himalayas.app/companies/redtech-recruitment-ltd/jobs/cybersecurity-operations-engineer-graduate-considered-2660299936?utm_source=api"
+      "url": "https://himalayas.app/companies/redtech-recruitment-ltd/jobs/cybersecurity-operations-engineer-graduate-considered-2660299936?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f06e9a3001eda9b5",
@@ -366,7 +385,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d4a455c53d5c882f",
@@ -408,7 +430,10 @@
       "salary": "",
       "source": "Wiz (Greenhouse)",
       "publishedAt": "2026-11-20T13:45:21+00:00",
-      "url": "https://www.wiz.io/careers/job/4621534006/:title?gh_jid=4621534006"
+      "url": "https://www.wiz.io/careers/job/4621534006/:title?gh_jid=4621534006",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1669c9bbceda4722",
@@ -417,6 +442,9 @@
       "location": "Tel Aviv",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -460,6 +488,9 @@
       "location": "London, UK",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -544,7 +575,10 @@
       "salary": "",
       "source": "Wiz (Greenhouse)",
       "publishedAt": "2026-11-20T13:45:21+00:00",
-      "url": "https://www.wiz.io/careers/job/4422889006/:title?gh_jid=4422889006"
+      "url": "https://www.wiz.io/careers/job/4422889006/:title?gh_jid=4422889006",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ef92d75a66b6ecfe",
@@ -554,6 +588,9 @@
       "regions": [
         "Europe",
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -601,6 +638,9 @@
       "location": "Tel Aviv",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -684,7 +724,10 @@
       "salary": "",
       "source": "Wiz (Greenhouse)",
       "publishedAt": "2026-11-20T13:45:21+00:00",
-      "url": "https://www.wiz.io/careers/job/4650548006/:title?gh_jid=4650548006"
+      "url": "https://www.wiz.io/careers/job/4650548006/:title?gh_jid=4650548006",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "dcd4a46feb4b3327",
@@ -693,6 +736,9 @@
       "location": "Tel Aviv",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -740,6 +786,9 @@
       "location": "New York City",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -826,7 +875,10 @@
       "salary": "",
       "source": "Wiz (Greenhouse)",
       "publishedAt": "2026-11-20T13:45:21+00:00",
-      "url": "https://www.wiz.io/careers/job/4625139006/:title?gh_jid=4625139006"
+      "url": "https://www.wiz.io/careers/job/4625139006/:title?gh_jid=4625139006",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6765cd1225a2eff0",
@@ -835,6 +887,9 @@
       "location": "Tel Aviv",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -882,6 +937,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
       "track": "others",
@@ -921,6 +979,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Staff / Principal",
@@ -985,7 +1046,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "494ce6c771f4130c",
@@ -995,6 +1059,9 @@
       "regions": [
         "Europe",
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -1035,6 +1102,9 @@
       "location": "Tokyo, Japan",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -1099,7 +1169,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

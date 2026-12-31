@@ -1,6 +1,6 @@
 {
   "date": "2026-11-23",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 13,
     "remoteCount": 4,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 2,
       "Outside / Global": 9
+    },
+    "countsByScope": {
+      "India": 2,
+      "Outside India": 11
     },
     "topRoles": [
       [
@@ -180,7 +184,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure."
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "fea6330bd2ee9c2e",
@@ -217,7 +224,10 @@
       "salary": "$311K – $375K • Offers Equity • Offers Commission",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-11-23T23:10:45.050000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/aa22d0b6-38e9-4853-aff6-bc891ccc9747"
+      "url": "https://jobs.ashbyhq.com/openai/aa22d0b6-38e9-4853-aff6-bc891ccc9747",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "054c6cbba3f1b40b",
@@ -260,7 +270,10 @@
       "salary": "",
       "source": "Netskope (Greenhouse)",
       "publishedAt": "2026-11-23T22:38:48+00:00",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8070840"
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8070840",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "6b37aa841094c15a",
@@ -294,7 +307,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts."
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "3f10665db72de262",
@@ -341,7 +357,10 @@
       "salary": "",
       "source": "Black Duck (Greenhouse)",
       "publishedAt": "2026-11-23T20:38:52+00:00",
-      "url": "https://job-boards.greenhouse.io/blackduck/jobs/5289720008"
+      "url": "https://job-boards.greenhouse.io/blackduck/jobs/5289720008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "560a9fa7564e0285",
@@ -381,7 +400,10 @@
       "salary": "",
       "source": "Datadog (Greenhouse)",
       "publishedAt": "2026-11-23T19:55:14+00:00",
-      "url": "https://careers.datadoghq.com/detail/8400860/?gh_jid=8400860"
+      "url": "https://careers.datadoghq.com/detail/8400860/?gh_jid=8400860",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ddf342b298f7a143",
@@ -415,7 +437,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ef6bac6210fedcb9",
@@ -424,6 +449,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Staff / Principal",
@@ -497,7 +525,10 @@
       "salary": "CAD 170,000–275,000",
       "source": "Himalayas",
       "publishedAt": "2026-11-23T16:39:44+00:00",
-      "url": "https://himalayas.app/companies/nvidia/jobs/senior-security-engineer-infrastructure-security-engineering-dgx-cloud?utm_source=api"
+      "url": "https://himalayas.app/companies/nvidia/jobs/senior-security-engineer-infrastructure-security-engineering-dgx-cloud?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a8cecabe27dee924",
@@ -506,6 +537,9 @@
       "location": "Berlin, DE",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Senior",
@@ -566,7 +600,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "469ea7daaf0b3cfa",
@@ -606,7 +643,10 @@
       "salary": "",
       "source": "Datadog (Greenhouse)",
       "publishedAt": "2026-11-23T12:29:17+00:00",
-      "url": "https://careers.datadoghq.com/detail/8405975/?gh_jid=8405975"
+      "url": "https://careers.datadoghq.com/detail/8405975/?gh_jid=8405975",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b65d25a244fb26f3",
@@ -649,7 +689,10 @@
       "salary": "",
       "source": "Netskope (Greenhouse)",
       "publishedAt": "2026-11-23T05:56:23+00:00",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8070841"
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8070841",
+      "scopes": [
+        "India"
+      ]
     }
   ]
 }

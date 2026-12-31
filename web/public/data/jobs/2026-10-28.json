@@ -1,6 +1,6 @@
 {
   "date": "2026-10-28",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 2,
     "remoteCount": 2,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 0,
       "Outside / Global": 2
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 2
     },
     "topRoles": [
       [
@@ -84,7 +88,10 @@
       "salary": "",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-10-28T22:13:03.928000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/50d89082-42a3-42ca-93f5-2110b87a3be6"
+      "url": "https://jobs.ashbyhq.com/openai/50d89082-42a3-42ca-93f5-2110b87a3be6",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1d57c9f045cb2022",
@@ -121,7 +128,10 @@
       "salary": "$297K – $330K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-10-28T17:13:39.781000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/c12ea9bc-8590-4913-a213-1977296fb3db"
+      "url": "https://jobs.ashbyhq.com/openai/c12ea9bc-8590-4913-a213-1977296fb3db",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

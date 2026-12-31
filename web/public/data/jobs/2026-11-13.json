@@ -1,6 +1,6 @@
 {
   "date": "2026-11-13",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 7,
     "remoteCount": 1,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 1,
       "Outside / Global": 4
+    },
+    "countsByScope": {
+      "India": 2,
+      "Outside India": 5
     },
     "topRoles": [
       [
@@ -123,7 +127,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts."
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e8c06f24963da869",
@@ -158,7 +165,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0ede127c27a91a4c",
@@ -198,7 +208,10 @@
       "salary": "",
       "source": "Sutherland (SmartRecruiters)",
       "publishedAt": "2026-11-13T15:44:02.575000+00:00",
-      "url": "https://jobs.smartrecruiters.com/Sutherland/744000161518603-security-safety-lead"
+      "url": "https://jobs.smartrecruiters.com/Sutherland/744000161518603-security-safety-lead",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "3a7c21fe51587499",
@@ -229,7 +242,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c66d51719d43f176",
@@ -263,7 +279,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "0535ce38872ce64b",
@@ -298,7 +317,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6f9a24ffe4bcac7d",
@@ -339,7 +361,10 @@
       "salary": "",
       "source": "Netskope (Greenhouse)",
       "publishedAt": "2026-11-13T00:05:56+00:00",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8354493"
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8354493",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

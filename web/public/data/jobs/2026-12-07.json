@@ -1,29 +1,33 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 47,
-    "remoteCount": 17,
+    "totalJobs": 49,
+    "remoteCount": 18,
     "countsByTrack": {
       "ai-security": 6,
-      "soc": 23,
+      "soc": 24,
       "edr": 3,
-      "others": 15
+      "others": 16
     },
     "countsByRegion": {
-      "India": 0,
+      "India": 1,
       "Dubai / UAE": 0,
       "Europe": 16,
-      "Outside / Global": 37
+      "Outside / Global": 38
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 48
     },
     "topRoles": [
       [
         "SOC Analyst",
-        23
+        24
       ],
       [
         "Cybersecurity Engineer",
-        5
+        6
       ],
       [
         "IAM / Zero Trust Engineer",
@@ -60,12 +64,12 @@
     ],
     "topSkills": [
       [
-        "ISO 27001 / SOC 2",
-        18
+        "Rust/C++",
+        19
       ],
       [
-        "Rust/C++",
-        17
+        "ISO 27001 / SOC 2",
+        19
       ],
       [
         "Python",
@@ -73,15 +77,19 @@
       ],
       [
         "IAM / Zero Trust",
-        14
+        15
       ],
       [
         "DFIR",
-        13
+        14
       ],
       [
         "AWS",
-        10
+        12
+      ],
+      [
+        "Azure",
+        7
       ],
       [
         "AppSec",
@@ -90,10 +98,6 @@
       [
         "Kubernetes",
         7
-      ],
-      [
-        "Azure",
-        6
       ],
       [
         "Linux / Kernel",
@@ -148,8 +152,10 @@
       "Arbeitnow UK",
       "Bosch Group (SmartRecruiters)",
       "Cloudflare (Greenhouse)",
+      "Experian (SmartRecruiters)",
       "Himalayas",
       "Jobicy",
+      "Notion (Ashby)",
       "Tines (Greenhouse)",
       "We Work Remotely",
       "Zscaler (Greenhouse)"
@@ -198,7 +204,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-07T23:46:22+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0bf397d5da60223c",
@@ -207,6 +216,9 @@
       "location": "Hybrid",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
@@ -285,7 +297,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T22:20:12+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005618-integration-security-engineer-ns-fri-18-dec-the-hague-415394"
+      "url": "https://www.arbeitnow.nl/jobs/companies/emw/c005618-integration-security-engineer-ns-fri-18-dec-the-hague-415394",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f5a87b467bfee73a",
@@ -294,6 +309,9 @@
       "location": "Hybrid",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
@@ -371,7 +389,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-07T22:13:04+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5319126007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5319126007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d2de611d538d140a",
@@ -411,7 +432,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-07T21:55:30+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lilasciences/staff-software-engineer-ai-safety-london-164166"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lilasciences/staff-software-engineer-ai-safety-london-164166",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "13cdc9efd3f61514",
@@ -446,7 +470,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-07T21:55:30+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lilasciences/staff-principal-security-engineer-ai-safety-and-security-london-395569"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lilasciences/staff-principal-security-engineer-ai-safety-and-security-london-395569",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "744836e35d85e21f",
@@ -482,7 +509,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-07T21:55:30+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lilasciences/staff-principal-research-engineer-ai-safety-mitigations-london-276585"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lilasciences/staff-principal-research-engineer-ai-safety-mitigations-london-276585",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "8acbdcbfd9ccd02a",
@@ -521,7 +551,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-07T21:55:30+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lilasciences/manager-senior-manager-ai-safety-data-and-evaluation-program-london-174140"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lilasciences/manager-senior-manager-ai-safety-data-and-evaluation-program-london-174140",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9f01f7407716195b",
@@ -562,7 +595,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-07T20:56:56+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "51e9e10a3393dcd0",
@@ -601,7 +637,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-07T20:39:07+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499504008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499504008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "71966821cdc2c356",
@@ -640,7 +679,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-12-07T20:29:21.210000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165836199-head-of-information-security-and-privacy-mx"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165836199-head-of-information-security-and-privacy-mx",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "674101c6961d79ff",
@@ -680,7 +722,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-12-07T19:20:03.286000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165824007-health-safety-and-environment-hse-and-security-specialist"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165824007-health-safety-and-environment-hse-and-security-specialist",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9f38b82458669673",
@@ -720,7 +765,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T18:55:29+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/axon/dsp-engineer-werkstudent-kassel-hesse-175888"
+      "url": "https://www.arbeitnow.com/jobs/companies/axon/dsp-engineer-werkstudent-kassel-hesse-175888",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "170935c2fdbd7e00",
@@ -764,7 +812,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-07T18:33:12+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/twilio-senior-engineer-security-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "821ec9d234f77eb7",
@@ -798,7 +849,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T18:31:35+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/dura-vermeer/stage-bedrijfsadministratie-office-and-management-support-rotterdam-307528"
+      "url": "https://www.arbeitnow.nl/jobs/companies/dura-vermeer/stage-bedrijfsadministratie-office-and-management-support-rotterdam-307528",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "64197524b3badba4",
@@ -839,7 +893,57 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T16:30:43+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/xorlab-ag/cybersecurity-solutions-engineer-zurich-410501"
+      "url": "https://www.arbeitnow.ch/jobs/companies/xorlab-ag/cybersecurity-solutions-engineer-zurich-410501",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "40198fce00b2414a",
+      "title": "Software Engineer, Infrastructure Security",
+      "company": "Notion",
+      "location": "San Francisco, California, New York, New York",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "AWS",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [
+        "AWS Security"
+      ],
+      "responsibilities": [
+        "Proactively enhance the security posture of our AWS accounts and cloud infrastructure.",
+        "Create secure frameworks for secrets management and authentication/authorization.",
+        "Design and deploy robust Identity and Access Management (IAM) solutions.",
+        "Provide guidance and education on security and privacy best practices to cross-functional partners.",
+        "Participate in (and help drive) mitigation strategies during security-related incident response.",
+        "Backend/infrastructure development : you’ve written and shipped production-grade code, and can contribute to the codebase and architecture to raise the bar on secure systems design."
+      ],
+      "qualifications": [
+        "Security architecture and expertise : you’ve built and maintained systems to secure cloud architectures, ranging from secrets management to Identity and Access Management solutions.",
+        "AWS security best practices, zero trust architectures, and/or deep IAM expertise.",
+        "Data security or privacy engineering experience.",
+        "Experience applying AI tooling to defensive security workflows."
+      ],
+      "summary": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on…",
+      "description": "Who We Are\n\nNotion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\n\nAbout the Role:\n\nMillions of people use Notion every day, and we’re growing quickly. The Infrastructure Security team’s mission is to build a secure-by-default foundation across Notion’s technical stacks—architecting systems that make the secure path the easy path. You’ll own meaningful infrastructure security problems end-to-end: from identifying risk, to designing pragmatic controls, to shipping secure defaults that scale across engineering.\n\nThis role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days.\n\nWhat You'll Achieve:\n\nProactively enhance the security posture of our AWS accounts and cloud infrastructure.\n\nCreate secure frameworks for secrets management and authentication/authorization.\n\nDesign and deploy robust Identity and Access Management (IAM) solutions.\n\nProvide guidance and education on security and privacy best practices to cross-functional partners.\n\nParticipate in (and help drive) mitigation strategies during security-related incident response.\n\nSkills You'll Need to Bring:\n\nSecurity architecture and expertise : you’ve built and maintained systems to secure cloud architectures, ranging from secrets management to Identity and Access Management solutions.\n\nBackend/infrastructure development : you’ve written and shipped production-grade code, and can contribute to the codebase and architecture to raise the bar on secure systems design.\n\nWorking in production : you can debug systems in production and continuously improve components with minimal disruption.\n\nPragmatic, risk-based prioritization : you model threats, balance trade-offs, and focus security investments where they drive the most business impact.\n\nEmpathetic communication : you communicate nuanced ideas clearly in writing and in real time; in disagreements, you engage thoughtfully and look for the right compromise.\n\nNice to Haves:\n\nAWS security best practices, zero trust architectures, and/or deep IAM expertise.\n\nData security or privacy engineering experience.\n\nExperience applying AI tooling to defensive security workflows.\n\nParticipation in security communities (local or regional groups, conferences).\n\nNotion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in San Francisco or New York City, the estimated base salary range for this role is $230,000 - $280,000 per year.\n\nBy clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy and NYLL 144 .\n\n#LI-Onsite\n\nA Note on AI\n\nYou don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on.\n\nEqual Opportunity & Accommodations\n\nWe hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet…",
+      "salary": "",
+      "source": "Notion (Ashby)",
+      "publishedAt": "2026-12-07T16:28:09.299000+00:00",
+      "url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d"
     },
     {
       "id": "1bb1d50bb1763a5a",
@@ -881,7 +985,10 @@
       "salary": "",
       "source": "Tines (Greenhouse)",
       "publishedAt": "2026-12-07T16:19:52+00:00",
-      "url": "https://job-boards.greenhouse.io/tines/jobs/6226367004"
+      "url": "https://job-boards.greenhouse.io/tines/jobs/6226367004",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c13a8b562cf53fed",
@@ -923,7 +1030,10 @@
       "salary": "",
       "source": "Tines (Greenhouse)",
       "publishedAt": "2026-12-07T16:19:00+00:00",
-      "url": "https://job-boards.greenhouse.io/tines/jobs/6281459004"
+      "url": "https://job-boards.greenhouse.io/tines/jobs/6281459004",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "3079724c9eb33a07",
@@ -964,7 +1074,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-07T13:52:49+00:00",
-      "url": "https://jobicy.com/jobs/167946-mid-level-open-source-intelligence-osint-analyst-dublin-emea"
+      "url": "https://jobicy.com/jobs/167946-mid-level-open-source-intelligence-osint-analyst-dublin-emea",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5722fbe85c682493",
@@ -1005,7 +1118,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-07T13:52:21+00:00",
-      "url": "https://jobicy.com/jobs/167943-intelligence-and-threat-assessment-manager-emea"
+      "url": "https://jobicy.com/jobs/167943-intelligence-and-threat-assessment-manager-emea",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e840277119f0677b",
@@ -1047,7 +1163,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-07T13:52:08+00:00",
-      "url": "https://jobicy.com/jobs/167937-behavioral-threat-assessment-manager-emea-dublin-remote"
+      "url": "https://jobicy.com/jobs/167937-behavioral-threat-assessment-manager-emea-dublin-remote",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "678921dae19a6ca7",
@@ -1087,7 +1206,10 @@
       "salary": "USD 80–170",
       "source": "Himalayas",
       "publishedAt": "2026-12-07T13:00:05+00:00",
-      "url": "https://himalayas.app/companies/micro1/jobs/intelligence-surveillance-expert-south-korea?utm_source=api"
+      "url": "https://himalayas.app/companies/micro1/jobs/intelligence-surveillance-expert-south-korea?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d110154f454bac83",
@@ -1134,7 +1256,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-07T12:33:10+00:00",
-      "url": "https://jobicy.com/jobs/167909-senior-security-engineer-blue-team"
+      "url": "https://jobicy.com/jobs/167909-senior-security-engineer-blue-team",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "68540418ced98058",
@@ -1173,7 +1298,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-07T12:31:58+00:00",
-      "url": "https://jobicy.com/jobs/167900-threat-intelligence-analyst-money-laundering-networks"
+      "url": "https://jobicy.com/jobs/167900-threat-intelligence-analyst-money-laundering-networks",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7b2bfa774c55378e",
@@ -1211,7 +1339,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T12:31:42+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/soc-architect-delft-39100"
+      "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/soc-architect-delft-39100",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "89ee299b4f021cdc",
@@ -1254,7 +1385,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-07T11:59:15+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5220291007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5220291007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "728cf7ad4f9dbb36",
@@ -1292,7 +1426,60 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-07T10:19:32+00:00",
-      "url": "https://jobicy.com/jobs/167843-security-engineer-incident-management"
+      "url": "https://jobicy.com/jobs/167843-security-engineer-incident-management",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "a495fd3ad148339d",
+      "title": "Information Security Analyst",
+      "company": "Experian",
+      "location": "Hyderabad, IN",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "CISSP",
+        "Security+",
+        "CISM",
+        "AWS Security"
+      ],
+      "responsibilities": [
+        "Contributing to the effective monitoring and management of Information Security metrics.",
+        "Active participant on key security forums to drive positive change within Experian CI.",
+        "Review and coordinate with key stakeholders to understand upcoming policy changes and the impact they may have on Experian CI. This includes providing challenge to Group Policy as and when required.",
+        "Take a proactive role in identifying new security risks, mitigations, and opportunities to strengthen Experian’s resilience to cyber-attacks and security incidents.",
+        "Engaging with product and engineering teams to provide consultancy as required to ensure that Experian Information Security policies and controls are adhered to.",
+        "Assisting with security incident management and response activities when required."
+      ],
+      "qualifications": [
+        "Three plus years’ experience within an enterprise environment.",
+        "Familiarity with the Azure and/or AWS Security Stack.",
+        "Experience of formal document creation, such as the creation of reports or procedures.",
+        "Good understanding of security testing approaches and sound knowledge of security flaw types."
+      ],
+      "summary": "Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the…",
+      "description": "Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the power of data. We have an amazing team of 25,200 people in 32 countries.\n\nJob description\n\nJob Description\n\nExperian are looking for an Information Security Analyst to join our 1LOD Information Security team within Experian’s Consumer Information (CI) business.\n\nYou will work closely with the Experian CI Engineering, Product, and Operations teams and various second-line functions across the business (including Global Security, Group Policy and Control Testing teams).\n\nThe team ensures that Experian CI along with our services, products, people, and procedures are secure, reducing risk and compliant with relevant laws and regulations, internal policy, and accepted best practice.\n\nThe role:\n\nContributing to the effective monitoring and management of Information Security metrics.\n\nActive participant on key security forums to drive positive change within Experian CI.\n\nReview and coordinate with key stakeholders to understand upcoming policy changes and the impact they may have on Experian CI. This includes providing challenge to Group Policy as and when required.\n\nTake a proactive role in identifying new security risks, mitigations, and opportunities to strengthen Experian’s resilience to cyber-attacks and security incidents.\n\nEngaging with product and engineering teams to provide consultancy as required to ensure that Experian Information Security policies and controls are adhered to.\n\nAssisting with security incident management and response activities when required.\n\nWith direction from your line manager proactively engage with global security initiatives to ensure Experian CI are tracking to target dates.\n\nA keen willingness to learn and further develop your skillset.\n\nA collaborative mindset is required for the role and the ability to build out a trusted network of SMEs.\n\nQualifications\n\nThree plus years’ experience within an enterprise environment.\n\nExposure to enterprise Information Security standards including CIS Controls, NIST SP 800-53, ISO 27001, 27002 etc. Data Protection Act and the General Data Protection Regulation.\n\nFamiliarity with the Azure and/or AWS Security Stack.\n\nExperience of formal document creation, such as the creation of reports or procedures.\n\nExcellent communication and presentation skills in a group setting.\n\nGood understanding of security testing approaches and sound knowledge of security flaw types.\n\nCompTIA Security+, CISSP, CISM or equivalent.\n\nEveryone has different experience, and so please don’t rule yourself out if you cannot ‘tick’ all of the qualities mentioned above. Talk to us about the experience that you do have.\n\nQualifications\n\nCompTIA Security+, CISSP, CISM or equivalent\n\nOur uniqueness is that we celebrate yours. Experian's people first, inclusive and purpose driven culture is multi award-winning; World's Best Workplaces™ 2025 (Fortune Global Top 25), Great Place To Work™ in 26 countries to name a few. Check out Experian Life on social or explore our Careers Site to understand why. Experian is also proud to be an Equal Opportunity and Affirmative Action employer. If you have a disability or special need that requires accommodation, please let us know at the earliest opportunity.\n\nExperian Careers - Creating a better tomorrow together\n\nFind out what its like to work for Experian by clicking here",
+      "salary": "",
+      "source": "Experian (SmartRecruiters)",
+      "publishedAt": "2026-12-07T08:20:54.641000+00:00",
+      "url": "https://jobs.smartrecruiters.com/Experian/744000165690719-information-security-analyst"
     },
     {
       "id": "7703f76367eebecd",
@@ -1336,7 +1523,10 @@
       "salary": "",
       "source": "We Work Remotely",
       "publishedAt": "2026-12-07T06:02:53+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b4dad0403860982a",
@@ -1379,7 +1569,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-07T05:06:30+00:00",
-      "url": "https://jobicy.com/jobs/167830-security-and-compliance-lead-canada"
+      "url": "https://jobicy.com/jobs/167830-security-and-compliance-lead-canada",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "16fbde42337ee747",
@@ -1426,7 +1619,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-07T05:06:11+00:00",
-      "url": "https://jobicy.com/jobs/167823-cyber-defense-manager"
+      "url": "https://jobicy.com/jobs/167823-cyber-defense-manager",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "405cb81b8b9a5410",
@@ -1474,7 +1670,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-07T04:42:33+00:00",
-      "url": "https://jobicy.com/jobs/167798-security-engineer-eu-uk-remote-m-f-d"
+      "url": "https://jobicy.com/jobs/167798-security-engineer-eu-uk-remote-m-f-d",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0cb2c7941754d8ab",
@@ -1518,7 +1717,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-07T04:04:20+00:00",
-      "url": "https://jobicy.com/jobs/159371-sr-application-security-engineer"
+      "url": "https://jobicy.com/jobs/159371-sr-application-security-engineer",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "8b8a806dc288d4c0",
@@ -1558,7 +1760,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-07T04:02:35+00:00",
-      "url": "https://jobicy.com/jobs/159248-security-engineer-product-security"
+      "url": "https://jobicy.com/jobs/159248-security-engineer-product-security",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "da289bb6ee33025e",
@@ -1595,7 +1800,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:13:06+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/xu-de/head-of-it-ai-security-berlin-35374"
+      "url": "https://www.arbeitnow.com/jobs/companies/xu-de/head-of-it-ai-security-berlin-35374",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a0d96b3e01bc5f2c",
@@ -1635,7 +1843,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:13:01+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/european-it-consultancy-eitco-gmbh/devops-engineer-berlin-64469"
+      "url": "https://www.arbeitnow.com/jobs/companies/european-it-consultancy-eitco-gmbh/devops-engineer-berlin-64469",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "99fd9e4f3e586f15",
@@ -1671,7 +1882,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:12:56+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/revel8/applied-ai-intern-go-to-market-all-genders-munich-412612"
+      "url": "https://www.arbeitnow.com/jobs/companies/revel8/applied-ai-intern-go-to-market-all-genders-munich-412612",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "676b7a8db2ba6c18",
@@ -1711,7 +1925,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:12:54+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/implico-gmbh/product-security-engineering-lead-hamburg-478366"
+      "url": "https://www.arbeitnow.com/jobs/companies/implico-gmbh/product-security-engineering-lead-hamburg-478366",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f467daae307e7e35",
@@ -1757,7 +1974,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:12:54+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/implico-gmbh/product-security-engineering-lead-hamburg-260364"
+      "url": "https://www.arbeitnow.com/jobs/companies/implico-gmbh/product-security-engineering-lead-hamburg-260364",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9bd386e79a726f07",
@@ -1791,7 +2011,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:12:52+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/senior-projektmanager-karlsruhe-295695"
+      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/senior-projektmanager-karlsruhe-295695",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f58e481ef4ffef05",
@@ -1826,7 +2049,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:12:52+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/senior-iam-consultant-workforce-identity-access-management-iga-karlsruhe-26661"
+      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/senior-iam-consultant-workforce-identity-access-management-iga-karlsruhe-26661",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f2cb1a89a05bc5d3",
@@ -1862,7 +2088,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:12:52+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/senior-consultant-integration-developer-customer-identity-access-management-ciam-karlsruhe-176195"
+      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/senior-consultant-integration-developer-customer-identity-access-management-ciam-karlsruhe-176195",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "5570cac89aa8af2a",
@@ -1898,7 +2127,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:12:52+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/iam-system-engineer-workforce-identity-access-management-iga-karlsruhe-453387"
+      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/iam-system-engineer-workforce-identity-access-management-iga-karlsruhe-453387",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "14d8722d64465cf1",
@@ -1933,7 +2165,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:12:52+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/iam-solution-architect-customer-identity-access-management-ciam-karlsruhe-414239"
+      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/iam-solution-architect-customer-identity-access-management-ciam-karlsruhe-414239",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "31e2e139185bdab1",
@@ -1968,7 +2203,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:12:52+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/iam-solution-architect-workforce-identity-access-management-iga-karlsruhe-358019"
+      "url": "https://www.arbeitnow.com/jobs/companies/amiconsult/iam-solution-architect-workforce-identity-access-management-iga-karlsruhe-358019",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f08d7d21a49389a5",
@@ -2010,7 +2248,10 @@
       "salary": "",
       "source": "Arbeitnow UK",
       "publishedAt": "2026-12-07T03:07:14+00:00",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cyderes/senior-project-manager-iam-united-kingdom-247673"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cyderes/senior-project-manager-iam-united-kingdom-247673",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e6cc17b3d895c81e",
@@ -2053,7 +2294,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-07T03:07:07+00:00",
-      "url": "https://www.arbeitnow.fr/jobs/companies/volta-medical/senior-linux-cloud-systems-administrator-marseille-222958"
+      "url": "https://www.arbeitnow.fr/jobs/companies/volta-medical/senior-linux-cloud-systems-administrator-marseille-222958",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

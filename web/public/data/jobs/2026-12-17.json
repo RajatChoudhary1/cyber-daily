@@ -1,29 +1,33 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 10,
-    "remoteCount": 1,
+    "totalJobs": 13,
+    "remoteCount": 3,
     "countsByTrack": {
       "ai-security": 1,
-      "soc": 6,
+      "soc": 8,
       "edr": 1,
-      "others": 2
+      "others": 3
     },
     "countsByRegion": {
       "India": 1,
       "Dubai / UAE": 0,
       "Europe": 3,
-      "Outside / Global": 7
+      "Outside / Global": 10
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 12
     },
     "topRoles": [
       [
         "SOC Analyst",
-        6
+        8
       ],
       [
         "Cybersecurity Engineer",
-        2
+        3
       ],
       [
         "EDR / Endpoint Security Engineer",
@@ -36,23 +40,23 @@
     ],
     "topSkills": [
       [
-        "Rust/C++",
-        6
+        "AWS",
+        7
       ],
       [
-        "AWS",
-        5
+        "Rust/C++",
+        7
       ],
       [
         "LLM / GenAI",
-        4
-      ],
-      [
-        "ISO 27001 / SOC 2",
-        4
+        6
       ],
       [
         "Python",
+        6
+      ],
+      [
+        "ISO 27001 / SOC 2",
         4
       ],
       [
@@ -98,7 +102,15 @@
         2
       ],
       [
+        "Coinbase",
+        2
+      ],
+      [
         "Okta",
+        1
+      ],
+      [
+        "Stripe",
         1
       ],
       [
@@ -113,9 +125,11 @@
     "sources": [
       "Anthropic (Greenhouse)",
       "Bosch Group (SmartRecruiters)",
+      "Coinbase (Greenhouse)",
       "Crypto.com (Lever)",
       "Okta (Greenhouse)",
       "RemoteOK",
+      "Stripe (Greenhouse)",
       "Zscaler (Greenhouse)"
     ]
   },
@@ -160,7 +174,10 @@
       "salary": "",
       "source": "Anthropic (Greenhouse)",
       "publishedAt": "2026-12-17T22:58:51+00:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1fea31b70f93a2ea",
@@ -169,6 +186,9 @@
       "location": "San Francisco, CA | New York City, NY",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -217,6 +237,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
       "track": "soc",
@@ -261,6 +284,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
       "track": "soc",
@@ -297,6 +323,49 @@
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5326927007"
     },
     {
+      "id": "0402eb9998548fa0",
+      "title": "Staff Program Manager, Security Business Enablement",
+      "company": "Stripe",
+      "location": "US - National",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Act as a senior security subject matter expert for strategic customers and partners, leading the most complex security reviews, due diligence requests, and negotiations, including those with global financial institutions",
+        "Identify gaps between acquired companies' security practices and customer expectations, and partner with Security, Compliance, and integration teams to prioritize and address them",
+        "Design and run SBE's intake, prioritization, and escalation processes so Sales and other go-to-market teams get fast, consistent support as demand grows",
+        "Partner with Security, Compliance, Legal, Privacy, and Engineering leaders to resolve difficult customer requirements and contract terms, with stakeholders across disciplines and time zones",
+        "Own the quality and coverage of SBE's approved security content, including questionnaire responses, customer-facing documentation, and material for our security website, blog, and executive briefings",
+        "Identify security control and documentation gaps raised by customers, and drive remediation with control owners"
+      ],
+      "qualifications": [
+        "Lead SBE's coverage of acquired companies, building a working knowledge of their security programs, bringing their evidence and answers into SBE's approved content, and supporting their go-to-market teams and cross-sell deals",
+        "8+ years of experience in information security, security compliance, or security assurance, including direct work with customers and partners during the go-to-market sales cycle",
+        "Deep knowledge of security frameworks and standards such as ISO 27001, SOC 2, PCI DSS, or NIST CSF, and the ability to explain how controls meet their requirements",
+        "Experience balancing security requirements with business needs and negotiating outcomes with customers' security, legal, and procurement teams",
+        "Experience leading large-scale projects and programs from start to finish across teams such as Sales, Security, Compliance, Legal, and Engineering in complex operating environments"
+      ],
+      "summary": "Staff Program Manager, Security Business Enablement Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business…",
+      "description": "Staff Program Manager, Security Business Enablement\n\nWho we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\nAbout the team\n\nSecurity Business Enablement (SBE) is Stripe's commercial security function: the interface between Stripe's internal security program and its go-to-market organization. We make sure security and compliance requirements do not block, delay, or devalue Stripe's deals. This work is about customer trust. Businesses entrust Stripe with critical financial infrastructure, and their security teams need confidence that Stripe meets rigorous standards before, during, and after the sale. We make that trust tangible with accurate, consistent evidence of Stripe's security posture.\n\nSBE's mandate is growing. In addition to keeping deals moving, we are building Stripe's public security narrative and equipping executives to communicate it with confidence. That means establishing a more public presence for Stripe's security and trust story, telling it through our security website, blog, executive briefings, and Stripe Sessions, and making Stripe's security, fraud detection, and prevention capabilities a visible competitive differentiator. If you are energized by turning customer trust into evidence-based confidence, we want to hear from you.\n\nWhat you will do\n\nAs a senior Program Manager on the SBE team, part of Stripe's Office of the CISO, you will lead how Stripe meets the security expectations of its largest and most demanding customers and partners. You will own SBE's most complex deals, extend our coverage to the companies Stripe acquires, and design the processes, tooling, and automation that let SBE support a growing go-to-market organization. You will know how Stripe's systems, products, and acquired businesses fit together well enough to explain our cybersecurity, fraud detection, and prevention capabilities with authority, whether you are in a technical deep dive or an executive briefing. Success means security reviews speed up deals across Stripe and its acquired businesses, and customers and partners see Stripe as a trusted part of the financial ecosystem.\n\nResponsibilities\n\nAct as a senior security subject matter expert for strategic customers and partners, leading the most complex security reviews, due diligence requests, and negotiations, including those with global financial institutions\n\nLead SBE's coverage of acquired companies, building a working knowledge of their security programs, bringing their evidence and answers into SBE's approved content, and supporting their go-to-market teams and cross-sell deals\n\nIdentify gaps between acquired companies' security practices and customer expectations, and partner with Security, Compliance, and integration teams to prioritize and address them\n\nDesign and run SBE's intake, prioritization, and escalation processes so Sales and other go-to-market teams get fast, consistent support as demand grows\n\nPartner with Security, Compliance, Legal, Privacy, and Engineering leaders to resolve difficult customer requirements and contract terms, with stakeholders across disciplines and time zones\n\nOwn the quality and coverage of SBE's approved security content, including questionnaire responses, customer-facing documentation, and material for our security website, blog, and executive briefings\n\nIdentify security control and documentation gaps raised by customers, and drive remediation with control owners\n\nLead large, cross-functional efforts to scale SBE with tooling, automation, and AI, including automated evidence collection and self-service tools for go-to-market teams\n\nDefine and report on program health and success metrics, and use them to guide priorities and resourcing with leadership\n\nMentor other members of the team and raise the bar for how SBE supports go-to-market teams\n\nWho you are\n\nYou are an experienced security practitioner who thrives in front of customers. You can hold your own with a global bank's security team, sort out an unfamiliar acquired company's security program, and turn what…",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-17T13:02:26+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8488861"
+    },
+    {
       "id": "b29671634da4a5fc",
       "title": "Applied Protocol Cryptographer (100% remote)",
       "company": "Tether Operations Limited",
@@ -330,7 +399,10 @@
       "salary": "",
       "source": "RemoteOK",
       "publishedAt": "2026-12-17T12:40:40+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-applied-protocol-cryptographer-100-remote-tether-operations-limited-1139104"
+      "url": "https://remoteOK.com/remote-jobs/remote-applied-protocol-cryptographer-100-remote-tether-operations-limited-1139104",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d88d93452b38baa9",
@@ -376,7 +448,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-12-17T12:08:54.478000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167658664-it-security-engineer-f-m-"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167658664-it-security-engineer-f-m-",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "42eb6358ee6fb804",
@@ -385,6 +460,9 @@
       "location": "Warszawa, Województwo mazowieckie, PL",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -426,11 +504,101 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167658299-ai-security-engineer-f-m-"
     },
     {
+      "id": "a293d0e915e76415",
+      "title": "Threat Intelligence Platform Engineer",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "LLM / GenAI",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the production Vertex Synapse instance, including platform health, backend operations, cron monitoring, and data hygiene",
+        "Build and maintain intelligence feed integrations, enrichments, and tagging so new sources land modeled and usable by stakeholders",
+        "Ship intelligence into downstream controls and data pipelines, including detections, blocklists, data warehouses, and agent workflows",
+        "Partner across Security and Product to translate intelligence requirements into production capabilities",
+        "Rapidly prototype and implement features, fixes, and tooling as required by the team's Intelligence Analysts and stakeholders",
+        "Track record of troubleshooting and restoring production systems and data quality issues, then driving root-cause fixes to prevent recurrence"
+      ],
+      "qualifications": [
+        "2+ years building and operating threat intelligence platforms or security data pipelines in production environments",
+        "Software development experience in Python, Go, and/or Storm, including deploying production-quality code with CI/CD ownership after ship",
+        "Experience ingesting, modeling, tagging, and lifecycle-managing indicators and related intelligence data at scale",
+        "Experience translating cross-functional stakeholder needs into technical solutions within a security operations context"
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nAs a Threat Intelligence Platform Engineer on the Threat Intelligence team within Security Operations, you'll own Vertex Synapse in production - the platform that turns adversary intelligence into detections, blocks, and decisions across Coinbase. The TI team protects billions of dollars in digital assets by collecting, modeling, and operationalizing intelligence on the most sophisticated cyber threats targeting the crypto ecosystem. You'll keep the platform healthy, ingest and model new intelligence sources, and ship the automations that weave threat intelligence into the fabric of security operations at Coinbase.\n\nWhat you'll do:\n\nOwn the production Vertex Synapse instance, including platform health, backend operations, cron monitoring, and data hygiene\n\nBuild and maintain intelligence feed integrations, enrichments, and tagging so new sources land modeled and usable by stakeholders\n\nShip intelligence into downstream controls and data pipelines, including detections, blocklists, data warehouses, and agent workflows\n\nPartner across Security and Product to translate intelligence requirements into production capabilities\n\nRapidly prototype and implement features, fixes, and tooling as required by the team's Intelligence Analysts and stakeholders\n\nRequired Skills and Experience:\n\n2+ years building and operating threat intelligence platforms or security data pipelines in production environments\n\nSoftware development experience in Python, Go, and/or Storm, including deploying production-quality code with CI/CD ownership after ship\n\nExperience ingesting, modeling, tagging, and lifecycle-managing indicators and related intelligence data at scale\n\nTrack record of troubleshooting and restoring production systems and data quality issues, then driving root-cause fixes to prevent recurrence\n\nExperience translating cross-functional stakeholder needs into technical solutions within a security operations context\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nPosition ID:  P78174\n\n#LI-Remote\n\nPay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).\n\nAnnual base salary range (excluding equity and bonus):\n\n$144,500 — $170,000 USD\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial .\n\nData Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-17T08:02:12+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619"
+    },
+    {
+      "id": "1f76124e73f60408",
+      "title": "Senior Onchain Investigator",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Go",
+        "LLM / GenAI",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own complex onchain investigations into threat actor infrastructure, scam networks, exploits, and related abuse targeting Coinbase and Base",
+        "Drive clustering and attribution of illicit actors using blockchain analytics, OSINT, and internal data, then operationalize results into Vertex Synapse and downstream controls",
+        "Build OSINT and onchain analysis pipelines, queries, and dashboards that automate detections and scale investigative capacity across the team",
+        "Lead post-incident reviews and root cause analyses to identify gaps and recommend enhancements to controls, detection, and overall security posture",
+        "Partner with product, engineering, and risk teams to embed threat and abuse mitigation strategies into the product development lifecycle from ideation to launch",
+        "Lead new investigative techniques, teach them across Security, and brief executives with clear risk, impact, and recommended actions"
+      ],
+      "qualifications": [
+        "Deep knowledge of blockchain ecosystems and protocols, including tracing across chains, bridges, mixers, and laundering patterns",
+        "Proficient with Python or Go and SQL for data analysis, scripting, or tooling development in support of intelligence workflows and automation"
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nSecurity is a primary competency at Coinbase, and the Threat Intelligence team within Security Operations keeps a watchful eye over every aspect of it. As a Senior Onchain Investigator, you'll own end-to-end onchain investigations into the threat actors targeting Coinbase and the crypto ecosystem. You'll cluster illicit wallets, fuse OSINT with onchain evidence, and turn findings into detections, blocks, and decisions that protect customers and products. This role leads investigation methodology for the team, not just individual cases.\n\nWhat you'll do:\n\nOwn complex onchain investigations into threat actor infrastructure, scam networks, exploits, and related abuse targeting Coinbase and Base\n\nDrive clustering and attribution of illicit actors using blockchain analytics, OSINT, and internal data, then operationalize results into Vertex Synapse and downstream controls\n\nBuild OSINT and onchain analysis pipelines, queries, and dashboards that automate detections and scale investigative capacity across the team\n\nLead post-incident reviews and root cause analyses to identify gaps and recommend enhancements to controls, detection, and overall security posture\n\nPartner with product, engineering, and risk teams to embed threat and abuse mitigation strategies into the product development lifecycle from ideation to launch\n\nLead new investigative techniques, teach them across Security, and brief executives with clear risk, impact, and recommended actions\n\nRequired Skills and Experience:\n\n5+ years of investigations including 3+ years investigating onchain illicit activity, cryptocurrency abuse, or blockchain intelligence, with a track record of independently leading investigations from collection through stakeholder action\n\nDeep knowledge of blockchain ecosystems and protocols, including tracing across chains, bridges, mixers, and laundering patterns\n\nProficient with Python or Go and SQL for data analysis, scripting, or tooling development in support of intelligence workflows and automation\n\nTrack record of creating investigation methods, dashboards, or pipelines that other investigators adopt\n\nProven ability to translate complex technical analysis into clear, actionable intelligence for both technical and non-technical stakeholders, including executive briefings\n\nSkilled in conducting open-source intelligence (OSINT) research across a wide range of topics\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\nPosition ID:  P77608\n\n#LI-Remote\n\nPay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).\n\nAnnual base salary range (excluding equity and bonus):\n\n$180,370 — $212,200 USD\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial .\n\nData Privacy &…",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-17T08:02:04+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8051513?gh_jid=8051513"
+    },
+    {
       "id": "1822dff6284dac6d",
       "title": "Senior Staff Software Engineer - C and IPSec",
       "company": "Zscaler",
       "location": "Bangalore, IND",
       "regions": [
+        "India"
+      ],
+      "scopes": [
         "India"
       ],
       "workMode": "On-site",
@@ -474,6 +642,9 @@
       "location": "Hong Kong",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -520,6 +691,9 @@
       "location": "Crystal City, Virginia, USA; Santa Clara, California, USA",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",

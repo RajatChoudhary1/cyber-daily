@@ -1,98 +1,114 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 15,
-    "remoteCount": 1,
+    "totalJobs": 38,
+    "remoteCount": 9,
     "countsByTrack": {
       "ai-security": 8,
-      "soc": 4,
-      "edr": 1,
-      "others": 2
+      "soc": 15,
+      "edr": 7,
+      "others": 8
     },
     "countsByRegion": {
-      "India": 0,
+      "India": 1,
       "Dubai / UAE": 0,
-      "Europe": 5,
-      "Outside / Global": 10
+      "Europe": 14,
+      "Outside / Global": 28
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 37
     },
     "topRoles": [
       [
-        "AI Security Engineer",
-        5
+        "SOC Analyst",
+        15
       ],
       [
-        "SOC Analyst",
-        4
+        "EDR / Endpoint Security Engineer",
+        7
+      ],
+      [
+        "AI Security Engineer",
+        5
       ],
       [
         "AI Red Teamer / Safety Researcher",
         3
       ],
       [
-        "EDR / Endpoint Security Engineer",
-        1
+        "IAM / Zero Trust Engineer",
+        3
+      ],
+      [
+        "Cybersecurity Engineer",
+        3
       ],
       [
         "Application / Product Security Engineer",
-        1
-      ],
-      [
-        "IAM / Zero Trust Engineer",
-        1
+        2
       ]
     ],
     "topSkills": [
       [
         "Rust/C++",
+        29
+      ],
+      [
+        "Python",
+        12
+      ],
+      [
+        "AWS",
+        12
+      ],
+      [
+        "IAM / Zero Trust",
+        11
+      ],
+      [
+        "Go",
+        11
+      ],
+      [
+        "GCP",
+        11
+      ],
+      [
+        "Azure",
         10
       ],
       [
         "LLM / GenAI",
-        6
-      ],
-      [
-        "Python",
-        5
-      ],
-      [
-        "Malware Analysis",
-        4
-      ],
-      [
-        "IAM / Zero Trust",
-        4
+        8
       ],
       [
         "ISO 27001 / SOC 2",
-        3
+        8
       ],
       [
-        "MITRE ATT&CK",
-        3
+        "Malware Analysis",
+        7
       ],
       [
-        "Go",
-        3
+        "EDR/XDR",
+        6
       ],
       [
-        "Linux / Kernel",
-        3
-      ],
-      [
-        "DFIR",
-        2
-      ],
-      [
-        "AppSec",
-        2
-      ],
-      [
-        "Sigma/YARA",
-        2
+        "Kubernetes",
+        6
       ]
     ],
     "topCompanies": [
+      [
+        "MongoDB",
+        14
+      ],
+      [
+        "GitLab",
+        7
+      ],
       [
         "Anthropic",
         6
@@ -106,6 +122,10 @@
         2
       ],
       [
+        "Stripe",
+        1
+      ],
+      [
         "Harris",
         1
       ],
@@ -117,9 +137,13 @@
     "sources": [
       "Anthropic (Greenhouse)",
       "Bosch Group (SmartRecruiters)",
+      "Coinbase (Greenhouse)",
+      "GitLab (Greenhouse)",
       "Himalayas",
+      "MongoDB (Greenhouse)",
       "OpenAI (Ashby)",
-      "Recorded Future (Greenhouse)"
+      "Recorded Future (Greenhouse)",
+      "Stripe (Greenhouse)"
     ]
   },
   "jobs": [
@@ -130,6 +154,9 @@
       "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -173,6 +200,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
       "track": "ai-security",
@@ -207,12 +237,63 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008"
     },
     {
+      "id": "7439e666e6229c08",
+      "title": "Software Engineer, Secure Devices",
+      "company": "Stripe",
+      "location": "New York, New York",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++",
+        "EDR/XDR",
+        "Malware Analysis",
+        "AWS",
+        "ISO 27001 / SOC 2",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design, build and maintain Stripe’s endpoint security software. This includes developing telemetry and prevention capabilities via macOS system extensions that run on all Stripe macOS devices.",
+        "Contribute to the secure design and implementation of Stripe’s mobile expansion initiatives.",
+        "Identify opportunities on Stripe client platforms to improve our security posture and resiliency against malware and advanced persistent threats.",
+        "Build and maintain a users-first data loss prevention program to protect against accidental and malicious data exfiltration.",
+        "Manage and improve device attestation flows to ensure Stripe’s device and user identities are kept secure.",
+        "Collaborate closely with partner teams to define and measure the secure configuration of Stripe’s client platforms."
+      ],
+      "qualifications": [
+        "Drive down usage of unapproved, untrusted software while creating a surprisingly great user experience for onboarding new, approved software.",
+        "4+ years of software engineering experience writing Go, Swift or Objective-C",
+        "Deep expertise securing devices within the Apple ecosystem",
+        "Experience implementing endpoint detection and response software",
+        "Knowledge of macOS or iOS internals and how they can be used to build security controls and software"
+      ],
+      "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the…",
+      "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most imZaportant work of your career.\n\nAbout the team\n\nSecure Devices is responsible for ensuring that every client endpoint at Stripe adheres to our rigorous security standards. Our services play a crucial role in detecting and preventing data loss, restricting software execution to only approved software, and providing attestation capabilities to securely manage device identities. We operate both on-device and backend services across multiple platform types. Our users-first approach ensures that we’re empowering Stripes to be as productive as possible while protecting user data.&nbsp;\n\nWhat you’ll do\n\nAs a software engineer on Secure Devices, you will work at the intersection of software development, security, and client platform engineering. You will work with teams across Security and Corporate Engineering to drive strategic projects to better secure Stripe endpoints, build infrastructure for supporting new platforms, and operate services critical to securing over 10,000 Stripe devices.\n\nResponsibilities\n\nDesign, build and maintain Stripe’s endpoint security software. This includes developing telemetry and prevention capabilities via macOS system extensions that run on all Stripe macOS devices.\n\nContribute to the secure design and implementation of Stripe’s mobile expansion initiatives.\n\nIdentify opportunities on Stripe client platforms to improve our security posture and resiliency against malware and advanced persistent threats.&nbsp;\n\nBuild and maintain a users-first data loss prevention program to protect against accidental and malicious data exfiltration.\n\nManage and improve device attestation flows to ensure Stripe’s device and user identities are kept secure.\n\nCollaborate closely with partner teams to define and measure the secure configuration of Stripe’s client platforms.\n\nOperate high RPS backend services providing critical controls and security configuration to Stripe endpoints.\n\nDrive down usage of unapproved, untrusted software while creating a surprisingly great user experience for onboarding new, approved software.&nbsp;\n\nWho you are\n\nWe’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\n4+ years of software engineering experience writing Go, Swift or Objective-C\n\nDeep expertise securing devices within the Apple ecosystem\n\nUnderstanding of the current threat landscape and how to defend Apple devices against modern threats\n\nWillingness to learn new how to secure new platforms (iOS, Android, Windows)\n\nHigh standards for code quality and a constructive attitude to help others raise the bar\n\nAn ability to think creatively and holistically about reducing risk in a complex environment\n\nThe ability to drive clear next steps when encountering ambiguous spaces without clear lines of ownership\n\nEmpathy, strong communication skills and a deep respect for the power of collaboration\n\nPreferred qualifications\n\nExperience implementing endpoint detection and response software\n\nKnowledge of macOS or iOS internals and how they can be used to build security controls and software\n\nExposure to data loss prevention strategies&nbsp;\n\nAbility to develop backend networked applications capable of handling a high number of requests\n\nGeneral proficiency in securing client devices\n\nUnderstanding of topics such as platform hardening, malware detection, and endpoint management through configuration as code.\n\nUnderstanding of networking protocols across various levels of the stack\n\nTCP, DNS, SSH, TLS, HTTP\n\nLinux system administration knowledge\n\nAdditional experience securing alternative platforms including Windows and Android\n\nExperience working with AWS cloud services",
+      "salary": "",
+      "source": "Stripe (Greenhouse)",
+      "publishedAt": "2026-12-22T20:44:19+00:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=7982720"
+    },
+    {
       "id": "b7e369206cf6fd41",
       "title": "US Public Sector Compliance, Security GRC",
       "company": "Anthropic",
       "location": "San Francisco, CA | New York City, NY",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -257,6 +338,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Entry / Junior",
       "track": "soc",
@@ -299,6 +383,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
       "track": "ai-security",
@@ -336,12 +423,336 @@
       "url": "https://himalayas.app/companies/harris/jobs/vice-president-cybersecurity?utm_source=api"
     },
     {
+      "id": "b92ef037d0b8d7a0",
+      "title": "Staff Product Manager, Secrets Manager",
+      "company": "GitLab",
+      "location": "Remote, United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead programs with Sales, Marketing, Customer Success, and Solutions to convert trials and design partners into paying customers through outreach, webinars, and sales enablement.",
+        "Design the self-serve path from discovery to purchase, including in-product prompts, onboarding, and trials.",
+        "Define how you'll measure adoption, paid conversion, and revenue. Review results with senior leaders and use them to decide which product and go-to-market work to prioritize or stop.",
+        "Simplify migration from continuous integration and delivery (CI/CD) variables and other secrets management tools.",
+        "Prioritize investments in migration, batch rotation, and runtime and dynamic secrets using customer feedback and product data.",
+        "Work with senior engineering and design leaders to secure resources across teams for the work most likely to improve growth."
+      ],
+      "qualifications": [
+        "Product management experience on developer, security, or infrastructure products, including owning growth after launch at Staff scope or equivalent.",
+        "Experience owning adoption and revenue across multiple teams, with measurable results in activation, conversion, expansion, or retention.",
+        "Experience building and scaling self-serve onboarding, trials, in-product prompts, or purchase flows, and leading cross-functional go-to-market programs that increased sales pipeline or revenue.",
+        "Experience defining growth metrics and using them to make product and go-to-market tradeoffs, even when the data is incomplete.",
+        "Experience mentoring product managers and communicating decisions clearly in an asynchronous, open working environment."
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs the Staff Product Manager for GitLab Secrets Manager, you'll help more teams store, access, and rotate credentials in the same platform where they build and deploy software. Now that Secrets Manager is generally available, you'll own its 12- to 18-month growth strategy, from helping teams get started to turning trials into paid subscriptions. You'll be accountable for adoption, paid conversion, and revenue. This role is remote in the United States and reports to the Vice President of Product Management for Security.\n\nWhat you’ll do\n\nLead programs with Sales, Marketing, Customer Success, and Solutions to convert trials and design partners into paying customers through outreach, webinars, and sales enablement.\n\nDesign the self-serve path from discovery to purchase, including in-product prompts, onboarding, and trials.\n\nDefine how you'll measure adoption, paid conversion, and revenue. Review results with senior leaders and use them to decide which product and go-to-market work to prioritize or stop.\n\nSimplify migration from continuous integration and delivery (CI/CD) variables and other secrets management tools.\n\nPrioritize investments in migration, batch rotation, and runtime and dynamic secrets using customer feedback and product data.\n\nWork with senior engineering and design leaders to secure resources across teams for the work most likely to improve growth.\n\nDocument decisions so teams across time zones can move forward without waiting for a meeting.\n\nWhat you’ll bring\n\nProduct management experience on developer, security, or infrastructure products, including owning growth after launch at Staff scope or equivalent.\n\nExperience owning adoption and revenue across multiple teams, with measurable results in activation, conversion, expansion, or retention.\n\nExperience building and scaling self-serve onboarding, trials, in-product prompts, or purchase flows, and leading cross-functional go-to-market programs that increased sales pipeline or revenue.\n\nTechnical depth to discuss secrets management, credential rotation, CI/CD, and identity with platform, DevOps, and security engineers. Familiarity with HashiCorp Vault, cloud secrets managers, or OpenBao is helpful but not required.\n\nA track record of gaining agreement from senior engineering leaders and securing resources across teams.\n\nExperience defining growth metrics and using them to make product and go-to-market tradeoffs, even when the data is incomplete.\n\nExperience mentoring product managers and communicating decisions clearly in an asynchronous, open working environment.\n\nAbility to use GitLab and work in line with GitLab's values.\n\nIf you're excited about this role, please apply even if you don't meet every qualification.\n\nAbout the team\n\nTwo engineering groups build Secrets Manager: one owns the application layer, and the other owns its OpenBao foundation. You'll work asynchronously across regions with both groups, as well as Product Design, Technical Writing, Product Marketing, Support, and the teams that take Secrets Manager to customers. Security is central to GitLab Ultimate, and you'll work…",
+      "salary": "",
+      "source": "GitLab (Greenhouse)",
+      "publishedAt": "2026-12-22T16:47:05+00:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002"
+    },
+    {
+      "id": "13032f89785e9075",
+      "title": "Senior Product Manager, Authentication",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Set the product vision and roadmap for authentication across GitLab, balancing improvements to existing systems with investment in new capabilities.",
+        "Define how authentication should scale as more agents use GitLab.",
+        "Partner with engineering and the authorization team to clarify how agents establish their identity and what controls enterprise customers need over agent access.",
+        "Work with enterprise customers to understand how they use external identity providers, then prioritize the integrations and service-to-service authentication capabilities they need.",
+        "Translate the strategy into shared frameworks and application programming interfaces that other GitLab teams can use as they build new features and integrations.",
+        "Ability to set a clear product direction and explain your decisions when teams have competing needs."
+      ],
+      "qualifications": [
+        "Practical experience working on authentication products or capabilities, with a grounding in established standards such as SAML 2.0, OpenID Connect, and OAuth 2.0. You can explain the trade-offs behind the approaches you've used.",
+        "Experience working on a shared platform where multiple engineering teams depend on the capabilities you own.",
+        "Experience building products for enterprise customers and translating their identity, sign-in, and access requirements into product decisions."
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs Senior Product Manager, Authentication, you'll define how people, services, and AI agents authenticate across GitLab.com, GitLab Self-Managed, and GitLab Dedicated. You'll own the roadmap for the systems customers rely on today and set the direction for what comes next as more agents connect to GitLab and enterprises need more control over agent access.\n\nWhat you’ll do\n\nSet the product vision and roadmap for authentication across GitLab, balancing improvements to existing systems with investment in new capabilities.\n\nDefine how authentication should scale as more agents use GitLab.\n\nPartner with engineering and the authorization team to clarify how agents establish their identity and what controls enterprise customers need over agent access.\n\nWork with enterprise customers to understand how they use external identity providers, then prioritize the integrations and service-to-service authentication capabilities they need.\n\nTranslate the strategy into shared frameworks and application programming interfaces that other GitLab teams can use as they build new features and integrations.\n\nWhat you’ll bring\n\nPractical experience working on authentication products or capabilities, with a grounding in established standards such as SAML 2.0, OpenID Connect, and OAuth 2.0. You can explain the trade-offs behind the approaches you've used.\n\nExperience working on a shared platform where multiple engineering teams depend on the capabilities you own.\n\nAbility to set a clear product direction and explain your decisions when teams have competing needs.\n\nExperience building products for enterprise customers and translating their identity, sign-in, and access requirements into product decisions.\n\nA point of view on how AI agents should authenticate and what controls customers should have. You don't need to have shipped an AI agent product.\n\nExperience building third-party integrations or working with an ecosystem of technology partners is a plus, not a requirement.\n\nIf you're excited about this role but don't meet every qualification, we encourage you to apply.\n\nAbout the team\n\nYou'll partner with two engineering teams: one supports the sign-in and identity systems customers rely on today, and the other is building GitLab's next generation of authentication. The teams share a challenge: supporting more services and agents without losing sight of how enterprises already manage identity. Authentication will have its own roadmap, but you'll work closely with the team responsible for authorization so that how people, services, and agents prove who they are fits with what they're allowed to do. Many of your engineering partners are based in the European Union, giving you overlapping working hours.\n\nHow GitLab Supports Full-Time Employees\n\nBenefits to support your health, finances, and well-being\n\nFlexible Paid Time Off\n\nTeam Member Resource Groups\n\nEquity Compensation & Employee Stock Purchase Plan\n\nGrowth and Development Fund\n\nParental Leave\n\nPlease note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every…",
+      "salary": "",
+      "source": "GitLab (Greenhouse)",
+      "publishedAt": "2026-12-22T16:47:02+00:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987324002"
+    },
+    {
+      "id": "3b71492d4b744ca6",
+      "title": "Senior Software Engineer (Go), Security Platform: Secrets Manager",
+      "company": "GitLab",
+      "location": "Remote, Poland",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build and ship features in Go for OpenBao and the services around it, including scoped access to secrets for Kubernetes workloads and Terraform. Work in Ruby on Rails where changes touch the GitLab application.",
+        "Own features from design through production, making sure each ships with monitoring, alerts, and a runbook. Test that backups can be restored and failover works in each deployment model.",
+        "Improve Helm charts, configuration, and sizing guidance, and use automated tests to verify that OpenBao upgrades on Kubernetes can complete without downtime.",
+        "Investigate production incidents and customer escalations, fix the root causes, verify that the fixes resolve the reported issues, and update the runbook.",
+        "Contribute fixes and features upstream when they belong in OpenBao, and follow fixes through merge and release.",
+        "Review merge requests to catch tenant isolation and token scope issues before merge and verify that security-relevant actions are logged."
+      ],
+      "qualifications": [
+        "Experience building or running production services in Go, including a stateful or security-sensitive service.",
+        "Hands-on experience developing or operating OpenBao, HashiCorp Vault, or a comparable secrets or key management system.",
+        "Experience running services on Kubernetes, including Helm, rolling upgrades, health checks, and capacity planning.",
+        "Working knowledge of PostgreSQL as a storage backend.",
+        "Experience debugging production incidents and documenting what happened and what changed."
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs a Senior Software Engineer based in Poland, you’ll build and run the OpenBao side of GitLab Secrets Manager across GitLab.com, Self-Managed, and Dedicated. OpenBao is an open source secrets management project. GitLab Rails manages OpenBao and issues short-lived tokens that pipelines and other workloads use to fetch secrets. OpenBao uses PostgreSQL for storage and ships as a Helm chart. With Secrets Manager generally available, you’ll help customers keep their pipelines running through upgrades, recover from failures, and use secrets outside continuous integration and delivery pipelines.\n\nWhat you’ll do\n\nBuild and ship features in Go for OpenBao and the services around it, including scoped access to secrets for Kubernetes workloads and Terraform. Work in Ruby on Rails where changes touch the GitLab application.\n\nOwn features from design through production, making sure each ships with monitoring, alerts, and a runbook. Test that backups can be restored and failover works in each deployment model.\n\nImprove Helm charts, configuration, and sizing guidance, and use automated tests to verify that OpenBao upgrades on Kubernetes can complete without downtime.\n\nInvestigate production incidents and customer escalations, fix the root causes, verify that the fixes resolve the reported issues, and update the runbook.\n\nContribute fixes and features upstream when they belong in OpenBao, and follow fixes through merge and release.\n\nReview merge requests to catch tenant isolation and token scope issues before merge and verify that security-relevant actions are logged.\n\nWrite design proposals for your area and mentor intermediate engineers so they can lead their own designs.\n\nTake part in on-call or operational support where your team's ownership model requires it. For this role, that means joining the weekday working-hours rotation (Coordinated Universal Time) for GitLab.com’s OpenBao service and its supporting database, with 24/7 coverage planned.\n\nWhat you’ll bring\n\nExperience building or running production services in Go, including a stateful or security-sensitive service.\n\nHands-on experience developing or operating OpenBao, HashiCorp Vault, or a comparable secrets or key management system.\n\nExperience running services on Kubernetes, including Helm, rolling upgrades, health checks, and capacity planning.\n\nWorking knowledge of PostgreSQL as a storage backend.\n\nUnderstanding of authentication and access control, including JSON Web Tokens (JWTs), OpenID Connect (OIDC), access policies, and least privilege.\n\nExperience debugging production incidents and documenting what happened and what changed.\n\nClear written communication in English and comfort working asynchronously on an all-remote team.\n\nHelpful but not required: Ruby on Rails, contributions to OpenBao, Vault, or other open source infrastructure projects, experience with External Secrets Operator or Terraform provider development, or experience with single-tenant or regulated deployments.\n\nWe welcome candidates with transferable experience. If you’re excited about the role, we encourage you to apply even if you…",
+      "salary": "",
+      "source": "GitLab (Greenhouse)",
+      "publishedAt": "2026-12-22T16:46:59+00:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977372002"
+    },
+    {
+      "id": "dfebcda3d3a6738b",
+      "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+      "company": "GitLab",
+      "location": "Remote, Poland",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "DFIR",
+        "Kubernetes",
+        "Terraform",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the technical direction across Rails and OpenBao. Write design documents and get architecture decision records accepted before implementation begins on work that spans multiple quarters.",
+        "Build in Go across OpenBao and its supporting services, ship dynamic credentials for at least one external system, and review other engineers’ designs and merge requests.",
+        "Contribute features and fixes upstream to OpenBao, and work with its maintainers to get the changes GitLab needs into OpenBao releases.",
+        "Threat-model new ways to access secrets, limit how far failures can spread across tenants, and lead the technical response to incidents.",
+        "Mentor senior and intermediate engineers in cryptography, storage, and distributed systems. Work asynchronously with engineers in Europe, India, and the Americas, making most decisions in writing.",
+        "A track record of leading technical work across teams, from documenting decisions in clear written English to shipping code asynchronously."
+      ],
+      "qualifications": [
+        "Hands-on experience developing or operating OpenBao, HashiCorp Vault, or a comparable secrets or key management system.",
+        "Experience writing Go for production and the ability to read and change unfamiliar code in a large Go codebase.",
+        "Experience designing distributed systems and evaluating the trade-offs of leader election, replication, and failover under load.",
+        "Experience designing secure access to secrets with tenant isolation and auditing, and practical knowledge of techniques such as encryption, key rotation, and token-based authentication.",
+        "Experience operating multi-tenant systems on Kubernetes, including upgrades, monitoring, and incident response."
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs a Staff Software Engineer on GitLab’s Secrets Manager team, you’ll set the technical direction for how GitLab stores and delivers secrets across GitLab.com, Self-Managed, and Dedicated. Secrets Manager is generally available and built on OpenBao, an open source secrets management project. GitLab’s Rails application manages OpenBao and issues short-lived tokens that pipelines and other workloads use to fetch secrets directly. OpenBao uses PostgreSQL for storage and ships as a Helm chart. You’ll lead the work to make upgrades and recovery reliable, enable workloads to get short-lived credentials for external systems on demand, and represent GitLab in the OpenBao community.\n\nWhat you’ll do\n\nOwn the technical direction across Rails and OpenBao. Write design documents and get architecture decision records accepted before implementation begins on work that spans multiple quarters.\n\nLead the design for high availability, upgrades, and disaster recovery. Verify on Kubernetes that secret reads continue throughout rolling upgrades, and test and document backup, restore, and failover for GitLab.com, Self-Managed, and Dedicated before release.\n\nBuild in Go across OpenBao and its supporting services, ship dynamic credentials for at least one external system, and review other engineers’ designs and merge requests.\n\nContribute features and fixes upstream to OpenBao, and work with its maintainers to get the changes GitLab needs into OpenBao releases.\n\nThreat-model new ways to access secrets, limit how far failures can spread across tenants, and lead the technical response to incidents.\n\nDefine, document, and maintain interfaces with the Authentication, Authorization, Runner, and Dedicated teams. Work with those teams to put the interfaces into use as secrets management logic moves out of the Rails monolith and access expands to Kubernetes workloads, Terraform, and the OpenBao command-line interface.\n\nMentor senior and intermediate engineers in cryptography, storage, and distributed systems. Work asynchronously with engineers in Europe, India, and the Americas, making most decisions in writing.\n\nTake part in on-call or operational support where your team's ownership model requires it. For this role, that means joining the weekday working-hours rotation (Coordinated Universal Time) for GitLab.com’s OpenBao service and its supporting database, with 24/7 coverage planned.\n\nWhat you’ll bring\n\nHands-on experience developing or operating OpenBao, HashiCorp Vault, or a comparable secrets or key management system.\n\nExperience writing Go for production and the ability to read and change unfamiliar code in a large Go codebase.\n\nExperience designing distributed systems and evaluating the trade-offs of leader election, replication, and failover under load.\n\nExperience designing secure access to secrets with tenant isolation and auditing, and practical knowledge of techniques such as encryption, key rotation, and token-based authentication.\n\nExperience operating multi-tenant systems on Kubernetes, including upgrades, monitoring, and incident response.\n\nA track record of leading…",
+      "salary": "",
+      "source": "GitLab (Greenhouse)",
+      "publishedAt": "2026-12-22T16:46:59+00:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977328002"
+    },
+    {
+      "id": "07c61d997686b223",
+      "title": "Staff Software Engineer, Security Platform: Dependency Firewall and Build Security",
+      "company": "GitLab",
+      "location": "Remote, Poland",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Go",
+        "Rust/C++",
+        "Malware Analysis"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Evaluate packages from GitLab and external registries such as Artifactory and Nexus, and enforce customer policies so continuous integration and delivery (CI/CD) pipelines can’t skip the checks",
+        "Generate signed build provenance at Supply-chain Levels for Software Artifacts (SLSA) Level 3 with Sigstore Cosign for public and private projects",
+        "Set technical direction for Dependency Firewall and Build Security, and write design documents and architecture decision records for work that spans multiple quarters.",
+        "Design fast, accurate package policy evaluation at GitLab.com scale, with a path to run it outside the Rails monolith. Design enforcement so pipelines can’t skip policy checks.",
+        "Threat-model pipelines, runners, and registries, and address the highest-risk gaps first.",
+        "Define how your systems will interact with other parts of GitLab, working with the Package, Runner, Security Policies, and Vulnerability Research teams."
+      ],
+      "qualifications": [
+        "Experience developing software supply chain security tools, build infrastructure, or package registry systems for production use.",
+        "Experience running builds with a hermetic build system such as Nix or Bazel.",
+        "Deep, hands-on knowledge in at least two areas: SLSA provenance and in-toto attestations; Sigstore (Cosign, Fulcio, Rekor); SBOM formats (CycloneDX, SPDX); or VEX.",
+        "Strong production experience in Ruby on Rails or Go, and willingness to work in both.",
+        "Experience using feature flags and running migrations in large, long-lived codebases without breaking existing behavior."
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs a Staff Software Engineer on GitLab’s Dependency Firewall and Build Security team, you’ll lead the technical work that helps customers control which packages go into a build and verify how their pipelines produce each release. Dependency Firewall checks packages that developers, pipelines, and AI coding agents try to install. Customer policies determine when to warn about or block a package based on malware, vulnerabilities, or licenses. Dependency Firewall records each decision. You’ll set the technical direction for both areas, lead the most complex design work, and help senior engineers take ownership of other designs and their implementation.\n\nProjects you could work on:\n\nEvaluate packages from GitLab and external registries such as Artifactory and Nexus, and enforce customer policies so continuous integration and delivery (CI/CD) pipelines can’t skip the checks\n\nGenerate signed build provenance at Supply-chain Levels for Software Artifacts (SLSA) Level 3 with Sigstore Cosign for public and private projects\n\nWhat you’ll do\n\nSet technical direction for Dependency Firewall and Build Security, and write design documents and architecture decision records for work that spans multiple quarters.\n\nDesign fast, accurate package policy evaluation at GitLab.com scale, with a path to run it outside the Rails monolith. Design enforcement so pipelines can’t skip policy checks.\n\nLead the design of GitLab’s systems for generating and signing attestations so customers can verify SLSA Level 3 provenance. Design key management and verification for GitLab Self-Managed and GitLab Dedicated customers who can’t use public Sigstore services.\n\nImplement the most complex changes in Ruby on Rails, Go, and Nix. The work includes producing hermetic, reproducible container images with attestations, as well as generating software bills of materials (SBOMs) and Vulnerability Exploitability eXchange (VEX) documents during builds.\n\nThreat-model pipelines, runners, and registries, and address the highest-risk gaps first.\n\nDefine how your systems will interact with other parts of GitLab, working with the Package, Runner, Security Policies, and Vulnerability Research teams.\n\nMentor senior and intermediate engineers so they can own designs and implement software supply chain security changes independently.\n\nTake part in on-call or operational support where your team's ownership model requires it.\n\nWhat you’ll bring\n\nExperience developing software supply chain security tools, build infrastructure, or package registry systems for production use.\n\nExperience running builds with a hermetic build system such as Nix or Bazel.\n\nDeep, hands-on knowledge in at least two areas: SLSA provenance and in-toto attestations; Sigstore (Cosign, Fulcio, Rekor); SBOM formats (CycloneDX, SPDX); or VEX.\n\nUnderstanding of how package managers and registries work and the security risks they face. This includes ecosystems like npm, Maven, PyPI, RubyGems, and Go modules, as well as registries that follow Open Container Initiative (OCI) standards.\n\nStrong production experience in Ruby on Rails or Go, and…",
+      "salary": "",
+      "source": "GitLab (Greenhouse)",
+      "publishedAt": "2026-12-22T16:46:59+00:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977395002"
+    },
+    {
+      "id": "74116b0d3ae8bb6c",
+      "title": "Threat Research Engineer, Security Factory: Threat Research",
+      "company": "GitLab",
+      "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "Malware Analysis",
+        "GCP",
+        "Terraform",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Research new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems.",
+        "Find and responsibly disclose vulnerabilities in open source projects and developer tools.",
+        "Analyze software supply chain incidents and events.",
+        "Build AI-powered workflows and agents that automate research, analysis, and detection.",
+        "Build and maintain the cloud-based systems behind our detection and advisory work.",
+        "Improve the quality and coverage of our vulnerability and malware advisories."
+      ],
+      "qualifications": [
+        "Hands-on security experience in research, malware analysis, penetration testing, or security tooling, with both a developer mindset and an adversarial mindset: you can build systems and think about how to break them.",
+        "Demonstrated experience using AI in real work, such as building with large language model APIs or agent frameworks like LangChain, LangGraph, or agent SDKs.",
+        "Experience deploying and running production services on a public cloud."
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs a Threat Research Engineer, you’ll take ideas from the first question to a working proof of concept, deploy it, and analyze the results yourself. This is a full-stack role, with AI central to how we work. You’ll build agentic workflows for research, analysis, and detection, and use AI tools every day to move faster.\n\nWhat you’ll do\n\nResearch new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems.\n\nFind and responsibly disclose vulnerabilities in open source projects and developer tools.\n\nAnalyze software supply chain incidents and events.\n\nBuild AI-powered workflows and agents that automate research, analysis, and detection.\n\nBuild and maintain the cloud-based systems behind our detection and advisory work.\n\nImprove the quality and coverage of our vulnerability and malware advisories.\n\nWrite up your findings as blog posts and present them at conferences.\n\nTake part in on-call or operational support where your team's ownership model requires it.\n\nWhat you’ll bring\n\nHands-on security experience in research, malware analysis, penetration testing, or security tooling, with both a developer mindset and an adversarial mindset: you can build systems and think about how to break them.\n\nDemonstrated experience using AI in real work, such as building with large language model APIs or agent frameworks like LangChain, LangGraph, or agent SDKs.\n\nStrong programming skills in Go or Python, with good software engineering practices including testing, code review, continuous integration and continuous delivery, and maintainable code.\n\nExperience deploying and running production services on a public cloud.\n\nUnderstanding of how package ecosystems work and how software supply chain attacks happen.\n\nAbility to map possible attack vectors, name trade-offs, and make data-driven decisions, balancing quality and speed with customer outcomes in mind while keeping up with security and AI industry trends.\n\nClear writing that explains findings to both engineers and a general audience.\n\nHelpful, but not required: published vulnerability findings; security research on AI agents, large language model applications, or Model Context Protocol (MCP) servers; Google Cloud Platform experience; or infrastructure as code experience with Terraform or OpenTofu.\n\nYou don’t need deep knowledge of compilers or static application security testing engines. A high-level understanding is enough.\n\nAbout the team\n\nThe Threat Research group researches security threats as they emerge and turns what we learn into protection for GitLab customers. We maintain the GitLab Advisory Database, which powers GitLab’s dependency scanning. We also build detection capabilities, do original vulnerability research, and publish what we find. Recent work includes the Shai-Hulud npm worm and a critical remote code execution vulnerability in Serena, a popular MCP coding agent. You can read more on the Security Labs blog .\n\nThe base salary range for this role’s listed level is currently for residents of the EU, applicable in the specified country or countries only. Sales…",
+      "salary": "",
+      "source": "GitLab (Greenhouse)",
+      "publishedAt": "2026-12-22T16:46:44+00:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002"
+    },
+    {
+      "id": "12f6f6210b3f64b5",
+      "title": "Senior Software Engineer, Security Factory: Code Security",
+      "company": "GitLab",
+      "location": "Remote, Canada; Remote, United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Act as the directly responsible individual (DRI) for team initiatives from design through delivery, shipping with minimal guidance in partnership with the technical lead",
+        "Bring systems built by one engineer to team ownership through documentation, tests, and shared review",
+        "Package those analyzers for every place GitLab runs them, including CI jobs, AI agent workflows, and command-line tools, with findings reported in GitLab's standard security report formats",
+        "Design and ship the manifest, lockfile, and SBOM parsing that tells the static analysis engine what a project depends on, and extend it to new ecosystems and formats",
+        "Ship features across the automated remediation service that turns security advisories into dependency update merge requests, from sandboxed updates to merge request creation",
+        "Mentor Intermediate engineers through code review and pairing, and maintain our internal standards for style, maintainability, and best practices through review"
+      ],
+      "qualifications": [
+        "Experience building your own LLM tooling, such as a harness, an agent pipeline, or evaluations, with the judgment to know when output is trustworthy and when it isn't",
+        "Familiarity with package managers and dependency management in one or more language ecosystems, such as npm, Maven, pip, Bundler, or Cargo. Experience building tooling around them is better still.",
+        "Demonstrated application security experience, such as vulnerability research, secure code review, or writing detection rules, and fluency with vulnerability classes (OWASP Top 10, CWE) and the software supply chain",
+        "Experience evaluating AI-driven detection against labeled data, including measuring false positives and missed findings",
+        "Experience with performance optimization at scale"
+      ],
+      "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust…",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n* Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs a Senior Backend Engineer on GitLab's Security Factory: Code Security team, you help developers find and fix security issues. Those issues live in the code they write and in the open source components they depend on.\n\nYour work spans complementary parts of a complete security analysis. On the dependency analysis side, you teach the analysis engine what a project depends on. You parse dependency manifests, lockfiles, and SBOMs so the engine knows which libraries and frameworks are in play and how the code uses them. You also extend the service that turns security advisories into automated merge requests that update vulnerable dependencies. On the vulnerability detection side, you grow GitLab's security analysis engine with hybrid analyzers that blend rule-based detection and AI reasoning. You build and apply the tooling that develops, evaluates, and ships those analyzers, and you measure how well they find real problems. That work also expands coverage of the libraries, frameworks, and AI agent tooling that real-world applications are built on.\n\nThese threads reinforce each other. What a project depends on, and how its code uses those dependencies, are parts of one picture, and this team works across all of it. We make thoughtful use of AI-assisted development tools in our daily work. We expect you to use them effectively and with good judgment.\n\nWhat you do\n\nAct as the directly responsible individual (DRI) for team initiatives from design through delivery, shipping with minimal guidance in partnership with the technical lead\n\nBring systems built by one engineer to team ownership through documentation, tests, and shared review\n\nDesign and ship analyzers that pair deterministic analysis capabilities with AI-driven analysis, and build the evaluation harnesses that measure their false positives and missed findings against benchmark applications with known vulnerabilities, raising the bar for what counts as a trustworthy result. That includes detection rules mapped to CWE and the test fixtures that prove they work.\n\nPackage those analyzers for every place GitLab runs them, including CI jobs, AI agent workflows, and command-line tools, with findings reported in GitLab's standard security report formats\n\nDesign and ship the manifest, lockfile, and SBOM parsing that tells the static analysis engine what a project depends on, and extend it to new ecosystems and formats\n\nShip features across the automated remediation service that turns security advisories into dependency update merge requests, from sandboxed updates to merge request creation\n\nSolve technical problems of high scope and complexity, actively seek out difficult impediments affecting the whole team, and advocate for improvements to quality, security, and performance with Product Management, Engineering stakeholders such as Frontend and UX, and partner teams such as Code Scanning and Composition Analysis\n\nMentor Intermediate engineers through code review and pairing, and maintain our internal standards for style, maintainability, and best practices through review\n\nParticipate in on-call rotations to…",
+      "salary": "",
+      "source": "GitLab (Greenhouse)",
+      "publishedAt": "2026-12-22T16:46:33+00:00",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8738179002"
+    },
+    {
       "id": "b4e37972e0021c3d",
       "title": "Product Operations Manager, Safeguards",
       "company": "Anthropic",
       "location": "San Francisco, CA | New York City, NY; Seattle, WA",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
@@ -382,6 +793,9 @@
       "location": "Warszawa, Województwo mazowieckie, PL",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -425,6 +839,9 @@
       "regions": [
         "Europe"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
       "track": "ai-security",
@@ -460,12 +877,683 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168544367-secure-access-services-network-security-engineer-f-m-"
     },
     {
+      "id": "95c7fc98ba5113e8",
+      "title": "Director, Identity & Access Management Engineering",
+      "company": "MongoDB",
+      "location": "Dublin",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Drive close partnership with Product and other stakeholders to shape how MongoDB approaches identity for workloads and AI agents across Atlas and the core database",
+        "Hire, grow and lead engineers and engineering managers in Dublin, building an organization with a strong team culture that draws top talent",
+        "Drive the development of leading-edge threat protection and anti-abuse services in a rapidly evolving threat landscape",
+        "Work with executive leadership and cross-functional partners to prioritize, resolve trade-offs and communicate progress",
+        "Hold a high bar for reliability, security and operational excellence in systems that sit on the critical path for every customer",
+        "Comfort leading through ambiguous, new, and growing domains/problem spaces"
+      ],
+      "qualifications": [
+        "Five years of experience leading engineering teams",
+        "Five years of experience in Identity and Access Management (IAM), security, fraud/threat protection, or a related field",
+        "Eight years of professional software development experience",
+        "Experience leading engineering teams, including managers, in identity, access management, security or large-scale distributed systems",
+        "Contribute in technical discussions and provide meaningful reviews of team members’ technical documents based on your prior experience"
+      ],
+      "summary": "At MongoDB, we make data accessible and seamless for businesses of every size, from startups to global enterprises, wherever their data lives. Every week, thousands of developers start building with MongoDB, using our flexible document model and distributed architecture to ship faster and run better. Our Platform…",
+      "description": "At MongoDB, we make data accessible and seamless for businesses of every size, from startups to global enterprises, wherever their data lives. Every week, thousands of developers start building with MongoDB, using our flexible document model and distributed architecture to ship faster and run better. Our Platform Identity team is responsible for the “front gate” of Atlas, including authentication, authorization, identity management, and identity threat detection for all Atlas customers.\n\nWe are looking to speak to candidates who are based in Dublin for our hybrid working model.\n\nAbout the role\n\nSoftware is no longer used only by people. Non-human identities, like workloads, services, and AI agents now act on behalf of customers with increasingly complex needs and risks to manage. Longstanding principles in Identity & Access Management and threat management fields are being challenged to evolve. As our Director of Engineering - Identity & Trust, you will be on the forefront of this evolution as you guide your teams to build the systems that decide who and what can access MongoDB, with security and trust at the forefront.\n\nIn this highly visible role, you will partner closely with Product, Security, and executive engineering leaders across the company.\n\nWhat you’ll do\n\nDrive close partnership with Product and other stakeholders to shape how MongoDB approaches identity for workloads and AI agents across Atlas and the core database\n\nHire, grow and lead engineers and engineering managers in Dublin, building an organization with a strong team culture that draws top talent\n\nDrive the development of leading-edge threat protection and anti-abuse services in a rapidly evolving threat landscape\n\nWork with executive leadership and cross-functional partners to prioritize, resolve trade-offs and communicate progress\n\nHold a high bar for reliability, security and operational excellence in systems that sit on the critical path for every customer\n\nWhat you bring\n\nFive years of experience leading engineering teams\n\nFive years of experience in Identity and Access Management (IAM), security, fraud/threat protection, or a related field\n\nEight years of professional software development experience\n\nExperience leading engineering teams, including managers, in identity, access management, security or large-scale distributed systems\n\nComfort leading through ambiguous, new, and growing domains/problem spaces\n\nStrong cross-functional partnership and communication skills, from engineers to executives\n\nA history of hiring and developing great people\n\nA strong track record of delivery and execution at scale\n\nCuriosity, a collaborative spirit, and strong motivation for getting things done\n\nSuccess Measures\n\nWithin 3 months:\n\nKnow your team members’ strengths and professional objectives\n\nUnderstand and be able to explain the technical architecture the services within your space\n\nContribute in technical discussions and provide meaningful reviews of team members’ technical documents based on your prior experience\n\nWithin 6 months:\n\nEnsure team delivers with high quality and predictability\n\nGuide the short-term (quarterly and annual) planning process for your team\n\nEstablish working professional relationships with other key leads and directors\n\nProvide mentorship for your team leadership\n\nSupervise hiring and retention for your team\n\nWithin 12 months:\n\nHave a vision for the future of the identity security functions you own, and align the components of this vision with your teams\n\nHave a plan to execute that vision along with planning for team growth\n\nRepresent team interests and work with other stakeholders to balance priorities among requests from other teams to come up with quarterly and yearly roadmaps\n\nDrive experiments and changes to procedures and processes to optimize team velocity and scaling\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and over 67,000…",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8394208"
+    },
+    {
+      "id": "6b0db9df8c777339",
+      "title": "Manager, Engineering",
+      "company": "MongoDB",
+      "location": "Dublin, Ireland",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build, lead, and grow a team of engineers in Dublin, establishing the team’s culture, practices, and ways of working",
+        "Own all aspects of people management: hiring, onboarding, coaching, career growth, performance management, and compensation planning",
+        "Partner with Product Management, Program Management, and Engineering leadership to define the team’s roadmap and specify, prioritize, and deliver new features",
+        "Foster technical excellence through design reviews, architecture guidance, and operational rigor",
+        "Act as the team’s liaison to the broader IAM organization, collaborating across teams, sites, and time zones",
+        "With your team, own operational excellence for mission-critical identity services for Atlas"
+      ],
+      "qualifications": [
+        "3+ years of experience managing a team of software engineers, including hiring, performance and growth management, compensation planning, and mentoring",
+        "5+ years of professional experience developing backend systems (Java, Go, C#, C++, etc.)",
+        "Experience building or significantly scaling an engineering team; greenfield or new-site experience a plus",
+        "Strong background in backend and distributed systems; experience with security, identity, or access management a plus",
+        "Experience leading teams that collaborate across time zones a plus"
+      ],
+      "summary": "The MongoDB Atlas team is a diverse group of contributors working together to help our users manage MongoDB at global scale. We are responsible for MongoDB Atlas: our database-as-a-service offering and fastest-growing product, which allows users to deploy fault-tolerant, globally distributed MongoDB clusters in just…",
+      "description": "The MongoDB Atlas team is a diverse group of contributors working together to help our users manage MongoDB at global scale. We are responsible for MongoDB Atlas: our database-as-a-service offering and fastest-growing product, which allows users to deploy fault-tolerant, globally distributed MongoDB clusters in just minutes.\n\nWe’re seeking an Engineering Manager to build and lead a new Atlas Identity and Access Management (IAM) in Dublin. This is a people-first leadership role: you will build the team, establish its culture and working cadence, and partner with product and engineering leadership to deliver on a high-visibility roadmap.&nbsp;\n\nWe are looking to speak to candidates who are based in Dublin for our hybrid working model.\n\nRole Responsibilities\n\nBuild, lead, and grow a team of engineers in Dublin, establishing the team’s culture, practices, and ways of working\n\nOwn all aspects of people management: hiring, onboarding, coaching, career growth, performance management, and compensation planning\n\nPartner with Product Management, Program Management, and Engineering leadership to define the team’s roadmap and specify, prioritize, and deliver new features\n\nFoster technical excellence through design reviews, architecture guidance, and operational rigor\n\nAct as the team’s liaison to the broader IAM organization, collaborating across teams, sites, and time zones\n\nWith your team, own operational excellence for mission-critical identity services for Atlas\n\nCreate an environment where engineers can do the best work of their careers\n\nCollaborate across time zones with US-based IAM teams\n\nCandidate Profile\n\n3+ years of experience managing a team of software engineers, including hiring, performance and growth management, compensation planning, and mentoring\n\n5+ years of professional experience developing backend systems (Java, Go, C#, C++, etc.)\n\nExperience building or significantly scaling an engineering team; greenfield or new-site experience a plus\n\nStrong background in backend and distributed systems; experience with security, identity, or access management a plus\n\nExcellent communication skills, both written and verbal\n\nHigh empathy, ownership, and accountability\n\nExperience leading teams that collaborate across time zones a plus\n\nSuccess Measures\n\nIn 1 month, you’ll have onboarded, met your team and stakeholders, and learned our software development lifecycle\n\nIn 3 months, you’ll have led members of your team to deliver customer-facing value in production\n\nIn 6 months, you’ll be running a fully independent roadmap for your team, and fully owning the growth of your team and the operational excellence of your systems\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.&nbsp;\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy , we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB , and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB is an equal opportunities employer.\n\nReq ID: 4273631409",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8414731"
+    },
+    {
+      "id": "2a962b79dd31ae39",
+      "title": "Principal Software Engineer, Security",
+      "company": "MongoDB",
+      "location": "New York City; Seattle; United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Maintain real technical depth in security and in MongoDB's product architecture — compute, network, and storage — deep enough to evaluate actual risk rather than apply generic best practice.",
+        "Form independent, well-reasoned opinions on security and architecture decisions, and voice them even when they cut against consensus or a leader's default plan.",
+        "Push teams to move faster when process or over-engineering is introducing complexity without reducing risk — and push teams to slow down when GTM pressure is outrunning a clear-eyed view of the risk.",
+        "Debate hard, then align, then commit: help the org land on the right call, then execute on it.",
+        "Lead time-boxed, high-stakes, cross-functional engagements such as M&A security due diligence and partner risk assessments, often with incomplete information and a short runway.",
+        "A track record of forming and defending independent technical positions, along with the judgment to know when to stop debating and commit."
+      ],
+      "qualifications": [
+        "Seed and grow a working community of senior ICs embedded in security operations, product security, and enterprise security — connecting people, sharing knowledge, and creating the venues (formal or informal) for that to happen.",
+        "Draw on your own expertise where it applies, and quickly figure out how to close knowledge gaps elsewhere — staying accountable for the outcome either way.",
+        "12+ years of experience in security engineering, software engineering, or a related discipline, including senior individual-contributor or technical-lead experience.",
+        "Bachelor's degree in Computer Science, Information Security, or a related field, or equivalent practical experience.",
+        "Deep, credible technical expertise in security, plus working depth across compute, network, and storage architecture."
+      ],
+      "summary": "MongoDB's Global Security Organization (GSO) is looking for a Principal Engineer. The GSO secures MongoDB's products, infrastructure, and the trust our customers place in us — spanning product security, corporate security, and risk, and working across engineering, go-to-market, and corporate development to keep…",
+      "description": "MongoDB's Global Security Organization (GSO) is looking for a Principal Engineer. The GSO secures MongoDB's products, infrastructure, and the trust our customers place in us — spanning product security, corporate security, and risk, and working across engineering, go-to-market, and corporate development to keep security moving at the same speed as the business.\n\nThe Principal Engineer will serve as a senior technical anchor for the team. This is a deep individual-contributor role that will stay hands-on with hard security and architecture problems, form sharp independent opinions, and know how to debate, align, and commit once GSO has made a call.\n\nKey topic areas will include collaborating with our product teams to ensure identity and permission models meet customer needs for our new autonomous agent platform and working with integration security teams to push the envelope on automated detection, reproduction, and remediation of security vulnerabilities via AI.  What we need here is depth, judgment, and the ability to build up the bench of senior technical talent around you.\n\nThis role can be based out of our NYC office or remotely in the North America region.\n\nResponsibilities\n\nMaintain real technical depth in security and in MongoDB's product architecture — compute, network, and storage — deep enough to evaluate actual risk rather than apply generic best practice.\n\nForm independent, well-reasoned opinions on security and architecture decisions, and voice them even when they cut against consensus or a leader's default plan.\n\nPush teams to move faster when process or over-engineering is introducing complexity without reducing risk — and push teams to slow down when GTM pressure is outrunning a clear-eyed view of the risk.\n\nDebate hard, then align, then commit: help the org land on the right call, then execute on it.\n\nSeed and grow a working community of senior ICs embedded in security operations, product security, and enterprise security — connecting people, sharing knowledge, and creating the venues (formal or informal) for that to happen.\n\nLead time-boxed, high-stakes, cross-functional engagements such as M&A security due diligence and partner risk assessments, often with incomplete information and a short runway.\n\nDraw on your own expertise where it applies, and quickly figure out how to close knowledge gaps elsewhere — staying accountable for the outcome either way.\n\nRequirements\n\n12+ years of experience in security engineering, software engineering, or a related discipline, including senior individual-contributor or technical-lead experience.\n\nBachelor's degree in Computer Science, Information Security, or a related field, or equivalent practical experience.\n\nDeep, credible technical expertise in security, plus working depth across compute, network, and storage architecture.\n\nA track record of forming and defending independent technical positions, along with the judgment to know when to stop debating and commit.\n\nExperience influencing without formal authority, including with management and cross-functional partners, in both directions — accelerating and slowing down decisions.\n\nComfort owning ambiguous, deadline-driven work such as M&A diligence or partner risk reviews, and being accountable for the result even without the full picture upfront.\n\nA genuine interest in mentoring and connecting other senior engineers, without needing a management title to do it.\n\nDon't feel that you meet all of the requirements? We encourage you to apply anyway — studies show strong candidates sometimes rule themselves out prematurely. MongoDB has a diverse, inclusive, equitable, and high-performing environment, and we want to keep improving our ability to deliver for customers.\n\nNice to Haves\n\nDirect experience leading M&A security due diligence or partner/vendor risk assessments.\n\nBackground spanning multiple layers of the stack (e.g., network and storage, or application and infrastructure security).\n\nA history of building or growing technical communities of practice.\n\nSuccess in This Role Means\n\nLeadership trusts your technical judgment on the hardest, most ambiguous calls.\n\nYour willingness to disagree — in either direction, faster or slower — makes decisions better, not just louder.\n\nA real community of senior security talent has formed around you in GSO.\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the…",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8274032"
+    },
+    {
+      "id": "a28579285dcc20a4",
+      "title": "Salesforce Engineer III, FedRAMP",
+      "company": "MongoDB",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Rust/C++",
+        "EDR/XDR",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design, build, and maintain Salesforce solutions across sales, service, customer, and operational workflows",
+        "Implement functionality using Salesforce configuration, Flows, Apex, Lightning Web Components (LWC), SOQL, and platform automation",
+        "Develop and support integrations between Salesforce and external enterprise systems",
+        "Translate business requirements into secure, scalable, and maintainable technical solutions",
+        "Participate in technical design reviews, sprint planning, code reviews, testing, deployments, and production support",
+        "Troubleshoot and resolve issues related to automation, integrations, data integrity, and system performance"
+      ],
+      "qualifications": [
+        "Bachelor’s or Master’s degree in Computer Science, Information Systems, Engineering, or equivalent practical experience",
+        "4+ years of hands-on Salesforce development experience",
+        "Strong experience with Apex, Lightning Web Components, Flows, SOQL, and Salesforce APIs",
+        "Experience designing and supporting complex Salesforce automation and business workflows",
+        "Experience integrating Salesforce with external enterprise systems"
+      ],
+      "summary": "We are seeking a Salesforce Engineer III to design, build, and support secure, scalable Salesforce solutions that support critical business operations. This is a senior individual contributor role requiring strong hands-on technical expertise, sound engineering judgment, and experience working in regulated…",
+      "description": "We are seeking a Salesforce Engineer III to design, build, and support secure, scalable Salesforce solutions that support critical business operations. This is a senior individual contributor role requiring strong hands-on technical expertise, sound engineering judgment, and experience working in regulated environments.\n\nThis position supports systems and data subject to FedRAMP and other U.S. government compliance requirements. Due to the nature of the work, U.S. citizenship is required.\n\nThis role will be based remotely in the United States.\n\nWhat You’ll Do\n\nDesign, build, and maintain Salesforce solutions across sales, service, customer, and operational workflows\n\nImplement functionality using Salesforce configuration, Flows, Apex, Lightning Web Components (LWC), SOQL, and platform automation\n\nDevelop and support integrations between Salesforce and external enterprise systems\n\nTranslate business requirements into secure, scalable, and maintainable technical solutions\n\nParticipate in technical design reviews, sprint planning, code reviews, testing, deployments, and production support\n\nTroubleshoot and resolve issues related to automation, integrations, data integrity, and system performance\n\nCreate and maintain technical documentation, support UAT and regression testing, and assist with user enablement\n\nEnsure all solutions comply with Salesforce best practices, internal security standards, and regulatory requirements\n\nLeverage AI-powered development tools to improve productivity and analysis, while adhering to security and compliance guidelines\n\nResponsibilities\n\nTechnical Delivery: Own end-to-end delivery of Salesforce features using a mix of declarative and programmatic solutions\n\nSecure Engineering: Design and implement solutions that meet FedRAMP, security, and compliance requirements, including least-privilege access and auditability\n\nIntegration Design: Build and maintain secure integrations between Salesforce and downstream systems\n\nEngineering Excellence: Maintain high standards for code quality, test coverage, and modular design\n\nPlatform Optimization: Identify and remediate performance issues and technical debt\n\nCollaboration & Influence: Partner with cross-functional stakeholders and contribute to shared engineering standards and best practices\n\nMinimum Requirements\n\nBachelor’s or Master’s degree in Computer Science, Information Systems, Engineering, or equivalent practical experience\n\n4+ years of hands-on Salesforce development experience\n\nStrong experience with Apex, Lightning Web Components, Flows, SOQL, and Salesforce APIs\n\nExperience designing and supporting complex Salesforce automation and business workflows\n\nExperience integrating Salesforce with external enterprise systems\n\nFamiliarity with Agile/Scrum methodologies, CI/CD pipelines, version control, and Salesforce release management\n\nStrong understanding of Salesforce security, data governance, and implementation best practices\n\nExperience working in regulated or compliance-driven environments (e.g., FedRAMP, SOC 2, ISO 27001, HIPAA)\n\nStrong analytical, troubleshooting, communication, and collaboration skills\n\nSalesforce Platform Developer I or II certification required\n\nU.S. citizenship is required due to federal compliance obligations\n\nPreferred Qualifications\n\nPrior experience supporting FedRAMP-authorized or U.S. government environments\n\nExperience implementing role-based access control, field-level security, encryption, and audit logging in Salesforce\n\nFamiliarity with Salesforce DX, Copado, Gearset, or Git-based DevOps workflows\n\nWorking knowledge of JavaScript, HTML, CSS, and Visualforce\n\nExperience supporting UAT, regression testing, and business enablement in regulated environments\n\nPractical experience using AI-assisted development tools in a secure and compliant manner\n\nSuccess Measures\n\nIn 3 months: Gain a strong understanding of the Salesforce architecture, compliance constraints, and business processes\n\nIn 6 months: Deliver secure, compliant enhancements and become a dependable contributor to key initiatives\n\nIn 12 months: Be recognized as a trusted Salesforce SME, influencing platform design, security posture, and engineering standards\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most…",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7948530"
+    },
+    {
+      "id": "7bffaea0c4bc2895",
+      "title": "Senior Information Security Analyst",
+      "company": "MongoDB",
+      "location": "Ireland",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "EDR/XDR",
+        "IAM / Zero Trust",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead end-to-end risk assessments from scoping sessions with stakeholders through inherent risk scoring, control assessment, residual risk calculation, and risk treatment recommendations",
+        "Own the scoping phase for new assessments, define the Asset at Risk, Threat Community, threat scenarios, and impact categories in direct collaboration with engineering, product, and infrastructure stakeholders",
+        "Identify and assess emerging risk scenarios, including AI-specific risks (model integrity, data poisoning, shadow AI usage, third-party AI dependencies) and recommend integration into the enterprise risk framework",
+        "Define and refine risk scenarios for in-scope assets by working directly with asset owners and risk owners",
+        "Identify and map controls to risks, assets, and applicable framework requirements (NIST SP 800-53, ISO 27001, SOC 2, NIST AI RMF)",
+        "Assess the design adequacy of controls, evaluate whether each control is appropriately"
+      ],
+      "qualifications": [
+        "Maintain control-to-framework mappings to ensure risk and control work product directly supports audit and certification evidence packages (FedRAMP, SOC 2, ISO 27001, PCI-DSS)",
+        "7+ years of experience in Information Security, GRC, or Enterprise Risk Management",
+        "Proven experience independently performing end-to-end cybersecurity risk assessments including control assessment, risk scoring, and authoring executive-level Risk Assessment Memos",
+        "Demonstrated expertise in control identification, mapping, and evaluation (design adequacy and operating effectiveness)",
+        "Strong working knowledge of NIST CSF, NIST SP 800-30/39/53, ISO 27001/27005, SOC2, and NIST AI RMF"
+      ],
+      "summary": "The Senior Risk & Controls professional is the lead executor of MongoDB's Information Security Risk Management program. While the Director of Risk defines the strategic roadmap and owns the framework, this role ensures the substance and quality of risk and control work product meets an audit-ready, defensible…",
+      "description": "The Senior Risk & Controls professional is the lead executor of MongoDB's Information Security Risk Management program. While the Director of Risk defines the strategic roadmap and owns the framework, this role ensures the substance and quality of risk and control work product meets an audit-ready, defensible standard.\n\nThis individual independently runs end-to-end risk assessments, leads control identification and evaluation, authors Risk Assessment Memos that require minimal senior review, and engages credibly with technical stakeholders across engineering, product, and infrastructure. They serve as the first-line quality gate for all risk work products produced by the analyst team and are expected to mentor and develop junior team members in methodology, analytical rigor, and stakeholder communication.\n\nThis role can be based remotely in the Ireland region.\n\nResponsibilities\n\nRisk Identification & Assessment\n\nLead end-to-end risk assessments from scoping sessions with stakeholders through inherent risk scoring, control assessment, residual risk calculation, and risk treatment recommendations\n\nOwn the scoping phase for new assessments, define the Asset at Risk, Threat Community, threat scenarios, and impact categories in direct collaboration with engineering, product, and infrastructure stakeholders\n\nIndependently author Risk Assessment Memos that translate technical findings into quantified business risk statements for executive and Board-level audiences. Memos must arrive at the Director level near-final, requiring minimal review notes\n\nIdentify and assess emerging risk scenarios, including AI-specific risks (model integrity, data poisoning, shadow AI usage, third-party AI dependencies) and recommend integration into the enterprise risk framework\n\nDefine and refine risk scenarios for in-scope assets by working directly with asset owners and risk owners\n\nControl Identification, Mapping & Assessment\n\nIdentify and map controls to risks, assets, and applicable framework requirements (NIST SP 800-53, ISO 27001, SOC 2, NIST AI RMF)\n\nAssess the design adequacy of controls, evaluate whether each control is appropriately\n\ndesigned to mitigate the identified risk and document findings with clear rationale\n\nAssess the operating effectiveness of controls, evaluate whether controls are functioning as designed over a defined assessment period, using evidence-based testing and documentation\n\nPerform control gap analysis, identify where controls are missing, weak, partially effective, or misaligned to risk, and document remediation recommendations with risk-based prioritization\n\nMaintain control-to-framework mappings to ensure risk and control work product directly supports audit and certification evidence packages (FedRAMP, SOC 2, ISO 27001, PCI-DSS)\n\nRisk Categorization & Governance\n\nContribute to the evolution of MongoDB's risk taxonomy and categorization methodology, recommend refinements based on assessment findings and industry developments\n\nLead the risk acceptance workflow, review acceptance requests for completeness, appropriateness, documented context, stakeholder sign-off, and time-bound conditions. Escalate concerns with recommendations to the Director\n\nMaintain the enterprise Security risk register, risk inventory, and heat maps, ensure accuracy, completeness, and real-time reflection of exposure and residual risk across key domains.\n\nMaintain the risk management system of record\n\nReporting, KRIs & Stakeholder Engagement\n\nDevelop and track KRIs and early warning indicators across risk domains, provide analysis and recommendations when thresholds are approached or breached\n\nContribute to executive risk dashboards and reporting, provide accurate data, narrative, and risk insights for CCO, ARC leadership, and governance forum consumption\n\nLead technical conversations with engineering, product security, and infrastructure teams, credibly engage on cloud-native architecture, IAM, encryption, logging/monitoring, vulnerability management, and network segmentation topics\n\nTranslate technical findings into business risk language that resonates with non-technical stakeholders\n\nMentor analysts on risk methodology, control assessment techniques, memo drafting, and stakeholder communication, actively develop their analytical rigor and path toward independence\n\nPolicy, Process & Continuous Improvement\n\nDraft and maintain risk procedures, guidelines, and assessment templates across the IRM program scope\n\nRecommend process…",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8438104"
+    },
+    {
+      "id": "2f48f09ac75ebd40",
+      "title": "Senior InfoSec Analyst",
+      "company": "MongoDB",
+      "location": "Gurugram",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [
+        "edr"
+      ],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "SIEM",
+        "EDR/XDR",
+        "MITRE ATT&CK",
+        "DFIR",
+        "LLM / GenAI",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "certifications": [
+        "CISSP",
+        "GCIH",
+        "GCIA"
+      ],
+      "responsibilities": [
+        "Lead investigations from triage through containment, scoping, remediation, and postmortem for security events",
+        "Analyze logs, endpoint telemetry, and cloud and SaaS audit data to distinguish true positives from false positives and reconstruct attacker or user activity timelines",
+        "Investigate credential and secret exposure, endpoint detections, phishing, data exposure, and policy violations such as unauthorized tool or AI usage",
+        "Automate repetitive response work using scripting and APIs, including enrichment, ticketing, and notification workflows",
+        "Maintain runbooks, playbooks, and severity and escalation standards",
+        "Contribute to employee-facing security guidance and awareness"
+      ],
+      "qualifications": [
+        "5+ years in security operations, incident response, detection engineering, or a related field",
+        "Hands-on experience leading incidents end to end, including clear stakeholder communication during and after an event",
+        "Working knowledge of cloud security (AWS, GCP, or Azure), identity and access management, and SaaS security",
+        "Experience integrating LLM or AI tooling into security workflows, or assessing AI-related risk",
+        "Familiarity with incident management platforms and Jira-based workflows"
+      ],
+      "summary": "About the Role MongoDB is looking for a Senior InfoSec Analyst to join our Computer Security Incident Response Team. You will detect, investigate, and respond to security events across our corporate and cloud environments. You'll act as a technical lead on incidents, mentor analysts, and work with Engineering, IT…",
+      "description": "About the Role\n\nMongoDB is looking for a Senior InfoSec Analyst to join our Computer Security Incident Response Team. You will detect, investigate, and respond to security events across our corporate and cloud environments. You'll act as a technical lead on incidents, mentor analysts, and work with Engineering, IT, Legal, and Privacy teams to reduce risk.\n\nWe are looking to speak to candidates who are based in Gurugram for our hybrid working model.\n\nWhat You'll Do\n\nLead investigations from triage through containment, scoping, remediation, and postmortem for security events\n\nAnalyze logs, endpoint telemetry, and cloud and SaaS audit data to distinguish true positives from false positives and reconstruct attacker or user activity timelines\n\nInvestigate credential and secret exposure, endpoint detections, phishing, data exposure, and policy violations such as unauthorized tool or AI usage\n\nAutomate repetitive response work using scripting and APIs, including enrichment, ticketing, and notification workflows\n\nMaintain runbooks, playbooks, and severity and escalation standards\n\nContribute to employee-facing security guidance and awareness\n\nMentor junior analysts and help raise the team's investigative and communication standards\n\nWhat We're Looking For\n\n5+ years in security operations, incident response, detection engineering, or a related field\n\nHands-on experience leading incidents end to end, including clear stakeholder communication during and after an event\n\nStrong log analysis skills in a SIEM and fluency with EDR tools\n\nWorking knowledge of cloud security (AWS, GCP, or Azure), identity and access management, and SaaS security\n\nSolid understanding of attacker techniques and frameworks such as MITRE ATT&CK\n\nAbility to prioritize and make sound decisions under ambiguity and time pressure\n\nStrong written communication, including incident reports and executive-ready summaries\n\nNice to Have\n\nExperience integrating LLM or AI tooling into security workflows, or assessing AI-related risk\n\nFamiliarity with incident management platforms and Jira-based workflows\n\nRelevant certifications (GCIH, GCFA, GCIA, CISSP, or similar)\n\nBachelor's degree in a related field or equivalent experience\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy , we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB , and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB is an equal opportunities employer.\n\nRequisition ID\n\n3273576036",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8264766"
+    },
+    {
+      "id": "7565780f31ee47e6",
+      "title": "Senior Product Security Engineer, Assessments",
+      "company": "MongoDB",
+      "location": "New York City; Seattle; United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Application / Product Security Engineer",
+      "roleGuide": "Partners with software teams on threat modeling, secure code review, SAST/DAST automation, and fixing vulnerabilities before production.",
+      "skills": [
+        "Python",
+        "Go",
+        "AI Red Teaming",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "AppSec"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Conducts rigorous penetration testing and security assessments of MongoDB products",
+        "Develops and deploys advanced AI tooling and modern automation to enhance assessment efficiency and workflows",
+        "Works closely with Product and Engineering teams to advocate for security best practices and remediate vulnerabilities",
+        "Builds a developer-driven security program where there is tight integration between engineering artifacts, process, and tooling",
+        "Uses software architecture and coding patterns to reduce the impact of security issues",
+        "Leading the evolution of our internal security and assessment processes by leveraging AI-based analysis to enhance threat modeling, penetration testing workflows, and assessment efficiency"
+      ],
+      "qualifications": [
+        "7+ years of experience in application security, product security or penetration testing roles, including manual and automated approaches",
+        "Proven expertise in product security assessment techniques such as threat modeling, penetration testing, red teaming, and secure code reviews",
+        "Some programming and scripting skills, with familiarity in one or more languages such as Python or Golang",
+        "Hands-on experience with one or more major cloud providers (AWS, GCP, Azure)",
+        "Experience leading threat modeling workshops and discussing security issues with engineers"
+      ],
+      "summary": "Who You Are You are a seasoned security professional with a deep passion for uncovering vulnerabilities and improving product security through technical assessments and hands-on penetration testing. You pride yourself on being able to execute sophisticated security tests, identify issues, and implement pragmatic…",
+      "description": "Who You Are\n\nYou are a seasoned security professional with a deep passion for uncovering vulnerabilities and improving product security through technical assessments and hands-on penetration testing. You pride yourself on being able to execute sophisticated security tests, identify issues, and implement pragmatic solutions, all while keeping the customer experience central. You enjoy working collaboratively across teams and have the ability to communicate complex technical concepts in a clear, approachable manner.\n\nWho We Are\n\nThe MongoDB Product Security organization is a diverse collection of individuals working together to scale MongoDB’s security, both security of the products themselves and the security features we offer to customers. The team is responsible for assessing the security of our products including MongoDB Atlas Cloud , Ops Manager , Kubernetes Operator , and the MongoDB Server ( Community and Enterprise editions). Our team provides assurance that new MongoDB products and features are built to meet our customers’ high security needs through rigorous threat modeling, code analysis, and penetration testing.\n\nThe MongoDB Product Security organization works with software engineers to design, implement, and operate systems in a manner that protects our customers and their data. It is a multidisciplinary team that covers product, software, cloud, infrastructure, and operational security concerns.\n\nThe Product Security team:\n\nConducts rigorous penetration testing and security assessments of MongoDB products\n\nDevelops and deploys advanced AI tooling and modern automation to enhance assessment efficiency and workflows\n\nWorks closely with Product and Engineering teams to advocate for security best practices and remediate vulnerabilities\n\nBuilds a developer-driven security program where there is tight integration between engineering artifacts, process, and tooling\n\nUses software architecture and coding patterns to reduce the impact of security issues\n\nThis role will be based remotely in the United States, Seattle or NYC.\n\nRole Responsibilities\n\nAs a Product Security Engineer specializing in security assessments, your responsibilities will include:\n\nLeading the evolution of our internal security and assessment processes by leveraging AI-based analysis to enhance threat modeling, penetration testing workflows, and assessment efficiency\n\nConducting deep-dive penetration tests and hands-on security assessments of MongoDB products, including architecture reviews, threat modeling, static/dynamic code analysis, and vulnerability exploit verification\n\nResearching, prototyping, and executing new attack vectors and techniques to strengthen our defensive measures\n\nCollaborating closely with engineering teams to advocate security best practices and to remediate identified vulnerabilities\n\nRecommending secure coding patterns, container security measures, and secrets management strategies to strengthen our products\n\nPartnering with product development teams to ensure secure delivery across cloud environments, applications, and systems\n\nCoordinating closely with the red team and detection functions and processes to address potential security incidents or implement new defensive or monitoring capabilities\n\nRequirements\n\n7+ years of experience in application security, product security or penetration testing roles, including manual and automated approaches\n\nProven expertise in product security assessment techniques such as threat modeling, penetration testing, red teaming, and secure code reviews\n\nSome programming and scripting skills, with familiarity in one or more languages such as Python or Golang\n\nHands-on experience with one or more major cloud providers (AWS, GCP, Azure)\n\nExperience leading threat modeling workshops and discussing security issues with engineers\n\nComfortable explaining and communicating technical concepts and findings to both technical and non-technical audiences\n\nDemonstrated ownership of security initiatives, with the ability to deliver results autonomously or collaboratively\n\nWorking knowledge of large-scale distributed systems and container technologies (e.g., Kubernetes, Docker)\n\nKnowledge of security tools and frameworks for cloud and application security\n\nSuccess in This Role Looks Like\n\nDriving improvements in MongoDB’s product security through end-to-end ownership of security assessments\n\nGuiding and mentoring the team through the technological evolution of our security assessment processes…",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8440513"
+    },
+    {
+      "id": "340a31c3774649e6",
+      "title": "Senior Site Reliability Engineer, Infrastructure Security",
+      "company": "MongoDB",
+      "location": "Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Harden hosts and containerized workloads using Linux security mechanisms (AppArmor, SELinux, seccomp, cgroups) and eBPF-based tooling (Cilium, Tetragon)",
+        "Secure containerized infrastructure across multi-cloud environments via RBAC, network policies, admission controls (Gatekeeper), and runtime threat detection.",
+        "Build and manage automated services for Cloud Security Posture Management (CSPM), workload identity, vulnerability management, and access controls across AWS, Azure, and GCP",
+        "Write production-quality code and leverage Infrastructure-as-Code (Terraform) to version, test, and deploy security controls as code",
+        "Build real-time security monitoring, logging, and alerting systems to detect anomalies and track security posture at Atlas scale",
+        "Lead initiatives across their full lifecycle; from threat modeling and architectural design to implementation, rollout, and long-term production reliability"
+      ],
+      "qualifications": [
+        "5+ years in SRE, Infrastructure Engineering, or Cloud Security Engineering",
+        "Proven track record of building and operating large-scale distributed systems or cloud platform infrastructure.",
+        "Hands-on experience using Terraform, CloudFormation, or Ansible for automated infrastructure provisioning.",
+        "Demonstrated experience owning infrastructure in Linux, Kubernetes, and at least one major cloud provider (AWS, GCP, or Azure)",
+        "Practical experience with eBPF-based security tooling (Cilium, Falco, Tetragon)"
+      ],
+      "summary": "Who We Are At MongoDB, we are building the future of data platforms with MongoDB Atlas; our fully managed, multi-cloud database service. The Infrastructure Security (InfraSec) team sits within Site Reliability Engineering (SRE) in the CTO organization. We are an engineering team dedicated to building the security…",
+      "description": "Who We Are\n\nAt MongoDB, we are building the future of data platforms with MongoDB Atlas; our fully managed, multi-cloud database service. The Infrastructure Security (InfraSec) team sits within Site Reliability Engineering (SRE) in the CTO organization. We are an engineering team dedicated to building the security infrastructure, primitives, and reusable controls that protect MongoDB Atlas across AWS, Azure, and Google Cloud (GCP).\n\nInfraSec operates on a preventative, enabling model: rather than acting as a manual approval gatekeeper or compliance auditor, we develop automated guardrails and platform capabilities. We integrate security directly into the platform runtime, CI/CD, and Infrastructure-as-Code (IaC) workflows so engineering teams can operate securely at scale without friction.\n\nThis role can be based out of NYC, San Francisco, Seattle, Austin, Dallas, Denver, Chicago, Washington DC, & Boston.\n\nWhat You’ll Do\n\nHarden hosts and containerized workloads using Linux security mechanisms (AppArmor, SELinux, seccomp, cgroups) and eBPF-based tooling (Cilium, Tetragon)\n\nSecure containerized infrastructure across multi-cloud environments via RBAC, network policies, admission controls (Gatekeeper), and runtime threat detection.\n\nBuild and manage automated services for Cloud Security Posture Management (CSPM), workload identity, vulnerability management, and access controls across AWS, Azure, and GCP\n\nWrite production-quality code and leverage Infrastructure-as-Code (Terraform) to version, test, and deploy security controls as code\n\nBuild real-time security monitoring, logging, and alerting systems to detect anomalies and track security posture at Atlas scale\n\nLead initiatives across their full lifecycle; from threat modeling and architectural design to implementation, rollout, and long-term production reliability\n\nWhat We’re Looking For\n\nMinimum Qualifications:\n\n5+ years in SRE, Infrastructure Engineering, or Cloud Security Engineering\n\nStrong coding skills in Go (Golang), Python, C, C++, or Rust.\n\nProven track record of building and operating large-scale distributed systems or cloud platform infrastructure.\n\nHands-on experience using Terraform, CloudFormation, or Ansible for automated infrastructure provisioning.\n\nDemonstrated experience owning infrastructure in Linux, Kubernetes, and at least one major cloud provider (AWS, GCP, or Azure)\n\nPreferred Qualifications:\n\nPractical experience with eBPF-based security tooling (Cilium, Falco, Tetragon)\n\nDirect ownership of Cloud Security and Workload Identity platforms\n\nMulti-cloud expertise spanning AWS, Azure, and GCP\n\nProduction exposure to low-level Linux security mechanisms (seccomp, AppArmor, SELinux, cgroups)\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the database for the AI era, enabling innovators to create, transform, and disrupt industries with software. MongoDB’s unified database platform—the most widely available, globally distributed database on the market—helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud database and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and nearly 60,000 customers—including 75% of the Fortune 100 and AI-native startups—relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy , we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB , and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB, Inc. provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment…",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7668289"
+    },
+    {
+      "id": "1327ae7040a35685",
+      "title": "Senior Software Engineer",
+      "company": "MongoDB",
+      "location": "Dublin, Ireland",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design, architect, build, and deliver core pieces of IAM and API protection",
+        "Collaborate closely with Product partners to ship features loved by our customers",
+        "Lead projects end-to-end, from ideation to specification to delivery",
+        "Help establish a newly formed team in Dublin, shaping its culture, practices, and technical direction",
+        "Mentor and grow other team members",
+        "Own our leadership principles , and exemplify them in your work"
+      ],
+      "qualifications": [
+        "5+ years experience of software engineering, primarily focused on backend systems",
+        "Proficient in a modern compiled programming language (Java, Go, C#, C++, etc.)",
+        "Willingness to learn JavaScript and/or TypeScript along with modern frontend technologies (React, Redux, etc.); prior experience a plus",
+        "Experience building identity and access management systems such as authentication (OAuth, SSO), authorization (RBAC, ABAC, ReBAC), and login and registration systems a plus"
+      ],
+      "summary": "The MongoDB Atlas team is a diverse group of contributors working together to help our users manage MongoDB at global scale. We are responsible for MongoDB Atlas: our database-as-a-service offering and fastest-growing product, which allows users to deploy fault-tolerant, globally distributed MongoDB clusters in just…",
+      "description": "The MongoDB Atlas team is a diverse group of contributors working together to help our users manage MongoDB at global scale. We are responsible for MongoDB Atlas: our database-as-a-service offering and fastest-growing product, which allows users to deploy fault-tolerant, globally distributed MongoDB clusters in just minutes.\n\nWe’re seeking a Software Engineer to join the Atlas Identity and Access Management (IAM) team. The IAM team owns authentication and authorization for all of MongoDB Atlas, spanning from the underlying platform to user-facing features and products. IAM is both a platform and a product team, serving internal engineers as well as external customers. We enjoy the challenge of keeping MongoDB Atlas secure while providing a best-in-class user experience for users ranging from startup to enterprise.\n\nWe are looking to speak to candidates who are based in Dublin for our hybrid working model.\n\nRole Responsibilities\n\nDesign, architect, build, and deliver core pieces of IAM and API protection\n\nCollaborate closely with Product partners to ship features loved by our customers\n\nLead projects end-to-end, from ideation to specification to delivery\n\nHelp establish a newly formed team in Dublin, shaping its culture, practices, and technical direction\n\nMentor and grow other team members\n\nOwn our leadership principles , and exemplify them in your work\n\nDefine your top priorities and focuses, communicate them, and execute against them\n\nCandidate Profile\n\n5+ years experience of software engineering, primarily focused on backend systems\n\nProficient in a modern compiled programming language (Java, Go, C#, C++, etc.)\n\nWillingness to learn JavaScript and/or TypeScript along with modern frontend technologies (React, Redux, etc.); prior experience a plus\n\nExcellent communication skills, both written and verbal\n\nDesire to collaborate with colleagues and mentor fellow engineers\n\nIs curious, collaborative, empathetic, and intellectually honest\n\nHas a passion for problem solving and learning new things in the domains of computer science and software engineering\n\nExperience building identity and access management systems such as authentication (OAuth, SSO), authorization (RBAC, ABAC, ReBAC), and login and registration systems a plus\n\nSuccess Measures\n\nIn 1 month, you’ll have shipped code to production\n\nIn 3 months, you’ll have delivered a project-sized feature to a customer\n\nIn 6 months, you’ll be leading the design, execution, and delivery of a project while leading members of the team\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.&nbsp;\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy , we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB , and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB is an equal opportunities employer.\n\nReq ID: 4273630306",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8412394"
+    },
+    {
+      "id": "8f8d1c3502280f8b",
+      "title": "Senior Software Engineer (SRE), Infrastructure Security",
+      "company": "MongoDB",
+      "location": "Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Harden hosts and containerized workloads using Linux security mechanisms (AppArmor, SELinux, seccomp, cgroups) and eBPF-based tooling (Cilium, Tetragon)",
+        "Secure containerized infrastructure across multi-cloud environments via RBAC, network policies, admission controls (Gatekeeper), and runtime threat detection.",
+        "Build and manage automated services for Cloud Security Posture Management (CSPM), workload identity, vulnerability management, and access controls across AWS, Azure, and GCP",
+        "Write production-quality code and leverage Infrastructure-as-Code (Terraform) to version, test, and deploy security controls as code",
+        "Build real-time security monitoring, logging, and alerting systems to detect anomalies and track security posture at Atlas scale",
+        "Lead initiatives across their full lifecycle; from threat modeling and architectural design to implementation, rollout, and long-term production reliability"
+      ],
+      "qualifications": [
+        "5+ years in SRE, Infrastructure Engineering, or Cloud Security Engineering",
+        "Proven track record of building and operating large-scale distributed systems or cloud platform infrastructure.",
+        "Hands-on experience using Terraform, CloudFormation, or Ansible for automated infrastructure provisioning.",
+        "Demonstrated experience owning infrastructure in Linux, Kubernetes, and at least one major cloud provider (AWS, GCP, or Azure)",
+        "Practical experience with eBPF-based security tooling (Cilium, Falco, Tetragon)"
+      ],
+      "summary": "Who We Are At MongoDB, we are building the future of data platforms with MongoDB Atlas; our fully managed, multi-cloud database service. The Infrastructure Security (InfraSec) team sits within Site Reliability Engineering (SRE) in the CTO organization. We are an engineering team dedicated to building the security…",
+      "description": "Who We Are\n\nAt MongoDB, we are building the future of data platforms with MongoDB Atlas; our fully managed, multi-cloud database service. The Infrastructure Security (InfraSec) team sits within Site Reliability Engineering (SRE) in the CTO organization. We are an engineering team dedicated to building the security infrastructure, primitives, and reusable controls that protect MongoDB Atlas across AWS, Azure, and Google Cloud (GCP).\n\nInfraSec operates on a preventative, enabling model: rather than acting as a manual approval gatekeeper or compliance auditor, we develop automated guardrails and platform capabilities. We integrate security directly into the platform runtime, CI/CD, and Infrastructure-as-Code (IaC) workflows so engineering teams can operate securely at scale without friction.\n\nThis role can be based out of NYC, San Francisco, Seattle, Austin, Dallas, Denver, Chicago, Washington DC, & Boston.\n\nWhat You’ll Do\n\nHarden hosts and containerized workloads using Linux security mechanisms (AppArmor, SELinux, seccomp, cgroups) and eBPF-based tooling (Cilium, Tetragon)\n\nSecure containerized infrastructure across multi-cloud environments via RBAC, network policies, admission controls (Gatekeeper), and runtime threat detection.\n\nBuild and manage automated services for Cloud Security Posture Management (CSPM), workload identity, vulnerability management, and access controls across AWS, Azure, and GCP\n\nWrite production-quality code and leverage Infrastructure-as-Code (Terraform) to version, test, and deploy security controls as code\n\nBuild real-time security monitoring, logging, and alerting systems to detect anomalies and track security posture at Atlas scale\n\nLead initiatives across their full lifecycle; from threat modeling and architectural design to implementation, rollout, and long-term production reliability\n\nWhat We’re Looking For\n\nMinimum Qualifications:\n\n5+ years in SRE, Infrastructure Engineering, or Cloud Security Engineering\n\nStrong coding skills in Go (Golang), Python, C, C++, or Rust.\n\nProven track record of building and operating large-scale distributed systems or cloud platform infrastructure.\n\nHands-on experience using Terraform, CloudFormation, or Ansible for automated infrastructure provisioning.\n\nDemonstrated experience owning infrastructure in Linux, Kubernetes, and at least one major cloud provider (AWS, GCP, or Azure)\n\nPreferred Qualifications:\n\nPractical experience with eBPF-based security tooling (Cilium, Falco, Tetragon)\n\nDirect ownership of Cloud Security and Workload Identity platforms\n\nMulti-cloud expertise spanning AWS, Azure, and GCP\n\nProduction exposure to low-level Linux security mechanisms (seccomp, AppArmor, SELinux, cgroups)\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the database for the AI era, enabling innovators to create, transform, and disrupt industries with software. MongoDB’s unified database platform—the most widely available, globally distributed database on the market—helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud database and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and nearly 60,000 customers—including 75% of the Fortune 100 and AI-native startups—relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy , we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB , and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB, Inc. provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment…",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8274765"
+    },
+    {
+      "id": "4980c05d209abbad",
+      "title": "Senior Staff Technical Program Manager, Global Security Office",
+      "company": "MongoDB",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Directly lead and manage strategic programs which require senior level oversight due to high business impact and highly complex cross functional dependencies",
+        "Establish a consistent operating system for GSO programs and operational work, including program definitions, roadmaps, milestones, risk and issue management, decision logs, and outcome tracking.",
+        "Build integrated visibility into GSO priorities and progress, connecting team-level goals and workstreams to SMART goals and other company-level planning and review mechanisms.",
+        "Drive convergence on project issues when teams disagree, resolve cross-functional deadlocks, and escalate only when decisions carry material, strategic, organizational, or enterprise risk.",
+        "Identify systemic opportunities to improve execution, including automation, AI-enabled workflows, reusable mechanisms, and common measures that reduce manual effort and improve decision quality.",
+        "Model MongoDB’s Leadership Commitment by communicating clearly, making trade-offs visible, maintaining high standards, and leading calmly and inclusively through change."
+      ],
+      "qualifications": [
+        "Bring knowledge of the security domain to complement program management rigor such that risks can be addressed faster.",
+        "10+ years driving large-scale, cross-functional technical programs across engineering, security, and product organizations, with a track record of delivering high-visibility outcomes in ambiguous environments.",
+        "Demonstrated experience delivering large-scale, cross-functional initiatives, program strategies and roadmaps with significant technical complexity, ambiguity, and executive visibility.",
+        "Exceptional stakeholder management skills with a demonstrated ability to build consensus, hold teams accountable, and drive alignment across competing priorities without formal authority.",
+        "Experience with modern program and work-management tools, such as Jira, Confluence, Google Workspace, or comparable platforms."
+      ],
+      "summary": "Senior Staff Technical Program Manager, Global Security Office MongoDB’s mission is to empower innovators to create, transform, and disrupt industries by unleashing the power of software and data. MongoDB Atlas and MongoDB’s broader data platform help organizations build, scale, and run modern applications across…",
+      "description": "Senior Staff Technical Program Manager, Global Security Office\n\nMongoDB’s mission is to empower innovators to create, transform, and disrupt industries by unleashing the power of software and data. MongoDB Atlas and MongoDB’s broader data platform help organizations build, scale, and run modern applications across cloud providers and environments.\n\nThe Global Security Office protects MongoDB, our customers, and the trust that enables our business. The GSO works across security domains and business functions to improve our security posture, reduce risk, and help MongoDB deliver secure products and services at scale.\n\nAs a Senior Staff Technical Program Manager, you will be a senior individual contributor and program leader for the GSO. The role will have two primary focus areas:\n\nDirectly lead and manage strategic programs which require senior level oversight due to high business impact and highly complex cross functional dependencies\n\nEstablish the standard by which technical program managers across the team will execute and report program status, including building a community of progress among program managers who are distributed across reporting lines within GSO.\n\nThis role is designed for a technical program leader who can operate at the intersection of security, technology, risk, and business execution. The successful candidate will bring rigor without unnecessary process, create clarity from ambiguity, and build systems that help security teams and their partners execute predictably as MongoDB scales.\n\nResponsibilities\n\nServe as the senior program owner and trusted advisor for cross-functional security initiatives, partnering with executive sponsors and functional leads  to establish accountability, sequencing, decision rights, and success measures.\n\nEstablish a consistent operating system for GSO programs and operational work, including program definitions, roadmaps, milestones, risk and issue management, decision logs, and outcome tracking.\n\nBuild integrated visibility into GSO priorities and progress, connecting team-level goals and workstreams to SMART goals and other company-level planning and review mechanisms.\n\nBring knowledge of the security domain to complement program management rigor such that risks can be addressed faster.\n\nDrive convergence on project issues when teams disagree, resolve cross-functional deadlocks, and escalate only when decisions carry material, strategic, organizational, or enterprise risk.\n\nIdentify systemic opportunities to improve execution, including automation, AI-enabled workflows, reusable mechanisms, and common measures that reduce manual effort and improve decision quality.\n\nModel MongoDB’s Leadership Commitment by communicating clearly, making trade-offs visible, maintaining high standards, and leading calmly and inclusively through change.\n\nRequirements\n\n10+ years driving large-scale, cross-functional technical programs across engineering, security, and product organizations, with a track record of delivering high-visibility outcomes in ambiguous environments.\n\nDeep technical fluency and credibility in modern tech and security domains—such as cloud/infrastructure security, IAM, product security, resilience, or enterprise architecture—with the ability to evaluate system-level dependencies and trade-offs.\n\nProven ability to define multi-year roadmaps, operationalize quarterly goals, and balance pragmatic process with execution agility.\n\nDemonstrated experience delivering large-scale, cross-functional initiatives, program strategies and roadmaps with significant technical complexity, ambiguity, and executive visibility.\n\nExceptional stakeholder management skills with a demonstrated ability to build consensus, hold teams accountable, and drive alignment across competing priorities without formal authority.\n\nOutstanding written and verbal communication, skilled at producing both crisp executive narratives and detailed technical artifacts for engineering teams.\n\nStrong analytical data-oriented mindset focused on defining clear metrics, evaluating trade-offs with evidence, and staying composed when resolving high-stakes challenges.\n\nExperience with modern program and work-management tools, such as Jira, Confluence, Google Workspace, or comparable platforms.\n\nNice to Have\n\nExperience building or scaling a security program within a high-growth technology or SaaS company.\n\nExperience with secure SDLC, threat modeling, security assessments, vulnerability management, security…",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8274035"
+    },
+    {
+      "id": "9d969616ccd52c98",
+      "title": "Senior Technical Services Engineer, FedRamp Migration Factory",
+      "company": "MongoDB",
+      "location": "Austin; United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "EDR/XDR",
+        "AWS",
+        "Azure",
+        "GCP",
+        "ISO 27001 / SOC 2",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Drive end-to-end migrations: Lead successful end-to-end migrations of self-managed MongoDB and other NoSQL workloads to Atlas for our largest and most demanding customers",
+        "Assess and advise: Partner with Professional Services Consulting Engineers on full-stack assessments (workloads, database, infrastructure), and advise PS and customers on the best way to migrate",
+        "Be the trusted expert: Act as the focal point and technical subject matter expert for assigned customers and their Atlas deployments, driving day-to-day progress and sharing best practices for scaling MongoDB",
+        "Test what's next: Review and test new features before they're publicly available, and proactively identify improvements to business processes and policies",
+        "Grow the team: Coach and mentor junior engineers in new or emerging product areas, and cross-train peers in specialty topics",
+        "Excellent written and verbal communication, patience and empathy, and the ability to stay calm under pressure and find solutions in real time"
+      ],
+      "qualifications": [
+        "Build tools and knowledge: Develop support tools for performance, benchmarking, and diagnostics; build standard troubleshooting methodologies; and write Knowledge Articles and FAQs for our self-serve support portal",
+        "Strong diagnostic and troubleshooting skills, with significant experience resolving end-to-end technical issues in production environments",
+        "5+ years of experience administering relational databases (RDBMS) such as Oracle, PostgreSQL, or MySQL, and 5+ years of cloud or on-prem infrastructure administration",
+        "Solid fundamentals in Linux, networking, and diagnostics, and experience with scalable, highly available distributed systems",
+        "A B.Tech / B.S. or equivalent work experience. If you don't have a Computer Science degree but think you can do the job, apply anyway!"
+      ],
+      "summary": "MongoDB Technical Services Engineers use their exceptional problem solving and customer service skills, along with their deep technical experience, to advise customers and to solve their complex MongoDB problems. Technical Services Engineers are experts in the entire MongoDB ecosystem: database server, drivers, cloud…",
+      "description": "MongoDB Technical Services Engineers use their exceptional problem solving and customer service skills, along with their deep technical experience, to advise customers and to solve their complex MongoDB problems. Technical Services Engineers are experts in the entire MongoDB ecosystem: database server, drivers, cloud and infrastructure. This also includes services such as Atlas (database as a service) and Cloud Manager (which helps customers with automation, backup and monitoring of their MongoDB systems). Our engineers combine their MongoDB expertise with passion, initiative, teamwork and a great sense of humor to help our customers succeed with MongoDB.\n\nFedRamp engineers are specifically tasked with supporting our government customers in our FedRamp Atlas environment. This includes SLED (State and Local Government and Education), various federal agencies, and other customers that leverage FedRamp. Our FedRamp program requires that anyone accessing customer data or metadata inside the Authorization Boundary be a US Citizen on US soil.\n\nThis role can be based in Austin, Texas or remotely in the United States.\n\nAbout the team\n\nMigration Factory is a strategic initiative and a business imperative for our company. This is an opportunity to help shape how we define, review, and execute MongoDB migrations to Atlas. You will work with the largest and most strategic customers, who run some of the most technically complex self-managed MongoDB environments, and start them off on the right path in their journey to Atlas. As a FedRamp engineer on the Migration Factory, you will support government customers moving to our FedRamp Atlas environment (A4G).\n\nCool things you'll do\n\nDrive end-to-end migrations: Lead successful end-to-end migrations of self-managed MongoDB and other NoSQL workloads to Atlas for our largest and most demanding customers\n\nAssess and advise: Partner with Professional Services Consulting Engineers on full-stack assessments (workloads, database, infrastructure), and advise PS and customers on the best way to migrate\n\nSolve complex technical challenges: Resolve questions and issues across architecture, performance, recovery, and security through research, reproduction, troubleshooting, and log and server analysis, using industry-standard and in-house tools\n\nBe the trusted expert: Act as the focal point and technical subject matter expert for assigned customers and their Atlas deployments, driving day-to-day progress and sharing best practices for scaling MongoDB\n\nAdvocate for customers: Bring customer feedback to the product, engineering, sales, and marketing teams through regular touchpoints and data-driven reporting, and help shape the roadmap for migration methodologies, tooling, and the core database\n\nBuild tools and knowledge: Develop support tools for performance, benchmarking, and diagnostics; build standard troubleshooting methodologies; and write Knowledge Articles and FAQs for our self-serve support portal\n\nTest what's next: Review and test new features before they're publicly available, and proactively identify improvements to business processes and policies\n\nGrow the team: Coach and mentor junior engineers in new or emerging product areas, and cross-train peers in specialty topics\n\nWhat you need\n\nWe consider all candidates with an eye for those who are self starters, insatiably curious, and driven to understand how big systems work at scale.\n\nRequired\n\nStrong diagnostic and troubleshooting skills, with significant experience resolving end-to-end technical issues in production environments\n\n5+ years of experience administering relational databases (RDBMS) such as Oracle, PostgreSQL, or MySQL, and 5+ years of cloud or on-prem infrastructure administration\n\n3+ years of experience in one or more of these areas, with some exposure to the rest: database performance tuning and benchmarking; cloud providers (AWS, GCP, Azure); networking, including firewalls and load balancers; and scripting or coding (shell, Python, PowerShell)\n\nSolid fundamentals in Linux, networking, and diagnostics, and experience with scalable, highly available distributed systems\n\nStrong background in systems, network, database, application, or data architecture and administration. If you come from operations, experience running large-scale production environments (hardware, Linux and Windows, networks, and cloud resources) is preferred\n\nExcellent written and verbal communication, patience and empathy, and the ability to stay calm…",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8429856"
+    },
+    {
+      "id": "b6fb20ca96b7f98f",
+      "title": "Software Engineer 3, Identity and Access Management",
+      "company": "MongoDB",
+      "location": "Toronto",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "IAM / Zero Trust Engineer",
+      "roleGuide": "Designs identity governance, SSO/MFA, least-privilege access, and Zero Trust network policies across workforce and service accounts.",
+      "skills": [
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "IAM / Zero Trust"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Lead medium-sized, full-stack projects from technical design to delivery",
+        "Collaborate with colleagues at all stages of the project lifecycle (ideation, requirements gathering, design, execution, and delivery)",
+        "Own our leadership principles , and exemplify them in your work",
+        "Continue to learn and be curious in growing your career!",
+        "Excellent communication skills, both written and verbal",
+        "Is collaborative, empathetic, and intellectually honest"
+      ],
+      "qualifications": [
+        "2+ years of professional experience building full-stack web applications",
+        "Proficient in a modern compiled programming language (Java, Go, C#, C++, etc.)",
+        "Willingness to learn JavaScript and/or TypeScript along with modern frontend technologies (React, Redux, etc.); prior experience a plus"
+      ],
+      "summary": "MongoDB’s mission is to empower innovators to create, transform, and disrupt industries by unleashing the power of software and data. We enable organizations of all sizes to easily build, scale, and run modern applications by helping them modernize legacy workloads, embrace innovation, and unleash AI. Our…",
+      "description": "MongoDB’s mission is to empower innovators to create, transform, and disrupt industries by unleashing the power of software and data. We enable organizations of all sizes to easily build, scale, and run modern applications by helping them modernize legacy workloads, embrace innovation, and unleash AI. Our industry-leading developer data platform, MongoDB Atlas, is the only globally distributed, multi-cloud database and is available in more than 115 regions across AWS, Google Cloud, and Microsoft Azure. Atlas allows customers to build and run applications anywhere—on premises or across cloud providers. With offices worldwide and over 175,000 new developers signing up to use MongoDB every month, it’s no wonder that leading organizations, like Samsung and Toyota, trust MongoDB to build next-generation, AI-powered applications.\n\nThe MongoDB Atlas team is a diverse group of contributors working together to help our users manage MongoDB at a global scale. We are responsible for MongoDB Atlas: our database-as-a-service offering and fastest-growing product, which allows users to deploy fault-tolerant, globally distributed MongoDB clusters in just minutes.\n\nWe're seeking a Software Engineer to join the Atlas Identity and Access Management (IAM) team. The IAM team owns authentication and authorization for all of MongoDB Atlas, spanning from the underlying platform to user-facing features and products. IAM is both a platform and a product team, serving internal engineers as well as external customers. We enjoy the challenge of keeping MongoDB Atlas secure while providing a best-in-class user experience for users ranging from startup to enterprise.\n\nThis role is based in the Toronto office.\n\nRole Responsibilities\n\nLead medium-sized, full-stack projects from technical design to delivery\n\nCollaborate with colleagues at all stages of the project lifecycle (ideation, requirements gathering, design, execution, and delivery)\n\nOwn our leadership principles , and exemplify them in your work\n\nContinue to learn and be curious in growing your career!\n\nCandidate Profile\n\n2+ years of professional experience building full-stack web applications\n\nProficient in a modern compiled programming language (Java, Go, C#, C++, etc.)\n\nWillingness to learn JavaScript and/or TypeScript along with modern frontend technologies (React, Redux, etc.); prior experience a plus\n\nExcellent communication skills, both written and verbal\n\nIs collaborative, empathetic, and intellectually honest\n\nSuccess Measures\n\nIn 1 month, you’ll have shipped code into production\n\nIn 3 months, you’ll have collaborated and delivered on a project with other engineers on the team\n\nIn 6 months, you’ll have led the technical design, execution, and delivery of a project\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.&nbsp;\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy , we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB , and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB is an equal opportunities employer.\n\nReq. ID: 3273594444\n\nAI is…",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8313374"
+    },
+    {
+      "id": "bd437d23d55f68bb",
+      "title": "Staff Site Reliability Engineer, Infrastructure Security",
+      "company": "MongoDB",
+      "location": "Austin; Boston; Chicago; Dallas; Denver; New York; San Francisco; Seattle; Washington DC",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "Go",
+        "Rust/C++",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Harden hosts and containerized workloads using Linux security mechanisms (AppArmor, SELinux, seccomp, cgroups) and eBPF-based tooling (Cilium, Tetragon)",
+        "Secure containerized infrastructure across multi-cloud environments via RBAC, network policies, admission controls (Gatekeeper), and runtime threat detection",
+        "Build and manage automated services for Cloud Security Posture Management (CSPM), workload identity, vulnerability management, and access controls across AWS, Azure, and GCP",
+        "Write production-quality code and leverage Infrastructure-as-Code (Terraform) to version, test, and deploy security controls as code",
+        "Build real-time security monitoring, logging, and alerting systems to detect anomalies and track security posture at Atlas scale",
+        "Lead initiatives across their full lifecycle; from threat modeling and architectural design to implementation, rollout, and long-term production reliability"
+      ],
+      "qualifications": [
+        "10+ years in SRE, Infrastructure Engineering, or Cloud Security Engineering",
+        "Proven track record of building and operating large-scale distributed systems or cloud platform infrastructure",
+        "Hands-on experience using Terraform, CloudFormation, or Ansible for automated infrastructure provisioning",
+        "Demonstrated experience owning infrastructure in Linux, Kubernetes, and at least one major cloud provider (AWS, GCP, or Azure)",
+        "Practical experience with eBPF-based security tooling (Cilium, Falco, Tetragon)"
+      ],
+      "summary": "InfraSec operates on a preventative, enabling model: rather than acting as a manual approval gatekeeper or compliance auditor, we develop automated guardrails and platform capabilities. We integrate security directly into the platform runtime, CI/CD, and Infrastructure-as-Code (IaC) workflows so engineering teams can…",
+      "description": "InfraSec operates on a preventative, enabling model: rather than acting as a manual approval gatekeeper or compliance auditor, we develop automated guardrails and platform capabilities. We integrate security directly into the platform runtime, CI/CD, and Infrastructure-as-Code (IaC) workflows so engineering teams can operate securely at scale without friction.\n\nThis role can be based out of our office or remotely in the United States.\n\nWhat You’ll Do\n\nHarden hosts and containerized workloads using Linux security mechanisms (AppArmor, SELinux, seccomp, cgroups) and eBPF-based tooling (Cilium, Tetragon)\n\nSecure containerized infrastructure across multi-cloud environments via RBAC, network policies, admission controls (Gatekeeper), and runtime threat detection\n\nBuild and manage automated services for Cloud Security Posture Management (CSPM), workload identity, vulnerability management, and access controls across AWS, Azure, and GCP\n\nWrite production-quality code and leverage Infrastructure-as-Code (Terraform) to version, test, and deploy security controls as code\n\nBuild real-time security monitoring, logging, and alerting systems to detect anomalies and track security posture at Atlas scale\n\nLead initiatives across their full lifecycle; from threat modeling and architectural design to implementation, rollout, and long-term production reliability\n\nWhat We’re Looking For\n\nMinimum Qualifications:\n\n10+ years in SRE, Infrastructure Engineering, or Cloud Security Engineering\n\nA track record of operating at Staff or Principal scope: defining technical direction, resolving cross-team ambiguity, and personally championing initiatives from conception to delivery\n\nStrong coding skills in Go (Golang), Python, C, C++, or Rust\n\nProven track record of building and operating large-scale distributed systems or cloud platform infrastructure\n\nHands-on experience using Terraform, CloudFormation, or Ansible for automated infrastructure provisioning\n\nDemonstrated experience owning infrastructure in Linux, Kubernetes, and at least one major cloud provider (AWS, GCP, or Azure)\n\nPreferred Qualifications:\n\nPractical experience with eBPF-based security tooling (Cilium, Falco, Tetragon)\n\nDirect ownership of Cloud Security and Workload Identity platforms\n\nMulti-cloud expertise spanning AWS, Azure, and GCP\n\nProduction exposure to low-level Linux security mechanisms (seccomp, AppArmor, SELinux, cgroups)\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the database for the AI era, enabling innovators to create, transform, and disrupt industries with software. MongoDB’s unified database platform—the most widely available, globally distributed database on the market—helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud database and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and nearly 60,000 customers—including 75% of the Fortune 100 and AI-native startups—relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.&nbsp;\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy , we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB , and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB, Inc. provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type and makes all hiring decisions without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local…",
+      "salary": "",
+      "source": "MongoDB (Greenhouse)",
+      "publishedAt": "2026-12-22T14:28:14+00:00",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=6982487"
+    },
+    {
       "id": "ccf40839cfdc9dd9",
       "title": "SSDLC Engineer, Product Security",
       "company": "Recorded Future",
       "location": "Gothenburg, Sweden",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -506,6 +1594,9 @@
       "location": "San Francisco",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -548,6 +1639,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
       "track": "ai-security",
@@ -588,6 +1682,9 @@
       "location": "London, UK",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -630,6 +1727,9 @@
       "location": "London, UK",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -676,6 +1776,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
       "track": "ai-security",
@@ -717,6 +1820,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Entry / Junior",
       "track": "soc",
@@ -754,6 +1860,50 @@
       "source": "Recorded Future (Greenhouse)",
       "publishedAt": "2026-12-22T00:36:44+00:00",
       "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8996310002"
+    },
+    {
+      "id": "61dd7b12ad36bb19",
+      "title": "Senior Threat Intelligence Platform Engineer",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Python",
+        "LLM / GenAI",
+        "AWS"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own the production Vertex Synapse instance, including platform health, backend operations, cron monitoring, and data hygiene",
+        "Build and maintain intelligence feed integrations, enrichments, and tagging so new sources land modeled and usable by stakeholders",
+        "Ship intelligence into downstream controls and data pipelines, including detections, blocklists, data warehouses, and agent workflows",
+        "Partner across Security and Product to translate intelligence requirements into production capabilities",
+        "Rapidly prototype and implement features, fixes, and tooling as required by the team's Intelligence Analysts and stakeholders",
+        "Track record of troubleshooting and restoring production systems and data quality issues, then driving root-cause fixes to prevent recurrence"
+      ],
+      "qualifications": [
+        "5+ years building and operating threat intelligence platforms or security data pipelines in production environments",
+        "Software development experience in Python, Go, and/or Storm, including deploying production-quality code with CI/CD ownership after ship",
+        "Experience ingesting, modeling, tagging, and lifecycle-managing indicators and related intelligence data at scale",
+        "Experience translating cross-functional stakeholder needs into technical solutions within a security operations context"
+      ],
+      "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense…",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nAs a Senior Threat Intelligence Platform Engineer on the Threat Intelligence team within Security Operations, you'll own Vertex Synapse in production - the platform that turns adversary intelligence into detections, blocks, and decisions across Coinbase. The TI team protects billions of dollars in digital assets by collecting, modeling, and operationalizing intelligence on the most sophisticated cyber threats targeting the crypto ecosystem. You'll keep the platform healthy, ingest and model new intelligence sources, and ship the automations that weave threat intelligence into the fabric of security operations at Coinbase.\n\nWhat you'll do:\n\nOwn the production Vertex Synapse instance, including platform health, backend operations, cron monitoring, and data hygiene\n\nBuild and maintain intelligence feed integrations, enrichments, and tagging so new sources land modeled and usable by stakeholders\n\nShip intelligence into downstream controls and data pipelines, including detections, blocklists, data warehouses, and agent workflows\n\nPartner across Security and Product to translate intelligence requirements into production capabilities\n\nRapidly prototype and implement features, fixes, and tooling as required by the team's Intelligence Analysts and stakeholders\n\nRequired Skills and Experience:\n\n5+ years building and operating threat intelligence platforms or security data pipelines in production environments\n\nSoftware development experience in Python, Go, and/or Storm, including deploying production-quality code with CI/CD ownership after ship\n\nExperience ingesting, modeling, tagging, and lifecycle-managing indicators and related intelligence data at scale\n\nTrack record of troubleshooting and restoring production systems and data quality issues, then driving root-cause fixes to prevent recurrence\n\nExperience translating cross-functional stakeholder needs into technical solutions within a security operations context\n\nUtilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\n#LI-Remote\n\nPay Transparency Notice: Depending on your work location, the target annual base salary for this position can range as detailed below. Total compensation may also include bonus eligibility and benefits (including medical, dental, vision and 401(k)).\n\nAnnual base salary range (excluding bonus):\n\n$180,370 — $212,200 USD\n\nApplication Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\nEqual Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.\n\nUS Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation.\n\nAccommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial .\n\nData Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
+      "salary": "",
+      "source": "Coinbase (Greenhouse)",
+      "publishedAt": "2026-12-22T00:02:38+00:00",
+      "url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296"
     }
   ]
 }

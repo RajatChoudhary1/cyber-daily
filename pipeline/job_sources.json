@@ -20,7 +20,14 @@
     { "name": "Careem", "token": "careem" },
     { "name": "Razorpay", "token": "razorpaysoftwareprivatelimited" },
     { "name": "Bybit", "token": "bybit" },
-    { "name": "Black Duck", "token": "blackduck" }
+    { "name": "Black Duck", "token": "blackduck" },
+    { "name": "Stripe", "token": "stripe" },
+    { "name": "Coinbase", "token": "coinbase" },
+    { "name": "MongoDB", "token": "mongodb" },
+    { "name": "GitLab", "token": "gitlab" },
+    { "name": "JFrog", "token": "jfrog" },
+    { "name": "Druva", "token": "druva" },
+    { "name": "Databricks", "token": "databricks" }
   ],
   "ashby": [
     { "name": "OpenAI", "token": "openai" },
@@ -31,11 +38,15 @@
     { "name": "Orca Security", "token": "orca" },
     { "name": "Snyk", "token": "snyk" },
     { "name": "Cohere", "token": "cohere" },
-    { "name": "Sardine", "token": "sardine" }
+    { "name": "Sardine", "token": "sardine" },
+    { "name": "Snowflake", "token": "snowflake" },
+    { "name": "Notion", "token": "notion" }
   ],
   "lever": [
     { "name": "Palantir", "token": "palantir" },
-    { "name": "Crypto.com", "token": "crypto" }
+    { "name": "Crypto.com", "token": "crypto" },
+    { "name": "Meesho", "token": "meesho" },
+    { "name": "Paytm", "token": "paytm" }
   ],
   "smartrecruiters": [
     { "name": "Bosch Group", "token": "BoschGroup", "query": "security" },
@@ -43,7 +54,9 @@
     { "name": "Delivery Hero (Talabat)", "token": "DeliveryHero", "query": "security" },
     { "name": "Sutherland", "token": "Sutherland", "query": "security" },
     { "name": "Check Point", "token": "CheckPointSoftwareTechnologies", "query": "" },
-    { "name": "Sicuro Group (Dubai GSOC)", "token": "SicuroGroup", "query": "" }
+    { "name": "Sicuro Group (Dubai GSOC)", "token": "SicuroGroup", "query": "" },
+    { "name": "Freshworks", "token": "Freshworks", "query": "security" },
+    { "name": "Experian", "token": "Experian", "query": "security" }
   ],
   "apis": [
     {

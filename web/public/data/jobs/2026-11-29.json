@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 2,
     "remoteCount": 2,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 0,
       "Outside / Global": 2
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 2
     },
     "topRoles": [
       [
@@ -110,7 +114,10 @@
       "salary": "$3.5k–$5k/month",
       "source": "Remotive",
       "publishedAt": "2026-11-29T18:56:57+00:00",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "aed63b118a1be6e0",
@@ -119,6 +126,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 55,
     "remoteCount": 17,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 5,
       "Outside / Global": 36
+    },
+    "countsByScope": {
+      "India": 17,
+      "Outside India": 38
     },
     "topRoles": [
       [
@@ -177,7 +181,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems."
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "9c06c297f28333f8",
@@ -212,7 +219,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7."
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "cb3fd6c1463e0230",
@@ -253,7 +263,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239093007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239093007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a0d31e22faa3dd76",
@@ -297,7 +310,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242477007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242477007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "eebdbc092119caf9",
@@ -346,7 +362,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5208421007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5208421007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ff8c25299c0971aa",
@@ -389,7 +408,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5249895007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5249895007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e9d41510b1898b5c",
@@ -429,7 +451,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5177767007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5177767007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "594ada0adeb4879e",
@@ -470,7 +495,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5174743007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5174743007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2970be81d20d845d",
@@ -510,7 +538,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5174759007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5174759007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "313ab0abc2a142aa",
@@ -550,7 +581,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5174765007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5174765007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "c84b22a75401d0ef",
@@ -591,7 +625,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5174747007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5174747007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "215f3f5c983117a4",
@@ -634,7 +671,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267225007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267225007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "0d952d5cfce5be37",
@@ -677,7 +717,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5230413007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5230413007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "1952e9adca2bfacb",
@@ -718,7 +761,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5229003007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5229003007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ebfce95b0a43385e",
@@ -763,7 +809,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5233066007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5233066007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "acbab8406a76b51a",
@@ -807,7 +856,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5256472007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5256472007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "772630a7f720a64e",
@@ -848,7 +900,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279376007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279376007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "b532c20312d312d9",
@@ -893,7 +948,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271592007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271592007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "a1a80ba216033925",
@@ -936,7 +994,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/4989978007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/4989978007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "df5ec4e26017528d",
@@ -979,7 +1040,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5255854007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5255854007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f02a9550f3d2cc53",
@@ -1027,7 +1091,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5243486007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5243486007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ef8fa2a0256fef64",
@@ -1069,7 +1136,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239089007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239089007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "596043cbe05b3082",
@@ -1108,7 +1178,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/4964557007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/4964557007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "230a4f3014c76431",
@@ -1149,7 +1222,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/4946624007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/4946624007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "90b5bb8b6bf20811",
@@ -1192,7 +1268,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5189381007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5189381007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "8cdf09cd60e790e8",
@@ -1236,7 +1315,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5129997007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5129997007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2c4f740fbaff135d",
@@ -1279,7 +1361,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5043554007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5043554007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "58911e082c6c2df5",
@@ -1321,7 +1406,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5216928007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5216928007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6a13d15de6e0b74f",
@@ -1361,7 +1449,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210725007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210725007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "f6085bcb6ef65c68",
@@ -1404,7 +1495,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5212224007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5212224007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "8f188f31a04ed2c3",
@@ -1447,7 +1541,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5227024007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5227024007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0492ffc0473ffb2a",
@@ -1493,7 +1590,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5229507007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5229507007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e594bf1a519de92b",
@@ -1535,7 +1635,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267223007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267223007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f57e78bf4075a411",
@@ -1581,7 +1684,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267221007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267221007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "1b6a3c52febe6ac6",
@@ -1623,7 +1729,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5177377007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5177377007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7a0d529c5cb0fad7",
@@ -1670,7 +1779,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253921007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253921007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "d022877a9a09116a",
@@ -1717,7 +1829,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253923007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253923007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6dc4dd268191a286",
@@ -1764,7 +1879,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279075007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279075007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "3770c07515488e7c",
@@ -1811,7 +1929,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5177393007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5177393007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "984f4e3d262972cd",
@@ -1852,7 +1973,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279380007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279380007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "004d9f5aea487eae",
@@ -1898,7 +2022,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5270247007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5270247007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "f4e6cb9475a1bd2e",
@@ -1937,7 +2064,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5184112007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5184112007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "e9512fd598064679",
@@ -1984,7 +2114,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "d944cbadd9088106",
@@ -2029,7 +2162,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278549007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278549007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "fb2fccae6aa917f2",
@@ -2073,7 +2209,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5113112007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5113112007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "eeb3bfe3abd9d042",
@@ -2115,7 +2254,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5042239007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5042239007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "14252ea4005b5870",
@@ -2162,7 +2304,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5243488007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5243488007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "61d450355a794339",
@@ -2171,6 +2316,9 @@
       "location": "Remote (United States | Canada)",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -2245,7 +2393,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-11-30T17:23:21+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5481214008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5481214008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "6a9badbca5f28ec9",
@@ -2286,7 +2437,10 @@
       "salary": "",
       "source": "Himalayas",
       "publishedAt": "2026-11-30T17:19:40+00:00",
-      "url": "https://himalayas.app/companies/surge-ai/jobs/software-engineer-security?utm_source=api"
+      "url": "https://himalayas.app/companies/surge-ai/jobs/software-engineer-security?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "09196e5a76afbb48",
@@ -2295,6 +2449,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
@@ -2339,6 +2496,9 @@
       "location": "Canada",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
@@ -2393,7 +2553,10 @@
       ],
       "qualifications": [],
       "certifications": [],
-      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux."
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "57f8490bf1dce873",
@@ -2435,7 +2598,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-11-30T06:49:21.331000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164230804--so-it-security-consultant"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164230804--so-it-security-consultant",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e83efb42478be857",
@@ -2444,6 +2610,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",

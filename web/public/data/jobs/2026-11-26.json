@@ -1,6 +1,6 @@
 {
   "date": "2026-11-26",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 2,
     "remoteCount": 1,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 0,
       "Europe": 1,
       "Outside / Global": 1
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 2
     },
     "topRoles": [
       [
@@ -106,7 +110,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-11-26T13:14:33.886000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163871240-projectleider-security-bosch-building-technologies-"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163871240-projectleider-security-bosch-building-technologies-",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2f630a06ea5fdaba",
@@ -115,6 +122,9 @@
       "location": "United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",

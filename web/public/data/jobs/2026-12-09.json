@@ -1,20 +1,24 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
-    "totalJobs": 16,
+    "totalJobs": 17,
     "remoteCount": 6,
     "countsByTrack": {
-      "ai-security": 0,
+      "ai-security": 1,
       "soc": 9,
       "edr": 3,
       "others": 4
     },
     "countsByRegion": {
-      "India": 5,
+      "India": 6,
       "Dubai / UAE": 0,
       "Europe": 1,
       "Outside / Global": 10
+    },
+    "countsByScope": {
+      "India": 6,
+      "Outside India": 11
     },
     "topRoles": [
       [
@@ -34,6 +38,10 @@
         1
       ],
       [
+        "AI Security Engineer",
+        1
+      ],
+      [
         "Threat Intelligence Analyst",
         1
       ],
@@ -49,19 +57,19 @@
     "topSkills": [
       [
         "Rust/C++",
-        11
+        12
       ],
       [
         "IAM / Zero Trust",
         7
       ],
       [
-        "ISO 27001 / SOC 2",
+        "Python",
         6
       ],
       [
-        "Python",
-        5
+        "ISO 27001 / SOC 2",
+        6
       ],
       [
         "DFIR",
@@ -70,6 +78,10 @@
       [
         "AWS",
         4
+      ],
+      [
+        "LLM / GenAI",
+        3
       ],
       [
         "SIEM",
@@ -89,10 +101,6 @@
       ],
       [
         "MITRE ATT&CK",
-        2
-      ],
-      [
-        "Malware Analysis",
         2
       ]
     ],
@@ -114,6 +122,10 @@
         1
       ],
       [
+        "Druva",
+        1
+      ],
+      [
         "Rubrik",
         1
       ],
@@ -124,15 +136,12 @@
       [
         "Elastic",
         1
-      ],
-      [
-        "Wiz",
-        1
       ]
     ],
     "sources": [
       "Bosch Group (SmartRecruiters)",
       "Dragos (Greenhouse)",
+      "Druva (Greenhouse)",
       "Elastic (Greenhouse)",
       "Himalayas",
       "Netskope (Greenhouse)",
@@ -180,7 +189,10 @@
       "salary": "USD 80–120",
       "source": "Himalayas",
       "publishedAt": "2026-12-09T23:28:29+00:00",
-      "url": "https://himalayas.app/companies/mercor/jobs/cybersecurity-grc-evaluator-expert-2319180434?utm_source=api"
+      "url": "https://himalayas.app/companies/mercor/jobs/cybersecurity-grc-evaluator-expert-2319180434?utm_source=api",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "1c211d8fff617d27",
@@ -224,7 +236,57 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-12-09T23:02:01+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5507339008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5507339008",
+      "scopes": [
+        "Outside India"
+      ]
+    },
+    {
+      "id": "37dd3cbe540f2059",
+      "title": "Senior Staff Engineer, Product Security",
+      "company": "Druva",
+      "location": "Pune, Maharashtra, India",
+      "regions": [
+        "India"
+      ],
+      "scopes": [
+        "India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "LLM / GenAI",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [
+        "OSCP"
+      ],
+      "responsibilities": [
+        "Operational & Strategic AI Security: Leverage AI tooling operationally (e.g., auto-triage, threat-model drafting, fix generation) while strategizing security controls for product-facing AI features.",
+        "Developer Guidance & Vulnerability Remediation: Review code (Python, Go, Javascript, etc), triage findings, and partner with engineering to implement robust short and long-term security fixes.",
+        "Supply Chain & Software Integrity: Manage third-party open-source risks, open-source dependency tracking, Software Bills of Materials (SBOMs), and secure MCP/agent server ecosystems.",
+        "Enablement & Champions Program: Conduct secure coding workshops, train developers on secure AI usage, and help grow an active Security Champions network."
+      ],
+      "qualifications": [
+        "Experience: 6–10 years of product security engineering experience in a SaaS environment, with a proven track record of technical leadership.",
+        "AppSec Fundamentals: Deep expertise in OWASP Top 10, CWE 25, threat modeling, cryptography, container security, and secure SDLC frameworks (SAMM, Microsoft SDL).",
+        "Operational AI Use-Cases: Experience using AI tools to optimize security engineering workflows (e.g., automating root-cause analysis, threat modeling assistance, automated policy generation).",
+        "Programming & Tooling: Proficient in code review and scripting with Python, Go, or Javascript (hands-on development experience is a major plus). Hands-on with tools like Burp Suite, Snyk, OWASP ZAP, and CI/CD security scanners.",
+        "Education & Certifications: Bachelor’s degree in CS/IT or equivalent. Relevant certifications (OSCP, OSWE, CSSLP, GIAC) or active community contributions (OWASP, BSides, NullCon, Black Hat, etc) are a plus."
+      ],
+      "summary": "About Druva Druva is the resilience foundation for the AI enterprise, helping organizations secure and recover from connected risk across data, cyber, identity, and AI. The Resilience Cloud is a fully managed, cloud-native SaaS platform that delivers air-gapped and immutable protection across cloud, SaaS…",
+      "description": "About Druva\n\nDruva is the resilience foundation for the AI enterprise, helping organizations secure and recover from connected risk across data, cyber, identity, and AI. The Resilience Cloud is a fully managed, cloud-native SaaS platform that delivers air-gapped and immutable protection across cloud, SaaS, on-premises, endpoint, and edge environments. Powered by Dru MetaGraph, Druva’s graph-powered intelligence layer, the platform connects critical business context so customers can understand risk, respond faster, recover cleanly, and govern data with greater confidence.\n\nTrusted by nearly 7,500 customers, including 75 of the Fortune 500, Druva helps safeguard the critical information and systems businesses depend on in an increasingly connected world.\n\nVisit  druva.com  and follow us on  LinkedIn ,  X  and  Facebook .\n\nExperience Level: 6–10 Years\n\nDomain: Product Security / AppSec / DevSecOps / AI Security / AI-First SDLC\n\nRole Summary\n\nWe are looking for a hands-on Senior Staff Product Security Engineer to join and lead initiatives across our product security landscape. In this role, you will redefine modern Product Security by architecting an AI-first SDLC seamlessly integrating traditional AppSec with advanced AI security practices, automating shift-left pipelines, conducting rigorous threat models for core services and complex AI architectures, and leveraging cutting-edge AI tools to accelerate vulnerability remediation. You will partner directly with engineering leadership, Information Security, GRC, BuildOps, and DevOps teams to secure our SaaS products and safely enable cutting-edge agentic features.\n\nRole & Responsibilities\n\nAI-First SDLC & Shift-Left Automation: Architect and embed AI-driven security controls (SAST, DAST, SCA, Container, Secrets Detection) directly into CI/CD build pipelines and developer workflows, establishing an intelligent, highly automated AI-first SDLC.\n\nOperational & Strategic AI Security: Leverage AI tooling operationally (e.g., auto-triage, threat-model drafting, fix generation) while strategizing security controls for product-facing AI features.\n\nAI & Emerging Tech Threat Modeling: Assess risks specific to Generative and Agentic AI architectures, including MCP integrations, autonomous agents, tool-calling interfaces, multi-agent communication, prompt injections, and memory/context poisoning (OWASP Top 10 for LLMs / Agentic Apps).\n\nDeveloper Guidance & Vulnerability Remediation: Review code (Python, Go, Javascript, etc), triage findings, and partner with engineering to implement robust short and long-term security fixes.\n\nSupply Chain & Software Integrity: Manage third-party open-source risks, open-source dependency tracking, Software Bills of Materials (SBOMs), and secure MCP/agent server ecosystems.\n\nEnablement & Champions Program: Conduct secure coding workshops, train developers on secure AI usage, and help grow an active Security Champions network.\n\nSkills & Qualifications\n\nExperience: 6–10 years of product security engineering experience in a SaaS environment, with a proven track record of technical leadership.\n\nAppSec Fundamentals: Deep expertise in OWASP Top 10, CWE 25, threat modeling, cryptography, container security, and secure SDLC frameworks (SAMM, Microsoft SDL).\n\nAI Security & AI-First SDLC Expertise: Strong hands-on expertise with AI-first SDLC methodologies and reviewing AI security risks specifically around Agentic AI systems, MCP security (authorization, tool poisoning, confused deputy risks), and LLM security controls.\n\nOperational AI Use-Cases: Experience using AI tools to optimize security engineering workflows (e.g., automating root-cause analysis, threat modeling assistance, automated policy generation).\n\nProgramming & Tooling: Proficient in code review and scripting with Python, Go, or Javascript (hands-on development experience is a major plus). Hands-on with tools like Burp Suite, Snyk, OWASP ZAP, and CI/CD security scanners.\n\nEducation & Certifications: Bachelor’s degree in CS/IT or equivalent. Relevant certifications (OSCP, OSWE, CSSLP, GIAC) or active community contributions (OWASP, BSides, NullCon, Black Hat, etc) are a plus.",
+      "salary": "",
+      "source": "Druva (Greenhouse)",
+      "publishedAt": "2026-12-09T21:53:59+00:00",
+      "url": "https://www.druva.com/why-druva/explore/careers/jobs/8814777002/?gh_jid=8814777002"
     },
     {
       "id": "46c5b64392bf008b",
@@ -265,7 +327,10 @@
       "salary": "",
       "source": "Dragos (Greenhouse)",
       "publishedAt": "2026-12-09T19:35:16+00:00",
-      "url": "https://job-boards.greenhouse.io/dragos/jobs/5502403008"
+      "url": "https://job-boards.greenhouse.io/dragos/jobs/5502403008",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "7ffdec3d25800426",
@@ -306,7 +371,10 @@
       "salary": "",
       "source": "Rubrik (Greenhouse)",
       "publishedAt": "2026-12-09T18:23:50+00:00",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8274666?gh_jid=8274666"
+      "url": "https://www.rubrik.com/company/careers/departments/job.8274666?gh_jid=8274666",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "31bd6b23309e8ed6",
@@ -350,7 +418,10 @@
       "salary": "",
       "source": "RemoteOK",
       "publishedAt": "2026-12-09T18:00:21+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820"
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "45935c2fac2bd097",
@@ -394,7 +465,10 @@
       "salary": "",
       "source": "Elastic (Greenhouse)",
       "publishedAt": "2026-12-09T15:11:27+00:00",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8377579&gh_jid=8377579"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8377579&gh_jid=8377579",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2dfb71e0d4fcf005",
@@ -437,7 +511,10 @@
       "salary": "",
       "source": "Wiz (Greenhouse)",
       "publishedAt": "2026-12-09T14:16:44+00:00",
-      "url": "https://www.wiz.io/careers/job/4717894006/:title?gh_jid=4717894006"
+      "url": "https://www.wiz.io/careers/job/4717894006/:title?gh_jid=4717894006",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "26b26e7d05e584a7",
@@ -473,7 +550,10 @@
       "salary": "$158K – $225K • Offers Equity",
       "source": "OpenAI (Ashby)",
       "publishedAt": "2026-12-09T13:51:36.639000+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379"
+      "url": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2230c28c638e3099",
@@ -511,7 +591,10 @@
       "salary": "",
       "source": "Bosch Group (SmartRecruiters)",
       "publishedAt": "2026-12-09T12:46:16.350000+00:00",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166219359-senior-network-security-engineer-36781"
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166219359-senior-network-security-engineer-36781",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e7d94c40763977cc",
@@ -554,7 +637,10 @@
       "salary": "",
       "source": "Netskope (Greenhouse)",
       "publishedAt": "2026-12-09T12:39:28+00:00",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8220879"
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8220879",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "b65d25a244fb26f3",
@@ -597,7 +683,10 @@
       "salary": "",
       "source": "Netskope (Greenhouse)",
       "publishedAt": "2026-12-09T12:16:16+00:00",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8070841"
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8070841",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "cb46b7a0993face4",
@@ -637,7 +726,10 @@
       "salary": "",
       "source": "Sutherland (SmartRecruiters)",
       "publishedAt": "2026-12-09T11:06:15.578000+00:00",
-      "url": "https://jobs.smartrecruiters.com/Sutherland/744000166200690-security-safety-bpo-"
+      "url": "https://jobs.smartrecruiters.com/Sutherland/744000166200690-security-safety-bpo-",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "68f5092b5b9e4fc0",
@@ -684,7 +776,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-09T09:57:58+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5208411007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5208411007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "0a391d3b8e95dd54",
@@ -727,7 +822,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-09T07:10:37+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5266827007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5266827007",
+      "scopes": [
+        "India"
+      ]
     },
     {
       "id": "67f425fc09002c68",
@@ -780,7 +878,10 @@
       "salary": "",
       "source": "Zscaler (Greenhouse)",
       "publishedAt": "2026-12-09T05:23:46+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278911007"
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278911007",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "60fc88a56ecee785",
@@ -814,7 +915,10 @@
       "salary": "",
       "source": "RemoteOK",
       "publishedAt": "2026-12-09T00:00:11+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785"
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
+      "scopes": [
+        "Outside India"
+      ]
     }
   ]
 }

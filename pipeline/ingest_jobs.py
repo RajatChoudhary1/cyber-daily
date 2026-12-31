@@ -396,6 +396,19 @@ def classify_regions(location: str, title: str, is_remote: bool | None) -> list[
     return regions
 
 
+def classify_scopes(location: str, title: str, regions: list[str]) -> list[str]:
+    """Classify into 2 clean categories: 'India' and/or 'Outside India'."""
+    blob = f"{location} {title}"
+    scopes: list[str] = []
+    if "India" in regions or INDIA_RE.search(blob):
+        scopes.append("India")
+    if any(r in regions for r in ("Dubai / UAE", "Europe", "Outside / Global")) or not scopes:
+        # Pure India on-site/hybrid listings (only "India" in regions) stay India-only
+        if not (len(scopes) == 1 and regions == ["India"]):
+            scopes.append("Outside India")
+    return scopes or ["Outside India"]
+
+
 def parse_timestamp(raw: Any) -> datetime:
     if raw is None or raw == "":
         return datetime.now(timezone.utc)
@@ -602,6 +615,7 @@ def normalize_job(
     skills = extract_skills(title_clean, tags_clean, description)
     certifications = extract_certifications(f"{title_clean} {description}")
     regions = classify_regions(loc_clean, title_clean, work_mode == "Remote")
+    scopes = classify_scopes(loc_clean, title_clean, regions)
     role_guide = ROLE_GUIDES.get(role_type, ROLE_GUIDES["Cybersecurity Engineer"])
 
     return {
@@ -610,6 +624,7 @@ def normalize_job(
         "company": company_clean,
         "location": loc_clean or ("Remote" if work_mode == "Remote" else "Not specified"),
         "regions": regions,
+        "scopes": scopes,
         "workMode": work_mode,
         "seniority": seniority,
         "track": track,
@@ -633,6 +648,8 @@ def backfill_job_schema(job: dict[str, Any]) -> dict[str, Any]:
     """Ensure previously archived jobs carry all v2 fields."""
     if "regions" not in job or not job.get("regions"):
         job["regions"] = classify_regions(job.get("location", ""), job.get("title", ""), job.get("workMode") == "Remote")
+    if "scopes" not in job or not job.get("scopes"):
+        job["scopes"] = classify_scopes(job.get("location", ""), job.get("title", ""), job["regions"])
     if "qualifications" not in job:
         job["qualifications"] = []
     if "certifications" not in job:
@@ -1007,6 +1024,7 @@ def fetch_api_source(cfg: dict[str, str]) -> tuple[dict[str, Any], list[dict[str
 def build_briefing(jobs: list[dict[str, Any]]) -> dict[str, Any]:
     counts_by_track = {"ai-security": 0, "soc": 0, "edr": 0, "others": 0}
     counts_by_region = {"India": 0, "Dubai / UAE": 0, "Europe": 0, "Outside / Global": 0}
+    counts_by_scope = {"India": 0, "Outside India": 0}
     role_counter: Counter[str] = Counter()
     skill_counter: Counter[str] = Counter()
     company_counter: Counter[str] = Counter()
@@ -1016,9 +1034,14 @@ def build_briefing(jobs: list[dict[str, Any]]) -> dict[str, Any]:
     for j in jobs:
         tr = j.get("track", "others")
         counts_by_track[tr if tr in counts_by_track else "others"] += 1
-        for reg in j.get("regions") or ["Outside / Global"]:
+        regs = j.get("regions") or ["Outside / Global"]
+        for reg in regs:
             if reg in counts_by_region:
                 counts_by_region[reg] += 1
+        scs = j.get("scopes") or classify_scopes(j.get("location", ""), j.get("title", ""), regs)
+        for sc in scs:
+            if sc in counts_by_scope:
+                counts_by_scope[sc] += 1
         if j.get("workMode") == "Remote":
             remote_count += 1
         role_counter[j.get("roleType", "Cybersecurity Engineer")] += 1
@@ -1032,6 +1055,7 @@ def build_briefing(jobs: list[dict[str, Any]]) -> dict[str, Any]:
         "remoteCount": remote_count,
         "countsByTrack": counts_by_track,
         "countsByRegion": counts_by_region,
+        "countsByScope": counts_by_scope,
         "topRoles": [[r, c] for r, c in role_counter.most_common(12)],
         "topSkills": [[s, c] for s, c in skill_counter.most_common(12)],
         "topCompanies": [[co, c] for co, c in company_counter.most_common(8)],
@@ -1181,8 +1205,8 @@ def run_ingest() -> int:
             }
         )
 
-    # Combined recent.json across all recent dates (capped at 600)
-    recent_slice = sorted(all_recent_jobs, key=lambda x: x.get("publishedAt", ""), reverse=True)[:600]
+    # Combined recent.json across all recent dates (capped at 800)
+    recent_slice = sorted(all_recent_jobs, key=lambda x: x.get("publishedAt", ""), reverse=True)[:800]
     recent_briefing = build_briefing(recent_slice)
     (OUT_DIR / "recent.json").write_text(
         json.dumps(
@@ -1221,6 +1245,7 @@ def run_ingest() -> int:
         f"{recent_briefing['totalJobs']} recent jobs | "
         f"Tracks(AI:{recent_briefing['countsByTrack']['ai-security']}, SOC:{recent_briefing['countsByTrack']['soc']}, "
         f"EDR:{recent_briefing['countsByTrack']['edr']}, Others:{recent_briefing['countsByTrack']['others']}) | "
+        f"Scopes(India:{recent_briefing['countsByScope']['India']}, Outside:{recent_briefing['countsByScope']['Outside India']}) | "
         f"Regions(India:{recent_briefing['countsByRegion']['India']}, UAE:{recent_briefing['countsByRegion']['Dubai / UAE']}, "
         f"EU:{recent_briefing['countsByRegion']['Europe']}, Global:{recent_briefing['countsByRegion']['Outside / Global']})"
     )

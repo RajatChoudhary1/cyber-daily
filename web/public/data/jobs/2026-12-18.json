@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-31T10:16:03.803883+00:00",
+  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
   "briefing": {
     "totalJobs": 33,
     "remoteCount": 12,
@@ -15,6 +15,10 @@
       "Dubai / UAE": 1,
       "Europe": 10,
       "Outside / Global": 25
+    },
+    "countsByScope": {
+      "India": 1,
+      "Outside India": 32
     },
     "topRoles": [
       [
@@ -173,6 +177,9 @@
         "Europe",
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Senior",
       "track": "others",
@@ -214,6 +221,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
       "track": "others",
@@ -254,6 +264,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Intern",
       "track": "others",
@@ -293,6 +306,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Remote",
       "seniority": "Lead / Manager",
       "track": "soc",
@@ -326,6 +342,9 @@
       "location": "Lubbock, Texas",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
@@ -364,6 +383,9 @@
       "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Toronto, ON, Canada; Washington D.C.",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
@@ -407,6 +429,9 @@
       "regions": [
         "Europe"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
       "track": "others",
@@ -447,6 +472,9 @@
       "location": "Washington, DC",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
@@ -489,6 +517,9 @@
       "location": "San Francisco, CA | New York City, NY",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Mid-Level",
@@ -536,6 +567,9 @@
       "regions": [
         "Outside / Global"
       ],
+      "scopes": [
+        "Outside India"
+      ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
       "track": "edr",
@@ -579,6 +613,9 @@
       "location": "Hybrid",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Hybrid",
       "seniority": "Mid-Level",
@@ -647,7 +684,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-18T15:31:05+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-consultant-operational-risk-oprisk-methodik-solvency-ii-finma-refnr-48626-basel-125858"
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-consultant-operational-risk-oprisk-methodik-solvency-ii-finma-refnr-48626-basel-125858",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "66baeced1d9963bc",
@@ -686,7 +726,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-18T15:31:04+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/ccure-geschaftsbereich-der-megamaris-gmbh/incident-responder-cert-berlin-212818"
+      "url": "https://www.arbeitnow.com/jobs/companies/ccure-geschaftsbereich-der-megamaris-gmbh/incident-responder-cert-berlin-212818",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "e813b75ff3639fcf",
@@ -721,7 +764,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-18T14:31:09+00:00",
-      "url": "https://www.arbeitnow.com/jobs/companies/tuv-trust-it-unternehmensgruppe-tuv-austria/consultant-fur-informationssicherheit-gn-cologne-119535"
+      "url": "https://www.arbeitnow.com/jobs/companies/tuv-trust-it-unternehmensgruppe-tuv-austria/consultant-fur-informationssicherheit-gn-cologne-119535",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4f3ff1897e5c81a1",
@@ -730,6 +776,9 @@
       "location": "Paris, France",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Lead / Manager",
@@ -771,6 +820,9 @@
       "location": "United Kingdom",
       "regions": [
         "Europe"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "On-site",
       "seniority": "Staff / Principal",
@@ -847,7 +899,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-18T14:01:27+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757"
+      "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d615094d269a5c91",
@@ -879,7 +934,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-18T14:01:27+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-expert-dlp-security-spezialist-incident-management-40-50-refnr-48610-zurich-176258"
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-expert-dlp-security-spezialist-incident-management-40-50-refnr-48610-zurich-176258",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "a17dd2c4a5cb333b",
@@ -911,7 +969,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-18T13:30:58+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-projektleiter-ics-operational-risk-refnr-48608-zurich-478570"
+      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-projektleiter-ics-operational-risk-refnr-48608-zurich-478570",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "8eb77063479d4be9",
@@ -951,7 +1012,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-18T13:13:35+00:00",
-      "url": "https://jobicy.com/jobs/169897-senior-security-engineer-application-security-2"
+      "url": "https://jobicy.com/jobs/169897-senior-security-engineer-application-security-2",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "0a9e3e91f1e90697",
@@ -995,7 +1059,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-18T13:01:02+00:00",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115"
+      "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "dd061c747b4e34af",
@@ -1003,6 +1070,9 @@
       "company": "Bosch Group",
       "location": "bengaluru, IN",
       "regions": [
+        "India"
+      ],
+      "scopes": [
         "India"
       ],
       "workMode": "On-site",
@@ -1058,7 +1128,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-18T10:20:14+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/data-center-technician-server-hardware-networking-amsterdam-447805"
+      "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/data-center-technician-server-hardware-networking-amsterdam-447805",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4719fab939bca464",
@@ -1094,7 +1167,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-18T10:20:14+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/data-center-engineer-amsterdam-9374"
+      "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/data-center-engineer-amsterdam-9374",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "78f2fa352b294983",
@@ -1133,7 +1209,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-18T09:40:11+00:00",
-      "url": "https://www.arbeitnow.fr/jobs/companies/joko/operations-manager-it-security-paris-94381"
+      "url": "https://www.arbeitnow.fr/jobs/companies/joko/operations-manager-it-security-paris-94381",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "2eb6663dbb84bd82",
@@ -1176,7 +1255,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-18T08:20:49+00:00",
-      "url": "https://jobicy.com/jobs/169744-head-of-security-2"
+      "url": "https://jobicy.com/jobs/169744-head-of-security-2",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "33a2fa9c0074159e",
@@ -1218,7 +1300,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-18T08:02:03+00:00",
-      "url": "https://jobicy.com/jobs/169720-principal-technical-consultant-2"
+      "url": "https://jobicy.com/jobs/169720-principal-technical-consultant-2",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "390232eed91a19d0",
@@ -1260,7 +1345,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-18T08:01:04+00:00",
-      "url": "https://jobicy.com/jobs/169714-contract-support-analyst"
+      "url": "https://jobicy.com/jobs/169714-contract-support-analyst",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "ef62224c3855ce42",
@@ -1302,7 +1390,10 @@
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-18T06:55:27+00:00",
-      "url": "https://www.arbeitnow.nl/jobs/companies/sitsgroup/iam-software-engineer-waardenburg-gelderland-430641"
+      "url": "https://www.arbeitnow.nl/jobs/companies/sitsgroup/iam-software-engineer-waardenburg-gelderland-430641",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "4d0c74d7a55848c0",
@@ -1349,7 +1440,10 @@
       "salary": "",
       "source": "Ghobash Group (CNS UAE) (SmartRecruiters)",
       "publishedAt": "2026-12-18T05:26:11.327000+00:00",
-      "url": "https://jobs.smartrecruiters.com/GhobashGroup/744000167806259-senior-network-and-security-engineer"
+      "url": "https://jobs.smartrecruiters.com/GhobashGroup/744000167806259-senior-network-and-security-engineer",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "d354834e06c87125",
@@ -1390,7 +1484,10 @@
       "salary": "",
       "source": "Jobicy",
       "publishedAt": "2026-12-18T02:52:48+00:00",
-      "url": "https://jobicy.com/jobs/169696-forward-deployed-engineer-us"
+      "url": "https://jobicy.com/jobs/169696-forward-deployed-engineer-us",
+      "scopes": [
+        "Outside India"
+      ]
     },
     {
       "id": "fd20e690decb895f",
@@ -1399,6 +1496,9 @@
       "location": "Remote - California, USA; Remote - USA",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Staff / Principal",
@@ -1446,6 +1546,9 @@
       "location": "Remote-Friendly (Travel Required), United States",
       "regions": [
         "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
       ],
       "workMode": "Remote",
       "seniority": "Mid-Level",
