@@ -1,36 +1,44 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T10:25:49.955618+00:00",
+  "updatedAt": "2026-12-31T10:25:30.758121+00:00",
   "briefing": {
-    "totalJobs": 7,
+    "totalJobs": 14,
     "remoteCount": 3,
     "countsByTrack": {
       "ai-security": 2,
-      "soc": 3,
-      "edr": 1,
-      "others": 1
+      "soc": 5,
+      "edr": 2,
+      "others": 5
     },
     "countsByRegion": {
       "India": 0,
       "Dubai / UAE": 0,
-      "Europe": 5,
+      "Europe": 12,
       "Outside / Global": 3
     },
     "countsByScope": {
       "India": 0,
-      "Outside India": 7
+      "Outside India": 14
     },
     "topRoles": [
       [
+        "Cybersecurity Engineer",
+        4
+      ],
+      [
         "SOC Analyst",
-        2
+        3
       ],
       [
         "EDR / Endpoint Security Engineer",
+        2
+      ],
+      [
+        "Vulnerability / Security Researcher",
         1
       ],
       [
-        "Cybersecurity Engineer",
+        "Detection & Threat Hunting Engineer",
         1
       ],
       [
@@ -48,15 +56,19 @@
     ],
     "topSkills": [
       [
-        "Go",
-        4
+        "DFIR",
+        6
       ],
       [
         "Rust/C++",
+        5
+      ],
+      [
+        "Python",
         4
       ],
       [
-        "DFIR",
+        "Go",
         4
       ],
       [
@@ -64,12 +76,20 @@
         4
       ],
       [
-        "Python",
+        "Malware Analysis",
         3
       ],
       [
         "Terraform",
         3
+      ],
+      [
+        "EDR/XDR",
+        2
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        2
       ],
       [
         "SIEM",
@@ -80,23 +100,23 @@
         2
       ],
       [
-        "Malware Analysis",
-        2
-      ],
-      [
         "AWS",
         2
-      ],
-      [
-        "AppSec",
-        2
-      ],
-      [
-        "EDR/XDR",
-        1
       ]
     ],
     "topCompanies": [
+      [
+        "Janestreet",
+        5
+      ],
+      [
+        "Roblox",
+        1
+      ],
+      [
+        "Orbital",
+        1
+      ],
       [
         "Getground",
         1
@@ -116,14 +136,6 @@
       [
         "Airtm",
         1
-      ],
-      [
-        "GitLab",
-        1
-      ],
-      [
-        "Pivotal",
-        1
       ]
     ],
     "sources": [
@@ -133,6 +145,287 @@
     ]
   },
   "jobs": [
+    {
+      "id": "8b438d1ea7854c5b",
+      "title": "Network Security Engineer",
+      "company": "Janestreet",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Work closely with Network Engineering on design and deployment of security perimeter and adjacent network infrastructure",
+        "Effectively manage and continuously evolve network segmentation, DMZ, and other aspects of network security",
+        "Evaluate and lab test new platforms for our network security infrastructure",
+        "Collaborate with Cybersecurity on detection and mitigation of threats and vulnerabilities on our network",
+        "Interface with application owners and traders to enable business workflows in a secure way",
+        "Proactively enhance support by improving network infrastructure observability, scripting, and communicating requirements to our software engineers"
+      ],
+      "qualifications": [
+        "7+ years of experience operating and deploying network infrastructure",
+        "Experience with routing and network protocols (OSPF, BGP, PIM-SM)",
+        "Experience troubleshooting transport protocols (TCP/UDP)",
+        "Strong understanding of firewall hardware architecture, performance metrics, and its functional components",
+        "Experience with firewall configuration and troubleshooting"
+      ],
+      "summary": "About the Position We are looking for an experienced Network Engineer to join our Network Security team to help us to run, scale and continuously improve our network security infrastructure through hands-on operations, design, and implementation. The ideal candidate would have strong networking fundamentals and…",
+      "description": "About the Position\n\nWe are looking for an experienced Network Engineer to join our Network Security team to help us to run, scale and continuously improve our network security infrastructure through hands-on operations, design, and implementation. The ideal candidate would have strong networking fundamentals and experience with security appliances such as firewalls and proxy to join our Network Security team.\n\nJane Street’s numerous distributed systems are built on an agile, reliable, multi-vendor network infrastructure that supports all traffic profiles, from trading to internet connectivity. Supporting such a large multi-function network requires advanced tooling for monitoring and automation.&nbsp;\n\nStrong communication and interpersonal skills will be needed to collaborate with colleagues across the firm globally. You will find and resolve issues, plan and execute deployments, and improve systems where possible. In this role, we’ll look to leverage your advanced networking skills and security knowledge to:&nbsp;\n\nWork closely with Network Engineering on design and deployment of security perimeter and adjacent network infrastructure\n\nEffectively manage and continuously evolve network segmentation, DMZ, and other aspects of network security\n\nEvaluate and lab test new platforms for our network security infrastructure\n\nCollaborate with Cybersecurity on detection and mitigation of threats and vulnerabilities on our network\n\nInterface with application owners and traders to enable business workflows in a secure way\n\nProactively enhance support by improving network infrastructure observability, scripting, and communicating requirements to our software engineers\n\nImprove our network security processes and documentation\n\nA holistic approach to system design is critical for this role. The Networking department prioritizes flexibility, compatibility, and efficiency when crafting solutions, all while seeking ongoing buy-in and feedback from users across the firm. Our firm’s culture prizes intellectual humility, openness, and continuous improvement, which translates directly to the daily work of this team. We’re all partners working towards shared goals and are always looking for the next best idea that will make our work stronger.&nbsp;\n\nYour strong communication skills and analytical thinking will be invaluable as we support the daily work of our colleagues and keep our systems operating at the highest standard.\n\nAbout You\n\n7+ years of experience operating and deploying network infrastructure\n\nExperience with routing and network protocols (OSPF, BGP, PIM-SM)\n\nExperience troubleshooting transport protocols (TCP/UDP)\n\nStrong understanding of firewall hardware architecture, performance metrics, and its functional components\n\nExperience with firewall configuration and troubleshooting\n\nUnderstanding of Public Key Infrastructure and related technologies\n\nUnderstanding of modern encryption techniques\n\nHigh capacity to learn; we are interested in how you think, not just what you know\n\nAbility to context switch, while still being able to prioritize and organize your stack&nbsp;\n\nIdeally experience with overlay networks (EVPN, VxLAN)\n\nA flexible and reliable team player who enjoys working in a collaborative environment\n\nProficiency in a programming language is preferred but not required\n\nFluency in English is required\n\nIf you're a recruiting agency and want to partner with us, please reach out -----\n\nFind Jobs in United Kingdom on Arbeitnow",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-31T09:55:16+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/network-security-engineer-london-225708"
+    },
+    {
+      "id": "3aed9fb3c21756c8",
+      "title": "IT Infrastructure Security Engineer",
+      "company": "Janestreet",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "edr",
+      "secondaryTracks": [],
+      "roleType": "EDR / Endpoint Security Engineer",
+      "roleGuide": "Builds or operates host-based detection agents, kernel/eBPF telemetry sensors, and automated endpoint containment across Windows, macOS, and Linux.",
+      "skills": [
+        "Python",
+        "EDR/XDR",
+        "Malware Analysis",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Skilled in administering endpoint security and vulnerability management solutions, including antivirus, anti-malware, EDR, vulnerability scanning and patch management",
+        "Understand common threat tactics, techniques and procedures (TTPs) and effective countermeasures",
+        "Well-versed in Windows core infrastructure services (AD/EntraID, PKI)",
+        "Eager to produce scalable and repeatable security practices through automation",
+        "Understand security tooling and APIs",
+        "Flexible, reliable and highly collaborative"
+      ],
+      "qualifications": [
+        "Proficient in securing Windows OS platforms and resolving complex technical issues in a fast-moving environment",
+        "Have hands-on experience utilising integrated security technologies for safeguarding Windows operating systems, including application control, host-based firewalls, auditing and event monitoring and disk encryption",
+        "Knowledgeable about security best practices, including operating system hardening, privileged access management and vulnerability mitigation",
+        "Proven experience automating workflows in PowerShell or other scripting languages"
+      ],
+      "summary": "About the Position We are looking for an Infrastructure Security Engineer with a strong cross platform engineering background and practical exposure to modern platform security controls to help our global team secure Jane Street’s IT platforms. In this role, you’ll need strong judgement and discerning taste to…",
+      "description": "About the Position\n\nWe are looking for an Infrastructure Security Engineer with a strong cross platform engineering background and practical exposure to modern platform security controls to help our global team secure Jane Street’s IT platforms. In this role, you’ll need strong judgement and discerning taste to prioritise potentially complex and extensive remediation efforts. You'll help decide where we focus our resources, providing technical advice and making decisions on behalf of the group where needed. We're looking for builders: people who spend their time writing code and automation (e.g. PowerShell modules, Python) and integrating security products via their APIs, rather than primarily configuring and operating the tools themselves.\n\nIn this role, you will proactively propose, design, test, implement and document strategic security controls. You will coordinate and deliver security solutions across our IT platforms while identifying opportunities to further automate intelligent workflows. You will help secure internal IT and remote working platforms through a combination of hands-on technical work, consultancy and security influence to the wider IT team. This role will encompass a range of responsibilities, including building security controls that scale, investigating emerging threats, developing new security tooling and driving vulnerability management initiatives.&nbsp;\n\nThis position sits within our IT Engineering group, a highly dedicated team of engineers who monitor and manage our environment across a physical/virtual computing landscape that spans three continents. Your analytical thinking and expertise will be invaluable as we support the daily work of our colleagues and keep our systems operating at the highest standard.&nbsp;\n\nAbout You\n\nProficient in securing Windows OS platforms and resolving complex technical issues in a fast-moving environment\n\nHave hands-on experience utilising integrated security technologies for safeguarding Windows operating systems, including application control, host-based firewalls, auditing and event monitoring and disk encryption\n\nSkilled in administering endpoint security and vulnerability management solutions, including antivirus, anti-malware, EDR, vulnerability scanning and patch management\n\nKnowledgeable about security best practices, including operating system hardening, privileged access management and vulnerability mitigation&nbsp;\n\nUnderstand common threat tactics, techniques and procedures (TTPs) and effective countermeasures\n\nWell-versed in Windows core infrastructure services (AD/EntraID, PKI)\n\nEager to produce scalable and repeatable security practices through automation&nbsp;\n\nUnderstand security tooling and APIs\n\nFlexible, reliable and highly collaborative&nbsp;\n\nProven experience automating workflows in PowerShell or other scripting languages\n\nFluent in English\n\nIf you're a recruiting agency and want to partner with us, please reach out to -----\n\nFind Jobs in United Kingdom on Arbeitnow",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-31T09:55:16+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/it-infrastructure-security-engineer-london-460596"
+    },
+    {
+      "id": "f099a86cfb513360",
+      "title": "Cybersecurity Engineer - Vulnerability Management",
+      "company": "Janestreet",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Vulnerability / Security Researcher",
+      "roleGuide": "Discovers zero-day or complex software flaws, analyzes patch diffs, and publishes advisories or detection guidance.",
+      "skills": [],
+      "certifications": [],
+      "responsibilities": [
+        "Supporting and improving the vulnerability management lifecycle end to end, from discovery and validation through triage, assignment, remediation tracking, and verification",
+        "Reviewing new findings from automated scanning tools, threat intel, and security advisories, then prioritizing based on real exploitability and exposure rather than severity score alone, so we act on what genuinely matters",
+        "Validating and deduplicating findings across sources, confirming whether an affected product or component is actually present, and routing work to the team that owns the fix",
+        "Measuring scanning coverage and data quality and knowing what isn't being scanned, where scans are stale, and where authentication is failing, rather than assuming coverage is complete",
+        "Driving automation across vulnerability management tooling and processes",
+        "Broadening scanning coverage across asset classes, including evaluating and migrating scanning platforms as needed"
+      ],
+      "qualifications": [],
+      "summary": "About the Position We're looking for a Cybersecurity Engineer to help us mature our vulnerability management program. You'll join our Cybersecurity team, a skilled group of programmers and security experts dedicated to keeping the firm safe.&nbsp; Vulnerability management is the focus of this role, but it doesn't…",
+      "description": "About the Position\n\nWe're looking for a Cybersecurity Engineer to help us mature our vulnerability management program. You'll join our Cybersecurity team, a skilled group of programmers and security experts dedicated to keeping the firm safe.&nbsp;\n\nVulnerability management is the focus of this role, but it doesn't tell the whole story—we want a well-rounded engineer whose knowledge spans the different facets of cybersecurity, because that broader perspective is what lets you reason well about real risk and where to spend effort.\n\nVulnerability management is a well-established part of how we keep the firm safe, and as we grow, we're continuing to invest in it, with a particular focus on automation and on scaling the program to keep pace with an expanding environment.\n\nThis is a hands-on, build-heavy role. We want someone with a strong technical foundation who isn't afraid to build something themselves, who has good judgment about what actually matters, and who can explain the \"why\" behind a risk and its mitigation. Manual triage doesn't scale at our size, so you'll lean on automation, including AI tooling paired with good judgment, knowing where it helps and when we need a human in the loop.\n\nYour work will also include:&nbsp;\n\nSupporting and improving the vulnerability management lifecycle end to end, from discovery and validation through triage, assignment, remediation tracking, and verification\n\nReviewing new findings from automated scanning tools, threat intel, and security advisories, then prioritizing based on real exploitability and exposure rather than severity score alone, so we act on what genuinely matters\n\nValidating and deduplicating findings across sources, confirming whether an affected product or component is actually present, and routing work to the team that owns the fix\n\nMeasuring scanning coverage and data quality and knowing what isn't being scanned, where scans are stale, and where authentication is failing, rather than assuming coverage is complete\n\nDriving automation across vulnerability management tooling and processes\n\nBroadening scanning coverage across asset classes, including evaluating and migrating scanning platforms as needed\n\nBringing software inventory and SBOM data into the picture so we can answer where a vulnerable component is used across our software, not just what's running on a given host\n\nBuilding dashboards and metrics that measure coverage, SLAs, and progress\n\nAbout You\n\nYou automate rather than do things by hand, keep your code and configs in version control by default, work comfortably under code review, and care about leaving things maintainable\n\nYou’re comfortable working with data, querying and shaping it, and building and debugging the data pipelines and integrations that stitch messy, inconsistent inputs into something dependable\n\nYou have hands-on vulnerability management experience in a substantial environment, including experience with an automated scanning platform such as Rapid7, Tenable, or Qualys, and an understanding of how scanning, asset inventory, and remediation tracking fit together\n\nYou’re a measured responder who reasons about trade-offs and context, understands threat modeling, and knows not every finding deserves the same urgency\n\nYou follow cybersecurity developments and can tell the difference between an interesting hack and what matters day-to-day\n\nYou understand and practice good personal cybersecurity hygiene, and can talk to others about it\n\nYou’re a clear communicator across audiences, who writes things down so others can follow\n\nYou have a positive and collaborative attitude; You understand that a key component of cybersecurity is bringing others along with you on the journey\n\n&nbsp;\n\nIf you're a recruiting agency and want to partner with us, please reach out to Jobs in United Kingdom on Arbeitnow",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-31T09:55:16+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/cybersecurity-engineer-vulnerability-management-london-63612"
+    },
+    {
+      "id": "542e75e00258ee30",
+      "title": "Cybersecurity Engineer - Threat Modelling",
+      "company": "Janestreet",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Penetration Testing",
+        "Linux / Kernel"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Offensive security background",
+        "Can help build and implement secure solutions from the ground up",
+        "Equally comfortable breaking down complex problems on a whiteboard and taking a hands-on approach to problem-solving and troubleshooting",
+        "Skilled at evaluating security tradeoffs and making risk-based decisions",
+        "An excellent communicator who thrives on talking to people and building relationships; a collaborative mindset is a must",
+        "Strong Linux background — you know your way around a terminal and are confident in your scripting ability"
+      ],
+      "qualifications": [
+        "Ability to teach others and transfer knowledge about threat modeling"
+      ],
+      "summary": "About the Position We're looking for a hands-on Cybersecurity Engineer to join our Cybersecurity team to strengthen the security posture of our applications, data, infrastructure, and processes. The role combines both hands-on technical expertise to uncover and remediate vulnerabilities and people skills to partner…",
+      "description": "About the Position\n\nWe're looking for a hands-on Cybersecurity Engineer to join our Cybersecurity team to strengthen the security posture of our applications, data, infrastructure, and processes.\n\nThe role combines both hands-on technical expertise to uncover and remediate vulnerabilities and people skills to partner with various teams across the firm, guide teams to analyze the security implications of design decisions and guide them to build security into their applications from the ground up.\n\nThe role will leverage your hands-on offensive background to identify threats and require you to dive deep into the technical details and help build tailored security solutions and develop creative approaches to complex challenges. This role will require practical threat modeling skills and the ability to translate security principles into concrete architectural improvements.\n\nThe role also involves having conversations with system owners who understand their applications but may not recognize potential exploits, partnering with them to identify and help resolve vulnerabilities, and balancing tradeoffs between security controls and business requirements.\n\nAs a member of the Cybersecurity team, you’ll join a skilled group of programmers and security experts dedicated to keeping the firm safe. Our work covers a wide range of topics, from software engineering and DevOps to risk analysis, security governance, and cyber awareness.\n\nAbout You\n\nOffensive security background\n\nCan help build and implement secure solutions from the ground up\n\nEqually comfortable breaking down complex problems on a whiteboard and taking a hands-on approach to problem-solving and troubleshooting\n\nSkilled at evaluating security tradeoffs and making risk-based decisions\n\nAn excellent communicator who thrives on talking to people and building relationships; a collaborative mindset is a must\n\nAbility to teach others and transfer knowledge about threat modeling&nbsp;\n\nStrong Linux background — you know your way around a terminal and are confident in your scripting ability\n\nComfortable taking accountability and able to document your decision-making rationale\n\nProficiency in any programming language is a plus\n\nFluency in English required\n\nFind Jobs in United Kingdom on Arbeitnow",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-31T09:55:16+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/cybersecurity-engineer-threat-modelling-london-39265"
+    },
+    {
+      "id": "61f08c37d7e89d7e",
+      "title": "Cybersecurity Engineer",
+      "company": "Janestreet",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "A measured responder: Not everyone should be locking their entire lives down in the name of security. You can discuss trade-offs when it comes to cybersecurity, think about context, and understand what threat modeling is",
+        "You’re tapped into cybersecurity developments: You follow cybersecurity news, but can tell the difference between the latest cool hack by security researchers and what actually matters in your day-to-day",
+        "Have a positive and collaborative attitude: You understand that a key component of cybersecurity is bringing others along with you on the journey"
+      ],
+      "qualifications": [],
+      "summary": "About the Position We're looking to add a full-time, passionate Cybersecurity Engineer to our London office to help protect our company's people, data, and infrastructure from the wilds of the internet. Our Cybersecurity Engineers work on firm-wide defenses, provide expertise and advice to other groups, lead employee…",
+      "description": "About the Position\n\nWe're looking to add a full-time, passionate Cybersecurity Engineer to our London office to help protect our company's people, data, and infrastructure from the wilds of the internet. Our Cybersecurity Engineers work on firm-wide defenses, provide expertise and advice to other groups, lead employee cybersecurity awareness efforts, and handle some of the event analysis and incident response responsibilities of the firm. We're looking for someone who has a strong technical foundation, who is not afraid to build something themselves, who brings good taste to solving security problems, and who can reason about and explain the “why” behind security practices.\n\nAbout You\n\nHave strong scripting or programming, and surrounding practices: You have an interest and ability to automate in a real programming language, ability and desire to manage your code and configs in version control, and knowledge of your editor (we don't care which editor, though)\n\nA measured responder: Not everyone should be locking their entire lives down in the name of security. You can discuss trade-offs when it comes to cybersecurity, think about context, and understand what threat modeling is\n\nYou understand and practice good personal cybersecurity hygiene, and can talk to others about it: For example, you know what a password manager is, and either use one or have something which you can reasonably argue is better, and can walk someone through the tradeoffs you've made (Seriously, we’ll ask you about this sort of thing during the interview process)\n\nYou’re tapped into cybersecurity developments: You follow cybersecurity news, but can tell the difference between the latest cool hack by security researchers and what actually matters in your day-to-day\n\nHave a positive and collaborative attitude: You understand that a key component of cybersecurity is bringing others along with you on the journey\n\nFluency in English\n\nIf you're a recruiting agency and want to partner with us, please reach out to -----\n\n&nbsp;\n\nFind Jobs in United Kingdom on Arbeitnow",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-31T09:55:16+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/cybersecurity-engineer-london-248196"
+    },
+    {
+      "id": "00fa71eba040a6d8",
+      "title": "Senior Security Engineer, Detection and Response",
+      "company": "Roblox",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "Detection & Threat Hunting Engineer",
+      "roleGuide": "Builds high-signal SIEM/EDR detection rules (Sigma, YARA, KQL) and proactively hunts hidden adversary TTPs across endpoints and cloud logs.",
+      "skills": [
+        "SOAR",
+        "DFIR"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own Tooling & Platform: Develop and improve the tooling the global SIRT/SOC depends on alert quality and enrichment, case-management integrations and automation that powers reliable \"follow-the-sun\" hand-offs.",
+        "Drive Strategy & Architecture: Shape the technical direction of the detection & response engineering function, specifically architecting how global hand-offs and \"follow-the-sun\" models can be optimized and automated.",
+        "Conduct Forensic Investigations & Threat Hunt: Dig into complex context to determine whether threats exist, take decisive action and proactively hunt for anomalous activity in our signals, distinguishing outliers from threats.",
+        "Lead High-Profile Responses: Collaborate with Security and Engineering to lead responses to major vulnerabilities or platform-wide events.",
+        "Engineering Proficiency: Comfortable writing and reviewing production-quality code (Scripting) and building automations, integrations and data pipelines that others depend on.",
+        "Autonomous Leadership: Proven ability to work independently in satellite offices or distributed teams. You are comfortable being the \"person in charge\" during your shift and making calls that impact the business."
+      ],
+      "qualifications": [
+        "Experience: 10+ years across security engineering, Infosec, IT, Infra/SRE, and/or Incident Response.",
+        "Specialization: 7+ years specifically in Detection or Response, with a track record of building , writing detections, automation or security tooling, not solely operating.",
+        "Incident Command: Extensive experience operating as an incident commander. You can flex into deep engineering work but also possess the executive presence to coordinate responders and communicate status to leadership.",
+        "Education: Bachelor's degree in Computer Science, Cybersecurity, or a related technical field; advanced degree preferred or equivalent experience."
+      ],
+      "summary": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that…",
+      "description": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.\n\nAt Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.\n\nA career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.\n\nAs a founding member of the Security Operations team in EMEA, you will join us at an exciting time in Roblox’s SIRT & SOC program. You will design and build the detections, automation and tooling that let a lean team monitor and protect players, developers, employees and the platform at global scale and serve as security incident commander in the region. This is a highly autonomous role where you will be a primary decision-maker, core to our mission to maintain a highly capable 24/7/365 monitoring and response capability.\n\nWhile you will work in close collaboration with peers at our US West Coast Headquarters, the time difference requires an engineer who can operate independently, making critical decisions without immediate oversight. We favor engineering our way out of toil through automation, orchestration, detections-as-code, and risk-based prioritization, while retaining the deep technical skills required to conduct detailed, hands-on analysis and lead response end-to-end when the situation warrants.\n\nWork Environment: This role is based in London, UK. You will be working from a dedicated, private space located within a shared office environment, designed to enable collaboration while remaining secure.\n\nYou will:\n\nBuild Detection & Response Systems: Design, write, and maintain production-quality detections, automations and integrations (detections-as-code, SOAR playbooks, data and enrichment pipelines) that scale our monitoring capability and reduce manual toil.\n\nOwn Tooling & Platform: Develop and improve the tooling the global SIRT/SOC depends on alert quality and enrichment, case-management integrations and automation that powers reliable \"follow-the-sun\" hand-offs.\n\nExercise High Autonomy: Act as the primary Incident Commander for the European time zone, making critical, time-sensitive decisions independently before US HQ comes online. You will serve as the senior-most security engineering point of contact in the region.\n\nDrive Strategy & Architecture: Shape the technical direction of the detection & response engineering function, specifically architecting how global hand-offs and \"follow-the-sun\" models can be optimized and automated.\n\nCommand Security Incidents: Ensure serious threats and impacts are understood, mitigated, and learned from with speed and professionalism, often leading responses end-to-end without immediate escalation paths during local hours — and turning what you learn into durable, automated detections.\n\nConduct Forensic Investigations & Threat Hunt: Dig into complex context to determine whether threats exist, take decisive action and proactively hunt for anomalous activity in our signals, distinguishing outliers from threats.\n\nLead High-Profile Responses: Collaborate with Security and Engineering to lead responses to major vulnerabilities or platform-wide events.\n\nCollaborate Cross-Functionally: Work with Legal, HR, Executive teams, and external partners (Developers & Customers). You will also travel semi-regularly to the USA to visit HQ, ensuring deep alignment with central engineering and security leadership.\n\nYou have:\n\nExperience: 10+ years across security engineering, Infosec, IT, Infra/SRE, and/or Incident Response.\n\nSpecialization: 7+ years specifically in Detection or Response, with a track record of building , writing detections, automation or security tooling, not solely operating.\n\nEngineering Proficiency: Comfortable writing and reviewing production-quality code (Scripting) and building automations, integrations and data pipelines that others depend on.\n\nAutonomous Leadership: Proven ability to work independently in satellite offices or distributed teams. You are comfortable being the \"person in charge\"…",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-31T09:55:15+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/roblox/senior-security-engineer-detection-and-response-london-243801"
+    },
+    {
+      "id": "283b12e01803cf1c",
+      "title": "InfoSec Lead",
+      "company": "Orbital",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Lead / Manager",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Own our risk program : run risk identification, assessment and treatment, keep the risk register current. You're making the call on what's an acceptable risk.",
+        "Drive automation on the DDQ side specifically, so it doesn’t eat a disproportionate share of your time as the function matures.",
+        "A track record of scaling due-diligence processes , not just running them manually, you know how to spot what can be templated, automated, or self-served, and you make that happen rather than just wishing for it.",
+        "Pragmatic and delivery-focused : you know the difference between a genuine risk and a distraction, and you keep due diligence and audit work moving at commercial pace rather than becoming a bottleneck.",
+        "Comfortable operating independently : this is an individual-contributor role to start, with real ownership of the roadmap rather than a narrow, audit-only remit.",
+        "You want to run day-to-day IT operations or manage IT staff. That sits with our IT Manager, not this role."
+      ],
+      "qualifications": [
+        "Significant senior in-house or scale-up InfoSec leadership experience : you've owned due diligence, vendor review, and compliance work end-to-end inside a fast-moving business, not just advised from the outside.",
+        "Strong understanding of cloud & cloud security, and ideally previous technical background in IT Security or SWE / DevOps.",
+        "AI-literacy with working familiarity with AI governance (ISO 42001, EU AI Act etc).",
+        "Working knowledge of privacy law is important (GDPR/CCPA/US state privacy laws) to partner with our legal function."
+      ],
+      "summary": "Orbital is the AI platform for real estate legal work. Real estate shapes the world around us: our homes, our workplaces and our cultural landmarks. It’s the infrastructure that powers everyday life and is the world's largest asset class. Yet behind every single deal, real estate and legal teams work hard to navigate…",
+      "description": "Orbital is the AI platform for real estate legal work.\n\nReal estate shapes the world around us: our homes, our workplaces and our cultural landmarks. It’s the infrastructure that powers everyday life and is the world's largest asset class. Yet behind every single deal, real estate and legal teams work hard to navigate decades-old complexity; manually connecting documents, hidden obligations, geo-spatial context, and multiple parties into a path forward. We connect the legal and physical record, so that path is clearer than ever before. Our mission is to make real estate transactions faster, clearer, and less manual.\n\nHere, you'll be part of changing how the deals behind the largest asset class get transacted, and will help shape the future of real estate.\n\nA bit about us:\n\n🚀 We’re building at the forefront of AI technology, without losing the deeply human expertise our clients depend on.\n\n🏢 Orbital is built with former practising real estate lawyers and 250+ years of combined legal expertise. We're purpose-built for the complexity of real estate: accelerating due diligence, drafting and negotiation, and deal coordination with legal-grade precision.\n\n💰 We've just raised a $60m Series B, led by Brighton Park Capital, to accelerate our global expansion – $75m raised to date.\n\n🤝 We're trusted by 5,000+ real estate professionals, spanning UK Magic Circle and US Am Law 100 firms, to household names like M&S. Leading firms like BCLP, Orrick, Goodwin, Womble Bond Dickinson and Clifford Chance rely on Orbital to remove the busywork, freeing legal and real estate teams to focus on sharp judgment, standout client service, and closing deals faster.\n\n💡 Working at Orbital means joining a bold, ambitious team, with the trust to take ownership and make a real impact from day one.\n\nThe Role\n\nOrbital has been scaling fast, and we’re scaling or security and compliance with it. We're hiring a senior, London-based InfoSec Lead to own our information security due diligence, compliance, and vendor risk end-to-end - bringing structure and consistency to work that's currently covered on a contractor basis.\n\nNow is the time to bring this function in-house, focusing on automating manual tasks (such as customer DDQs), enhancing our compliance stance, and ultimately securing the Infosec function as a proactive enabler of our growth.\n\nThis is a full-time InfoSec role, working alongside our IT Manager. Whilst experience in IT operations or IT management is helpful, the Infosec Lead and IT Manager report independently to our Head of Operations and own separate (but naturally interconnected) remits.\n\nYou’ll also work closely with Engineering, Product, Legal and our external Infosec support, to keep security and compliance embedded in how the business runs, not bolted on after the fact.\n\nWhat You'll Own\n\nInfoSec & Compliance Delivery\n\nYou will:\n\nOwn our InfoSec strategy and roadmap : set the direction for how security and compliance scale with the business, not just an executor; identify control gaps and weaknesses, prioritize remediation, and track it through to completion.\n\nOwn our risk program : run risk identification, assessment and treatment, keep the risk register current. You're making the call on what's an acceptable risk.\n\nOwn third party risk assurance, in both directions : run vendor security reviews for vendors we bring on (or are renewing with) and own customer & vendor due diligence (DDQs) when we’re the ones being assessed.\n\nPull in support required from the rest of the business and jump on client calls when needed to resolve DDQs.\n\nDrive automation on the DDQ side specifically, so it doesn’t eat a disproportionate share of your time as the function matures.\n\nOwn our existing and future compliance certifications: you’ll be responsible for maintaining compliance with existing standards (ISO 27001 and SOC2 Type 2) and pursuing future certifications relevant to us. Management of the compliance program will be end-to-end, and involve ISMS management reviews, quarterly access control reviews, audit evidence gathering, scheduling and remediation tracking.\n\nThis also includes keeping policy & public-facing security documentation (eg. our trust centre) current - so certification is a continuously-run capability rather than a periodic scramble.\n\nPartner cross-functionally : work with Engineering, Product, and Legal to embed security and compliance requirements into how we build and sell, and stay close enough to product changes that…",
+      "salary": "",
+      "source": "Arbeitnow UK",
+      "publishedAt": "2026-12-31T09:40:14+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/orbital/infosec-lead-london-272255"
+    },
     {
       "id": "487b98b8a41b2e92",
       "title": "Security Engineer",
@@ -181,7 +474,7 @@
       "summary": "Who we are At GetGround, our mission is to make property investment safer, faster and more accessible for everyone. We’ve built an all-in-one property investment platform that supports investors from opportunity analysis and company formation through to financing, accounting and portfolio management. By bringing…",
       "description": "Who we are\n\nAt GetGround, our mission is to make property investment safer, faster and more accessible for everyone.\n\nWe’ve built an all-in-one property investment platform that supports investors from opportunity analysis and company formation through to financing, accounting and portfolio management. By bringing software, data and specialist services into one experience, we make property investing simpler, clearer and more cost-effective.\n\nMore than 30,000 investors across 70 countries trust us with their identity documents, company records, bank details and the financial picture of their portfolios. Several of our products are regulated by the FCA, and we’re now serving institutional clients and expanding into new markets.\n\nOur security needs to grow faster than we do. We’re looking for someone to own it.\n\nThe opportunity\n\nYou’ll be GetGround’s first dedicated security engineer. This is a hands-on role with broad ownership. You’ll decide how we prevent, detect and respond to threats across our cloud, devices, identity and SaaS estate, and then build it.\n\nThe scope goes beyond configuring tools. You’ll run our SIEM and own our alerts, keep us ahead of a threat landscape that AI is changing fast, and make sure leadership knows where we stand and what we need.\n\nYou’ll work closely with our site reliability engineer, product engineers, our Compliance team and our Data Protection Officer. Over time, you’ll be able to shape how security works across GetGround, including the standards, processes and future hires we need.\n\nWhat you’ll do\n\nOwn our security posture. You’ll be the person accountable for security at GetGround. Assess where we are today and define a roadmap that balances security with what the business needs. Be pragmatic: understand our stage, what risk we can accept for now and what has to be fixed today. Keep leadership informed about our risks, what you need and how we’ll address them.\n\nStay ahead of threats. The threat landscape is moving faster than ever, and AI is driving much of that change. AI-generated phishing, deepfake social engineering, prompt injection and data leaking through AI tools are all part of it. Track what’s emerging, judge what matters to a regulated fintech and act before it reaches us.\n\nRun our SIEM and own our alerts. Make sure logs from GCP, identity, endpoints, SaaS tools and our own platform reach the SIEM and stay there. Write detection rules, map coverage against MITRE ATT&CK, tune out the noise and make sure nothing important goes unnoticed.\n\nAutomate response. Build playbooks that contain common threats as soon as an alert fires. Lead incident response when things go wrong, and make sure we learn from it.\n\nProtect the data we hold. Know where sensitive data lives, who can access it and when it moves. Secure every channel it passes through: devices through endpoint detection and response (EDR) and anti-malware monitoring and protection, email and cloud storage through data loss prevention, and our platform and tools through access controls. Make the secure path the easy path for everyone at GetGround.\n\nWork across the business. Partner with our site reliability engineer and product engineers on secure infrastructure and design, and with Compliance on our obligations. Assess vendors and run training people actually remember.\n\nSet our policies and back them with working controls. Build and keep updating our security policies, best practices and information security management system (ISMS). Implement and automate the technical controls behind our security certifications and frameworks, such as ISO 27001, so that passing an audit reflects how we really operate.\n\nWhat you bring\n\nHands-on detection and response experience. You’ve run a SIEM, built detection rules and owned alerting in production. You know what a bad log looks like.\n\nA habit of staying current. You follow how attackers are using AI and other new techniques. You turn what you learn into concrete defences, not headlines.\n\nCloud security depth. You understand cloud infrastructure, identity and networking well enough to harden them, ideally on GCP.\n\nEndpoint and identity experience. You’ve run EDR, anti-malware and identity tooling across a company’s devices and SaaS estate.\n\nAn automation-first mindset. You’d rather automate a control or a response than do it by hand, and you use AI tools to multiply your output.\n\nJudgement about risk. You can separate a real threat from a theoretical one, prioritise accordingly and…",
       "salary": "",
-      "source": "Arbeitnow UK",
+      "source": "Arbeitnow EU",
       "publishedAt": "2026-12-31T06:40:19+00:00",
       "url": "https://www.arbeitnow.co.uk/jobs/companies/getground/security-engineer-london-478057"
     },
@@ -321,7 +614,7 @@
       "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to…",
       "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.\n\nThe Community You Will Join:\n\nThe Threat Detection and Response team (TDR) at Airbnb is focused on automating security detection, responding to security incidents, and working with partner teams to build capabilities that support the incident lifecycle. This is the front-line team that detects, investigates, and responds to internal & external security threats and malicious activity.\n\nThis is a key role to help define and execute our vision for threat detection and incident response capabilities and process while mentoring other team members. As a senior engineer on the team, you will have direct impact building, optimizing, and growing securing capabilities as you help deliver world-class threat detection and incident response.\n\nThe Difference You Will Make:\n\nYou will be a key member of our growing Threat Detection & Response (TDR) team.\n\nYou will get an opportunity to define and execute on novel approaches to detecting, containing and mitigating threats and incidents.\n\nYou will partner with cross-functional partners across the company to improve the overall security of Airbnb driven by learnings and root cause analysis of investigations and incidents resulting in removal of entire classes of problems.\n\nA Typical Day:\n\nPerform investigations of security incidents using your knowledge of digital forensics and data analytics.\n\nUse your coding, data analytics and investigation skills to hunt, detect and respond to threats.\n\nBuild automation and detection models to support identification of anomalous activity and response activities to mitigate threats at scale.\n\nHunt for threats in our corporate and production environments to proactively identify anomalous activity.\n\nWork side by side with our engineering teams to build advanced detection solutions to help keep systems and information safe, and partner closely with partner teams to carry out complex investigations.\n\nIdentify gaps in our infrastructure, and work with business partners to gain visibility through logging and detection.\n\nCollaborate well with cross-functional partner teams, such as Legal, Privacy, and Engineering for efficient, large-scale response.\n\nYour Expertise:\n\n5+ years of hands-on in-depth knowledge and technical experience in security operations including investigations, incident response, incident management, digital forensics, threat intelligence, threat hunting, and/or detection engineering.\n\nProficiency in Python or other scripting language. We also use SQL and Pandas frequently.\n\nFamiliarity with Elasticsearch is preferred.\n\nSelf-motivated and creative problem-solver able to work independently with minimal guidance.\n\nAbility to lead people in complex, ambiguous situations through influence and not authority.\n\nAbility to work calmly and collaboratively in critical high-stress situations with expediency.\n\nOutstanding organizational, prioritization, and multitasking skills.\n\nKnowledge and familiarity of the Cyber Kill Chain Framework and MITRE ATT&CK Framework and how these apply to the threat landscape.\n\nExperience automating security detection and response.\n\nExperience in AWS services (EC2, S3, Lambda, RDS) preferred\n\nWe are not focused on specific tools but we often use Python, AWS, SQL, and more.\n\nOur Commitment To Inclusion & Belonging:\n\nAirbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.\n\nWe strive to also provide a disability inclusive application and interview process. If you are a candidate with a disability and require reasonable accommodation in order to submit an application, please contact us at: . Please include your full name, the role you’re applying for and the accommodation necessary to assist you with the recruiting process.\n\nWe ask that you only reach out to us if you are a candidate whose disability prevents you from being able to complete our online application.\n\nHow We'll Take Care of You:\n\nOur job titles may span more than one career…",
       "salary": "",
-      "source": "Arbeitnow UK",
+      "source": "Arbeitnow EU",
       "publishedAt": "2026-12-31T03:55:16+00:00",
       "url": "https://www.arbeitnow.co.uk/jobs/companies/airbnb/senior-security-engineer-threat-detection-incident-response-london-156119"
     },

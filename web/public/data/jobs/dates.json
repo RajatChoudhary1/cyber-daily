@@ -1,12 +1,12 @@
 [
   {
     "date": "2026-12-31",
-    "count": 7,
+    "count": 14,
     "counts": {
       "ai-security": 2,
-      "soc": 3,
-      "edr": 1,
-      "others": 1
+      "soc": 5,
+      "edr": 2,
+      "others": 5
     }
   },
   {
