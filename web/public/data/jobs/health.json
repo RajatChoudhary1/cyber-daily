@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:13:26.299771+00:00",
+  "updatedAt": "2027-01-01T01:00:41.136004+00:00",
   "mode": "live",
   "sources": [
     {
@@ -14,7 +14,7 @@
       "name": "Anthropic",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 735,
+      "fetchedCount": 736,
       "matchedCount": 133,
       "error": null
     },
@@ -23,7 +23,7 @@
       "type": "arbeitnow",
       "status": "ok",
       "fetchedCount": 300,
-      "matchedCount": 17,
+      "matchedCount": 7,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "type": "arbeitnow",
       "status": "ok",
       "fetchedCount": 100,
-      "matchedCount": 11,
+      "matchedCount": 10,
       "error": null
     },
     {
@@ -270,7 +270,7 @@
       "name": "MongoDB",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 431,
+      "fetchedCount": 427,
       "matchedCount": 16,
       "error": null
     },
@@ -294,7 +294,7 @@
       "name": "Okta",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 307,
+      "fetchedCount": 306,
       "matchedCount": 53,
       "error": null
     },
@@ -342,7 +342,7 @@
       "name": "Recorded Future",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 67,
+      "fetchedCount": 68,
       "matchedCount": 16,
       "error": null
     },

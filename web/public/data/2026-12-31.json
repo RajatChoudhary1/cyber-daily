@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T19:13:20.892758+00:00",
+  "updatedAt": "2027-01-01T01:00:29.084362+00:00",
   "briefing": {
-    "totalItems": 25,
+    "totalItems": 26,
     "criticalCount": 3,
     "cveCount": 2,
     "topCves": [
@@ -20,7 +20,7 @@
       ],
       [
         "ai-security",
-        4
+        5
       ],
       [
         "zero-day",
@@ -75,6 +75,20 @@
     ]
   },
   "items": [
+    {
+      "id": "6ee9cae2f27ef401",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2026-12-31T20:56:54+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "cves": [],
+      "tags": [
+        "ai-security"
+      ],
+      "severity": "info"
+    },
     {
       "id": "e6911ed82e36bd53",
       "title": "Dutch Court Bans Meta Smart Glasses",
