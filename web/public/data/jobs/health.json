@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:00:41.136004+00:00",
+  "updatedAt": "2027-01-01T09:00:04.386380+00:00",
   "mode": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
       "type": "arbeitnow",
       "status": "ok",
       "fetchedCount": 300,
-      "matchedCount": 7,
+      "matchedCount": 10,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "type": "arbeitnow",
       "status": "ok",
       "fetchedCount": 100,
-      "matchedCount": 10,
+      "matchedCount": 1,
       "error": null
     },
     {
@@ -174,7 +174,7 @@
       "name": "Elastic",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 294,
+      "fetchedCount": 293,
       "matchedCount": 37,
       "error": null
     },
@@ -255,7 +255,7 @@
       "type": "jobicy",
       "status": "ok",
       "fetchedCount": 50,
-      "matchedCount": 3,
+      "matchedCount": 2,
       "error": null
     },
     {
@@ -270,7 +270,7 @@
       "name": "MongoDB",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 427,
+      "fetchedCount": 426,
       "matchedCount": 16,
       "error": null
     },
@@ -342,8 +342,8 @@
       "name": "Recorded Future",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 68,
-      "matchedCount": 16,
+      "fetchedCount": 67,
+      "matchedCount": 15,
       "error": null
     },
     {

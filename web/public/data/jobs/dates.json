@@ -1,5 +1,15 @@
 [
   {
+    "date": "2027-01-01",
+    "count": 5,
+    "counts": {
+      "ai-security": 0,
+      "soc": 2,
+      "edr": 1,
+      "others": 2
+    }
+  },
+  {
     "date": "2026-12-31",
     "count": 30,
     "counts": {
@@ -331,9 +341,9 @@
   },
   {
     "date": "2026-11-26",
-    "count": 2,
+    "count": 3,
     "counts": {
-      "ai-security": 1,
+      "ai-security": 2,
       "soc": 0,
       "edr": 1,
       "others": 0

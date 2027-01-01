@@ -1,11 +1,11 @@
 {
   "date": "2026-11-26",
-  "updatedAt": "2027-01-01T01:00:41.136004+00:00",
+  "updatedAt": "2027-01-01T09:00:04.386380+00:00",
   "briefing": {
-    "totalJobs": 2,
-    "remoteCount": 1,
+    "totalJobs": 3,
+    "remoteCount": 2,
     "countsByTrack": {
-      "ai-security": 1,
+      "ai-security": 2,
       "soc": 0,
       "edr": 1,
       "others": 0
@@ -14,19 +14,19 @@
       "India": 0,
       "Dubai / UAE": 0,
       "Europe": 1,
-      "Outside / Global": 1
+      "Outside / Global": 2
     },
     "countsByScope": {
       "India": 0,
-      "Outside India": 2
+      "Outside India": 3
     },
     "topRoles": [
       [
-        "EDR / Endpoint Security Engineer",
-        1
+        "AI Security Engineer",
+        2
       ],
       [
-        "AI Security Engineer",
+        "EDR / Endpoint Security Engineer",
         1
       ]
     ],
@@ -58,6 +58,10 @@
       [
         "Penetration Testing",
         1
+      ],
+      [
+        "IAM / Zero Trust",
+        1
       ]
     ],
     "topCompanies": [
@@ -67,6 +71,10 @@
       ],
       [
         "Dropbox",
+        1
+      ],
+      [
+        "Trucking Talent Solutions",
         1
       ]
     ],
@@ -162,6 +170,53 @@
       "source": "Himalayas",
       "publishedAt": "2026-11-26T08:03:46+00:00",
       "url": "https://himalayas.app/companies/dropbox/jobs/security-engineer-offensive-security-7611278622?utm_source=api"
+    },
+    {
+      "id": "5132f56f53cd1702",
+      "title": "Senior Cybersecurity Consulting Lead",
+      "company": "Trucking Talent Solutions",
+      "location": "United States",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "IAM / Zero Trust"
+      ],
+      "certifications": [
+        "CISSP",
+        "CISM",
+        "CCSP"
+      ],
+      "responsibilities": [
+        "Lead cybersecurity consulting engagements and client discovery.",
+        "Develop security solutions, proposals, and sales opportunities.",
+        "Manage client relationships, negotiations, and contracts.",
+        "Advise on cloud security, AI security, IAM, and cyber risk.",
+        "Collaborate with technical and delivery teams.",
+        "Proven success closing complex consulting engagements."
+      ],
+      "qualifications": [
+        "8–15 years of relevant experience.",
+        "Previous experience with an IT consulting firm.",
+        "Strong technical sales and pre-sales experience (Sales Engineer background preferred).",
+        "Cybersecurity consulting, architecture, or security leadership experience.",
+        "CISSP, CISM, CCSP, or cloud security certifications preferred."
+      ],
+      "summary": "SENIOR CYBERSECURITY CONSULTING LEAD Remote | Nationwide (USA) We are seeking an experienced Senior Cybersecurity Consulting Lead to drive cybersecurity advisory solutions, client relationships, and business development for a growing technology consulting organization. Key Responsibilities: Lead cybersecurity…",
+      "description": "SENIOR CYBERSECURITY CONSULTING LEAD\n\nRemote | Nationwide (USA)\n\nWe are seeking an experienced Senior Cybersecurity Consulting Lead to drive cybersecurity advisory solutions, client relationships, and business development for a growing technology consulting organization.\n\nKey Responsibilities:\n\nLead cybersecurity consulting engagements and client discovery.\n\nDevelop security solutions, proposals, and sales opportunities.\n\nManage client relationships, negotiations, and contracts.\n\nAdvise on cloud security, AI security, IAM, and cyber risk.\n\nCollaborate with technical and delivery teams.\n\nRequirements:\n\n8–15 years of relevant experience.\n\nPrevious experience with an IT consulting firm.\n\nStrong technical sales and pre-sales experience (Sales Engineer background preferred).\n\nCybersecurity consulting, architecture, or security leadership experience.\n\nProven success closing complex consulting engagements.\n\nExcellent communication, leadership, and client management skills.\n\nCISSP, CISM, CCSP, or cloud security certifications preferred.\n\nCompetitive salary, career advancement, and leadership opportunities.\n\nApply today! Send resume to\n\nOriginally posted on Himalayas",
+      "salary": "",
+      "source": "Himalayas",
+      "publishedAt": "2026-11-26T04:55:18+00:00",
+      "url": "https://himalayas.app/companies/trucking-talent-solutions/jobs/senior-cybersecurity-consulting-lead?utm_source=api"
     }
   ]
 }

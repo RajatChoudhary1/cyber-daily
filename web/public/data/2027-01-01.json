@@ -1,0 +1,127 @@
+{
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T08:59:59.859882+00:00",
+  "briefing": {
+    "totalItems": 4,
+    "criticalCount": 1,
+    "cveCount": 1,
+    "topCves": [
+      "CVE-2026-160777"
+    ],
+    "topTags": [
+      [
+        "breach",
+        3
+      ],
+      [
+        "vulnerability",
+        2
+      ],
+      [
+        "patch",
+        2
+      ],
+      [
+        "apt",
+        1
+      ],
+      [
+        "cisa-kev",
+        1
+      ],
+      [
+        "ransomware",
+        1
+      ]
+    ],
+    "sources": [
+      "The Hacker News"
+    ],
+    "highlights": [
+      {
+        "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+        "severity": "critical"
+      },
+      {
+        "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+        "severity": "high"
+      },
+      {
+        "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+        "severity": "high"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "98d3e29258be9eec",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:02:29+00:00",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "breach"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "64e59c38ea92d225",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2027-01-01T06:54:38+00:00",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March…",
+      "cves": [],
+      "tags": [
+        "breach"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "be7ca6734dad1b28",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2027-01-01T05:47:13+00:00",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to…",
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "tags": [
+        "vulnerability",
+        "apt",
+        "patch",
+        "cisa-kev"
+      ],
+      "severity": "critical"
+    },
+    {
+      "id": "466411540763a744",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2027-01-01T02:03:26+00:00",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers…",
+      "cves": [],
+      "tags": [
+        "ransomware",
+        "breach",
+        "patch"
+      ],
+      "severity": "high"
+    }
+  ]
+}

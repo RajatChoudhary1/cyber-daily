@@ -6,6 +6,12 @@
     "cveCount": 0
   },
   {
+    "date": "2027-01-01",
+    "count": 4,
+    "criticalCount": 1,
+    "cveCount": 1
+  },
+  {
     "date": "2026-12-31",
     "count": 26,
     "criticalCount": 3,
