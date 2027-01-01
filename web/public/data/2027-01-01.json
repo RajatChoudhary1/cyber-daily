@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T08:59:59.859882+00:00",
+  "updatedAt": "2027-01-01T17:49:09.170798+00:00",
   "briefing": {
-    "totalItems": 4,
+    "totalItems": 9,
     "criticalCount": 1,
     "cveCount": 1,
     "topCves": [
@@ -10,16 +10,24 @@
     ],
     "topTags": [
       [
+        "vulnerability",
+        4
+      ],
+      [
+        "patch",
+        3
+      ],
+      [
         "breach",
         3
       ],
       [
-        "vulnerability",
-        2
+        "malware",
+        1
       ],
       [
-        "patch",
-        2
+        "ai-security",
+        1
       ],
       [
         "apt",
@@ -35,6 +43,8 @@
       ]
     ],
     "sources": [
+      "BleepingComputer",
+      "SANS ISC Diary",
       "The Hacker News"
     ],
     "highlights": [
@@ -45,20 +55,88 @@
         "severity": "critical"
       },
       {
-        "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+        "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
         "source": "The Hacker News",
-        "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
         "severity": "high"
       },
       {
-        "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+        "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
         "source": "The Hacker News",
-        "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+        "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
         "severity": "high"
       }
     ]
   },
   "items": [
+    {
+      "id": "c19813e491e1338a",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "source": "BleepingComputer",
+      "category": "news",
+      "publishedAt": "2027-01-01T13:31:39+00:00",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
+    {
+      "id": "4162a107dcbd7749",
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "source": "SANS ISC Diary",
+      "category": "research",
+      "publishedAt": "2027-01-01T13:20:57+00:00",
+      "url": "https://isc.sans.edu/diary/rss/33666",
+      "summary": "Introduction",
+      "cves": [],
+      "tags": [
+        "malware"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "f70d61ed017db5a8",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2027-01-01T11:30:00+00:00",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "patch"
+      ],
+      "severity": "medium"
+    },
+    {
+      "id": "11c38d95ae146e62",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2027-01-01T11:20:28+00:00",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on…",
+      "cves": [],
+      "tags": [
+        "vulnerability",
+        "ai-security"
+      ],
+      "severity": "high"
+    },
+    {
+      "id": "2af8dee2903e13a3",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "source": "The Hacker News",
+      "category": "news",
+      "publishedAt": "2027-01-01T10:32:44+00:00",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake…",
+      "cves": [],
+      "tags": [],
+      "severity": "info"
+    },
     {
       "id": "98d3e29258be9eec",
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",

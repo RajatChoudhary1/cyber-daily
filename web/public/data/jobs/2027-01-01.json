@@ -1,24 +1,24 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T09:00:04.386380+00:00",
+  "updatedAt": "2027-01-01T17:49:13.239214+00:00",
   "briefing": {
-    "totalJobs": 5,
-    "remoteCount": 3,
+    "totalJobs": 7,
+    "remoteCount": 4,
     "countsByTrack": {
-      "ai-security": 0,
-      "soc": 2,
+      "ai-security": 1,
+      "soc": 3,
       "edr": 1,
       "others": 2
     },
     "countsByRegion": {
       "India": 0,
       "Dubai / UAE": 0,
-      "Europe": 1,
-      "Outside / Global": 4
+      "Europe": 2,
+      "Outside / Global": 5
     },
     "countsByScope": {
       "India": 0,
-      "Outside India": 5
+      "Outside India": 7
     },
     "topRoles": [
       [
@@ -30,11 +30,23 @@
         2
       ],
       [
+        "AI Red Teamer / Safety Researcher",
+        1
+      ],
+      [
+        "Incident Response / DFIR Specialist",
+        1
+      ],
+      [
         "EDR / Endpoint Security Engineer",
         1
       ]
     ],
     "topSkills": [
+      [
+        "Rust/C++",
+        3
+      ],
       [
         "AppSec",
         3
@@ -42,6 +54,26 @@
       [
         "Kubernetes",
         3
+      ],
+      [
+        "Python",
+        2
+      ],
+      [
+        "AI Red Teaming",
+        2
+      ],
+      [
+        "DFIR",
+        2
+      ],
+      [
+        "Penetration Testing",
+        2
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        2
       ],
       [
         "Linux / Kernel",
@@ -52,39 +84,23 @@
         2
       ],
       [
-        "Rust/C++",
-        1
-      ],
-      [
-        "Penetration Testing",
-        1
-      ],
-      [
-        "Python",
-        1
-      ],
-      [
-        "ISO 27001 / SOC 2",
+        "LLM / GenAI",
         1
       ],
       [
         "Terraform",
         1
-      ],
-      [
-        "IAM / Zero Trust",
-        1
-      ],
-      [
-        "SIEM",
-        1
-      ],
-      [
-        "CrowdStrike",
-        1
       ]
     ],
     "topCompanies": [
+      [
+        "Faculty",
+        1
+      ],
+      [
+        "HackerOne",
+        1
+      ],
       [
         "Signalfisher",
         1
@@ -112,6 +128,100 @@
     ]
   },
   "jobs": [
+    {
+      "id": "5ca401c9d16634df",
+      "title": "Principal Research Scientist - AI Safety",
+      "company": "Faculty",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Staff / Principal",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Red Teamer / Safety Researcher",
+      "roleGuide": "Probes frontier AI systems for adversarial jailbreaks, unsafe capabilities, and misuse paths before release; drives safeguards and evaluation harnesses.",
+      "skills": [
+        "Python",
+        "Rust/C++",
+        "AI Red Teaming"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Leading the AI safety team's ambitious research agenda, setting priorities aligned with long-term company goals.",
+        "Conducting and overseeing cutting-edge AI safety research, specifically for large language models and safety-critical AI systems.",
+        "Publishing high-impact research findings in leading academic conferences and journals.",
+        "Shaping the research agenda by identifying impactful opportunities and balancing scientific and practical priorities.",
+        "Helping to build and mentor a growing team of researchers, fostering an innovative and collaborative culture.",
+        "Collaborating on delivery of evaluations and red-teaming projects in high-risk domains like CBRN and cybersecurity."
+      ],
+      "qualifications": [
+        "You have a proven track record of high-impact AI research, demonstrated through top-tier academic publications or equivalent experience.",
+        "You possess deep domain knowledge in language models and the evolving field of AI safety.",
+        "You exhibit strong research judgment and extensive experience in AI safety, including generating and executing novel research directions.",
+        "Experience & Theory interview (45 mins)"
+      ],
+      "summary": "Why Faculty? For the last 12 years, we have deployed AI in mission critical settings where failure is not an option, and helped leading AI labs – including OpenAI, Anthropic and Google Deepmind – to make sure their large language models are safe. In 2026, Faculty became Accenture’s specialist AI business so we can…",
+      "description": "Why Faculty?\n\nFor the last 12 years, we have deployed AI in mission critical settings where failure is not an option, and helped leading AI labs – including OpenAI, Anthropic and Google Deepmind – to make sure their large language models are safe.\n\nIn 2026, Faculty became Accenture’s specialist AI business so we can deliver reinvention at scale. What didn’t change is how we work. We have kept our own name, our own team and our own technical standards.\n\nOur mission has always remained the same too: to lead the safe widespread use of AI.\n\nJoin our team as we enter the next phase of growth globally. We’re looking for deep thinkers who apply a scientific mindset and technical rigour.\n\nAbout the team\n\nFaculty conducts critical red teaming and builds evaluations for misuse capabilities in sensitive areas, such as CBRN, cybersecurity and international security, for several leading frontier model developers and national safety institutes; notably, our work has been featured in OpenAI's system card for o1.\n\nOur commitment also extends to conducting fundamental technical research on mitigation strategies, with our findings published in peer-reviewed conferences and delivered to national security institutes. Complementing this, we design evaluations for model developers across broader safety-relevant fields, including the societal impacts of increasingly capable frontier models, showcasing our expertise across the safety landscape.\n\nAbout the role\n\nThe Principal Research Scientist for AI Safety will be the driving force behind Faculty's small, high-agency research team, shaping the future of safe AI systems. You will lead the scientific research agenda for AI safety, focusing on large language models and other critical systems. This role involves leading researchers, driving external publications, and ensuring alignment with Faculty’s commercial ambition to build trustworthy AI, giving you the opportunity to make a high-impact contribution in a rapidly evolving, critical field.\n\nWhat you'll be doing:\n\nLeading the AI safety team's ambitious research agenda, setting priorities aligned with long-term company goals.\n\nConducting and overseeing cutting-edge AI safety research, specifically for large language models and safety-critical AI systems.\n\nPublishing high-impact research findings in leading academic conferences and journals.\n\nShaping the research agenda by identifying impactful opportunities and balancing scientific and practical priorities.\n\nHelping to build and mentor a growing team of researchers, fostering an innovative and collaborative culture.\n\nCollaborating on delivery of evaluations and red-teaming projects in high-risk domains like CBRN and cybersecurity.\n\nPositioning Faculty as a thought leader in AI safety through research and strategic stakeholder engagement.\n\nWho we're looking for:\n\nYou have a proven track record of high-impact AI research, demonstrated through top-tier academic publications or equivalent experience.\n\nYou possess deep domain knowledge in language models and the evolving field of AI safety.\n\nYou exhibit strong research judgment and extensive experience in AI safety, including generating and executing novel research directions.\n\nYou have the ability to conduct and oversee complex technical research projects, with advanced programming skills (Python, standard data science stack) to review team work.\n\nYou bring excellent verbal and written communication skills, capable of sharing complex ideas with diverse audiences.\n\nYou have a deep understanding of the AI safety research landscape and the ability to build connections to secure resources for impactful work.\n\nOur Interview Process\n\nTalent Team Screen (30 mins)\n\nExperience & Theory interview (45 mins)\n\nResearch presentation and coding interview (75 mins)\n\nLeadership and Principles interview (60 mins)\n\nFinal stage with our CEO (45 mins)\n\nOur Recruitment Ethos\n\nWe aim to grow the best team - not the most similar one. We know that diversity of individuals fosters diversity of thought, and that strengthens our principle of seeking truth. And we know from experience that diverse teams deliver better work, relevant to the world in which we live. We’re united by a deep intellectual curiosity and desire to use our abilities for measurable positive impact. We strongly encourage applications from people of all backgrounds, ethnicities, genders, religions and sexual orientations.\n\nIf you don’t feel you meet all the requirements, but are excited by the role…",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2027-01-01T12:40:10+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/principal-research-scientist-ai-safety-london-426536"
+    },
+    {
+      "id": "ea3f6cddc13959f4",
+      "title": "Senior Security Engineer, Incident Response",
+      "company": "HackerOne",
+      "location": "USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [
+        "ai-security"
+      ],
+      "roleType": "Incident Response / DFIR Specialist",
+      "roleGuide": "Leads containment, eradication, and digital forensics during active breaches, ransomware attacks, and targeted intrusions.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "LLM / GenAI",
+        "AI Red Teaming",
+        "Penetration Testing",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Build automated investigation and response workflows that enhance manual runbooks, leveraging AI Native principles to scale triage, enrichment, evidence collection, containment, and remediation",
+        "Develop and deploy AI/LLM-powered tooling to accelerate triage, investigation and disposition, and extend team capacity beyond traditional headcount constraints, embedding AI Native practices into daily workflows",
+        "Preserve and analyze evidence across cloud, endpoint, identity and SaaS sources, and establish what was accessed, by whom and when, using Data-Driven Decision Making",
+        "Turn what incidents reveal into control recommendations for the owning teams, and track whether those controls reduce recurrence, through First Principles Problem Solving",
+        "Serve as an incident commander in the Security on-call rotation, responding to security incidents within defined times. On-call terms are confirmed at offer",
+        "Build, tune and maintain detections as code alongside the Detection Engineer, separating the benign from the harmful and improving signal quality"
+      ],
+      "qualifications": [
+        "5+ years of experience in incident response, security engineering, or software engineering with a security focus, including hands-on detection work",
+        "Experience leading or commanding security incidents, including evidence preservation and coordination across teams",
+        "Strong software engineering fundamentals with proficiency in Python, Go, Ruby, or similar languages, and experience working in production codebases",
+        "Hands-on experience with cloud environments (AWS preferred), including services such as CloudTrail, GuardDuty, and VPC flow logs",
+        "Experience with log aggregation and analysis platforms (e.g., Datadog, Splunk, ELK) and endpoint detection tools (e.g., SentinelOne, CrowdStrike)"
+      ],
+      "summary": "HackerOne is a global leader in Continuous Threat Exposure Management (CTEM) and the only solution provider that pairs the simultaneous trust of the Fortune 500 and the world's largest community of security researchers to secure the AI-native enterprise. The H1 Platform unites agentic AI solutions with security…",
+      "description": "HackerOne is a global leader in Continuous Threat Exposure Management (CTEM) and the only solution provider that pairs the simultaneous trust of the Fortune 500 and the world's largest community of security researchers to secure the AI-native enterprise. The H1 Platform unites agentic AI solutions with security researchers ingenuity to continuously discover, validate, prioritize, and remediate exposures across code, cloud, and AI systems. Through solutions such as agentic and human offensive security testing, AI red teaming, code security, validation, and remediation, HackerOne delivers measurable, continuous reduction of cyber risk for enterprises. Industry leaders, including Anthropic, Crypto.com , General Motors, Goldman Sachs, Lufthansa, Uber, UK Ministry of Defence, and the U.S. Department of Defense, trust HackerOne to safeguard their digital ecosystems. HackerOne was recognized in Gartner’s Emerging Tech Impact Radar: AI Cybersecurity Ecosystem report for its leadership in AI Security Testing.\n\nHackerOne Values\n\nHackerOne is dedicated to fostering a strong and inclusive culture. HackerOne is Customer Obsessed and prioritizes customer outcomes in our decisions and actions. We Default to Disclosure by operating with transparency and integrity, ensuring trust and accountability. Employees, researchers, customers, and partners Win Together by fostering empowerment, inclusion, respect, and accountability.\n\nRemote Location: Austin, TX; Seattle, WA; Washington, DC; San Francisco, CA; Boston, MA\n\nPosition Summary\n\nAt HackerOne, we're rebuilding our Detection & Response function with an AI-native approach, focused on engineering, not just triage. As a Senior Security Engineer focused on incident response, you will lead our response to security incidents and build the playbooks, automation and training that let every team at HackerOne detect, declare and contain incidents in their own systems.\n\nThis role owns incident response from declaration to corrective action: commanding security incidents, preserving evidence, driving containment with the teams that own the affected systems, and seeing blameless retrospectives and corrective actions through to completion. Incident response is your primary responsibility, and detection is your second: you'll cross-train with our Detection Engineer, build and tune detections, and make sure every incident leaves our detection coverage stronger. At HackerOne, incident response is everyone's job; this role makes that real.\n\nAt HackerOne, we embrace a Flexible Work approach that gives us the freedom to do our best work while also fostering the connections and community that make us stronger. Reflecting this philosophy, this is a remote role targeted for candidates within ~50 miles of Austin, TX; Seattle, WA; Washington, DC; San Francisco, CA; or Boston, MA. We believe this balance of proximity and flexibility gives Hackeronies the chance to occasionally come together, fostering collaboration, connection, and in-person moments that enrich our culture, while still preserving the benefits of remote work.\n\nWhat You Will Do\n\nSuccess in the Senior Security Engineer role will be accomplished by delivering on the responsibilities below in alignment with the Values and Principles that define how we work at HackerOne:\n\nIncident response (primary)\n\nLead security incident response alongside the teams that own the affected systems, and help every team see itself as part of HackerOne's security response: knowing when and how to declare, and what to do first. Own the Outcome by driving blameless retrospectives and COE corrective actions to completion with owning teams\n\nBuild the playbooks, tooling and training that help engineers across HackerOne detect, declare and contain incidents in their own systems, and coach incident commanders outside Security, extending response well beyond the D&R team through Multiply Your Impact\n\nBuild automated investigation and response workflows that enhance manual runbooks, leveraging AI Native principles to scale triage, enrichment, evidence collection, containment, and remediation\n\nDevelop and deploy AI/LLM-powered tooling to accelerate triage, investigation and disposition, and extend team capacity beyond traditional headcount constraints, embedding AI Native practices into daily workflows\n\nPreserve and analyze evidence across cloud, endpoint, identity and SaaS sources, and establish what was accessed, by whom and when, using Data-Driven Decision Making\n\nTurn what…",
+      "salary": "",
+      "source": "Jobicy",
+      "publishedAt": "2027-01-01T12:31:17+00:00",
+      "url": "https://jobicy.com/jobs/174231-senior-security-engineer-incident-response"
+    },
     {
       "id": "1320cb200ca1c306",
       "title": "Security Engineer",
