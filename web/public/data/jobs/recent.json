@@ -1,33 +1,33 @@
 {
   "date": "recent",
-  "updatedAt": "2027-01-01T17:49:13.239214+00:00",
+  "updatedAt": "2027-01-01T22:59:09.121490+00:00",
   "briefing": {
     "totalJobs": 800,
-    "remoteCount": 229,
+    "remoteCount": 230,
     "countsByTrack": {
       "ai-security": 133,
-      "soc": 305,
+      "soc": 306,
       "edr": 90,
-      "others": 272
+      "others": 271
     },
     "countsByRegion": {
-      "India": 89,
+      "India": 88,
       "Dubai / UAE": 7,
-      "Europe": 155,
-      "Outside / Global": 597
+      "Europe": 156,
+      "Outside / Global": 598
     },
     "countsByScope": {
-      "India": 89,
-      "Outside India": 717
+      "India": 88,
+      "Outside India": 718
     },
     "topRoles": [
       [
         "SOC Analyst",
-        269
+        270
       ],
       [
         "Cybersecurity Engineer",
-        143
+        142
       ],
       [
         "EDR / Endpoint Security Engineer",
@@ -73,11 +73,11 @@
     "topSkills": [
       [
         "Rust/C++",
-        476
+        475
       ],
       [
         "IAM / Zero Trust",
-        248
+        247
       ],
       [
         "Python",
@@ -89,7 +89,7 @@
       ],
       [
         "ISO 27001 / SOC 2",
-        191
+        192
       ],
       [
         "DFIR",
@@ -97,7 +97,7 @@
       ],
       [
         "LLM / GenAI",
-        165
+        166
       ],
       [
         "AppSec",
@@ -112,11 +112,11 @@
         110
       ],
       [
-        "Go",
-        101
+        "EDR/XDR",
+        100
       ],
       [
-        "EDR/XDR",
+        "Go",
         100
       ]
     ],
@@ -127,7 +127,7 @@
       ],
       [
         "Zscaler",
-        83
+        82
       ],
       [
         "Okta",
@@ -207,6 +207,50 @@
     ]
   },
   "jobs": [
+    {
+      "id": "a49a6edf88fb7352",
+      "title": "Lead Consultant Cyber Security (m/w/d)",
+      "company": "Jamorie Consulting GmbH",
+      "location": "Berlin",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "SIEM",
+        "LLM / GenAI",
+        "Penetration Testing",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "CISSP",
+        "CISM"
+      ],
+      "responsibilities": [
+        "Eine „Lass uns das machen“-Mentalität",
+        "Ehrliche und klare Kommunikation",
+        "Teamgeist und Zusammenhalt: „Einer für alle und alle für Einen“",
+        "Lösungsorientierte Arbeitsweise und Selbstständigkeit",
+        "Motivation, Verantwortung in verschiedenen Bereichen zu übernehmen – sei es in technischen Innovationen, Marketing, Organisation, Teambuilding oder Coaching",
+        "Engagement in Fachgruppen und Verbänden ist gerne gesehen"
+      ],
+      "qualifications": [],
+      "summary": "Du möchtest Verantwortung übernehmen, Projekte zum Erfolg führen und innovative Lösungen aktiv umsetzen? Dann bist du bei uns genau richtig! Bei JAMORIE suchen wir motivierte Menschen, die Lust haben, neue Wege zu gehen und unser Unternehmen aktiv mitzugestalten. Aufgaben Als Lead Consultant bei JAMORIE übernimmst du…",
+      "description": "Du möchtest Verantwortung übernehmen, Projekte zum Erfolg führen und innovative Lösungen aktiv umsetzen? Dann bist du bei uns genau richtig! Bei JAMORIE suchen wir motivierte Menschen, die Lust haben, neue Wege zu gehen und unser Unternehmen aktiv mitzugestalten.\n\nAufgaben\n\nAls Lead Consultant bei JAMORIE übernimmst du die Verantwortung für Themen, die uns voranbringen. Dafür bringst du die folgenden Eigenschaften mit:\n\nEine „Lass uns das machen“-Mentalität\n\nEhrliche und klare Kommunikation\n\nTeamgeist und Zusammenhalt: „Einer für alle und alle für Einen“\n\nLösungsorientierte Arbeitsweise und Selbstständigkeit\n\nMotivation, Verantwortung in verschiedenen Bereichen zu übernehmen – sei es in technischen Innovationen, Marketing, Organisation, Teambuilding oder Coaching\n\nEngagement in Fachgruppen und Verbänden ist gerne gesehen\n\nQualifikation\n\n5 Jahre Berufserfahrung im IT-Bereich, idealerweise mit Schwerpunkt Information Security\n\nMindestens 3 Jahre Beratungserfahrung in der Unternehmensberatung\n\nKenntnisse in einem oder mehreren Bereichen der Cyber Security, z. B.:\n\nSecurity Standards & Frameworks (ISO 27001, NIST, BSI IT-Grundschutz) – auch im regulatorischen Kontext\n\nRisikomanagement für Informationssicherheit\n\nIT-Asset Management & IT Service Management\n\nBusiness Continuity & Notfallmanagement\n\nSIEM/SOC & Use-Case Design\n\nSecurity Awareness & Schwachstellenmanagement\n\nNetzwerksicherheit & Segmentierung\n\nCloud Security\n\nSecure Software Development\n\nSecurity Incident Management\n\nPenetration Testing & Security Assessments\n\nWünschenswert: Zertifizierungen wie CISSP, CISM, ISO 27001, GIAC, CompTIA o. ä.\n\nBranchenkenntnisse in Finance, Konzernindustrie, Öffentlichem Sektor oder Mittelstand\n\nErfahrung in der Planung und Steuerung von Projekten\n\nBenefits\n\nWir geben dir drei Gründe, warum JAMORIE genau der richtige Ort für dich ist:\n\nEhrlich und fair auf allen Ebenen – „RealTalk“: Bei uns zählt nicht, welche Position du hast, sondern wer du bist. Integrität ist uns wichtig, und das wollen wir auf jeder Ebene leben und bewahren.\n\nMenschen im Mittelpunkt – „Play to your Strengths“: Dein Talent und deine Persönlichkeit können bei uns wachsen. Wir schaffen Raum für die Entwicklung und Förderung von Stärken und geben dir die Chance, dein Potenzial voll zu entfalten.\n\nArbeit soll Spaß machen – „Have Fun at Work“ ist unser Versprechen: Wir sind davon überzeugt, dass Freude an der Arbeit entscheidend ist. Das ist ein Teil unserer Philosophie, und wir leben es als Team.\n\nUnd dazu kommen noch einige handfeste Vorteile:\n\nFaire und transparente Vergütung\n\nMonatsgehalt und individueller Performance Bonus\n\nFlexibles Benefit-Budget für z. B. Firmenwagen, BahnCard 100, Fitness-Mitgliedschaften\n\nVolle Überstundenvergütung: Jede Stunde zählt und wird quartalsweise in Freizeit oder Gehalt umgewandelt\n\nZusätzliche freie Tage an Weihnachten, Silvester und deinem Geburtstag\n\nFlexible Mobile-Working-Regelung\n\nRegelmäßige und spaßige Team-Events\n\nJAMORIE Consulting GmbH ist ein junges und modernes Beratungsunternehmen mit einer klaren Vision: die Digitalisierung sicher und innovativ voranzutreiben.\n\nDabei setzt JAMORIE auf Selbstorganisation, Eigenverantwortung, Fairness, Integrität und Innovationsgeist. Perfektion ist nicht das Ziel – im Vordergrund stehen Ausprobieren, Lernen und nachhaltige Lösungen, die einen echten Unterschied machen.\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2027-01-01T17:00:48+00:00",
+      "url": "https://www.arbeitnow.com/jobs/companies/jamorie-consulting-gmbh/lead-consultant-cyber-security-berlin-425697"
+    },
     {
       "id": "5ca401c9d16634df",
       "title": "Principal Research Scientist - AI Safety",
@@ -521,7 +565,7 @@
         "Experience running detection, vulnerability management and pentest programs."
       ],
       "summary": "Equativ is an independent ad tech company. Our programmatic advertising platform runs at high scale, with production running entirely on Google Cloud Platform. Equativ is building its ISMS toward ISO 27001 certification target by the end of 2027. The SecOps team secures that platform and works with every team across…",
-      "description": "Equativ is an independent ad tech company. Our programmatic advertising platform runs at high scale, with production running entirely on Google Cloud Platform. Equativ is building its ISMS toward ISO 27001 certification target by the end of 2027. The SecOps team secures that platform and works with every team across Equativ.\n\nThe role\n\nYou manage the SecOps team and own the day-to-day security operations of a full-cloud company. You build the team, grow its people and deliver the SecOps roadmap, which you define with the IT & Security lead.\n\nYou stay close to the technology: roughly 30% of your time is spent on people management and stakeholders, 70% on technical leadership and hands-on work during incidents and key projects.\n\nResponsibilities\n\nPeople and team\n\nManage the SecOps engineers: 1:1s, objectives, annual reviews, CPF level assessments and career growth.\n\nRun the team's rituals, plan and prioritize the SEC Jira backlog.\n\nRepresent SecOps in cross-team forums with R&D and Operations teams.\n\nReport security operations KPIs and risks to the IT & Security lead.\n\nSecurity operations\n\nDefine and enforce the GCP security baseline: organization policies, IAM and service-account hygiene, VPC Service Controls, KMS and Secret Manager.\n\nOwn cloud security posture with Wiz, and drive remediation with owning teams.\n\nOwn detection and response: log pipelines, SIEM use cases, alert quality, incident playbooks.\n\nLead security incidents end-to-end and run blameless post-mortems.\n\nRun vulnerability management across cloud, containers, dependencies and external attack surface; track remediation SLAs.\n\nScope external pentests and follow findings through to remediation.\n\nEmbed security in the SDLC with R&D: threat modeling, SAST, SCA, secret and container scanning.\n\nOwn the operational evidence for the ISMS and ISO 27001 audit\n\nOwn the technical answers to security questionnaires and RFPs.\n\nMust-have profile\n\n8+ years in security engineering or SecOps, including 3+ years securing production on a public cloud — GCP strongly preferred, AWS/Azure transferable.\n\n2+ years managing a security team: hiring, reviews, coaching.\n\nStrong GCP security knowledge: IAM model, org policies, VPC-SC, logging, GKE security.\n\nHands-on experience with modern cloud-native security platforms such as Google SecOps (Chronicle), Security Command Center (SCC), and Wiz (or similar CNAPPs).\n\nProven incident response leadership, including cloud incidents.\n\nExperience running detection, vulnerability management and pentest programs.\n\nAble to set priorities, say no and arbitrate between security risk and delivery.\n\nClear written and spoken English and French; able to explain risk to engineers, leadership and customers.\n\nNice to have\n\nKubernetes / GKE hardening and runtime security.\n\nExperience in ad tech or other high-throughput, latency-sensitive platforms.\n\nExposure to ISO 27001 or SOC 2 audits from the operations side.\n\nIdentity and endpoint stack: Okta, Google Workspace, CrowdStrike.\n\nCertifications: GCP Professional Cloud Security Engineer, CISSP, GCIH.\n\nFind Jobs in France on Arbeitnow",
+      "description": "Equativ is an independent ad tech company. Our programmatic advertising platform runs at high scale, with production running entirely on Google Cloud Platform. Equativ is building its ISMS toward ISO 27001 certification target by the end of 2027. The SecOps team secures that platform and works with every team across Equativ.\n\nThe role\n\nYou manage the SecOps team and own the day-to-day security operations of a full-cloud company. You build the team, grow its people and deliver the SecOps roadmap, which you define with the IT & Security lead.\n\nYou stay close to the technology: roughly 30% of your time is spent on people management and stakeholders, 70% on technical leadership and hands-on work during incidents and key projects.\n\nResponsibilities\n\nPeople and team\n\nManage the SecOps engineers: 1:1s, objectives, annual reviews, CPF level assessments and career growth.\n\nRun the team's rituals, plan and prioritize the SEC Jira backlog.\n\nRepresent SecOps in cross-team forums with R&D and Operations teams.\n\nReport security operations KPIs and risks to the IT & Security lead.\n\nSecurity operations\n\nDefine and enforce the GCP security baseline: organization policies, IAM and service-account hygiene, VPC Service Controls, KMS and Secret Manager.\n\nOwn cloud security posture with Wiz, and drive remediation with owning teams.\n\nOwn detection and response: log pipelines, SIEM use cases, alert quality, incident playbooks.\n\nLead security incidents end-to-end and run blameless post-mortems.\n\nRun vulnerability management across cloud, containers, dependencies and external attack surface; track remediation SLAs.\n\nScope external pentests and follow findings through to remediation.\n\nEmbed security in the SDLC with R&D: threat modeling, SAST, SCA, secret and container scanning.\n\nOwn the operational evidence for the ISMS and ISO 27001 audit\n\nOwn the technical answers to security questionnaires and RFPs.\n\nMust-have profile\n\n8+ years in security engineering or SecOps, including 3+ years securing production on a public cloud — GCP strongly preferred, AWS/Azure transferable.\n\n2+ years managing a security team: hiring, reviews, coaching.\n\nStrong GCP security knowledge: IAM model, org policies, VPC-SC, logging, GKE security.\n\nHands-on experience with modern cloud-native security platforms such as Google SecOps (Chronicle), Security Command Center (SCC), and Wiz (or similar CNAPPs).\n\nProven incident response leadership, including cloud incidents.\n\nExperience running detection, vulnerability management and pentest programs.\n\nAble to set priorities, say no and arbitrate between security risk and delivery.\n\nClear written and spoken English and French; able to explain risk to engineers, leadership and customers.\n\nNice to have\n\nKubernetes / GKE hardening and runtime security.\n\nExperience in ad tech or other high-throughput, latency-sensitive platforms.\n\nExposure to ISO 27001 or SOC 2 audits from the operations side.\n\nIdentity and endpoint stack: Okta, Google Workspace, CrowdStrike.\n\nCertifications: GCP Professional Cloud Security Engineer, CISSP, GCIH.\n\nFind more English Speaking Jobs in France on Arbeitnow",
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2027-01-01T00:09:37+00:00",
@@ -603,7 +647,7 @@
         "Completed training in IT system electronics, IT system integration or several years of experience in server technology in data centers with Windows and Linux operating systems."
       ],
       "summary": "Your creative field We are looking for a permanent Data Center Technician (all genders) full-time in our data center in Lauterbourg (France – Grand Est region). As a Data Center Technician (all genders) at  Contabo , you will make a direct contribution to the company's success, as our data centers are the heart and…",
-      "description": "Your creative field\n\nWe are looking for a permanent Data Center Technician (all genders) full-time in our data center in Lauterbourg (France – Grand Est region).\n\nAs a Data Center Technician (all genders) at  Contabo , you will make a direct contribution to the company's success, as our data centers are the heart and foundation of our company. To ensure that everything runs smoothly, you will work with the existing team to install, maintain and repair servers and our other infrastructure.\n\nYour day-to-day work will be varied: from the cabling of IT and network components to the continuous optimization of our newly built data centers on site in Lauterbourg through server relocations or rebuilds.\n\nIn addition to the practical work, you will be involved for maintaining the documentation and expanding our knowledge database - here you can share and expand your knowledge. You will ensure smooth processes in the operation of the data center and always maintain an overview by monitoring the IT infrastructure. If something goes wrong, you are there to help: you independently ensure that the incident is resolved quickly but also properly and ideally does not occur again. So you can make thousands of customers happy in one go.\n\nIf you can't do it on your own, you have a number of teams of specialists in the background you can contact and forward the case to. Together, you are sure to find a solution.\n\nLast but not least, you will also play an active role in the change and service management processes and help to continuously improve our infrastructure.\n\nWhat convinces us\n\nYour personality, paired with:\n\nCompleted training in IT system electronics, IT system integration or several years of experience in server technology in data centers with Windows and Linux operating systems.\n\nWillingness to work a shift system with continuous 24-hour staffing and a good physical condition, as carrying or lifting equipment and components is regularly on the schedule.\n\nEnthusiasm for electrical engineering and information technology and a hands-on work mentality that enables you to take on responsibility without losing sight of the details.\n\nTechnical understanding and manual dexterity to be able to act confidently even in challenging situations.\n\nStrong analytical problem-solving skills, coupled with excellent communication skills to work effectively with your colleagues.\n\nVery good written and verbal skills in English, nice to have: French or German.\n\nWe know that you may not currently meet all the requirements. But if you come to us with the right amount of commitment and enthusiasm, we can take off together and make a big difference.\n\nAwesome Prospects\n\nAt Contabo, we are in a constant state of change. Even through our strong growth, we always remain flexible, and everyone gets the opportunity to actively shape the future of Contabo and of our customers. With us, everyone can develop their full potential in an environment with flat hierarchies, freedom to organize their work and time, direct communication, an open feedback culture, and leave a footprint through creative co-design.\n\nPlus, we offer further advantages:\n\ngreat freedom for your creative ideas.\n\nongoing professional and personal development opportunities in an innovative and technological environment.\n\nConvenient transport connections, new modern and well-equipped office and workshop space with the option to contribute creatively to the design.\n\nsupport with your relocation\n\na comprehensive induction with your colleagues by your side.\n\n30-day vacation by default.\n\nan extra day off to get involved in social activities as part of our Volunteer Day.\n\nattractive conditions on many products and services through our corporate benefits program.\n\nunforgettable moments at our company events and team events.\n\nHow to reach us\n\nIf  you have any questions, you can reach out to Jacqueline by email at ----- style=\"border:0px solid;font-family:Verdana, Geneva, sans-serif;font-size:12px;font-style:normal;font-weight:400;text-transform:none;background-color:rgb(255,255,255);margin:0px;color:rgb(0,0,0);\">.\n\nFind Jobs in France on Arbeitnow",
+      "description": "Your creative field\n\nWe are looking for a permanent Data Center Technician (all genders) full-time in our data center in Lauterbourg (France – Grand Est region).\n\nAs a Data Center Technician (all genders) at  Contabo , you will make a direct contribution to the company's success, as our data centers are the heart and foundation of our company. To ensure that everything runs smoothly, you will work with the existing team to install, maintain and repair servers and our other infrastructure.\n\nYour day-to-day work will be varied: from the cabling of IT and network components to the continuous optimization of our newly built data centers on site in Lauterbourg through server relocations or rebuilds.\n\nIn addition to the practical work, you will be involved for maintaining the documentation and expanding our knowledge database - here you can share and expand your knowledge. You will ensure smooth processes in the operation of the data center and always maintain an overview by monitoring the IT infrastructure. If something goes wrong, you are there to help: you independently ensure that the incident is resolved quickly but also properly and ideally does not occur again. So you can make thousands of customers happy in one go.\n\nIf you can't do it on your own, you have a number of teams of specialists in the background you can contact and forward the case to. Together, you are sure to find a solution.\n\nLast but not least, you will also play an active role in the change and service management processes and help to continuously improve our infrastructure.\n\nWhat convinces us\n\nYour personality, paired with:\n\nCompleted training in IT system electronics, IT system integration or several years of experience in server technology in data centers with Windows and Linux operating systems.\n\nWillingness to work a shift system with continuous 24-hour staffing and a good physical condition, as carrying or lifting equipment and components is regularly on the schedule.\n\nEnthusiasm for electrical engineering and information technology and a hands-on work mentality that enables you to take on responsibility without losing sight of the details.\n\nTechnical understanding and manual dexterity to be able to act confidently even in challenging situations.\n\nStrong analytical problem-solving skills, coupled with excellent communication skills to work effectively with your colleagues.\n\nVery good written and verbal skills in English, nice to have: French or German.\n\nWe know that you may not currently meet all the requirements. But if you come to us with the right amount of commitment and enthusiasm, we can take off together and make a big difference.\n\nAwesome Prospects\n\nAt Contabo, we are in a constant state of change. Even through our strong growth, we always remain flexible, and everyone gets the opportunity to actively shape the future of Contabo and of our customers. With us, everyone can develop their full potential in an environment with flat hierarchies, freedom to organize their work and time, direct communication, an open feedback culture, and leave a footprint through creative co-design.\n\nPlus, we offer further advantages:\n\ngreat freedom for your creative ideas.\n\nongoing professional and personal development opportunities in an innovative and technological environment.\n\nConvenient transport connections, new modern and well-equipped office and workshop space with the option to contribute creatively to the design.\n\nsupport with your relocation\n\na comprehensive induction with your colleagues by your side.\n\n30-day vacation by default.\n\nan extra day off to get involved in social activities as part of our Volunteer Day.\n\nattractive conditions on many products and services through our corporate benefits program.\n\nunforgettable moments at our company events and team events.\n\nHow to reach us\n\nIf  you have any questions, you can reach out to Jacqueline by email at ----- style=\"border:0px solid;font-family:Verdana, Geneva, sans-serif;font-size:12px;font-style:normal;font-weight:400;text-transform:none;background-color:rgb(255,255,255);margin:0px;color:rgb(0,0,0);\">.\n\nFind more English Speaking Jobs in France on Arbeitnow",
       "salary": "",
       "source": "Arbeitnow EU",
       "publishedAt": "2026-12-31T21:32:37+00:00",
@@ -3980,7 +4024,7 @@
         "5+ years in a Program or Project Management field"
       ],
       "summary": "NVIDIA's Vulnerability Operations (VulnOps) team is searching for a passionate and innovative Principal Technical Program Manager to advance our product incident response program. In this role, you will manage security incidents and vulnerability remediation across NVIDIA's broad product range. You will collaborate…",
-      "description": "NVIDIA's Vulnerability Operations (VulnOps) team is searching for a passionate and innovative Principal Technical Program Manager to advance our product incident response program. In this role, you will manage security incidents and vulnerability remediation across NVIDIA's broad product range. You will collaborate with top engineering teams and engage with groundbreaking technology driving the future of computing. If you are motivated by the challenge of upholding the highest security standards, this role suits you!\n\nWhat you'll be doing:\n\nOwn product security incidents from receipt through remediation and disclosure across NVIDIA product lines\n\nParticipate in the VulnOps on-call rotation and lead the response to urgent product vulnerabilities and active threats, including outside business hours\n\nTriage and prioritize public and internally discovered vulnerabilities and work with engineering partners and internal support teams to drive each issue to resolution\n\nCommunicate incident status at all levels of management, both internal and external, and handle partner concerns with customers\n\nRun post-incident reviews and implement the process improvements that come out of them\n\nDraft security advisories for vulnerability disclosures, as well as notices for lower-severity security-impacting defects\n\nTrack time to triage, time to fix, and time to disclose, and report results to leadership\n\nEngage with the broader industry security community and stay current on industry security trends and requirements\n\nWhat we need to see:\n\nOpenness and capability to be on call within a rotation and to take charge of response during live incidents\n\nExperience managing security incidents or vulnerability remediation from report to resolution, including high-severity issues\n\nAbility to understand technical issues at a high level on a wide range of topics and to learn new product areas quickly\n\nLeadership skills to identify resolutions that are best for NVIDIA and its customers, even if that means going beyond the initial ask\n\nEffective written and verbal communication regardless of audience or issue complexity\n\nAbility to work cross-functionally and remotely with other teams to accomplish complex goals\n\nExperience with some of the following standards or processes: CVSS, CWE, SDLC, SBOM, VEX, CSAF, threat modeling\n\nKnowledge of industry practices for responsible disclosure of security threats and product vulnerabilities\n\nRequires BS/BA degree (or equivalent experience) and 8+ overall years of relevant security experience\n\n5+ years in a Program or Project Management field\n\nWays to stand out from the crowd:\n\nExperience in a previous PSIRT, CSIRT, or other security incident response on-call role\n\nProven experience driving customer-facing issues (security preferred) effectively and efficiently\n\nExperience with a security development lifecycle (SDL) or bug bounty program\n\nUnderstanding of software release processes, e.g. Agile, Unit Testing, etc.\n\nYour base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 172,500 USD â 325,000 USD.\n\nYou will also be eligible for equity and benefits .\n\nApplications for this job will be accepted at least until December 19, 2026.\n\nThis posting is for an existing vacancy.Â\n\nNVIDIA uses AI tools in its recruiting processes.\n\nNVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.\n\nPlease mention the word **SAINTLINESS** and tag RNzQuMjQ5LjIxLjIwOA== when applying to show you read the job post completely (#RNzQuMjQ5LjIxLjIwOA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "NVIDIA's Vulnerability Operations (VulnOps) team is searching for a passionate and innovative Principal Technical Program Manager to advance our product incident response program. In this role, you will manage security incidents and vulnerability remediation across NVIDIA's broad product range. You will collaborate with top engineering teams and engage with groundbreaking technology driving the future of computing. If you are motivated by the challenge of upholding the highest security standards, this role suits you!\n\nWhat you'll be doing:\n\nOwn product security incidents from receipt through remediation and disclosure across NVIDIA product lines\n\nParticipate in the VulnOps on-call rotation and lead the response to urgent product vulnerabilities and active threats, including outside business hours\n\nTriage and prioritize public and internally discovered vulnerabilities and work with engineering partners and internal support teams to drive each issue to resolution\n\nCommunicate incident status at all levels of management, both internal and external, and handle partner concerns with customers\n\nRun post-incident reviews and implement the process improvements that come out of them\n\nDraft security advisories for vulnerability disclosures, as well as notices for lower-severity security-impacting defects\n\nTrack time to triage, time to fix, and time to disclose, and report results to leadership\n\nEngage with the broader industry security community and stay current on industry security trends and requirements\n\nWhat we need to see:\n\nOpenness and capability to be on call within a rotation and to take charge of response during live incidents\n\nExperience managing security incidents or vulnerability remediation from report to resolution, including high-severity issues\n\nAbility to understand technical issues at a high level on a wide range of topics and to learn new product areas quickly\n\nLeadership skills to identify resolutions that are best for NVIDIA and its customers, even if that means going beyond the initial ask\n\nEffective written and verbal communication regardless of audience or issue complexity\n\nAbility to work cross-functionally and remotely with other teams to accomplish complex goals\n\nExperience with some of the following standards or processes: CVSS, CWE, SDLC, SBOM, VEX, CSAF, threat modeling\n\nKnowledge of industry practices for responsible disclosure of security threats and product vulnerabilities\n\nRequires BS/BA degree (or equivalent experience) and 8+ overall years of relevant security experience\n\n5+ years in a Program or Project Management field\n\nWays to stand out from the crowd:\n\nExperience in a previous PSIRT, CSIRT, or other security incident response on-call role\n\nProven experience driving customer-facing issues (security preferred) effectively and efficiently\n\nExperience with a security development lifecycle (SDL) or bug bounty program\n\nUnderstanding of software release processes, e.g. Agile, Unit Testing, etc.\n\nYour base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 172,500 USD â 325,000 USD.\n\nYou will also be eligible for equity and benefits .\n\nApplications for this job will be accepted at least until December 19, 2026.\n\nThis posting is for an existing vacancy.Â\n\nNVIDIA uses AI tools in its recruiting processes.\n\nNVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.\n\nPlease mention the word **SAINTLINESS** and tag RMjAuMy4xNjYuODk= when applying to show you read the job post completely (#RMjAuMy4xNjYuODk=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "salary": "",
       "source": "RemoteOK",
       "publishedAt": "2026-12-24T06:00:22+00:00",
@@ -36003,48 +36047,6 @@
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5270247007",
       "scopes": [
         "Outside India"
-      ]
-    },
-    {
-      "id": "f4e6cb9475a1bd2e",
-      "title": "Staff Software Development Engineer (Browser Dev + Android)",
-      "company": "Zscaler",
-      "location": "Bangalore, IND",
-      "regions": [
-        "India"
-      ],
-      "workMode": "On-site",
-      "seniority": "Staff / Principal",
-      "track": "others",
-      "secondaryTracks": [],
-      "roleType": "Cybersecurity Engineer",
-      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
-      "skills": [
-        "Go",
-        "Rust/C++",
-        "IAM / Zero Trust"
-      ],
-      "certifications": [],
-      "responsibilities": [
-        "Set the technical direction for the Android app, from browser-engine integration to the native layer that connects to our enterprise web extension",
-        "Design and harden security-critical flows: attestation, key management, session binding, and secure storage",
-        "Keep us shippable with as much automation as possible, as we track upstream browser releases. Own rebases, keep our patch footprint small, and raise the bar on testing and release quality",
-        "Partner with product, security, backend, and extension teams to turn ambiguous enterprise requirements into shipped features",
-        "Mentor engineers and lift the quality of design reviews",
-        "Contribute to similar solutions on other platforms through design reviews, features, and fixes"
-      ],
-      "qualifications": [
-        "Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain",
-        "7+ years of software engineering, including leading multi-quarter projects across teams at staff scope"
-      ],
-      "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across…",
-      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole&nbsp;\n\nWe are looking for a Staff Software Development Engineer to join our team. This is a Hybrid (Bangalore) role, reporting to the Sr Manager, Software Development Engineer in the Engineering department.&nbsp;\n\nIn this role; you will be the primary technical owner of the Android browser, covering its architecture, security, and release health. You will also be a secondary contributor to our enterprise-browser work on other platforms, helping keep behaviour and security guarantees consistent across clients.\n\nWhat you’ll do (Role Expectations)\n\nSet the technical direction for the Android app, from browser-engine integration to the native layer that connects to our enterprise web extension\n\nDesign and harden security-critical flows: attestation, key management, session binding, and secure storage\n\nKeep us shippable with as much automation as possible, as we track upstream browser releases. Own rebases, keep our patch footprint small, and raise the bar on testing and release quality\n\nPartner with product, security, backend, and extension teams to turn ambiguous enterprise requirements into shipped features\n\nMentor engineers and lift the quality of design reviews\n\nContribute to similar solutions on other platforms through design reviews, features, and fixes\n\nWho You Are (Success Profile)\n\nYou go deep. You are the person others turn to for how the Android stack really works, and you own outcomes in production, not just designs\n\nYou think like an attacker and design like an owner. You close the gap between \"the check exists\" and \"the check can't be bypassed.\"\n\nYou lead without needing a title. You write design docs others can build from, and you make trade-offs easy to follow\n\nYou are broad by choice. You are curious about other platforms and glad to contribute there while keeping deep ownership of Android\n\nYou are calm with a fast release cadence and a large, unfamiliar codebase\n\nWhat We’re Looking for (Minimum Qualifications)\n\nFoundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain\n\nDeep expertise in at least one of:\n\na.)Android engineering: production Kotlin apps, Jetpack Compose, the Android security stack (Keystore, key attestation), and Gradle builds.&nbsp; OR\n\nb.)Browser engineering: real work in a browser engine (Gecko, Chromium, WebKit, or similar) on networking, sessions, TLS, extensions, or enterprise policy\n\nWhat Will Make You Stand Out (Preferred Qualifications)\n\nProven ability to leverage AI technologies and workflows to drive measurable operational efficiency\n\n7+ years of software engineering, including leading multi-quarter projects across teams at staff scope\n\nWillingness to work beyond one platform\n\n#LI-GL2\n\n#LI-HYBRID\n\nAt Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure.\n\nOur Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including:\n\nVarious health plans\n\nTime off plans for vacation and sick time\n\nParental…",
-      "salary": "",
-      "source": "Zscaler (Greenhouse)",
-      "publishedAt": "2026-11-30T20:55:51+00:00",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5184112007",
-      "scopes": [
-        "India"
       ]
     }
   ]
