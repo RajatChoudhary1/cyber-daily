@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-02T11:04:42.717527+00:00",
+  "updatedAt": "2027-01-02T17:39:24.318087+00:00",
   "briefing": {
     "totalItems": 10,
     "criticalCount": 1,
@@ -157,7 +157,7 @@
       "category": "news",
       "publishedAt": "2027-01-01T07:02:29+00:00",
       "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and…",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and…",
       "cves": [],
       "tags": [
         "vulnerability",

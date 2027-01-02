@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:04:48.525056+00:00",
+  "updatedAt": "2027-01-02T17:39:31.437000+00:00",
   "mode": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
       "type": "arbeitnow",
       "status": "ok",
       "fetchedCount": 300,
-      "matchedCount": 6,
+      "matchedCount": 8,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "type": "arbeitnow",
       "status": "ok",
       "fetchedCount": 100,
-      "matchedCount": 3,
+      "matchedCount": 5,
       "error": null
     },
     {
@@ -134,7 +134,7 @@
       "name": "Datadog",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 373,
+      "fetchedCount": 378,
       "matchedCount": 11,
       "error": null
     },
@@ -255,7 +255,7 @@
       "type": "jobicy",
       "status": "ok",
       "fetchedCount": 50,
-      "matchedCount": 3,
+      "matchedCount": 4,
       "error": null
     },
     {
@@ -478,7 +478,7 @@
       "name": "Zscaler",
       "type": "greenhouse",
       "status": "ok",
-      "fetchedCount": 303,
+      "fetchedCount": 304,
       "matchedCount": 115,
       "error": null
     }
