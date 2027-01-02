@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:59:02.053812+00:00",
+  "updatedAt": "2027-01-02T03:58:06.969941+00:00",
   "mode": "live",
   "feeds": [
     {
@@ -15,7 +15,7 @@
       "category": "advisory",
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "status": "ok",
-      "count": 60,
+      "count": 59,
       "error": null
     },
     {

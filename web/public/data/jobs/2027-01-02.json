@@ -1,0 +1,215 @@
+{
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02T03:58:10.475384+00:00",
+  "briefing": {
+    "totalJobs": 3,
+    "remoteCount": 2,
+    "countsByTrack": {
+      "ai-security": 0,
+      "soc": 2,
+      "edr": 0,
+      "others": 1
+    },
+    "countsByRegion": {
+      "India": 0,
+      "Dubai / UAE": 0,
+      "Europe": 1,
+      "Outside / Global": 2
+    },
+    "countsByScope": {
+      "India": 0,
+      "Outside India": 3
+    },
+    "topRoles": [
+      [
+        "SOC Analyst",
+        2
+      ],
+      [
+        "Cybersecurity Engineer",
+        1
+      ]
+    ],
+    "topSkills": [
+      [
+        "Rust/C++",
+        2
+      ],
+      [
+        "DFIR",
+        2
+      ],
+      [
+        "ISO 27001 / SOC 2",
+        2
+      ],
+      [
+        "Go",
+        1
+      ],
+      [
+        "SIEM",
+        1
+      ],
+      [
+        "Penetration Testing",
+        1
+      ]
+    ],
+    "topCompanies": [
+      [
+        "DeleteMe",
+        1
+      ],
+      [
+        "Signal Processing Engineer (RF Processing & Analytics)",
+        1
+      ],
+      [
+        "Carrot",
+        1
+      ]
+    ],
+    "sources": [
+      "Arbeitnow EU",
+      "Jobicy"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "4d501536a2570ac5",
+      "title": "Solutions Engineer, Cyber Security",
+      "company": "DeleteMe",
+      "location": "USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "others",
+      "secondaryTracks": [],
+      "roleType": "Cybersecurity Engineer",
+      "roleGuide": "Designs, deploys, and maintains core security controls, monitoring tooling, and defensive automation across enterprise systems.",
+      "skills": [
+        "Rust/C++"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Comprehensive health benefits - Medical, Vision, Dental",
+        "Childcare expense reimbursement",
+        "Fitness and cell phone reimbursement",
+        "Partner with AEs across regions to support technical pre-sales conversations and product demos",
+        "Deliver compelling presentations and product walkthroughs tailored to security-conscious buyers and stakeholders",
+        "Serve as a subject matter expert on DeleteMe’s cybersecurity value proposition, privacy posture, and technical differentiators"
+      ],
+      "qualifications": [
+        "DeleteMe is led by a passionate and experienced team and driven by a powerful mission to empower consumers with privacy.",
+        "Minimum of 3+ years of experience in a Sales Engineer, Solutions Engineer, or similar pre-sales technical role",
+        "Strong understanding of cybersecurity principles, threat landscapes, and enterprise security requirements",
+        "Experience working in a SaaS, B2B sales environment with complex sales cycles",
+        "Familiarity with privacy, data protection, or identity-related technologies is a plus"
+      ],
+      "summary": "About DeleteMe : DeleteMe is the leader in proactive privacy protection. We help security teams reduce their human attack surface by continuously monitoring and removing exposed personal data (PII) from the open web — the very data threat actors use to launch social engineering, phishing, Gen-AI deepfake, doxxing…",
+      "description": "About DeleteMe :\n\nDeleteMe is the leader in proactive privacy protection. We help security teams reduce their human attack surface by continuously monitoring and removing exposed personal data (PII) from the open web — the very data threat actors use to launch social engineering, phishing, Gen-AI deepfake, doxxing campaigns, physical threats, and identity fraud.\n\nOperating as a fast-growing, global SaaS company, DeleteMe serves both consumers and enterprises. DeleteMe has completed over 100 million opt-out removals, helping customers reduce risks associated with identity theft, spam, doxxing, and other cybersecurity threats. We deliver detailed privacy reports, continuous monitoring, and expert support to ensure ongoing protection.\n\nDeleteMe acts as a scalable, managed defense layer for your most vulnerable attack vector: your people. That’s why 30% of the Fortune 100 , top tech firms, major banks, federal agencies, and U.S. states rely on DeleteMe to protect their workforce.\n\nDeleteMe is led by a passionate and experienced team and driven by a powerful mission to empower consumers with privacy.\n\nJob Summary:\n\nWe are looking for a skilled and customer-focused Solutions Engineer – Cybersecurity to join our team. In this role, you will act as a technical expert and trusted advisor to our Account Executives (AEs), supporting cybersecurity conversations across all territories. You’ll engage directly with prospects and customers to explain the value and technical capabilities of DeleteMe’s solutions, helping to tailor demonstrations, answer security-related questions, and remove technical blockers from the sales process.\n\nJob Responsibilities:\n\n-Partner with AEs across regions to support technical pre-sales conversations and product demos\n\n-Deliver compelling presentations and product walkthroughs tailored to security-conscious buyers and stakeholders\n\n-Serve as a subject matter expert on DeleteMe’s cybersecurity value proposition, privacy posture, and technical differentiators\n\n-Translate complex technical concepts into clear business value for prospects and customers\n\n-Collaborate with Product, Engineering, and Customer Success to stay current on platform capabilities, roadmap, and security updates\n\n-Assist in responding to RFPs, RFIs, and security questionnaires\n\n-Support proof-of-concept and trial deployments with technical guidance and solutioning\n\n-Help refine technical sales content, FAQs, objection handling, and demo materials based on field learnings\n\nJob Requirements:\n\n-Minimum of 3+ years of experience in a Sales Engineer, Solutions Engineer, or similar pre-sales technical role\n\n-Strong understanding of cybersecurity principles, threat landscapes, and enterprise security requirements\n\n-Experience working in a SaaS, B2B sales environment with complex sales cycles\n\n-Excellent presentation skills with the ability to tailor communication to technical and non-technical audiences\n\n-Proven ability to collaborate across Sales, Product, and Engineering teams\n\n-Familiarity with privacy, data protection, or identity-related technologies is a plus\n\n-Experience with tools like Salesforce, demo platforms, and documentation systems\n\n-This role requires domestic and international travel. All standard travel expenses will be covered in accordance with the company's travel reimbursement policy.\n\nWhat we offer:\n\nComprehensive health benefits - Medical, Vision, Dental\n\n401k matching\n\n20 days paid time off\n\n15 sick days\n\n12 company-paid holidays\n\nChildcare expense reimbursement\n\nFitness and cell phone reimbursement\n\nBirthday time off\n\nBenefits and eligibility may vary based on role, employment status, and other factors.\n\nCompensation\n\nAdditional Information",
+      "salary": "",
+      "source": "Jobicy",
+      "publishedAt": "2027-01-02T00:40:46+00:00",
+      "url": "https://jobicy.com/jobs/174455-solutions-engineer-cyber-security"
+    },
+    {
+      "id": "5b66689f8d053ce2",
+      "title": "Security Engineer",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "Paris",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Go",
+        "DFIR",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Design and deliver security engineering projects across cloud, IT and DevSecOps environments.",
+        "Secure our SaaS and PaaS environments through hardened configurations, identity governance and deep-stack visibility.",
+        "Handle SOC alerts and lead incident response, including proactive threat hunting and digital forensics.",
+        "Manage our MSSP/SOC providers and continuously improve detection rules.",
+        "Drive vulnerability remediation in partnership with the IT and infrastructure teams.",
+        "Build security tools and use AI to automate routine tasks and streamline operations."
+      ],
+      "qualifications": [
+        "Design and audit the technical controls required for advanced certifications.",
+        "Degree in Computer Science or a related field.",
+        "Around 5 years of experience in cybersecurity, IT systems or cloud administration.",
+        "Experience going through a security certification process.",
+        "Start-up or scale-up experience is a plus."
+      ],
+      "summary": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver mission-critical systems to allied forces. Our work is guided by clear values…",
+      "description": "About Us\n\nHarmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver mission-critical systems to allied forces.\n\nOur work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges. We operate in a demanding environment where rigor, ownership, and execution are expected.\n\nAbout the Role\n\nAs SecOps Engineer, you join our IT & Cyber team in Paris to protect Harmattan AI’s infrastructure and intellectual property as we scale. You work closely with the security, IT, infrastructure and tooling teams to meet the cyber standards our defense customers expect. You build, automate and continuously improve the tools that detect, respond to and prevent threats, with real autonomy over your scope.\n\nResponsibilities\n\nDesign and deliver security engineering projects across cloud, IT and DevSecOps environments.\n\nSecure our SaaS and PaaS environments through hardened configurations, identity governance and deep-stack visibility.\n\nHandle SOC alerts and lead incident response, including proactive threat hunting and digital forensics.\n\nManage our MSSP/SOC providers and continuously improve detection rules.\n\nDrive vulnerability remediation in partnership with the IT and infrastructure teams.\n\nDesign and audit the technical controls required for advanced certifications.\n\nBuild security tools and use AI to automate routine tasks and streamline operations.\n\nCandidate Requirements\n\nDegree in Computer Science or a related field.\n\nAround 5 years of experience in cybersecurity, IT systems or cloud administration.\n\nSolid skills in at least two of: IT security, security monitoring and incident response, cloud security, AI security.\n\nExperience going through a security certification process.\n\nHands-on approach to building tools and automating your own work.\n\nAutonomous, proactive and solution-oriented, with strong curiosity for new stacks and a drive to learn.\n\nStart-up or scale-up experience is a plus.\n\nExcellent written and verbal communication, comfortable working with profiles from junior engineers to senior executives.\n\nStrong alignment with Harmattan AI’s mission and readiness to go the extra mile in a fast-paced, high-pressure environment.\n\nFluency in English required.\n\nWe look forward to hearing how you can help shape the future of autonomous defense systems at Harmattan AI.\n\nFind more English Speaking Jobs in France on Arbeitnow",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2027-01-02T00:40:22+00:00",
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/security-engineer-paris-472743"
+    },
+    {
+      "id": "6673e2b0b8fbeba7",
+      "title": "Sr. Security Operations Manager",
+      "company": "Carrot",
+      "location": "Anywhere",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "SIEM",
+        "DFIR",
+        "Penetration Testing",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Manage our managed security provider: hold them to SLAs, own escalation and handoffs, and tune what they alert on so alerts turn into action. Revisit what stays outsourced as our automation matures.",
+        "Matured incident response with documented runbooks and regular tabletop exercises, with clear communication paths to Legal, Privacy, and executive leadership.",
+        "Expanded detection coverage and improved alert quality, with measurable gains in time to detect and time to respond.",
+        "Automated the major steps of the incident pipeline with AI and agents, including investigation, case notes, executive summaries, and daily reporting.",
+        "Established repeatable standards for AI tool and agent security (credentials, data access, human approval, and audit logging) that partner teams follow.",
+        "Set vulnerability remediation SLAs, reported on how well they are met, and driven annual penetration test findings to closure."
+      ],
+      "qualifications": [
+        "7+ years in security operations, including SIEM-based detection and investigation in a cloud SaaS environment.",
+        "Experience leading security incidents as incident commander, including executive communication and coordination with Legal.",
+        "Hands-on experience securing corporate identity, endpoint, and email systems, such as Okta, Google Workspace, and CrowdStrike.",
+        "Experience managing an MSSP or MDR provider to SLAs.",
+        "Experience in healthcare or another regulated environment handling PHI or payment data, including HIPAA/HITECH compliance."
+      ],
+      "summary": "About Carrot : Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support…",
+      "description": "About Carrot :\n\nCarrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide.\n\nCarrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at get-carrot.com .\n\nThe Opportunity 🚀\n\nCarrot is looking for a senior, hands-on security leader to run our security operations and help set the direction for how we adopt AI safely in this space. In this player-coach role, you will own how we detect, investigate, and respond to threats, and you will secure the corporate and AI tools our employees rely on every day. You will build where it has the most impact: detection logic, automation, and AI agents that allow a small team to operate at scale.\n\nAI runs through this role. Our teams work across collaboration platforms, enterprise search, workflow automation, AI assistants, and custom agents connected to internal systems, and each one changes how sensitive data moves. You will make sure we adopt these tools quickly and safely, and you will use AI to automate as much of the security pipeline as possible.\n\nMuch of this job happens between teams. You will partner with IT, Legal, Privacy, and Engineering, and you will get partner teams to meet security commitments through influence rather than authority. As part of the Information Security team, you will also contribute to privacy, vendor risk, compliance, and customer assurance in a healthcare environment.\n\nWhat You’ll Own 💼\n\nIn this role, you will:\n\nOwn the security incident lifecycle, from intake and triage through containment, communication, and post-incident review. Act as incident commander, run tabletop exercises, and coordinate with Legal and Privacy on breach notification.\n\nManage our managed security provider: hold them to SLAs, own escalation and handoffs, and tune what they alert on so alerts turn into action. Revisit what stays outsourced as our automation matures.\n\nOwn our detection and investigation program in our SIEM. Build detections and AI-assisted investigations that scale without pulling in Engineering, and automate the incident pipeline end to end, including case notes, executive summaries, daily reporting, and retrospectives.\n\nOwn the security configuration of our corporate stack (identity, endpoint, productivity suite, and secure access), with IT handling day-to-day administration. Own email security (SPF, DKIM, and DMARC), threat and brand intelligence, phishing simulations, and security awareness training.\n\nSecure the collaboration AI tools and agents our employees use. Set repeatable standards for credential and secrets management, least-privilege data access, human approval for consequential actions, and audit logging, and maintain an inventory of approved AI tools so the sanctioned path is the easiest one.\n\nTrack vulnerabilities and threats relevant to Carrot, including attacks on AI systems, and coordinate the response. Set remediation SLAs, report on how well they are met, and manage the annual third-party penetration test through to closure.\n\nSupport the broader Information Security team on application and product security, third-party vendor risk (with added scrutiny of AI vendors), AI governance, compliance and audit readiness, customer security assessments, privacy partnership with Legal and our Data Protection Officer, and policy and continuity planning.\n\nWhat Success Looks Like 📈\n\nIn your first 12 months, you will have:\n\nWithin your first 90 days, taken ownership of incident response and the managed security provider relationship, reviewed detection coverage in our SIEM, built a first inventory of AI tools and agents in use…",
+      "salary": "",
+      "source": "Jobicy",
+      "publishedAt": "2027-01-02T00:07:57+00:00",
+      "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2"
+    }
+  ]
+}
