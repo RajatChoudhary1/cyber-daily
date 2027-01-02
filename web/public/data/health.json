@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:58:06.969941+00:00",
+  "updatedAt": "2027-01-02T11:04:42.717527+00:00",
   "mode": "live",
   "feeds": [
     {
@@ -46,9 +46,9 @@
       "name": "SANS ISC Diary",
       "category": "research",
       "url": "https://isc.sans.edu/rssfeed_full.xml",
-      "status": "ok",
-      "count": 10,
-      "error": null
+      "status": "error",
+      "count": 0,
+      "error": "syntax error: line 1, column 0"
     },
     {
       "name": "Schneier on Security",

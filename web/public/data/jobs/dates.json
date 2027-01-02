@@ -1,10 +1,10 @@
 [
   {
     "date": "2027-01-02",
-    "count": 3,
+    "count": 8,
     "counts": {
-      "ai-security": 0,
-      "soc": 2,
+      "ai-security": 1,
+      "soc": 6,
       "edr": 0,
       "others": 1
     }

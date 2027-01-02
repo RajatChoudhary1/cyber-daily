@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2027-01-02T03:58:06.969941+00:00",
+  "updatedAt": "2027-01-02T11:04:42.717527+00:00",
   "briefing": {
     "totalItems": 35,
     "criticalCount": 10,
@@ -262,7 +262,7 @@
       "category": "news",
       "publishedAt": "2026-12-30T13:58:29+00:00",
       "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
       "cves": [],
       "tags": [
         "breach"

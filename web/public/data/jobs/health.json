@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:58:10.475384+00:00",
+  "updatedAt": "2027-01-02T11:04:48.525056+00:00",
   "mode": "live",
   "sources": [
     {
@@ -31,7 +31,7 @@
       "type": "arbeitnow",
       "status": "ok",
       "fetchedCount": 100,
-      "matchedCount": 1,
+      "matchedCount": 3,
       "error": null
     },
     {

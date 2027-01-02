@@ -1,29 +1,33 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T03:58:10.475384+00:00",
+  "updatedAt": "2027-01-02T11:04:48.525056+00:00",
   "briefing": {
-    "totalJobs": 3,
-    "remoteCount": 2,
+    "totalJobs": 8,
+    "remoteCount": 4,
     "countsByTrack": {
-      "ai-security": 0,
-      "soc": 2,
+      "ai-security": 1,
+      "soc": 6,
       "edr": 0,
       "others": 1
     },
     "countsByRegion": {
       "India": 0,
       "Dubai / UAE": 0,
-      "Europe": 1,
-      "Outside / Global": 2
+      "Europe": 4,
+      "Outside / Global": 5
     },
     "countsByScope": {
       "India": 0,
-      "Outside India": 3
+      "Outside India": 8
     },
     "topRoles": [
       [
         "SOC Analyst",
-        2
+        6
+      ],
+      [
+        "AI Security Engineer",
+        1
       ],
       [
         "Cybersecurity Engineer",
@@ -33,15 +37,39 @@
     "topSkills": [
       [
         "Rust/C++",
-        2
+        7
       ],
       [
         "DFIR",
-        2
+        5
       ],
       [
         "ISO 27001 / SOC 2",
+        5
+      ],
+      [
+        "Penetration Testing",
+        4
+      ],
+      [
+        "LLM / GenAI",
         2
+      ],
+      [
+        "AI Red Teaming",
+        1
+      ],
+      [
+        "AWS",
+        1
+      ],
+      [
+        "AppSec",
+        1
+      ],
+      [
+        "Linux / Kernel",
+        1
       ],
       [
         "Go",
@@ -50,13 +78,29 @@
       [
         "SIEM",
         1
-      ],
-      [
-        "Penetration Testing",
-        1
       ]
     ],
     "topCompanies": [
+      [
+        "Prosus",
+        1
+      ],
+      [
+        "Orbital",
+        1
+      ],
+      [
+        "Camunda",
+        1
+      ],
+      [
+        "Triggerdev",
+        1
+      ],
+      [
+        "CloudSEK",
+        1
+      ],
       [
         "DeleteMe",
         1
@@ -76,6 +120,240 @@
     ]
   },
   "jobs": [
+    {
+      "id": "03b3141929574404",
+      "title": "Senior Cyber Security Specialist",
+      "company": "Prosus",
+      "location": "Amsterdam",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Senior",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "AI Red Teaming",
+        "Penetration Testing",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [
+        "CISSP",
+        "OSCP",
+        "CEH",
+        "CISM",
+        "CISA"
+      ],
+      "responsibilities": [
+        "Delivering cyber risk assessments, security reviews and controls testing across complex technology environments.",
+        "Conducting red teaming exercises and long-term Advanced Persistent Threat (APT) simulations to identify vulnerabilities and test organisational resilience.",
+        "Assessing cloud infrastructure, data platforms, DevOps environments and CI/CD pipelines to identify security weaknesses and opportunities for improvement.",
+        "Designing and facilitating cyber crisis simulations to test business preparedness and incident response capabilities.",
+        "Providing practical, constructive recommendations that help management strengthen security without slowing down innovation or business growth.",
+        "Partnering with technology and business leaders across our global portfolio to translate complex technical risks into meaningful business outcomes."
+      ],
+      "qualifications": [
+        "3–7 years of relevant professional experience in cybersecurity, with a strong technical foundation in offensive security, threat intelligence, red teaming or related disciplines.",
+        "Practical experience conducting or supporting penetration tests, security assessments, adversary simulations, threat investigations or other offensive security activities.",
+        "Experience working with cloud technologies, data platforms and modern software engineering environments.",
+        "Experience working across different organisational environments, ideally including both entrepreneurial and more established technology businesses.",
+        "Relevant certifications such as CEH, OSCP, CISSP, CISM or CISA are welcome, but we value practical technical expertise and hands-on experience over certifications alone."
+      ],
+      "summary": "Who We Are You've ordered dinner through Just Eat Takeaway. You've bought and sold on OLX. You've paid with PayU. Chances are, you've already used a Prosus company today. We are Prosus, a global technology company powering some of the world's leading lifestyle ecommerce businesses. Every day, billions of people…",
+      "description": "Who We Are\n\nYou've ordered dinner through Just Eat Takeaway. You've bought and sold on OLX. You've paid with PayU. Chances are, you've already used a Prosus company today.\n\nWe are Prosus, a global technology company powering some of the world's leading lifestyle ecommerce businesses. Every day, billions of people across India, Latin America, Europe and beyond use our products and services to buy, sell, pay, connect and discover.\n\nOur AI-driven ecosystem spans 100+ companies across ecommerce, food delivery, fintech and experiences, serving billions of consumers worldwide. AI powers how we operate and innovate, with more than 60,000 active AI agents helping our teams build, scale and move faster. Through our investment team, we also back the founders and technologies shaping the future: From robotics and autonomous systems to synthetic biology and frontier AI.\n\nGuided by our five values Innovation, Results, People, Impact, and Entrepreneurship, culture is our competitive advantage. We thrive with experimentation; we build, we test, we learn, we iterate.\n\nJoin us in shaping the future of technology at global scale.\n\nThe Problem You'll Solve\n\nAs a Senior Cyber Specialist, you'll be part of Prosus' Global Cyber team, helping our businesses identify, understand and manage their most critical cyber and technology risks.\n\nYou'll work across a diverse portfolio of businesses, delivering hands-on security testing, advisory and assurance projects that strengthen security.\n\nYou will use AI natively in everything you do. Your work will span a broad range of cybersecurity and technology domains, including:\n\nDelivering cyber risk assessments, security reviews and controls testing across complex technology environments.\n\nConducting red teaming exercises and long-term Advanced Persistent Threat (APT) simulations to identify vulnerabilities and test organisational resilience.\n\nAssessing cloud infrastructure, data platforms, DevOps environments and CI/CD pipelines to identify security weaknesses and opportunities for improvement.\n\nDesigning and facilitating cyber crisis simulations to test business preparedness and incident response capabilities.\n\nProviding practical, constructive recommendations that help management strengthen security without slowing down innovation or business growth.\n\nPartnering with technology and business leaders across our global portfolio to translate complex technical risks into meaningful business outcomes.\n\nThis is a full-time global role based in our Amsterdam (Zuidas) office, with up to 30% international travel.\n\nWho You Are\n\nA hands-on cybersecurity professional with strong technical specialist experience in offensive security, security engineering or red teaming. You enjoy getting into the technical detail, investigating threats and identifying weaknesses rather than focusing solely on governance, risk and compliance.\n\nAn AI and technology enthusiast who enjoys understanding how systems work, building harnesses and getting hands-on with complex technical environments.\n\nComfortable navigating code, CI/CD pipelines, cloud environments and modern technology architectures.\n\nEntrepreneurial in your mindset, with exposure to both fast-moving start-ups and larger, more mature IT organisations, not afraid to use AI to get the job done.\n\nA confident communicator who can build trusted relationships, tell compelling stories and translate technical concepts into clear business language.\n\nEqually comfortable engaging with CTOs, CIOs, security leaders, architects, developers and system administrators.\n\nA global mindset, with interests beyond technology and an openness to travelling internationally, including to less conventional destinations.\n\nWhat You Bring\n\n3–7 years of relevant professional experience in cybersecurity, with a strong technical foundation in offensive security, threat intelligence, red teaming or related disciplines.\n\nPractical experience conducting or supporting penetration tests, security assessments, adversary simulations, threat investigations or other offensive security activities.\n\nHands on work with AI harnesses and offensive AI models.\n\nExperience working with cloud technologies, data platforms and modern software engineering environments.\n\nExperience working across different organisational environments, ideally including both entrepreneurial and more established technology businesses.\n\nRelevant certifications such as CEH, OSCP, CISSP, CISM or CISA are welcome, but we value practical…",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2027-01-02T09:40:15+00:00",
+      "url": "https://www.arbeitnow.nl/jobs/companies/prosus/senior-cyber-security-specialist-amsterdam-369051"
+    },
+    {
+      "id": "2e209d3c1f13b4d7",
+      "title": "Product Security Engineer",
+      "company": "Orbital",
+      "location": "London",
+      "regions": [
+        "Europe"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "On-site",
+      "seniority": "Mid-Level",
+      "track": "ai-security",
+      "secondaryTracks": [],
+      "roleType": "AI Security Engineer",
+      "roleGuide": "Secures LLMs, AI agents, and ML pipelines against prompt injection, data poisoning, and model misuse; sits at the intersection of AppSec, cloud, and ML infrastructure.",
+      "skills": [
+        "Rust/C++",
+        "LLM / GenAI",
+        "AWS",
+        "ISO 27001 / SOC 2"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Secure an AI agent in production. Threat-model how our agent handles untrusted documents, emails and web content, and the tools and sandboxes it uses. Design defences against prompt injection and data exfiltration, and test them.",
+        "Test our defences. Run red-team exercises, manage external penetration testers, and run breach drills with engineering so everyone knows their part before it matters.",
+        "Make the work visible. Show leadership and engineering what the harness finds, what has been fixed and what risk remains, in plain language, with a recommendation for each open risk.",
+        "You know AWS security well. IAM, network design, KMS, GuardDuty, Security Hub, CloudTrail and how they fit together in a real production environment.",
+        "You've led incident response. You've run a real security incident, including containment, investigation, communication and the follow-up, and you stay clear-headed under pressure.",
+        "You take application and AI security seriously. You understand OWASP-class vulnerabilities, and you're interested in the new risks that come with LLM agents, such as prompt injection and over-broad tool access."
+      ],
+      "qualifications": [
+        "Experience securing LLM or agentic AI applications, or research into prompt injection and AI-specific threats.",
+        "Harness engineering experience: building the tooling, evaluation loops and guardrails that let AI agents do real engineering work.",
+        "Hands-on experience with SOC 2 and ISO 27001 audits.",
+        "Experience with Azure, Kubernetes or container security, or sandboxed code execution.",
+        "Familiarity with identity and SSO providers such as WorkOS or Okta."
+      ],
+      "summary": "Orbital is the AI platform for real estate legal work. Real estate shapes the world around us: our homes, our workplaces and our cultural landmarks. It’s the infrastructure that powers everyday life and is the world's largest asset class. Yet behind every single deal, real estate and legal teams work hard to navigate…",
+      "description": "Orbital is the AI platform for real estate legal work.\n\nReal estate shapes the world around us: our homes, our workplaces and our cultural landmarks. It’s the infrastructure that powers everyday life and is the world's largest asset class. Yet behind every single deal, real estate and legal teams work hard to navigate decades-old complexity; manually connecting documents, hidden obligations, geo-spatial context, and multiple parties into a path forward. We connect the legal and physical record, so that path is clearer than ever before. Our mission is to make real estate transactions faster, clearer, and less manual.\n\nHere, you'll be part of changing how the deals behind the largest asset class get transacted, and will help shape the future of real estate.\n\nA bit about us:\n\n🚀 We’re building at the forefront of AI technology, without losing the deeply human expertise our clients depend on.\n\n🏢 Orbital is built with former practising real estate lawyers and 250+ years of combined legal expertise. We're purpose-built for the complexity of real estate: accelerating due diligence, drafting and negotiation, and deal coordination with legal-grade precision.\n\n💰 We've just raised a $60m Series B, led by Brighton Park Capital, to accelerate our global expansion – $75m raised to date.\n\n🤝 We're trusted by 5,000+ real estate professionals, spanning UK Magic Circle and US Am Law 100 firms, to household names like M&S. Leading firms like BCLP, Orrick, Goodwin, Womble Bond Dickinson and Clifford Chance rely on Orbital to remove the busywork, freeing legal and real estate teams to focus on sharp judgment, standout client service, and closing deals faster.\n\n💡 Working at Orbital means joining a bold, ambitious team, with the trust to take ownership and make a real impact from day one.\n\nRole Overview 🔎\n\nWe're looking for a Product Security Engineer to own the security of Orbital's product: the AI agent our customers use, the platform it runs on, and how we build both.\n\nOur customers are law firms and real estate businesses. They trust us with confidential transaction documents, and they ask hard questions about how we protect them. Our product is an AI agent that reads those documents, calls tools and runs code on a lawyer's behalf. That brings the usual cloud security work and a newer set of risks: prompt injection, agents acting on untrusted input, and attackers using AI to move faster than before.\n\nYou'll be our first in-house product security engineer, taking on work we have so far relied on contractors for. You'll build security into the product rather than review it from outside: you'll decide how we rate a vulnerability and how fast we act on it, build the automated systems that find and fix issues before an attacker does, and set the security bar that engineering builds to. You'll work alongside our product engineers, with the authority to require changes across teams on security grounds, independent of any one team's delivery deadlines. An information security lead will own company-wide policy, compliance and customer assurance, and you'll work closely with them.\n\nYou won't start from zero. Our AWS environment follows the Well-Architected Framework, with GuardDuty, Security Hub, encryption at rest and scoped credentials in place, and we hold SOC 2 and ISO 27001 commitments to our customers. What we need is someone to own it, find the gaps, and raise the standard as the company and the threat landscape grow.\n\nYou'll get a chance to 👩‍💻 👨‍💻\n\nBuild an automated security harness. Put agents to work on our product: continuous red-team and blue-team loops that probe the agent, the platform and our code, find vulnerabilities, and propose or ship the fix. Manual review should be justified when required and automatic harness improvement is expected.\n\nOwn vulnerability management end to end. Define how we classify severity and the response time each level demands, so a critical CVE gets fixed the same day. Automate patching, dependency and image scanning, and make sure findings reach an owner and get closed.\n\nSecure an AI agent in production. Threat-model how our agent handles untrusted documents, emails and web content, and the tools and sandboxes it uses. Design defences against prompt injection and data exfiltration, and test them.\n\nMake security part of how we build. Review designs and changes that touch authentication, tenant isolation, secrets and data handling. Turn recurring findings into automated checks so the protection holds…",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2027-01-02T06:40:18+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/orbital/product-security-engineer-london-337593"
+    },
+    {
+      "id": "193afabdbaa09f21",
+      "title": "Information Security Engineer - Application Security",
+      "company": "Camunda",
+      "location": "Remote",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "LLM / GenAI",
+        "AppSec",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "Threat modeling and security reviews : run threat modeling sessions and design reviews with R&D teams for new features and architecture changes, and turn the results into concrete, prioritised actions.",
+        "Code analysis with LLMs : use and improve LLM-assisted tooling (agents, prompts, reusable skills) to review code, validate findings and reproduce issues, while applying your own judgement to know when the model is wrong.",
+        "Build internal security tooling : contribute to the CVE registry and related automation that connects scanners, engineering teams, and customer communication. Much of it is built on Camunda itself.",
+        "Help engineers do the secure thing by default : answer questions, review pull requests, improve guidelines and occasionally run a session or workshop.",
+        "On-call and incident response : share the InfoSec on-call rotation with the other engineers and help investigate and resolve security incidents.",
+        "Support the wider team : help write security advisories for our customers, answer customer security questions and support audits."
+      ],
+      "qualifications": [
+        "Around 3+ years in security or software engineering , with at least 2 of them working on application or product security (AppSec, product security, pentesting, or a security-focused developer role all count).",
+        "Experience at a SaaS or software product company , working closely with engineering teams that ship often through modern CI/CD and cloud environments.",
+        "Threat modeling and design review experience (e.g. STRIDE) on real systems, ideally web apps, APIs, or distributed services.",
+        "Some Python and/or JavaScript experience, or experience building internal tools.",
+        "Willingness to learn and use Camunda, since we build a lot of our own security automation on it. Prior BPMN / workflow experience is a plus."
+      ],
+      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to…",
+      "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences.\n\nFully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team.\n\nNamed GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies , We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep reading.\n\nAbout the Role:\n\nHi there! We're hiring an Information Security Engineer with a focus on Application Security to join our Information Security team at Camunda.\n\nWe are a team that takes security seriously without making it feel like a locked door. We work in a transparent, straightforward way, and we care about doing the work right rather than just checking a compliance box.\n\nYou will work side by side with our R&D engineers: reviewing designs, threat modeling new features, digging into code and helping teams make good, risk-based decisions about the vulnerabilities that come in. You'll also help build the internal tools that make this work scale, including our CVE registry and the LLM-assisted workflows we use to analyse code and triage findings.\n\nCamunda is an AI-first company, and InfoSec is no exception: AI agents are part of how we review code, assess vulnerabilities, and build our tools. You will help shape how that works.\n\nThis is a hands-on role for someone who already has solid AppSec foundations and wants to grow. We are a generalist team, so you will also take part in our on-call rotation and incident response, and get exposure to other areas of security. But most of your time will be spent with engineers and building and maintaining internal tools and processes.\n\nWhat You Will Do\n\nVulnerability management : triage findings from SCA, container and code scanning, external reports and internal security testing; assess whether Camunda is actually affected; agree fix / mitigate / accept with engineering and follow through to release.\n\nThreat modeling and security reviews : run threat modeling sessions and design reviews with R&D teams for new features and architecture changes, and turn the results into concrete, prioritised actions.\n\nCode analysis with LLMs : use and improve LLM-assisted tooling (agents, prompts, reusable skills) to review code, validate findings and reproduce issues, while applying your own judgement to know when the model is wrong.\n\nBuild internal security tooling : contribute to the CVE registry and related automation that connects scanners, engineering teams, and customer communication. Much of it is built on Camunda itself.\n\nHelp engineers do the secure thing by default : answer questions, review pull requests, improve guidelines and occasionally run a session or workshop.\n\nOn-call and incident response : share the InfoSec on-call rotation with the other engineers and help investigate and resolve security incidents.\n\nSupport the wider team : help write security advisories for our customers, answer customer security questions and support audits.\n\nWhat You Will Bring to the Role\n\nAround 3+ years in security or software engineering , with at least 2 of them working on application or product security (AppSec, product security, pentesting, or a security-focused developer role all count).\n\nExperience at a SaaS or software product company , working closely with engineering teams that ship often through modern CI/CD and cloud environments.\n\nHands-on vulnerability triage : you've worked with tools like Snyk, Trivy, Semgrep, CodeQL or similar, can tell a real issue from a false positive, and can explain how exploitable something actually is in context (CVSS, exploitability, configuration).\n\nThreat modeling and…",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2027-01-02T06:40:14+00:00",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-information-security-engineer-application-security-60610"
+    },
+    {
+      "id": "9a59045bc826b132",
+      "title": "Compliance & Security Lead",
+      "company": "Triggerdev",
+      "location": "Remote or Hybrid UK",
+      "regions": [
+        "Europe",
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Hybrid",
+      "seniority": "Lead / Manager",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "DFIR",
+        "ISO 27001 / SOC 2",
+        "Linux / Kernel"
+      ],
+      "certifications": [
+        "CISSP",
+        "CISA"
+      ],
+      "responsibilities": [
+        "Running our SOC 2 and HIPAA programs: owning our SOC 2 audit, managing evidence collection in Oneleet and keeping us audit-ready all year",
+        "Using AI and automation to speed up compliance work, from drafting questionnaire answers to collecting evidence and reviewing policies",
+        "Completing security questionnaires and vendor assessments, sharing our reports and bridge letters, and keeping our trust portal current",
+        "Reviewing and negotiating DPAs with customers and suppliers, working with our lawyers, keeping our records of processing up to date and handling data subject requests under UK and EU GDPR",
+        "Writing and maintaining our security, privacy and data retention policies, and making sure retention periods are enforced",
+        "Reviewing new tools and sub-processors before we adopt them, and keeping our sub-processor list current"
+      ],
+      "qualifications": [
+        "5+ years in security compliance, GRC or data protection, ideally at a SaaS or developer tools company",
+        "Experience using AI and automation to empower your workflows",
+        "Experience at an early-stage startup as the first or only compliance hire, with full ownership",
+        "Hands-on experience running a SOC 2 audit, from evidence collection through to the final report",
+        "An up to date working knowledge of UK and EU GDPR, and experience reviewing or negotiating DPAs"
+      ],
+      "summary": "About Trigger.dev Trigger.dev is an open source platform used by developers to build production-grade AI agents. It's an SDK and the infrastructure to run agents reliably at scale, so teams can focus on the product instead of the plumbing. Our Cloud product is a managed service where we deploy our users' code and…",
+      "description": "About Trigger.dev\n\nTrigger.dev is an open source platform used by developers to build production-grade AI agents. It's an SDK and the infrastructure to run agents reliably at scale, so teams can focus on the product instead of the plumbing.\n\nOur Cloud product is a managed service where we deploy our users' code and auto-scale from zero to millions of executions. With the rise of AI, being able to offload async tasks reliably is a key part of any developer's toolkit: We're building the infrastructure to make that a reality.\n\nAbout the position\n\nWe're looking for our first Compliance & Security Lead to own security compliance and data protection at Trigger.dev. You'll report to the founders, and work closely with engineering.\n\nWe already hold SOC 2 Type II, run our program through Oneleet, and publish a trust portal covering SOC 2, GDPR and HIPAA. Until now the founders and engineers have handled compliance alongside their day jobs. As we grow, customers send more security questionnaires, ask for more reports and negotiate more DPAs. Now we need somebody to own this, keep it running all year, and free our engineers to build.\n\nYou don’t need to be an engineer, but technical experience is a bonus. This role suits someone process-minded who likes making compliance practical, rather than just ticking boxes.\n\nWhat you'll be doing\n\nYou'll do a variety of things including:\n\nRunning our SOC 2 and HIPAA programs: owning our SOC 2 audit, managing evidence collection in Oneleet and keeping us audit-ready all year\n\nUsing AI and automation to speed up compliance work, from drafting questionnaire answers to collecting evidence and reviewing policies\n\nCompleting security questionnaires and vendor assessments, sharing our reports and bridge letters, and keeping our trust portal current\n\nReviewing and negotiating DPAs with customers and suppliers, working with our lawyers, keeping our records of processing up to date and handling data subject requests under UK and EU GDPR\n\nWriting and maintaining our security, privacy and data retention policies, and making sure retention periods are enforced\n\nReviewing new tools and sub-processors before we adopt them, and keeping our sub-processor list current\n\nDeciding when we need new frameworks, such as ISO 27001 or ISO 42001 (the AI management standard), and leading the work to get there\n\nMaking compliance seamless for the team: onboarding training, simple processes and automated evidence collection wherever possible\n\nKeeping our incident response and breach notification process ready, and testing it each year\n\nRequirements\n\nYou really need to have:\n\n5+ years in security compliance, GRC or data protection, ideally at a SaaS or developer tools company\n\nExperience using AI and automation to empower your workflows\n\nExperience at an early-stage startup as the first or only compliance hire, with full ownership\n\nHands-on experience running a SOC 2 audit, from evidence collection through to the final report\n\nAn up to date working knowledge of UK and EU GDPR, and experience reviewing or negotiating DPAs\n\nComfortable in a Linux/macOS environment\n\nExperience completing security questionnaires accurately and quickly\n\nClear, plain writing - you can turn a policy into something engineers will read\n\nEnough technical understanding to talk to engineers about cloud infrastructure, access control and logging (you don't need to write code)\n\nIf you are remote you must be within CET to ET timezones (GMT+1:00 to GMT-5:00). We will arrange 3 in-person events throughout the year\n\nYou'll be an amazing fit if you:\n\nHave experience with ISO 27001 or HIPAA\n\nHave used a compliance automation platform such as Oneleet, Vanta or Drata\n\nHold a privacy or security certification, such as CIPP/E, CISA or CISSP\n\nUse AI tools to speed up questionnaires, evidence review and policy work\n\nAre based in the UK and able to join the team in London\n\nAbout the team\n\nWe are a small team with a flat hierarchy\n\nWe encourage continuous learning and personal development\n\nEveryone operates autonomously; we trust you to get the job done, but to also quickly raise your hand if you need help\n\nWe care about our customers and the open-source community\n\nBeing a start-up, the work is challenging and fast-paced, but we also understand the importance of taking time off to recharge\n\nWorking at a Commercial Open Source Software company is more than just your day job\n\nOur code is public, so anyone can see how we build and run our platform. We want our…",
+      "salary": "",
+      "source": "Arbeitnow EU",
+      "publishedAt": "2027-01-02T03:40:20+00:00",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/triggerdev/remote-compliance-security-lead-118625"
+    },
+    {
+      "id": "9659d2dbadeb5fef",
+      "title": "Cybersecurity Consultant - USA",
+      "company": "CloudSEK",
+      "location": "USA",
+      "regions": [
+        "Outside / Global"
+      ],
+      "scopes": [
+        "Outside India"
+      ],
+      "workMode": "Remote",
+      "seniority": "Mid-Level",
+      "track": "soc",
+      "secondaryTracks": [],
+      "roleType": "SOC Analyst",
+      "roleGuide": "Frontline cyber defense role monitoring SIEM/EDR telemetry, triaging security alerts, investigating intrusions, and escalating active threats 24x7.",
+      "skills": [
+        "Rust/C++",
+        "Penetration Testing"
+      ],
+      "certifications": [],
+      "responsibilities": [
+        "CloudSEK XVigil constantly maps a customer’s digital assets, identifies threats and enriches them with cyber intelligence, and then provides workflows to manage and remediate all identified threats including takedown support.",
+        "CloudSEK’s Contextual AI SVigil identifies software supply chain risks by monitoring Software, Cloud Services, and third-party dependencies.",
+        "2016 : Launched our first product.",
+        "2018 : Secured Pre-series A funding.",
+        "2019 : Expanded operations to India, Southeast Asia, and the Americas.",
+        "2020 : Won the NASSCOM-DSCI Excellence Award for Security Product Company of the Year."
+      ],
+      "qualifications": [],
+      "summary": "WHO ARE WE? We are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy! CloudSEK , one of India’s most trusted Cyber security product companies, is on a mission to build the…",
+      "description": "WHO ARE WE?\n\nWe are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy!\n\nCloudSEK , one of India’s most trusted Cyber security product companies, is on a mission to build the world’s fastest and most reliable AI technology that identifies and resolves digital threats in real-time. The central proposition is leveraging Artificial Intelligence and Machine Learning to create a quick and reliable analysis and alert system that provides rapid detection across multiple internet sources, precise threat analysis, and prompt resolution with minimal human intervention.\n\nFounded in 2015, headquartered at Singapore, we are proud to say that we’ve grown at a frenetic pace and have been able to achieve some accolades along the way, including:\n\nCloudSEK’s Product Suite:\n\nCloudSEK XVigil constantly maps a customer’s digital assets, identifies threats and enriches them with cyber intelligence, and then provides workflows to manage and remediate all identified threats including takedown support.\n\nA powerful Attack Surface Monitoring tool that gives visibility and intelligence on customers’ attack surfaces. CloudSEK's BeVigil uses a combination of Mobile, Web, Network and Encryption Scanners to map and protect known and unknown assets.\n\nCloudSEK’s Contextual AI SVigil identifies software supply chain risks by monitoring Software, Cloud Services, and third-party dependencies.\n\nCloudSEK’s AIVigil is an AI-native Attack Surface Monitoring platform that continuously discovers, monitors, and secures exposed AI infrastructure, MCP servers, leaked AI credentials, vector databases, agentic workflows, and shadow AI across the internet.\n\nKey Milestones:\n\n2016 : Launched our first product.\n\n2018 : Secured Pre-series A funding.\n\n2019 : Expanded operations to India, Southeast Asia, and the Americas.\n\n2020 : Won the NASSCOM-DSCI Excellence Award for Security Product Company of the Year.\n\n2021 : Raised $7M in Series A funding led by MassMutual Ventures.\n\nAwards & Recognition : Won NetApp Excellerator's \"Best Growth Strategy Award,\" CloudSEK XVigil joined NVIDIA Inception Program, and won the NASSCOM Emerge 50 Cybersecurity Award.\n\n2025 : Secured $19 million in funding led by Tenacity Ventures, Commvault.\n\nAbout the Role\n\nDo you have a strong background and/or are actively passionate about offensive security and threat intelligence\n\nDo you love to explore complex technical findings for diverse stakeholders, from SOC teams to CXOs and have excellent communication & presentation skills to drive home business impact from these with confidence in high-stakes engagements.\n\nAre you hands-on with AI-driven automation in scaling your technical capacity?\n\nDo you love taking end-to-end responsibility for outcomes and thrive in a fast-paced, dynamic, self-driven and high-volume consulting environment?\n\nNote: People from Red-teaming background will be preferred.\n\nCloudSEK’s Security Consulting Threat Research & Intelligence for Key Enablement (STRIKE) Division operates at the intersection of threat research, consulting, and business enablement. As a Security Consultant for the US market, you will wear multiple hats: a trusted technical advisor during trials, a threat researcher uncovering insights tailored to regional risks, a consulting partner driving adoption through clear business impact to help position CloudSEK to our client partners as a strategic ally in their cyber resilience journey, and a community builder to expand CloudSEKs footprint and visibility in the region.\n\nKey Responsibilities\n\nTechnical Value Translation\n\nLead new business trials and proof-of-capability (POC) engagements, ensuring successful demonstration of technical outcomes and translation of business impact by presenting CloudSEK’s AI-driven predictive threat intelligence and infrastructure security capabilities to executives and security teams, bridging technical depth with business relevance.\n\nThreat Research & Regional Intelligence\n\nProactively track the Cyber Threat Landscape for the region.\n\nInvestigate and track region-specific threats in the US across telecom, BFSI, and enterprise sectors.\n\nProduce custom intelligence briefs, RFP responses, and exposure reports that highlight CloudSEK’s proactive value.\n\nPartner Ecosystem Support\n\nCollaborate with partner security consultants to deliver onboarding, enablement, and co-selling activities.\n\nAct…",
+      "salary": "",
+      "source": "Jobicy",
+      "publishedAt": "2027-01-02T02:41:34+00:00",
+      "url": "https://jobicy.com/jobs/174488-cybersecurity-consultant-usa"
+    },
     {
       "id": "4d501536a2570ac5",
       "title": "Solutions Engineer, Cyber Security",
